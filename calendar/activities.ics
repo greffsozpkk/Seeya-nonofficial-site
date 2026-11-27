@@ -11850,8 +11850,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261122-boram-worldmom-seocho@seeya-fanpage.com
-DTSTAMP:20261124T150000Z
-LAST-MODIFIED:20261124T150000Z
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
 SEQUENCE:0
 DTSTART:20261122T035000Z
 SUMMARY:이보람 · 세상을 바꾸는 여자들 서초 공연
@@ -11928,8 +11928,17 @@ DESCRIPTION:이보람\n12:50 · 행사 시작\n11월 22일 흰물결아트
  청곡: https://www.instagram.com/reel/DgIz8KwzitE/\ncup_soohans · 미워
  요 · 무반주 신청곡: https://www.instagram.com/reel/DgIzxp1TV5l/\nc
  up_soohans · 미친 사랑의 노래 · 무반주 신청곡: https://www.
- instagram.com/reel/DgIzogVzRw9/\nhttps://seeya-fanpage.com/archive/?record
- =20261122-boram-worldmom-seocho
+ instagram.com/reel/DgIzogVzRw9/\ncup_soohans · 서초 공연 여성시대
+ : https://www.instagram.com/reel/DgPdooJx281/\ncup_soohans · 서초 공
+ 연 원더우먼 · 남성팬 떼창: https://www.instagram.com/reel/DgPZf
+ 34xS6e/\ncup_soohans · 서초 공연 원더우먼 · 여성팬 떼창: ht
+ tps://www.instagram.com/reel/DgPZUIfxcIH/\ncup_soohans · 서초 공연 
+ 현명한 선택 · 무반주 신청곡: https://www.instagram.com/reel/Dg
+ N6hw3T0Zx/\ncup_soohans · 서초 공연 Lie · 무반주 신청곡: https
+ ://www.instagram.com/reel/DgMfSCuBCiB/\ncup_soohans · 서초 공연 눈
+ 물의 여왕 · 무반주 신청곡: https://www.instagram.com/reel/DgMfI
+ Sjt0u9/\nhttps://seeya-fanpage.com/archive/?record=20261122-boram-worldmom
+ -seocho
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  22-boram-worldmom-seocho
 END:VEVENT
@@ -11984,6 +11993,28 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  25-boram-btn-dream-schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-20261127-boram-six-lush-preview@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:이보람 · SIX with LUSH 성수 팝업씨어터 현장
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:러쉬 성수점
+DESCRIPTION:이보람\n시간 미정\n11월 27일 공개된 SIX with LUSH 
+ 성수 팝업씨어터 현장 영상입니다. 작성자가 명시한 현
+ 장 날짜와 이보람 출연 표기를 확인했습니다.\n공개 영
+ 상에서 확인한 현장 기록이며 일반 뮤지컬 공연 회차와 
+ 구분합니다.\n제리제이 · 11월 27일 SIX with LUSH 현장 영상:
+  https://www.instagram.com/reel/DgPpVkiy6G8/\nhttps://seeya-fanpage.com/ar
+ chive/?record=20261127-boram-six-lush-preview
+URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
+ 27-boram-six-lush-preview
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-20261128-gyuri-yeonji-sharing-awards-broadcast@seeya-fanpage.c
  om
 DTSTAMP:20261114T123243Z
@@ -12011,6 +12042,53 @@ DESCRIPTION:남규리 · 김연지\n15:10–17:00 · KBS 1TV\n11월 5일
  -sharing-awards-broadcast
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  28-gyuri-yeonji-sharing-awards-broadcast
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261202-boram-btn-dream-schedule@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261202T120000Z
+DTEND:20261202T140000Z
+SUMMARY:이보람 · 한밤의 꿈 이보람입니다 · 12월 2일 방송 
+ 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:이보람\n21:00–23:00 · BTN라디오 정규 편성\n매주 
+ 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입
+ 니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준
+ 으로 등록했습니다.\n개별 회차의 게스트\, 생방송·녹화
+  여부\, 휴방·편성 변경은 추후 공식 공지로 확인합니다
+ .\nBTN라디오 공식 · 한밤의 꿈 방송 채널: https://www.youtube
+ .com/channel/UCbhhnQpC9yUl06hu-FJdTVg\nhttps://seeya-fanpage.com/archive/?
+ record=20261202-boram-btn-dream-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 02-boram-btn-dream-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261204-yeonji-for-rest-booking@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261204T110000Z
+SUMMARY:김연지 · 숲세권 라이브 「은목서」 예매 오픈
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:booking
+LOCATION:
+DESCRIPTION:김연지\n20:00 · 멜론티켓 오픈\n김연지 단독 공
+ 연 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티
+ 켓에서 열립니다.\n공연은 12월 23일 오후 8시\, 숲세권 라
+ 이브 카인드스퀘어점입니다. 예매 77\,000원·현장 80\,000
+ 원으로 안내됐습니다. 공연별 예매 주소는 공개 확인 후
+  연결합니다.\n숲세권 라이브·김연지 공식 공동 게시물 
+ · 은목서 공연·예매 안내: https://www.instagram.com/p/DgPbnVypca
+ z/\nhttps://seeya-fanpage.com/archive/?record=20261204-yeonji-for-rest-boo
+ king
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 04-yeonji-for-rest-booking
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261209-gyuri-solo-release@seeya-fanpage.com
@@ -12043,6 +12121,30 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  09-gyuri-solo-release
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-20261209-boram-btn-dream-schedule@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261209T120000Z
+DTEND:20261209T140000Z
+SUMMARY:이보람 · 한밤의 꿈 이보람입니다 · 12월 9일 방송 
+ 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:이보람\n21:00–23:00 · BTN라디오 정규 편성\n매주 
+ 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입
+ 니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준
+ 으로 등록했습니다.\n개별 회차의 게스트\, 생방송·녹화
+  여부\, 휴방·편성 변경은 추후 공식 공지로 확인합니다
+ .\nBTN라디오 공식 · 한밤의 꿈 방송 채널: https://www.youtube
+ .com/channel/UCbhhnQpC9yUl06hu-FJdTVg\nhttps://seeya-fanpage.com/archive/?
+ record=20261209-boram-btn-dream-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 09-boram-btn-dream-schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-20261216-boram-six-2000@seeya-fanpage.com
 DTSTAMP:20261004T150000Z
 LAST-MODIFIED:20261004T150000Z
@@ -12062,6 +12164,30 @@ DESCRIPTION:이보람\n20:00 · 공연 시작\n이보람이 시모어 역
  261216-boram-six-2000
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  16-boram-six-2000
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261216-boram-btn-dream-schedule@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261216T120000Z
+DTEND:20261216T140000Z
+SUMMARY:이보람 · 한밤의 꿈 이보람입니다 · 12월 16일 방송
+  예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:이보람\n21:00–23:00 · BTN라디오 정규 편성\n매주 
+ 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입
+ 니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준
+ 으로 등록했습니다.\n개별 회차의 게스트\, 생방송·녹화
+  여부\, 휴방·편성 변경은 추후 공식 공지로 확인합니다
+ .\nBTN라디오 공식 · 한밤의 꿈 방송 채널: https://www.youtube
+ .com/channel/UCbhhnQpC9yUl06hu-FJdTVg\nhttps://seeya-fanpage.com/archive/?
+ record=20261216-boram-btn-dream-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 16-boram-btn-dream-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261217-boram-six-2000@seeya-fanpage.com
@@ -12173,6 +12299,53 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  22-boram-six-2000
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-20261223-yeonji-for-rest-osmanthus@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261223T110000Z
+SUMMARY:김연지 · 숲세권 라이브 단독 공연 「은목서」
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:숲세권 라이브 카인드스퀘어점
+DESCRIPTION:김연지\n20:00 · 공연 시작\n12월 23일 오후 8시 김
+ 연지의 숲세권 라이브 단독 공연 「은목서」가 열립니
+ 다.\n장소는 서울 종로구 사직로 8 지하 1층\, 숲세권 라
+ 이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러
+ 닝타임 100분이며\, 예매 77\,000원·현장 80\,000원입니다. 
+ 예매는 12월 4일 오후 8시 멜론티켓에서 시작합니다.\n숲
+ 세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·
+ 예매 안내: https://www.instagram.com/p/DgPbnVypcaz/\nhttps://seeya-fan
+ page.com/archive/?record=20261223-yeonji-for-rest-osmanthus
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 23-yeonji-for-rest-osmanthus
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261223-boram-btn-dream-schedule@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261223T120000Z
+DTEND:20261223T140000Z
+SUMMARY:이보람 · 한밤의 꿈 이보람입니다 · 12월 23일 방송
+  예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:이보람\n21:00–23:00 · BTN라디오 정규 편성\n매주 
+ 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입
+ 니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준
+ 으로 등록했습니다.\n개별 회차의 게스트\, 생방송·녹화
+  여부\, 휴방·편성 변경은 추후 공식 공지로 확인합니다
+ .\nBTN라디오 공식 · 한밤의 꿈 방송 채널: https://www.youtube
+ .com/channel/UCbhhnQpC9yUl06hu-FJdTVg\nhttps://seeya-fanpage.com/archive/?
+ record=20261223-boram-btn-dream-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 23-boram-btn-dream-schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-20261225-boram-six-1700@seeya-fanpage.com
 DTSTAMP:20261004T150000Z
 LAST-MODIFIED:20261004T150000Z
@@ -12260,6 +12433,30 @@ DESCRIPTION:김연지\n17:00–21:00 · 행사 전체 시간 · 김연지
  /seeya-fanpage.com/archive/?record=20261228-yeonji-avahair
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  28-yeonji-avahair
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261230-boram-btn-dream-schedule@seeya-fanpage.com
+DTSTAMP:20261126T150000Z
+LAST-MODIFIED:20261126T150000Z
+SEQUENCE:0
+DTSTART:20261230T120000Z
+DTEND:20261230T140000Z
+SUMMARY:이보람 · 한밤의 꿈 이보람입니다 · 12월 30일 방송
+  예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:이보람\n21:00–23:00 · BTN라디오 정규 편성\n매주 
+ 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입
+ 니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준
+ 으로 등록했습니다.\n개별 회차의 게스트\, 생방송·녹화
+  여부\, 휴방·편성 변경은 추후 공식 공지로 확인합니다
+ .\nBTN라디오 공식 · 한밤의 꿈 방송 채널: https://www.youtube
+ .com/channel/UCbhhnQpC9yUl06hu-FJdTVg\nhttps://seeya-fanpage.com/archive/?
+ record=20261230-boram-btn-dream-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 30-boram-btn-dream-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261231-boram-six-1700@seeya-fanpage.com

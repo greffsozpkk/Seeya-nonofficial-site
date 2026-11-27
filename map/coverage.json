@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 167,
-    "venues": 143,
+    "records": 169,
+    "venues": 145,
     "linked": 102,
-    "pending": 65,
+    "pending": 67,
     "unreviewed": 0
   },
   "rows": [
@@ -1463,6 +1463,22 @@
         "hongik-daehakro"
       ],
       "status": "linked"
+    },
+    {
+      "recordId": "20261223-yeonji-for-rest-osmanthus",
+      "title": "김연지 · 숲세권 라이브 단독 공연 「은목서」",
+      "venue": "숲세권 라이브 카인드스퀘어점",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-11-27 공식 공연 공지로 종로구 사직로 8 지하 1층 확인. 12월 23일 김연지 공연 예정이며 지도 좌표·장소 연결은 추가 확인 후 등록합니다."
+    },
+    {
+      "recordId": "20261127-boram-six-lush-preview",
+      "title": "이보람 · SIX with LUSH 성수 팝업씨어터 현장",
+      "venue": "러쉬 성수점",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-11-27 SIX with LUSH 현장 영상 확인. 방문 지점의 공식 주소·좌표를 추가 확인한 뒤 지도에 연결합니다."
     }
   ]
 }

@@ -41,7 +41,7 @@
     "id": "20261122-gyuri-gyulmung71",
     "date": "2026-11-22",
     "addedAt": "2026-11-23",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-27",
     "title": "남규리 · 귤멍 EP.71 고효주와 롱보드 도전",
     "program": "남규리의 귤멍 EP.71",
     "type": "official",
@@ -80,6 +80,11 @@
       {
         "label": "엑스포츠뉴스 · 남규리, '롱보드 여신' 고효주 앞 반전 허당미…\"우아하게 타기 쉽지 않네\" (귤멍)",
         "url": "https://www.xportsnews.com/article/2222450",
+        "publishedDate": "2026-11-24"
+      },
+      {
+        "label": "남규리의 귤멍 공식 · 귤을 키우려면 온 마을이 필요하다",
+        "url": "https://www.youtube.com/watch?v=rKcJ57nZ_e4",
         "publishedDate": "2026-11-24"
       }
     ],
@@ -57626,7 +57631,7 @@
     "id": "20261122-boram-worldmom-seocho",
     "date": "2026-11-22",
     "addedAt": "2026-10-21",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-11-27",
     "title": "이보람 · 세상을 바꾸는 여자들 서초 공연",
     "program": "세상을 바꾸는 여자들 · 서초",
     "type": "event",
@@ -57641,7 +57646,12 @@
       "구두",
       "형",
       "미워요",
-      "미친 사랑의 노래"
+      "미친 사랑의 노래",
+      "여성시대",
+      "원더우먼",
+      "현명한 선택",
+      "Lie",
+      "눈물의 여왕"
     ],
     "album": "",
     "thumbnail": "",
@@ -57830,6 +57840,36 @@
         "label": "cup_soohans · 미친 사랑의 노래 · 무반주 신청곡",
         "url": "https://www.instagram.com/reel/DgIzogVzRw9/",
         "publishedDate": "2026-11-25"
+      },
+      {
+        "label": "cup_soohans · 서초 공연 여성시대",
+        "url": "https://www.instagram.com/reel/DgPdooJx281/",
+        "publishedDate": "2026-11-27"
+      },
+      {
+        "label": "cup_soohans · 서초 공연 원더우먼 · 남성팬 떼창",
+        "url": "https://www.instagram.com/reel/DgPZf34xS6e/",
+        "publishedDate": "2026-11-27"
+      },
+      {
+        "label": "cup_soohans · 서초 공연 원더우먼 · 여성팬 떼창",
+        "url": "https://www.instagram.com/reel/DgPZUIfxcIH/",
+        "publishedDate": "2026-11-27"
+      },
+      {
+        "label": "cup_soohans · 서초 공연 현명한 선택 · 무반주 신청곡",
+        "url": "https://www.instagram.com/reel/DgN6hw3T0Zx/",
+        "publishedDate": "2026-11-27"
+      },
+      {
+        "label": "cup_soohans · 서초 공연 Lie · 무반주 신청곡",
+        "url": "https://www.instagram.com/reel/DgMfSCuBCiB/",
+        "publishedDate": "2026-11-26"
+      },
+      {
+        "label": "cup_soohans · 서초 공연 눈물의 여왕 · 무반주 신청곡",
+        "url": "https://www.instagram.com/reel/DgMfISjt0u9/",
+        "publishedDate": "2026-11-26"
       }
     ],
     "status": "available",
@@ -63490,6 +63530,301 @@
       "label": "🐿람보바라기 · 이보람(Lee Boram) 직캠 l 251018 강화 10월愛 콘서트",
       "url": "https://www.youtube.com/watch?v=DRPZ8TPsCV4",
       "publishedDate": "2026-11-23"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261202-boram-btn-dream-schedule",
+    "date": "2026-12-02",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 2일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+    },
+    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261209-boram-btn-dream-schedule",
+    "date": "2026-12-09",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 9일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+    },
+    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261216-boram-btn-dream-schedule",
+    "date": "2026-12-16",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 16일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+    },
+    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261223-boram-btn-dream-schedule",
+    "date": "2026-12-23",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 23일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+    },
+    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261230-boram-btn-dream-schedule",
+    "date": "2026-12-30",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 30일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+    },
+    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261204-yeonji-for-rest-booking",
+    "date": "2026-12-04",
+    "title": "김연지 · 숲세권 라이브 「은목서」 예매 오픈",
+    "program": "숲세권 라이브 · 김연지 단독 공연 은목서",
+    "type": "official",
+    "members": [
+      "김연지"
+    ],
+    "dateBasis": "event",
+    "source": {
+      "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
+      "url": "https://www.instagram.com/p/DgPbnVypcaz/",
+      "publishedDate": "2026-11-27"
+    },
+    "note": "김연지 단독 공연 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티켓에서 열립니다.\n공연은 12월 23일 오후 8시, 숲세권 라이브 카인드스퀘어점입니다. 예매 77,000원·현장 80,000원으로 안내됐습니다. 공연별 예매 주소는 공개 확인 후 연결합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "booking",
+      "time": "20:00",
+      "timeLabel": "멜론티켓 오픈"
+    },
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DgPbnVypcaz/"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20261223-yeonji-for-rest-osmanthus",
+    "date": "2026-12-23",
+    "title": "김연지 · 숲세권 라이브 단독 공연 「은목서」",
+    "program": "숲세권 라이브 · 김연지 단독 공연 은목서",
+    "type": "concert",
+    "members": [
+      "김연지"
+    ],
+    "dateBasis": "event",
+    "source": {
+      "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
+      "url": "https://www.instagram.com/p/DgPbnVypcaz/",
+      "publishedDate": "2026-11-27"
+    },
+    "venue": "숲세권 라이브 카인드스퀘어점",
+    "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 단독 공연 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 4일 오후 8시 멜론티켓에서 시작합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:00",
+      "timeLabel": "공연 시작"
+    },
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DgPbnVypcaz/"
+    }
+  },
+  {
+    "addedAt": "2026-11-27",
+    "updatedAt": "2026-11-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2026",
+      "식스 더 뮤지컬",
+      "SIX with LUSH"
+    ],
+    "eventState": "completed",
+    "id": "20261127-boram-six-lush-preview",
+    "date": "2026-11-27",
+    "title": "이보람 · SIX with LUSH 성수 팝업씨어터 현장",
+    "program": "식스 더 뮤지컬 · SIX with LUSH",
+    "type": "event",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "event",
+    "source": {
+      "label": "제리제이 · 11월 27일 SIX with LUSH 현장 영상",
+      "url": "https://www.instagram.com/reel/DgPpVkiy6G8/",
+      "publishedDate": "2026-11-27"
+    },
+    "venue": "러쉬 성수점",
+    "note": "11월 27일 공개된 SIX with LUSH 성수 팝업씨어터 현장 영상입니다. 작성자가 명시한 현장 날짜와 이보람 출연 표기를 확인했습니다.\n공개 영상에서 확인한 현장 기록이며 일반 뮤지컬 공연 회차와 구분합니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "performance"
     }
   }
 ]

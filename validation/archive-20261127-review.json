@@ -1,0 +1,216 @@
+{
+  "checkedAt": "2026-11-27",
+  "additions": [
+    {
+      "id": "20261202-boram-btn-dream-schedule",
+      "date": "2026-12-02",
+      "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 2일 방송 예정"
+    },
+    {
+      "id": "20261209-boram-btn-dream-schedule",
+      "date": "2026-12-09",
+      "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 9일 방송 예정"
+    },
+    {
+      "id": "20261216-boram-btn-dream-schedule",
+      "date": "2026-12-16",
+      "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 16일 방송 예정"
+    },
+    {
+      "id": "20261223-boram-btn-dream-schedule",
+      "date": "2026-12-23",
+      "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 23일 방송 예정"
+    },
+    {
+      "id": "20261230-boram-btn-dream-schedule",
+      "date": "2026-12-30",
+      "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 30일 방송 예정"
+    },
+    {
+      "id": "20261204-yeonji-for-rest-booking",
+      "date": "2026-12-04",
+      "title": "김연지 · 숲세권 라이브 「은목서」 예매 오픈"
+    },
+    {
+      "id": "20261223-yeonji-for-rest-osmanthus",
+      "date": "2026-12-23",
+      "title": "김연지 · 숲세권 라이브 단독 공연 「은목서」"
+    },
+    {
+      "id": "20261127-boram-six-lush-preview",
+      "date": "2026-11-27",
+      "title": "이보람 · SIX with LUSH 성수 팝업씨어터 현장"
+    }
+  ],
+  "updates": [
+    {
+      "id": "20261122-boram-worldmom-seocho",
+      "sources": [
+        {
+          "label": "cup_soohans · 서초 공연 여성시대",
+          "url": "https://www.instagram.com/reel/DgPdooJx281/",
+          "publishedDate": "2026-11-27"
+        },
+        {
+          "label": "cup_soohans · 서초 공연 원더우먼 · 남성팬 떼창",
+          "url": "https://www.instagram.com/reel/DgPZf34xS6e/",
+          "publishedDate": "2026-11-27"
+        },
+        {
+          "label": "cup_soohans · 서초 공연 원더우먼 · 여성팬 떼창",
+          "url": "https://www.instagram.com/reel/DgPZUIfxcIH/",
+          "publishedDate": "2026-11-27"
+        },
+        {
+          "label": "cup_soohans · 서초 공연 현명한 선택 · 무반주 신청곡",
+          "url": "https://www.instagram.com/reel/DgN6hw3T0Zx/",
+          "publishedDate": "2026-11-27"
+        },
+        {
+          "label": "cup_soohans · 서초 공연 Lie · 무반주 신청곡",
+          "url": "https://www.instagram.com/reel/DgMfSCuBCiB/",
+          "publishedDate": "2026-11-26"
+        },
+        {
+          "label": "cup_soohans · 서초 공연 눈물의 여왕 · 무반주 신청곡",
+          "url": "https://www.instagram.com/reel/DgMfISjt0u9/",
+          "publishedDate": "2026-11-26"
+        }
+      ],
+      "correction": {
+        "sourceUrl": "https://www.instagram.com/reel/DgC0fQIyq2x/",
+        "expected": {
+          "songs": [
+            "행복한 나를",
+            "사랑하니까",
+            "당신을 위하여",
+            "그때 그 순간 그대로",
+            "구두",
+            "형",
+            "미워요",
+            "미친 사랑의 노래"
+          ]
+        },
+        "values": {
+          "songs": [
+            "행복한 나를",
+            "사랑하니까",
+            "당신을 위하여",
+            "그때 그 순간 그대로",
+            "구두",
+            "형",
+            "미워요",
+            "미친 사랑의 노래",
+            "여성시대",
+            "원더우먼",
+            "현명한 선택",
+            "Lie",
+            "눈물의 여왕"
+          ]
+        }
+      }
+    },
+    {
+      "id": "20261122-gyuri-gyulmung71",
+      "sources": [
+        {
+          "label": "남규리의 귤멍 공식 · 귤을 키우려면 온 마을이 필요하다",
+          "url": "https://www.youtube.com/watch?v=rKcJ57nZ_e4",
+          "publishedDate": "2026-11-24"
+        }
+      ]
+    }
+  ],
+  "fanGallery": {
+    "profilesChecked": 15,
+    "profileFailures": 0,
+    "addedPosts": [
+      {
+        "id": "DgLvLnhyM2A",
+        "account": "_jerry.j_ramficial",
+        "postedOn": "2026-11-26",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgMfISjt0u9",
+        "account": "cup_soohans",
+        "postedOn": "2026-11-26",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgMfSCuBCiB",
+        "account": "cup_soohans",
+        "postedOn": "2026-11-26",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgMNTglTr4B",
+        "account": "nam_hee0928",
+        "postedOn": "2026-11-26",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgN6hw3T0Zx",
+        "account": "cup_soohans",
+        "postedOn": "2026-11-27",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgOPWEPSvTE",
+        "account": "_jerry.j_ramficial",
+        "postedOn": "2026-11-27",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgPdooJx281",
+        "account": "cup_soohans",
+        "postedOn": "2026-11-27",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgPpVkiy6G8",
+        "account": "_jerry.j_ramficial",
+        "postedOn": "2026-11-27",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgPZf34xS6e",
+        "account": "cup_soohans",
+        "postedOn": "2026-11-27",
+        "label": "이보람",
+        "kind": "reel"
+      },
+      {
+        "id": "DgPZUIfxcIH",
+        "account": "cup_soohans",
+        "postedOn": "2026-11-27",
+        "label": "이보람",
+        "kind": "reel"
+      }
+    ],
+    "embeddingRestricted": [
+      "DgPi-gbT6it",
+      "DgPtywETdyU"
+    ],
+    "scope": "공개 프로필 최근 게시물과 아카이브 원문 링크 대조. 비공개·스토리·전체 과거 게시물을 전수 확인한 것은 아님."
+  },
+  "radioBasis": {
+    "source": "https://www.btn.co.kr/btn/radio/contents.html?Code=CATAO_03&PID=P1395",
+    "schedule": "수요일 21:00 정규 편성. 12월 개별 게스트·생방송/녹화·휴방 확정 공지 아님. 공식 페이지 검색 색인 확인, 직접 접속은 404.",
+    "twoPartsSource": "https://m.btn.co.kr/sub/schedule3.asp?nDay=16&nMonth=12&nYear=2026"
+  },
+  "concertSource": {
+    "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
+    "url": "https://www.instagram.com/p/DgPbnVypcaz/",
+    "publishedDate": "2026-11-27"
+  },
+  "youtubeChannelsChecked": 5
+}
