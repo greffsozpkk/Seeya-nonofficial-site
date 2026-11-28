@@ -13268,5 +13268,233 @@
         ]
       }
     ]
+  },
+  {
+    "id": "archive-2026-11-29-official-and-fan-followup",
+    "checkedAt": "2026-11-29",
+    "additions": [
+      {
+        "id": "20261128-gyuri-instagram-daily",
+        "date": "2026-11-28",
+        "addedAt": "2026-11-29",
+        "updatedAt": "2026-11-29",
+        "title": "남규리 · 인스타그램 일상 사진 공개",
+        "program": "남규리 공식 인스타그램",
+        "type": "official",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 · 일상 사진 게시물",
+          "url": "https://www.instagram.com/p/DgRxB3Nk4SO/",
+          "publishedDate": "2026-11-28"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "post-published",
+        "tags": [
+          "2026",
+          "인스타그램",
+          "사진"
+        ],
+        "note": "남규리가 공식 계정에 여러 장의 일상 사진을 공개했습니다. 게시물에 장소가 명시되지 않아 방문 장소로 추정 등록하지 않습니다.",
+        "calendar": {
+          "enabled": false
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261204-yeonji-for-rest-booking",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgPbnVypcaz/",
+          "expected": {
+            "title": "김연지 · 숲세권 라이브 「은목서」 예매 오픈",
+            "program": "숲세권 라이브 · 김연지 단독 공연 은목서",
+            "note": "김연지 단독 공연 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티켓에서 열립니다.\n공연은 12월 23일 오후 8시, 숲세권 라이브 카인드스퀘어점입니다. 예매 77,000원·현장 80,000원으로 안내됐습니다. 공연별 예매 주소는 공개 확인 후 연결합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "booking",
+              "time": "20:00",
+              "timeLabel": "멜론티켓 오픈"
+            }
+          },
+          "values": {
+            "title": "김연지 · 숲세권 라이브 「은목서」 예매 오픈",
+            "program": "숲세권 라이브 · 김연지 팬미팅 은목서",
+            "note": "김연지 팬미팅 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티켓에서 열립니다.\n공연은 12월 23일 오후 8시, 숲세권 라이브 카인드스퀘어점입니다. 예매 77,000원·현장 80,000원으로 안내됐습니다. 공연별 예매 주소는 공개 확인 후 연결합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "booking",
+              "time": "20:00",
+              "timeLabel": "멜론티켓 오픈",
+              "sequence": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "20261223-yeonji-for-rest-osmanthus",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgPbnVypcaz/",
+          "expected": {
+            "title": "김연지 · 숲세권 라이브 단독 공연 「은목서」",
+            "program": "숲세권 라이브 · 김연지 단독 공연 은목서",
+            "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 단독 공연 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 4일 오후 8시 멜론티켓에서 시작합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "performance",
+              "time": "20:00",
+              "timeLabel": "공연 시작"
+            }
+          },
+          "values": {
+            "title": "김연지 · 숲세권 라이브 팬미팅 「은목서」",
+            "program": "숲세권 라이브 · 김연지 팬미팅 은목서",
+            "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 4일 오후 8시 멜론티켓에서 시작합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "performance",
+              "time": "20:00",
+              "timeLabel": "공연 시작",
+              "sequence": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "20261127-boram-six-lush-preview",
+        "sources": [
+          {
+            "label": "_jerry.j_ramficial · SIX with LUSH Heart of Stone 무대",
+            "url": "https://www.instagram.com/reel/DgRJt8TgsYm/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "gyuljam0426 · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/p/DgQH5CrE2vj/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "nam_hee0928 · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/reel/DgRdFVWyxfN/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "nam_hee0928 · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/reel/DgRPV5fSGFw/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "nam_hee0928 · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/reel/DgRL43tytJR/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "nam_hee0928 · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/reel/DgRI_44Tnsq/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "nam_hee0928 · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/reel/DgRERYwTtpC/",
+            "publishedDate": "2026-11-28"
+          },
+          {
+            "label": "boram_flowerway · SIX with LUSH 현장 사진·영상",
+            "url": "https://www.instagram.com/reel/DgRbDNmMd1Y/",
+            "publishedDate": "2026-11-28"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/reel/DgPpVkiy6G8/",
+          "expected": {
+            "title": "이보람 · SIX with LUSH 성수 팝업씨어터 현장",
+            "songs": [],
+            "note": "11월 27일 공개된 SIX with LUSH 성수 팝업씨어터 현장 영상입니다. 작성자가 명시한 현장 날짜와 이보람 출연 표기를 확인했습니다.\n공개 영상에서 확인한 현장 기록이며 일반 뮤지컬 공연 회차와 구분합니다."
+          },
+          "values": {
+            "title": "이보람 · SIX with LUSH 성수 미니 콘서트",
+            "songs": [
+              "Heart of Stone"
+            ],
+            "note": "11월 27일 SIX with LUSH 성수 팝업씨어터에서 열린 미니 콘서트 기록입니다. 팬 원문에 표시된 행사 날짜와 이보람 출연을 확인했습니다.\nHeart of Stone 무대와 현장 사진·영상을 함께 모았습니다. 일반 뮤지컬 공연 회차와 구분합니다."
+          }
+        }
+      },
+      {
+        "id": "20261122-boram-worldmom-seocho",
+        "sources": [
+          {
+            "label": "cup_soohans · 서초 공연 마무리 인사",
+            "url": "https://www.instagram.com/reel/DgQgQ6bzy3L/",
+            "publishedDate": "2026-11-28"
+          }
+        ]
+      },
+      {
+        "id": "20261209-gyuri-solo-release",
+        "sources": [
+          {
+            "label": "T2Sound · 첫눈이 뭐길래 음반·방송 심의 정보",
+            "url": "https://www.t2sound.com/artists/남규리/첫눈이-뭐길래"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.news1.kr/entertain/broadcast-tv/6354481",
+          "expected": {
+            "title": "남규리 · 솔로 신곡 발매 예정",
+            "program": "남규리 솔로 신곡",
+            "songs": [],
+            "note": "귤멍 EP.70에서 예고한 솔로 신곡 발매 일정입니다. 11월 15일 보도에서 12월 9일 발매 예정임을 확인했습니다. 곡명과 공개 시각은 확인 전입니다.",
+            "calendar": {
+              "enabled": true,
+              "timeLabel": "발매 예정 · 시각 미정"
+            }
+          },
+          "values": {
+            "title": "남규리 · 「첫눈이 뭐길래」 발매 예정",
+            "program": "남규리 · 첫눈이 뭐길래",
+            "songs": [
+              "첫눈이 뭐길래"
+            ],
+            "note": "귤멍 EP.70과 11월 15일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습니다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이 뭐길래」와 같은 발매일을 확인해 보완했습니다. 공개 시각은 공식 안내 확인 전입니다.",
+            "calendar": {
+              "enabled": true,
+              "timeLabel": "발매 예정 · 시각 미정",
+              "sequence": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "20261218-boram-moifin-live",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/Dfty9WyknD8/",
+          "expected": {
+            "source": {
+              "label": "모이핀 공식 · 현장 판매 오후 3시 변경 및 공연 안내",
+              "url": "https://www.instagram.com/p/Dfty9WyknD8/",
+              "publishedDate": "2026-11-14"
+            },
+            "note": "12월 18일 오후 6시 30분, 여수 모이핀 오션점 1층 전시관(무술목길 50)에서 DK와 이보람이 약 90분간 공연합니다. 입장은 오후 6시에 마감합니다.\n티켓 현장 판매 시간이 오후 3시로 변경됐습니다. 판매 장소는 모이핀 기프트샵(무술목길 44)이며, 오후 2시 이전에는 대기할 수 없습니다.\n에그타르트 세트와 입장권을 포함해 7만 원이며 전석 자유석입니다."
+          },
+          "values": {
+            "source": {
+              "label": "모이핀 공식 · 공연·티켓 후속 안내 계정",
+              "url": "https://www.instagram.com/cafe_moifin/"
+            },
+            "note": "12월 18일 오후 6시 30분, 모이핀 오션점 1층 전시관에서 DK와 이보람의 유료 라이브 공연이 예정되어 있습니다.\n11월 29일 재확인한 공식 공연 공지는 티켓 구매 방법과 입장 시간을 추후 별도로 안내한다고 명시합니다. 이전 현장 판매 시각·가격 안내 게시물은 현재 확인되지 않아 확정 정보에서 제외했습니다. 최신 판매·입장 안내는 모이핀 공식 계정을 확인해 주세요."
+          }
+        }
+      }
+    ]
   }
 ]

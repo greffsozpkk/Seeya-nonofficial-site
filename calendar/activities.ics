@@ -11860,8 +11860,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261122-boram-worldmom-seocho@seeya-fanpage.com
-DTSTAMP:20261126T150000Z
-LAST-MODIFIED:20261126T150000Z
+DTSTAMP:20261128T150000Z
+LAST-MODIFIED:20261128T150000Z
 SEQUENCE:0
 DTSTART:20261122T035000Z
 SUMMARY:이보람 · 세상을 바꾸는 여자들 서초 공연
@@ -11947,8 +11947,9 @@ DESCRIPTION:이보람\n12:50 · 행사 시작\n11월 22일 흰물결아트
  N6hw3T0Zx/\ncup_soohans · 서초 공연 Lie · 무반주 신청곡: https
  ://www.instagram.com/reel/DgMfSCuBCiB/\ncup_soohans · 서초 공연 눈
  물의 여왕 · 무반주 신청곡: https://www.instagram.com/reel/DgMfI
- Sjt0u9/\nhttps://seeya-fanpage.com/archive/?record=20261122-boram-worldmom
- -seocho
+ Sjt0u9/\ncup_soohans · 서초 공연 마무리 인사: https://www.instag
+ ram.com/reel/DgQgQ6bzy3L/\nhttps://seeya-fanpage.com/archive/?record=20261
+ 122-boram-worldmom-seocho
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  22-boram-worldmom-seocho
 END:VEVENT
@@ -12004,23 +12005,34 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261127-boram-six-lush-preview@seeya-fanpage.com
-DTSTAMP:20261126T150000Z
-LAST-MODIFIED:20261126T150000Z
+DTSTAMP:20261128T150000Z
+LAST-MODIFIED:20261128T150000Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:이보람 · SIX with LUSH 성수 팝업씨어터 현장
+SUMMARY:이보람 · SIX with LUSH 성수 미니 콘서트
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:러쉬 성수점
-DESCRIPTION:이보람\n시간 미정\n11월 27일 공개된 SIX with LUSH 
- 성수 팝업씨어터 현장 영상입니다. 작성자가 명시한 현
- 장 날짜와 이보람 출연 표기를 확인했습니다.\n공개 영
- 상에서 확인한 현장 기록이며 일반 뮤지컬 공연 회차와 
- 구분합니다.\n제리제이 · 11월 27일 SIX with LUSH 현장 영상:
-  https://www.instagram.com/reel/DgPpVkiy6G8/\nhttps://seeya-fanpage.com/ar
- chive/?record=20261127-boram-six-lush-preview
+DESCRIPTION:이보람\n시간 미정\n11월 27일 SIX with LUSH 성수 팝
+ 업씨어터에서 열린 미니 콘서트 기록입니다. 팬 원문에 
+ 표시된 행사 날짜와 이보람 출연을 확인했습니다.\nHeart 
+ of Stone 무대와 현장 사진·영상을 함께 모았습니다. 일반
+  뮤지컬 공연 회차와 구분합니다.\n제리제이 · 11월 27일 
+ SIX with LUSH 현장 영상: https://www.instagram.com/reel/DgPpVkiy6G8/\n
+ _jerry.j_ramficial · SIX with LUSH Heart of Stone 무대: https://www.ins
+ tagram.com/reel/DgRJt8TgsYm/\ngyuljam0426 · SIX with LUSH 현장 사진·
+ 영상: https://www.instagram.com/p/DgQH5CrE2vj/\nnam_hee0928 · SIX with 
+ LUSH 현장 사진·영상: https://www.instagram.com/reel/DgRdFVWyxfN/\nn
+ am_hee0928 · SIX with LUSH 현장 사진·영상: https://www.instagram.c
+ om/reel/DgRPV5fSGFw/\nnam_hee0928 · SIX with LUSH 현장 사진·영상: 
+ https://www.instagram.com/reel/DgRL43tytJR/\nnam_hee0928 · SIX with LUSH 
+ 현장 사진·영상: https://www.instagram.com/reel/DgRI_44Tnsq/\nnam_he
+ e0928 · SIX with LUSH 현장 사진·영상: https://www.instagram.com/re
+ el/DgRERYwTtpC/\nboram_flowerway · SIX with LUSH 현장 사진·영상: h
+ ttps://www.instagram.com/reel/DgRbDNmMd1Y/\nhttps://seeya-fanpage.com/arch
+ ive/?record=20261127-boram-six-lush-preview
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  27-boram-six-lush-preview
 END:VEVENT
@@ -12079,54 +12091,58 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261204-yeonji-for-rest-booking@seeya-fanpage.com
-DTSTAMP:20261126T150000Z
-LAST-MODIFIED:20261126T150000Z
-SEQUENCE:0
+DTSTAMP:20261128T150000Z
+LAST-MODIFIED:20261128T150000Z
+SEQUENCE:1
 DTSTART:20261204T110000Z
 SUMMARY:김연지 · 숲세권 라이브 「은목서」 예매 오픈
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:booking
 LOCATION:
-DESCRIPTION:김연지\n20:00 · 멜론티켓 오픈\n김연지 단독 공
- 연 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티
- 켓에서 열립니다.\n공연은 12월 23일 오후 8시\, 숲세권 라
- 이브 카인드스퀘어점입니다. 예매 77\,000원·현장 80\,000
- 원으로 안내됐습니다. 공연별 예매 주소는 공개 확인 후
-  연결합니다.\n숲세권 라이브·김연지 공식 공동 게시물 
- · 은목서 공연·예매 안내: https://www.instagram.com/p/DgPbnVypca
- z/\nhttps://seeya-fanpage.com/archive/?record=20261204-yeonji-for-rest-boo
- king
+DESCRIPTION:김연지\n20:00 · 멜론티켓 오픈\n김연지 팬미팅 
+ 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티켓에
+ 서 열립니다.\n공연은 12월 23일 오후 8시\, 숲세권 라이브
+  카인드스퀘어점입니다. 예매 77\,000원·현장 80\,000원으
+ 로 안내됐습니다. 공연별 예매 주소는 공개 확인 후 연
+ 결합니다.\n숲세권 라이브·김연지 공식 공동 게시물 · 
+ 은목서 공연·예매 안내: https://www.instagram.com/p/DgPbnVypcaz/\
+ nhttps://seeya-fanpage.com/archive/?record=20261204-yeonji-for-rest-bookin
+ g
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  04-yeonji-for-rest-booking
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261209-gyuri-solo-release@seeya-fanpage.com
-DTSTAMP:20261123T150000Z
-LAST-MODIFIED:20261123T150000Z
-SEQUENCE:0
+DTSTAMP:20261128T150000Z
+LAST-MODIFIED:20261128T150000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:남규리 · 솔로 신곡 발매 예정
+SUMMARY:남규리 · 「첫눈이 뭐길래」 발매 예정
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:release
 LOCATION:
-DESCRIPTION:남규리\n발매일 · 시간 미정\n귤멍 EP.70에서 예
- 고한 솔로 신곡 발매 일정입니다. 11월 15일 보도에서 12
- 월 9일 발매 예정임을 확인했습니다. 곡명과 공개 시각
- 은 확인 전입니다.\n뉴스1 · 남규리 12월 9일 솔로 신곡 
- 발표 예고: https://www.news1.kr/entertain/broadcast-tv/6354481\n남규
- 리의 귤멍 EP.70 · 신곡 예고: https://www.youtube.com/watch?v=hPKu
- W6E8Ljc\n일간스포츠 · 남규리\, 12월 9일 솔로 신곡 발매 
- ‘깜짝 스포’ - 일간스포츠: http://isplus.live.joins.com/articl
- e/view/isp202611150056\n동아일보 · 남규리\, 12월 9일 솔로 신
- 곡 발표 “첫눈 오는 날 커플 질투하는 곡”｜동아일보:
-  https://www.donga.com/news/Entertainment/article/all/20261115/135027017/1
- \n톱스타뉴스 · 남규리\, 12월 9일 솔로 신곡 발표 예고…
- 유튜브서 콘셉트 직접 스포 | 김아현 기자 | 톱스타뉴스:
-  https://www.topstarnews.net/news/articleView.html?idxno=16277031\nhttps:/
- /seeya-fanpage.com/archive/?record=20261209-gyuri-solo-release
+DESCRIPTION:남규리\n발매일 · 시간 미정\n귤멍 EP.70과 11월 15
+ 일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습니
+ 다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이 
+ 뭐길래」와 같은 발매일을 확인해 보완했습니다. 공개 
+ 시각은 공식 안내 확인 전입니다.\n뉴스1 · 남규리 12월 9
+ 일 솔로 신곡 발표 예고: https://www.news1.kr/entertain/broadcast-
+ tv/6354481\n남규리의 귤멍 EP.70 · 신곡 예고: https://www.youtub
+ e.com/watch?v=hPKuW6E8Ljc\n일간스포츠 · 남규리\, 12월 9일 솔
+ 로 신곡 발매 ‘깜짝 스포’ - 일간스포츠: http://isplus.liv
+ e.joins.com/article/view/isp202611150056\n동아일보 · 남규리\, 12
+ 월 9일 솔로 신곡 발표 “첫눈 오는 날 커플 질투하는 곡
+ ”｜동아일보: https://www.donga.com/news/Entertainment/article/all/2
+ 0261115/135027017/1\n톱스타뉴스 · 남규리\, 12월 9일 솔로 신
+ 곡 발표 예고…유튜브서 콘셉트 직접 스포 | 김아현 기
+ 자 | 톱스타뉴스: https://www.topstarnews.net/news/articleView.html?i
+ dxno=16277031\nT2Sound · 첫눈이 뭐길래 음반·방송 심의 정보
+ : https://www.t2sound.com/artists/%EB%82%A8%EA%B7%9C%EB%A6%AC/%EC%B2%AB%EB
+ %88%88%EC%9D%B4-%EB%AD%90%EA%B8%B8%EB%9E%98\nhttps://seeya-fanpage.com/arc
+ hive/?record=20261209-gyuri-solo-release
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  09-gyuri-solo-release
 END:VEVENT
@@ -12222,8 +12238,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261218-boram-moifin-live@seeya-fanpage.com
-DTSTAMP:20261114T111409Z
-LAST-MODIFIED:20261114T111409Z
+DTSTAMP:20261128T150000Z
+LAST-MODIFIED:20261128T150000Z
 SEQUENCE:2
 DTSTART:20261218T093000Z
 SUMMARY:DK·이보람 · 여수 모이핀 라이브
@@ -12232,16 +12248,16 @@ TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:모이핀 오션점 1층 전시관
 DESCRIPTION:이보람\n18:30 · 공연 시작\n12월 18일 오후 6시 30
- 분\, 여수 모이핀 오션점 1층 전시관(무술목길 50)에서 DK
- 와 이보람이 약 90분간 공연합니다. 입장은 오후 6시에 
- 마감합니다.\n티켓 현장 판매 시간이 오후 3시로 변경됐
- 습니다. 판매 장소는 모이핀 기프트샵(무술목길 44)이며\
- , 오후 2시 이전에는 대기할 수 없습니다.\n에그타르트 
- 세트와 입장권을 포함해 7만 원이며 전석 자유석입니다.
- \n모이핀 공식 · 현장 판매 오후 3시 변경 및 공연 안내: 
- https://www.instagram.com/p/Dfty9WyknD8/\n모이핀 공식 · DK·이보
- 람 공연 안내: https://www.instagram.com/p/DfgNPRbSC_D/\nhttps://seeya
- -fanpage.com/archive/?record=20261218-boram-moifin-live
+ 분\, 모이핀 오션점 1층 전시관에서 DK와 이보람의 유료 
+ 라이브 공연이 예정되어 있습니다.\n11월 29일 재확인한 
+ 공식 공연 공지는 티켓 구매 방법과 입장 시간을 추후 
+ 별도로 안내한다고 명시합니다. 이전 현장 판매 시각·
+ 가격 안내 게시물은 현재 확인되지 않아 확정 정보에서 
+ 제외했습니다. 최신 판매·입장 안내는 모이핀 공식 계
+ 정을 확인해 주세요.\n모이핀 공식 · 공연·티켓 후속 안
+ 내 계정: https://www.instagram.com/cafe_moifin/\n모이핀 공식 · DK
+ ·이보람 공연 안내: https://www.instagram.com/p/DfgNPRbSC_D/\nhttps
+ ://seeya-fanpage.com/archive/?record=20261218-boram-moifin-live
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  18-boram-moifin-live
 END:VEVENT
@@ -12310,24 +12326,24 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261223-yeonji-for-rest-osmanthus@seeya-fanpage.com
-DTSTAMP:20261126T150000Z
-LAST-MODIFIED:20261126T150000Z
-SEQUENCE:0
+DTSTAMP:20261128T150000Z
+LAST-MODIFIED:20261128T150000Z
+SEQUENCE:1
 DTSTART:20261223T110000Z
-SUMMARY:김연지 · 숲세권 라이브 단독 공연 「은목서」
+SUMMARY:김연지 · 숲세권 라이브 팬미팅 「은목서」
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:숲세권 라이브 카인드스퀘어점
 DESCRIPTION:김연지\n20:00 · 공연 시작\n12월 23일 오후 8시 김
- 연지의 숲세권 라이브 단독 공연 「은목서」가 열립니
- 다.\n장소는 서울 종로구 사직로 8 지하 1층\, 숲세권 라
- 이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러
- 닝타임 100분이며\, 예매 77\,000원·현장 80\,000원입니다. 
- 예매는 12월 4일 오후 8시 멜론티켓에서 시작합니다.\n숲
- 세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·
- 예매 안내: https://www.instagram.com/p/DgPbnVypcaz/\nhttps://seeya-fan
- page.com/archive/?record=20261223-yeonji-for-rest-osmanthus
+ 연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n
+ 장소는 서울 종로구 사직로 8 지하 1층\, 숲세권 라이브 
+ 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임
+  100분이며\, 예매 77\,000원·현장 80\,000원입니다. 예매는 1
+ 2월 4일 오후 8시 멜론티켓에서 시작합니다.\n숲세권 라
+ 이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안
+ 내: https://www.instagram.com/p/DgPbnVypcaz/\nhttps://seeya-fanpage.com/a
+ rchive/?record=20261223-yeonji-for-rest-osmanthus
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  23-yeonji-for-rest-osmanthus
 END:VEVENT

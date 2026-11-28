@@ -1,0 +1,222 @@
+{
+  "checkedAt": "2026-11-29",
+  "newArchiveIds": [
+    "20261128-gyuri-instagram-daily"
+  ],
+  "updatedArchiveIds": [
+    "20261204-yeonji-for-rest-booking",
+    "20261223-yeonji-for-rest-osmanthus",
+    "20261127-boram-six-lush-preview",
+    "20261122-boram-worldmom-seocho",
+    "20261209-gyuri-solo-release",
+    "20261218-boram-moifin-live"
+  ],
+  "newFanPosts": [
+    {
+      "id": "DgRJt8TgsYm",
+      "account": "_jerry.j_ramficial",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgQH5CrE2vj",
+      "account": "gyuljam0426",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "post"
+    },
+    {
+      "id": "DgRdFVWyxfN",
+      "account": "nam_hee0928",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgRPV5fSGFw",
+      "account": "nam_hee0928",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgRL43tytJR",
+      "account": "nam_hee0928",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgRI_44Tnsq",
+      "account": "nam_hee0928",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgRERYwTtpC",
+      "account": "nam_hee0928",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgQgQ6bzy3L",
+      "account": "cup_soohans",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgRbDNmMd1Y",
+      "account": "boram_flowerway",
+      "postedOn": "2026-11-28",
+      "label": "이보람",
+      "kind": "reel"
+    }
+  ],
+  "fanProfileReview": {
+    "registered": 15,
+    "succeeded": 15,
+    "failed": 0,
+    "scope": "공개 프로필 최근 노출 게시물과 확보한 행사 원문 대조. 전체 과거 게시물의 전수 조회가 아님."
+  },
+  "verification": {
+    "fanEmbeds": "9건의 원문 ID·작성자 일치 및 copyright_blocked=false 확인. 날짜는 공개 프로필의 한국 시간 게시일. boram_flowerway 현장 화면도 확인.",
+    "officialAccounts": [
+      "rorakim0927",
+      "for_rest_stage",
+      "nam_gyuri",
+      "dlqhfka0217",
+      "btnradio",
+      "cafe_moifin"
+    ],
+    "youtubeFeeds": "씨야·남규리·김연지·이보람·BTN 공개 RSS 확인. 기존 31회 이후 새 이보람 라디오 영상 미확인.",
+    "calendar": "12월 이보람 라디오 2·9·16·23·30일 기존 일정 유지. 은목서 12월 4일 20시 예매, 23일 20시 팬미팅 명칭 보정."
+  },
+  "deferred": [
+    {
+      "topic": "나눔국민대상 공식 다시보기",
+      "reason": "11월 28일 15:10 공식 편성은 확인했으나 새 공식 영상 주소 미확인. 기존 방송 예정 기록을 영상 공개/출연 완료로 자동 전환하지 않음."
+    },
+    {
+      "topic": "모이핀 예매 후속 공지",
+      "reason": "커뮤니티의 11월 30일 공지 예정·야외석 주장은 공식 확인 전. 공식 현행 공지는 티켓·입장 추후 안내이므로 과거 상세 조건 제거."
+    },
+    {
+      "topic": "남규리 신곡 공개 시각",
+      "reason": "곡명·12월 9일 발매는 T2Sound와 기존 보도로 대조. 18시 주장은 공식 근거 확인 전이라 보류."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.instagram.com/p/DgRJt8TgsYm/",
+      "owner": "_jerry.j_ramficial",
+      "caption": ".\n261127 SIX with LUSH 미니 콘서트\n이보람 - Heart of Stone\n\n뮤지컬 기대감 뿜뿜~~~\n\n•식스 더 뮤지컬(Six the Musical)\n•261215~270301\n•홍익대 대학로 아트센터 대극장\n.\n#씨야 #이보람 #식스더뮤지컬 #sixthemusical #러쉬성수팝업씨어터",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRJt8TgsYm",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgQH5CrE2vj/",
+      "owner": "gyuljam0426",
+      "caption": "261127 #이보람 🐿️ \nSIX with LUSH 미니 콘서트",
+      "embed": {
+        "type": "GraphSidecar",
+        "shortcode": "DgQH5CrE2vj",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRdFVWyxfN/",
+      "owner": "nam_hee0928",
+      "caption": "⠀ \nSIX with LUSH 성수점 팝업씨어터 \n261215~270301 \n홍익대 대학로 아트센터 대극장\n#씨야 #이보람 #식스더뮤지컬 #sixthemusical #러쉬성수팝업씨어터",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRdFVWyxfN",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRPV5fSGFw/",
+      "owner": "nam_hee0928",
+      "caption": "⠀ \nSIX with LUSH 성수점 팝업씨어터 \n261215~270301 \n홍익대 대학로 아트센터 대극장\n#씨야 #이보람 #식스더뮤지컬 #sixthemusical #러쉬성수팝업씨어터",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRPV5fSGFw",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRL43tytJR/",
+      "owner": "nam_hee0928",
+      "caption": "SIX with LUSH 성수점 팝업씨어터 \n261215~270301 \n홍익대 대학로 아트센터 대극장\n#씨야 #이보람 #식스더뮤지컬 #sixthemusical #러쉬성수팝업씨어터",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRL43tytJR",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRI_44Tnsq/",
+      "owner": "nam_hee0928",
+      "caption": "⠀ \nSIX with LUSH 성수점 팝업씨어터 \n261215~270301 \n홍익대 대학로 아트센터 대극장\n#씨야 #이보람 #식스더뮤지컬 #sixthemusical #러쉬성수팝업씨어터",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRI_44Tnsq",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRERYwTtpC/",
+      "owner": "nam_hee0928",
+      "caption": "⠀ \nSIX with LUSH 성수점 팝업씨어터 \n261215~270301 \n홍익대 대학로 아트센터 대극장\n#씨야 #이보람 #식스더뮤지컬 #sixthemusical #러쉬성수팝업씨어터",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRERYwTtpC",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgQgQ6bzy3L/",
+      "owner": "cup_soohans",
+      "caption": "2026년이 얼마 안남았다는 것을 직감하신 씨야 이보람님 #씨야 #이보람 #서초세바여 #마무리멘트",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgQgQ6bzy3L",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRbDNmMd1Y/",
+      "owner": "boram_flowerway",
+      "caption": "신나보여서 귀여워 귀엽다 졸귀 개귀여워",
+      "embed": {
+        "type": "GraphVideo",
+        "shortcode": "DgRbDNmMd1Y",
+        "copyright_blocked": false
+      }
+    },
+    {
+      "url": "https://www.instagram.com/p/DgRxB3Nk4SO/",
+      "owner": "nam_gyuri",
+      "caption": "이거저거요거그거💅🏻\n\n꿈꾸던어른이 되고있는지 확인중……………..👩🏼‍💻 ..🌻?",
+      "embed": {
+        "type": "GraphSidecar",
+        "shortcode": "DgRxB3Nk4SO",
+        "copyright_blocked": false
+      }
+    }
+  ],
+  "validation": {
+    "fullCheck": "node scripts/check.js: exit 0",
+    "build": "59 public pages, 6 unlisted test pages",
+    "rebuildIdempotent": true,
+    "newFanPostsInGeneratedAsset": 9,
+    "galleryTotal": 472,
+    "deployment": "local only"
+  }
+}
