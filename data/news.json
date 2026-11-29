@@ -29,11 +29,11 @@
       "description": "씨야, 얼굴 없는 가수 준비하다 “얼굴 남규리 들어와, 급하게 성형외과” 고백(불후) 뉴스엔"
     },
     {
-      "title": "씨야, 1승도 못 했던 ‘불후’ 190만뷰 터져 “뜨거운 반응, 댄스 가수로 거듭나” - 뉴스엔",
-      "source": "뉴스엔",
+      "title": "씨야, 얼굴 없는 가수로 데뷔 못한 사연 \"남규리, 숨겨두기엔 너무 아까워\"(불후의 명곡) [TV나우] - 티브이데일리",
+      "source": "티브이데일리",
       "pubDate": "2026-11-14T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoRzNZN3ZHdEUtX3hPOGtEbEthMXM4Z0JELUp6RTRnTExRWDYxYTRpS1JsclMxbms1Mm1qamFBcmN0ckRUdDVTWDZacERvcnZTekN4ZXFIMEhwUHROZEFqZnFkQlFyUEZf?oc=5",
-      "description": "씨야, 1승도 못 했던 ‘불후’ 190만뷰 터져 “뜨거운 반응, 댄스 가수로 거듭나” 뉴스엔"
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNUFONmlKZTJONVNGUzJBWXhvX1ZMVGdaVUpFQmhFWlpMM0ZhaENrb1VXQzdLeU04U3RPQWlONzU4dTZsaWYtMm11QzNBZWY1MHhUVERwYnRPSFBIVHB2MVJYNGdvNEZuSW1R?oc=5",
+      "description": "씨야, 얼굴 없는 가수로 데뷔 못한 사연 \"남규리, 숨겨두기엔 너무 아까워\"(불후의 명곡) [TV나우] 티브이데일리"
     }
   ],
   "남규리": [
@@ -147,16 +147,16 @@
       "description": "씨야 이보람, ‘골때녀’ 경기 앞두고 긴장감 가득한 눈빛 톱스타뉴스"
     }
   ],
-  "updatedAt": "2026-11-29T13:12:54.157068+00:00",
-  "lastCheckedAt": "2026-11-29T13:12:54.157068+00:00",
+  "updatedAt": "2026-11-29T20:35:29.237277+00:00",
+  "lastCheckedAt": "2026-11-29T20:35:29.237277+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-11-29T13:12:54.157068+00:00",
-    "남규리": "2026-11-29T13:12:54.157068+00:00",
-    "김연지": "2026-11-29T13:12:54.157068+00:00",
-    "이보람": "2026-11-29T13:12:54.157068+00:00"
+    "씨야": "2026-11-29T20:35:29.237277+00:00",
+    "남규리": "2026-11-29T20:35:29.237277+00:00",
+    "김연지": "2026-11-29T20:35:29.237277+00:00",
+    "이보람": "2026-11-29T20:35:29.237277+00:00"
   },
   "categoryContentUpdatedAt": {
-    "씨야": "2026-11-29T01:41:19.012176+00:00",
+    "씨야": "2026-11-29T20:35:29.237277+00:00",
     "남규리": "2026-11-29T07:32:42.636272+00:00",
     "이보람": "2026-11-26T21:37:28.411076+00:00",
     "김연지": "2026-11-06T06:52:00.801305+00:00"
@@ -165,14 +165,14 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 58,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 51,
+      "changed": true,
+      "status": "changed"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 54,
+      "accepted": 51,
       "changed": false,
       "status": "unchanged"
     },
@@ -186,7 +186,7 @@
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 27,
+      "accepted": 31,
       "changed": false,
       "status": "unchanged"
     }
