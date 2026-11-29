@@ -17816,6 +17816,12 @@
         "label": "🐿람보바라기 · 251207 미친 사랑의 노래 | 2025 이보람 콘서트 Still Singing 앵콜곡 ",
         "url": "https://www.youtube.com/watch?v=_36cjBR4MZI",
         "publishedDate": "2025-12-27"
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=0ueU7s4aQmM",
+        "publishedDate": "2026-01-31",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -17829,7 +17835,7 @@
     "dateBasis": "event",
     "endDate": "2025-12-07",
     "venue": "성신여자대학교 운정그린캠퍼스 대강당",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
   },
   {
     "id": "v4145-6JiTQ12-tFg",
@@ -21002,6 +21008,12 @@
         "label": "별빛에가려진 · [4K]240609 남규리 Full ver",
         "url": "https://www.youtube.com/watch?v=radm99hGyGI",
         "publishedDate": "2024-07-06"
+      },
+      {
+        "label": "Hot Issue🎤",
+        "url": "https://www.youtube.com/watch?v=SCTN-msjKTs",
+        "publishedDate": "2024-06-16",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -21013,7 +21025,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "venue": "성암아트홀",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
   },
   {
     "id": "v491-immortal-2024-06-01",
@@ -22377,7 +22389,20 @@
       "label": "벅스 음반 정보",
       "url": "https://music.bugs.co.kr/album/4091640"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "Orot Nuna",
+        "url": "https://www.youtube.com/watch?v=_z78fDPn7Ms",
+        "publishedDate": "2023-10-04",
+        "autoDiscovery": true
+      },
+      {
+        "label": "idori73",
+        "url": "https://www.youtube.com/watch?v=f23Vf2VH5ck",
+        "publishedDate": "2023-10-04",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "tags": [
       "2020~2025",
@@ -22389,7 +22414,8 @@
     "releaseType": "솔로·프로젝트 음반",
     "titleTracks": [
       "혼자 왔어요"
-    ]
+    ],
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
   },
   {
     "id": "v491-kim-dk-tour",
@@ -23536,6 +23562,18 @@
         "url": "https://www.youtube.com/watch?v=mfldnWdRZhY",
         "publishedDate": "2023-06-08",
         "autoDiscovery": true
+      },
+      {
+        "label": "이카 IKA [Independence K-pop Archive]",
+        "url": "https://www.youtube.com/watch?v=tUuLai7qT0E",
+        "publishedDate": "2023-06-06",
+        "autoDiscovery": true
+      },
+      {
+        "label": "기억memo",
+        "url": "https://www.youtube.com/watch?v=niRh3Aurv-Q",
+        "publishedDate": "2023-06-19",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -23547,7 +23585,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "venue": "서원밸리CC",
-    "updatedAt": "2026-11-28T08:16:12.233080+00:00"
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
   },
   {
     "id": "v4145-Qn69Fv_2z24",
@@ -24142,6 +24180,12 @@
         "label": "KBS 레전드 케이팝 · [4K 직캠] 이보람 - 나가거든 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 방송",
         "url": "https://www.youtube.com/watch?v=ADG7PasQCU0",
         "publishedDate": "2023-01-28"
+      },
+      {
+        "label": "KBS 레전드 케이팝",
+        "url": "https://www.youtube.com/watch?v=g92sxDtqvmw",
+        "publishedDate": "2023-02-02",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -24152,7 +24196,7 @@
     "note": "",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "updatedAt": "2026-11-07"
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
   },
   {
     "id": "v491-chin20230120",
@@ -49733,13 +49777,21 @@
       "label": "공식 무대 영상",
       "url": "https://www.youtube.com/watch?v=fFA8uMG8QVE"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "아재감성",
+        "url": "https://www.youtube.com/watch?v=94LkM7fBk0E",
+        "publishedDate": "2023-08-10",
+        "autoDiscovery": true
+      }
+    ],
     "status": "available",
     "tags": [
       "무대",
       "라이브"
     ],
-    "note": ""
+    "note": "",
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
   },
   {
     "id": "20070527-gyuri-ready",
@@ -57650,7 +57702,7 @@
     "id": "20261122-boram-worldmom-seocho",
     "date": "2026-11-22",
     "addedAt": "2026-10-21",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00",
     "title": "이보람 · 세상을 바꾸는 여자들 서초 공연",
     "program": "세상을 바꾸는 여자들 · 서초",
     "type": "event",
@@ -57894,6 +57946,12 @@
         "label": "cup_soohans · 서초 공연 마무리 인사",
         "url": "https://www.instagram.com/reel/DgQgQ6bzy3L/",
         "publishedDate": "2026-11-28"
+      },
+      {
+        "label": "YOON",
+        "url": "https://www.youtube.com/watch?v=2wEkCllVp_M",
+        "publishedDate": "2026-11-29",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -60295,7 +60353,7 @@
     "id": "20221003-boram-youth-arena",
     "date": "2022-10-03",
     "addedAt": "2026-10-31",
-    "updatedAt": "2026-11-28T08:16:12.233080+00:00",
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00",
     "title": "이보람 · 청춘아레나 대구 · 박혜원·박진주와 합동 무대",
     "program": "청춘아레나 대구",
     "type": "event",
@@ -60396,6 +60454,12 @@
         "url": "https://www.youtube.com/watch?v=MxB0-TV1zmo",
         "publishedDate": "2022-10-13",
         "autoDiscovery": true
+      },
+      {
+        "label": "스프",
+        "url": "https://www.youtube.com/watch?v=PSVUn74H9AQ",
+        "publishedDate": "2023-07-29",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -60477,7 +60541,7 @@
     "id": "20230617-yeonji-jeju-today",
     "date": "2023-06-17",
     "addedAt": "2026-10-31",
-    "updatedAt": "2026-11-28T08:16:12.233080+00:00",
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00",
     "title": "김연지 · 제주 문화콘서트 오늘",
     "program": "제주 문화콘서트 오늘",
     "type": "event",
@@ -60499,6 +60563,12 @@
         "label": "Orot Nuna",
         "url": "https://www.youtube.com/watch?v=MeTAMxebFuw",
         "publishedDate": "2023-06-20",
+        "autoDiscovery": true
+      },
+      {
+        "label": "NA",
+        "url": "https://www.youtube.com/watch?v=MWDNUZ1Pi0k",
+        "publishedDate": "2023-06-19",
         "autoDiscovery": true
       }
     ],
@@ -63334,9 +63404,15 @@
         "label": "럽유 · 230610 달구벌보훈문화제 식전 애국가 제창 이보람",
         "url": "https://www.youtube.com/watch?v=NW2xWCp_5wE",
         "publishedDate": "2023-06-11"
+      },
+      {
+        "label": "제리제이 Jerry.j",
+        "url": "https://www.youtube.com/watch?v=opBdGZTth3I",
+        "publishedDate": "2023-06-11",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00",
     "source": {
       "label": "꽃길보라미 · 2023.6.10 이보람 -결국엔 너에게 닿아서(대구 달구벌보훈 문화제)",
       "url": "https://www.youtube.com/watch?v=JEvSFiRb45Q",
@@ -63384,9 +63460,21 @@
         "url": "https://www.youtube.com/watch?v=N42pW5Retos",
         "publishedDate": "2023-08-26",
         "autoDiscovery": true
+      },
+      {
+        "label": "태민월드",
+        "url": "https://www.youtube.com/watch?v=Nbqmcg67r9c",
+        "publishedDate": "2023-08-26",
+        "autoDiscovery": true
+      },
+      {
+        "label": "태민월드",
+        "url": "https://www.youtube.com/watch?v=yquls-0CpBQ",
+        "publishedDate": "2023-08-26",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-11-28T08:16:12.233080+00:00",
+    "updatedAt": "2026-11-29T07:49:32.267674+00:00",
     "source": {
       "label": "idori73 · 230825 송도맥주축제 김연지 ( KIM YEON JI )",
       "url": "https://www.youtube.com/watch?v=VR1BzeqnoL0",
