@@ -13496,5 +13496,195 @@
         }
       }
     ]
+  },
+  {
+    "id": "archive-2026-11-29-gyulmung72-dk-sharing",
+    "checkedAt": "2026-11-29",
+    "additions": [
+      {
+        "id": "20261129-gyuri-gyulmung72",
+        "date": "2026-11-29",
+        "addedAt": "2026-11-29",
+        "updatedAt": "2026-11-29",
+        "title": "남규리 · 귤멍 EP.72 영월 촌캉스",
+        "program": "남규리의 귤멍 EP.72",
+        "type": "official",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리의 귤멍 EP.72 공식 · 본편",
+          "url": "https://www.youtube.com/watch?v=yXxUQU6V8XU",
+          "publishedDate": "2026-11-29"
+        },
+        "additionalSources": [
+          {
+            "label": "톱스타뉴스 · 영월 서부시장 방문과 촌캉스",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288832",
+            "publishedDate": "2026-11-29"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "publishedDate": "2026-11-29",
+        "tags": [
+          "2026",
+          "유튜브",
+          "브이로그",
+          "영월",
+          "촌캉스"
+        ],
+        "note": "강원도 영월에서 장을 보고 가마솥 요리를 하며 밤하늘의 별을 감상하는 촌캉스 브이로그입니다.\n영상과 관련 보도에서 영월 서부시장 방문을 확인했습니다. 개별 가게·숙소·별을 감상한 장소의 정확한 상호는 확인 전입니다.\n표시 날짜는 11월 29일 오전 10시 영상 공개일이며, 실제 촬영일은 확인되지 않았습니다.",
+        "eventState": "completed",
+        "calendar": {
+          "enabled": false
+        },
+        "venue": "영월 서부시장"
+      },
+      {
+        "id": "20261128-yeonji-happy-dk-talk",
+        "date": "2026-11-28",
+        "addedAt": "2026-11-29",
+        "updatedAt": "2026-11-29",
+        "title": "김연지 · 행복한대규 토크 1부와 DK 「혼자 왔어요」 듀엣",
+        "program": "행복한대규 · 멜로디케이",
+        "type": "official",
+        "members": [
+          "김연지"
+        ],
+        "songs": [
+          "혼자 왔어요"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "행복한대규 · 멜로디케이 공식 · 본편",
+          "url": "https://www.youtube.com/watch?v=v3UuHcS3Unk",
+          "publishedDate": "2026-11-28"
+        },
+        "additionalSources": [
+          {
+            "label": "행복한대규 공식 · DK × 김연지 혼자 왔어요 듀엣 클립",
+            "url": "https://www.youtube.com/watch?v=arpS8-h1aA0",
+            "publishedDate": "2026-11-29"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "publishedDate": "2026-11-28",
+        "tags": [
+          "2026",
+          "유튜브",
+          "토크",
+          "DK",
+          "듀엣"
+        ],
+        "note": "김연지가 DK의 「행복한대규」에 출연해 우정과 듀엣에 관한 이야기를 나눴습니다.\n토크 1부는 11월 28일, 「혼자 왔어요」 듀엣 클립은 11월 29일 같은 채널에 공개됐습니다. 같은 출연의 본편과 노래 클립을 한 기록에 모았습니다. 실제 녹화일은 확인되지 않았습니다.",
+        "eventState": "completed",
+        "calendar": {
+          "enabled": false
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261128-gyuri-yeonji-sharing-awards-broadcast",
+        "sources": [
+          {
+            "label": "투카로그 · KBS 방송 편집 · 시상·축하 무대 (4K 표기)",
+            "url": "https://www.youtube.com/watch?v=flGKOYKC1GQ",
+            "publishedDate": "2026-11-29"
+          },
+          {
+            "label": "kyunphg · KBS 방송 편집 · 사랑의 인사",
+            "url": "https://www.youtube.com/watch?v=ju9R5YEM4KE",
+            "publishedDate": "2026-11-28"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788094",
+          "expected": {
+            "title": "남규리·김연지 · 대한민국 나눔국민대상 방송 예정",
+            "status": "documented",
+            "eventState": "scheduled",
+            "songs": [],
+            "tags": [
+              "예정"
+            ],
+            "note": "11월 5일 남규리와 김연지가 시상과 축하 무대에 참여한 시상식의 녹화 방송입니다.\nKBS 공식 안내에 따르면 11월 28일(토) 오후 3시 10분부터 5시까지 KBS 1TV에서 방송 예정입니다."
+          },
+          "values": {
+            "title": "남규리·김연지 · 대한민국 나눔국민대상 시상·사랑의 인사",
+            "status": "available",
+            "eventState": "completed",
+            "songs": [
+              "사랑의 인사"
+            ],
+            "tags": [
+              "2026",
+              "축하 무대",
+              "시상"
+            ],
+            "note": "11월 5일 남규리와 김연지가 시상과 축하 무대에 참여한 시상식의 녹화 방송입니다.\nKBS 공식 편성 안내의 11월 28일 오후 3시 10분 방송과, 방송 후 공개된 「사랑의 인사」 무대 영상을 연결했습니다.\n투카로그 영상에는 시상과 축하 무대가 함께 담겨 있습니다. 4K는 게시자의 표기이며, 연결한 유튜브 영상은 KBS 공식 업로드가 아닌 팬 채널의 방송 편집본입니다."
+          }
+        }
+      },
+      {
+        "id": "20261209-gyuri-solo-release",
+        "sources": [
+          {
+            "label": "톱스타뉴스 · 첫눈이 뭐길래 12월 9일 오후 6시 발매 안내",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288832",
+            "publishedDate": "2026-11-29"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.news1.kr/entertain/broadcast-tv/6354481",
+          "expected": {
+            "calendar": {
+              "enabled": true,
+              "timeLabel": "발매 예정 · 시각 미정",
+              "sequence": 1
+            },
+            "note": "귤멍 EP.70과 11월 15일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습니다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이 뭐길래」와 같은 발매일을 확인해 보완했습니다. 공개 시각은 공식 안내 확인 전입니다."
+          },
+          "values": {
+            "calendar": {
+              "enabled": true,
+              "timeLabel": "음원 공개 예정",
+              "sequence": 2,
+              "time": "18:00"
+            },
+            "note": "귤멍 EP.70과 11월 15일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습니다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이 뭐길래」를 확인했습니다. 11월 29일 귤멍 EP.72 관련 보도에서 공개 시각을 오후 6시로 보완했습니다."
+          }
+        }
+      },
+      {
+        "id": "20261127-boram-six-lush-preview",
+        "sources": [
+          {
+            "label": "_jerry.j_ramficial · SIX with LUSH 퇴근길",
+            "url": "https://www.instagram.com/reel/DgTuaEcgZ9_/",
+            "publishedDate": "2026-11-29"
+          }
+        ]
+      },
+      {
+        "id": "20261125-boram-btn-dream-schedule",
+        "sources": [
+          {
+            "label": "ramirang_ · 한밤의 꿈 31회 방송 장면",
+            "url": "https://www.instagram.com/reel/DgUI0iEuUfH/",
+            "publishedDate": "2026-11-29"
+          }
+        ]
+      }
+    ],
+    "separateOccurrences": []
   }
 ]

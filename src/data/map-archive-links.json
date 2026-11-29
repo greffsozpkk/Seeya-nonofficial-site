@@ -137,7 +137,9 @@
     "모이핀 오션점 1층 전시관": "yeosu-moifin-ocean",
     "카페데이지크": "cafe-dasique-seongsu",
     "오푸": "oafu-seongsu",
-    "소문난 성수감자탕": "somunnan-seongsu-gamjatang"
+    "소문난 성수감자탕": "somunnan-seongsu-gamjatang",
+    "영월 서부시장": "yeongwol-seobu-market",
+    "영월 서부아침시장": "yeongwol-seobu-market"
   },
   "records": {
     "20260829-the-fan-seoul": [
@@ -349,6 +351,9 @@
     "20261122-gyuri-gyulmung71": [
       "banpo-hangang",
       "ttukseom-hangang"
+    ],
+    "20261129-gyuri-gyulmung72": [
+      "yeongwol-seobu-market"
     ]
   }
 }

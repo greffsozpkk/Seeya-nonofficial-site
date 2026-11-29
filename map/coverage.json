@@ -1,8 +1,8 @@
 {
   "summary": {
-    "records": 169,
-    "venues": 145,
-    "linked": 102,
+    "records": 170,
+    "venues": 146,
+    "linked": 103,
     "pending": 67,
     "unreviewed": 0
   },
@@ -1479,6 +1479,15 @@
       "placeIds": [],
       "status": "pending",
       "reason": "2026-11-27 SIX with LUSH 현장 영상 확인. 방문 지점의 공식 주소·좌표를 추가 확인한 뒤 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261129-gyuri-gyulmung72",
+      "title": "남규리 · 귤멍 EP.72 영월 촌캉스",
+      "venue": "영월 서부시장",
+      "placeIds": [
+        "yeongwol-seobu-market"
+      ],
+      "status": "linked"
     }
   ]
 }
