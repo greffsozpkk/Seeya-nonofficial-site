@@ -8,7 +8,7 @@ const {defaultDay,selectionFromURL}=require('../src/shared/calendar-state');
 const data=json('calendar/events.json'),archive=json('data/archive.json');
 assert(data.events.length>400);assert.equal(data.anniversaries.length,11);assert.equal(new Set([...data.events,...data.anniversaries].map(e=>e.id)).size,data.events.length+data.anniversaries.length);
 const byId=new Map(archive.map(r=>[r.id,r]));
-for(const e of data.events)for(const id of e.recordIds){const r=byId.get(id);assert(r);assert.equal(e.date,r.date);assert.equal(r.dateStatus,'confirmed');assert(['event','broadcast','release','recording'].includes(r.dateBasis));}
+for(const e of data.events)for(const id of e.recordIds){const r=byId.get(id);assert(r);assert.equal(e.date,r.date);assert.equal(r.dateStatus,'confirmed');assert(['event','broadcast','release','recording'].includes(r.dateBasis)||(r.dateBasis==='video-published'&&r.calendar?.enabled===true));}
 assert.equal(data.events.filter(e=>e.recordIds.includes('v480-stage-040')).length,1);assert(data.events.find(e=>e.recordIds.includes('v480-stage-040')).recordIds.includes('20091204-seeya-sketchbook30'));
 assert(!data.events.some(e=>e.recordIds.includes('20261215-boram-six-season')));
 const base={id:'test',date:'2026-10-02',dateStatus:'confirmed',dateBasis:'event',type:'event',title:'행사',members:['김연지'],source:{label:'공식',url:'https://example.com/'},addedAt:'2026-09-30'};

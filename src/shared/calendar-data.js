@@ -14,7 +14,7 @@ function buildEvents(rows){
  const groups=new Map();
  for(const row of rows){
   const c=row.calendar||{};
-  if(row.hidden||c.enabled===false||!exactDate(row.date)||row.dateStatus!=='confirmed'||!['event','broadcast','release','recording'].includes(row.dateBasis))continue;
+  if(row.hidden||c.enabled===false||!exactDate(row.date)||row.dateStatus!=='confirmed'||!(['event','broadcast','release','recording'].includes(row.dateBasis)||(row.dateBasis==='video-published'&&c.enabled===true)))continue;
   const type=c.type||({concert:'performance',event:'performance','music-show':'broadcast',radio:'broadcast',variety:'broadcast',album:'release'}[row.type]);
   if(!TYPES[type]||type==='anniversary')continue;
   if(c.time&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(c.time))throw Error('Invalid calendar time: '+row.id);
