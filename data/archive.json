@@ -21020,6 +21020,12 @@
         "url": "https://www.youtube.com/watch?v=SCTN-msjKTs",
         "publishedDate": "2024-06-16",
         "autoDiscovery": true
+      },
+      {
+        "label": "Hot Issue🎤",
+        "url": "https://www.youtube.com/watch?v=iHxCht-27vo",
+        "publishedDate": "2024-06-16",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -21031,7 +21037,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "venue": "성암아트홀",
-    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
+    "updatedAt": "2026-11-30T08:50:33.591836+00:00"
   },
   {
     "id": "v491-immortal-2024-06-01",
@@ -21975,7 +21981,44 @@
       "label": "공연·출연 안내",
       "url": "https://artsro.com/about/sub02_view.html?ReIdx=722"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "THE IDOL × Nikon",
+        "url": "https://www.youtube.com/watch?v=3vVLcBYOZC8",
+        "publishedDate": "2024-01-07",
+        "autoDiscovery": true
+      },
+      {
+        "label": "THE IDOL × Nikon",
+        "url": "https://www.youtube.com/watch?v=N48zOUcDrUI",
+        "publishedDate": "2024-01-07",
+        "autoDiscovery": true
+      },
+      {
+        "label": "THE IDOL × Nikon",
+        "url": "https://www.youtube.com/watch?v=GUYKr5OvMnA",
+        "publishedDate": "2024-01-07",
+        "autoDiscovery": true
+      },
+      {
+        "label": "THE IDOL × Nikon",
+        "url": "https://www.youtube.com/watch?v=8XX5LAmBnwI",
+        "publishedDate": "2024-01-07",
+        "autoDiscovery": true
+      },
+      {
+        "label": "THE IDOL × Nikon",
+        "url": "https://www.youtube.com/watch?v=1imUzU4wftQ",
+        "publishedDate": "2024-01-07",
+        "autoDiscovery": true
+      },
+      {
+        "label": "THE IDOL × Nikon",
+        "url": "https://www.youtube.com/watch?v=sukRmwIFzeQ",
+        "publishedDate": "2024-01-07",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "tags": [
       "2020~2025",
@@ -21984,7 +22027,8 @@
     "note": "",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "venue": "고려대학교 화정체육관"
+    "venue": "고려대학교 화정체육관",
+    "updatedAt": "2026-11-30T08:50:33.591836+00:00"
   },
   {
     "id": "v4145-3U55-CJIfOE",
@@ -57708,7 +57752,7 @@
     "id": "20261122-boram-worldmom-seocho",
     "date": "2026-11-22",
     "addedAt": "2026-10-21",
-    "updatedAt": "2026-11-29T07:49:32.267674+00:00",
+    "updatedAt": "2026-11-30T08:50:33.591836+00:00",
     "title": "이보람 · 세상을 바꾸는 여자들 서초 공연",
     "program": "세상을 바꾸는 여자들 · 서초",
     "type": "event",
@@ -57956,6 +58000,36 @@
       {
         "label": "YOON",
         "url": "https://www.youtube.com/watch?v=2wEkCllVp_M",
+        "publishedDate": "2026-11-29",
+        "autoDiscovery": true
+      },
+      {
+        "label": "Gotorope",
+        "url": "https://www.youtube.com/watch?v=XjgPtbG4fWA",
+        "publishedDate": "2026-11-29",
+        "autoDiscovery": true
+      },
+      {
+        "label": "Gotorope",
+        "url": "https://www.youtube.com/watch?v=rlkjXw4z67M",
+        "publishedDate": "2026-11-29",
+        "autoDiscovery": true
+      },
+      {
+        "label": "Gotorope",
+        "url": "https://www.youtube.com/watch?v=4mHtUDlbwfs",
+        "publishedDate": "2026-11-29",
+        "autoDiscovery": true
+      },
+      {
+        "label": "Gotorope",
+        "url": "https://www.youtube.com/watch?v=wvtjTr1slL0",
+        "publishedDate": "2026-11-29",
+        "autoDiscovery": true
+      },
+      {
+        "label": "Gotorope",
+        "url": "https://www.youtube.com/watch?v=1lGS7kZLoRw",
         "publishedDate": "2026-11-29",
         "autoDiscovery": true
       }
@@ -60516,7 +60590,7 @@
     "id": "20230507-boram-mokpo-sunset",
     "date": "2023-05-07",
     "addedAt": "2026-10-31",
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-11-30T08:50:33.591836+00:00",
     "title": "이보람 · 목포 노을 드론라이트쇼 노을음악회",
     "program": "2023 목포 노을 드론라이트쇼 노을음악회",
     "type": "event",
@@ -60531,7 +60605,14 @@
       "url": "https://www.youtube.com/watch?v=FuWrLFApOEE",
       "publishedDate": "2023-05-10"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=El0kAW4gpX4",
+        "publishedDate": "2024-08-22",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -63614,9 +63695,15 @@
         "label": "땅콩크림샌드 · 이보람_씨야메들리_미친사랑의노래_산사음악회 in 보광사 (2024.06.14)",
         "url": "https://www.youtube.com/watch?v=nUmm-I1XJL4",
         "publishedDate": "2024-10-13"
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=2XXAGQO07ac",
+        "publishedDate": "2024-06-16",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-30T08:50:33.591836+00:00",
     "source": {
       "label": "제리제이 Jerry.j · 이보람(Lee Boram) 세로직캠 Highlight Ver, 20240614 과천 산사음악회",
       "url": "https://www.youtube.com/watch?v=CIir02nlFdw",
