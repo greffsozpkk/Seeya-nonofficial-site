@@ -13686,5 +13686,177 @@
       }
     ],
     "separateOccurrences": []
+  },
+  {
+    "id": "archive-2026-12-01-official-fan-schedule",
+    "checkedAt": "2026-12-01",
+    "additions": [
+      {
+        "id": "20261205-gyuri-yangpyeong-ypmas",
+        "date": "2026-12-05",
+        "addedAt": "2026-12-01",
+        "updatedAt": "2026-12-01",
+        "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연 예정",
+        "program": "2026 양평 청소년대축제 · YP-MAS CONCERT",
+        "type": "event",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "양평청소년문화의집 공식 · 남규리 특별공연 17:40 안내",
+          "url": "https://www.instagram.com/p/DgWnUPDvAlD/",
+          "publishedDate": "2026-11-30"
+        },
+        "additionalSources": [
+          {
+            "label": "양평청소년문화의집 공식 · 축제 시간·주소·프로그램",
+            "url": "https://www.instagram.com/p/DgY2nCskkjC/",
+            "publishedDate": "2026-12-01"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "tags": [
+          "2026",
+          "예정",
+          "양평",
+          "청소년대축제"
+        ],
+        "note": "양평군이 주최하고 양평청소년문화의집이 주관하는 YP-MAS 청소년대축제의 남규리 특별공연입니다.\n12월 5일 토요일 남규리 출연은 오후 5시 40분부터로 안내됐습니다. 전체 축제는 오후 3시~8시이며 남규리의 공연 종료 시각과는 구분합니다.\n장소: 양평군청 앞 남한강 테라스, 경기 양평군 양평읍 양근리 334 일원. 세부 운영은 현장 상황에 따라 변경될 수 있습니다.",
+        "venue": "양평군청 앞 남한강 테라스",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "17:40",
+          "timeLabel": "남규리 특별공연 시작 예정"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261129-gyuri-gyulmung72",
+        "sources": [
+          {
+            "label": "남규리의 귤멍 공식 · 영월 밤하늘 짧은 영상",
+            "url": "https://www.youtube.com/watch?v=LR_Frr1ibvo",
+            "publishedDate": "2026-12-01"
+          },
+          {
+            "label": "남규리의 귤멍 공식 · 삼겹살 레시피 짧은 영상",
+            "url": "https://www.youtube.com/watch?v=HsCSpO0GAVI",
+            "publishedDate": "2026-12-01"
+          },
+          {
+            "label": "엑스포츠뉴스 · 영월 촌캉스 후속 보도",
+            "url": "https://www.xportsnews.com/article/2224482",
+            "publishedDate": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "id": "20261202-boram-btn-dream-schedule",
+        "sources": [
+          {
+            "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+            "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+          },
+          {
+            "label": "BTN라디오 공식 · 12월 2일 1부 이병찬 초대석",
+            "url": "https://www.instagram.com/p/DgWr_SgP1vW/",
+            "publishedDate": "2026-11-30"
+          },
+          {
+            "label": "BTN라디오 공식 · 12월 2일 사연 접수 안내",
+            "url": "https://www.instagram.com/p/DgW9h4OPzhP/",
+            "publishedDate": "2026-11-30"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg",
+          "expected": {
+            "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 2일 방송 예정",
+            "source": {
+              "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+              "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+            },
+            "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "21:00",
+              "endTime": "23:00",
+              "timeLabel": "BTN라디오 정규 편성"
+            }
+          },
+          "values": {
+            "title": "이보람 · 한밤의 꿈 이보람입니다 · 이병찬 초대석 예정",
+            "source": {
+              "label": "BTN라디오 공식 · 12월 2일 이병찬 초대석 안내",
+              "url": "https://www.instagram.com/p/DgWr_SgP1vW/",
+              "publishedDate": "2026-11-30"
+            },
+            "note": "12월 2일 수요일 밤 9시 BTN라디오 생방송 예정입니다. 1부 초대석에 새 앨범 「ㄴㅇㄱ」으로 돌아온 이병찬이 함께합니다.\n울림앱·유튜브 BTN라디오·네이버TV로 청취할 수 있습니다.\n사연은 12월 2일 오후 5시까지 공식 게시물 댓글 또는 radio@btn.co.kr로 접수합니다. 코너는 「지금, 어디 계세요~?」, 「금주의 명장면」, 「FT 상담소」입니다.\n아직 방송 전이며 다시보기 영상은 공개 확인 후 연결합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "21:00",
+              "endTime": "23:00",
+              "timeLabel": "BTN라디오 생방송 · 1부 이병찬",
+              "sequence": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "20261215-boram-six-season",
+        "sources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · NOLDAY 전석 30% 할인 안내",
+            "url": "https://www.instagram.com/p/DgWLJkOzuDt/",
+            "publishedDate": "2026-11-30"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=yc-qBUdIMqI",
+          "expected": {
+            "note": "이보람이 시모어 역으로 합류하는 2026년 한국어 공연입니다.\n공연 기간: 2026년 12월 15일~2027년 3월 1일.\n표시 날짜는 작품 시즌 개막일이며 이보람의 개별 출연 회차와는 다릅니다.\n1차 캐스팅 스케줄에서 이보람의 첫 출연은 12월 16일 오후 8시로 안내됐습니다.\n1차 예매 오픈: 10월 6일 오후 2시, 대상 공연 12월 15일~27일. 개별 회차는 캐스팅표를 확인해 주세요.\n이보람이 공개한 식스 시모어 사진을 원본 게시물에서 볼 수 있습니다.\n1차 캐스팅표 기준 이보람 출연: 12/16·17·22 20:00, 12/19·25 17:00·20:30, 12/27 15:00. 각 회차는 CALENDAR에서 따로 확인할 수 있습니다.\n2차 예매는 11월 10일 오후 2시 오픈이며, 대상 공연은 12월 29일부터 1월 10일까지입니다.\n공식 계정의 NOL 티켓 예매처 추가 안내와 수험생 할인 안내를 함께 연결했습니다. 적용 공연과 예매 조건은 각 원문에서 확인할 수 있습니다."
+          },
+          "values": {
+            "note": "이보람이 시모어 역으로 합류하는 2026년 한국어 공연입니다.\n공연 기간: 2026년 12월 15일~2027년 3월 1일.\n표시 날짜는 작품 시즌 개막일이며 이보람의 개별 출연 회차와는 다릅니다.\n1차 캐스팅 스케줄에서 이보람의 첫 출연은 12월 16일 오후 8시로 안내됐습니다.\n1차 예매 오픈: 10월 6일 오후 2시, 대상 공연 12월 15일~27일. 개별 회차는 캐스팅표를 확인해 주세요.\n이보람이 공개한 식스 시모어 사진을 원본 게시물에서 볼 수 있습니다.\n1차 캐스팅표 기준 이보람 출연: 12/16·17·22 20:00, 12/19·25 17:00·20:30, 12/27 15:00. 각 회차는 CALENDAR에서 따로 확인할 수 있습니다.\n2차 예매는 11월 10일 오후 2시 오픈이며, 대상 공연은 12월 29일부터 1월 10일까지입니다.\n공식 계정의 NOL 티켓 예매처 추가 안내와 수험생 할인 안내를 함께 연결했습니다. 적용 공연과 예매 조건은 각 원문에서 확인할 수 있습니다.\nNOLDAY 특가: 11월 30일부터 12월 3일까지 NOL티켓에서 전석 30% 할인, 대상 회차는 12월 15일~1월 3일, 1인 4매입니다. 공식 게시물 본문은 종료 시각을 23:59, 이미지는 09:59로 달리 표기하므로 실제 마감은 예매처에서 확인해 주세요. 이보람의 출연 여부는 개별 캐스팅표 기준입니다."
+          }
+        }
+      },
+      {
+        "id": "20261127-boram-six-lush-preview",
+        "sources": [
+          {
+            "label": "nam_hee0928 · 11월 27일 SIX with LUSH 현장 영상",
+            "url": "https://www.instagram.com/reel/DgXiPgSTer5/",
+            "publishedDate": "2026-11-30"
+          },
+          {
+            "label": "nam_hee0928 · 11월 27일 SIX with LUSH 현장 영상",
+            "url": "https://www.instagram.com/reel/DgXHTUNyLvB/",
+            "publishedDate": "2026-11-30"
+          },
+          {
+            "label": "nam_hee0928 · 11월 27일 SIX with LUSH 현장 영상",
+            "url": "https://www.instagram.com/reel/DgWxuS1Tqgo/",
+            "publishedDate": "2026-11-30"
+          },
+          {
+            "label": "nam_hee0928 · 11월 27일 SIX with LUSH 현장 영상",
+            "url": "https://www.instagram.com/reel/DgWqLmnzvb1/",
+            "publishedDate": "2026-11-30"
+          }
+        ]
+      }
+    ],
+    "separateOccurrences": []
   }
 ]

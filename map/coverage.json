@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 170,
-    "venues": 146,
+    "records": 171,
+    "venues": 147,
     "linked": 103,
-    "pending": 67,
+    "pending": 68,
     "unreviewed": 0
   },
   "rows": [
@@ -1488,6 +1488,14 @@
         "yeongwol-seobu-market"
       ],
       "status": "linked"
+    },
+    {
+      "recordId": "20261205-gyuri-yangpyeong-ypmas",
+      "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연 예정",
+      "venue": "양평군청 앞 남한강 테라스",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "주최 측이 양평읍 양근리 334 일원으로 안내했습니다. 야외 행사 구역의 정확한 좌표를 확인한 뒤 지도 핀에 연결합니다. 12월 5일 예정 공연으로 방문 완료 기록이 아닙니다."
     }
   ]
 }
