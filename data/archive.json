@@ -7127,6 +7127,12 @@
         "url": "https://www.youtube.com/watch?v=ARFCWFPIPEs",
         "publishedDate": "2026-09-20",
         "autoDiscovery": true
+      },
+      {
+        "label": "Ji hoon TV",
+        "url": "https://www.youtube.com/watch?v=Cd-SjsKAkHY",
+        "publishedDate": "2026-09-21",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -7141,7 +7147,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "venue": "광주교육대학교 제1운동장",
-    "updatedAt": "2026-11-25T08:58:41.695459+00:00"
+    "updatedAt": "2026-12-01T16:25:29.618344+00:00"
   },
   {
     "id": "20260919-gyuri-tvreport-interview",
@@ -53670,7 +53676,7 @@
     "id": "discovered-817d3496bc57accd",
     "date": "2026-03-22",
     "addedAt": "2026-09-30T13:59:14.662333+00:00",
-    "updatedAt": "2026-11-18T07:49:40.017695+00:00",
+    "updatedAt": "2026-12-01T16:25:29.618344+00:00",
     "title": "이보람 부산 단독콘서트 26.05.02(토) 영화의 전당",
     "program": "",
     "type": "concert",
@@ -53691,6 +53697,12 @@
         "label": "꽁",
         "url": "https://www.youtube.com/watch?v=uQYXy-aAN6g",
         "publishedDate": "2026-05-03",
+        "autoDiscovery": true
+      },
+      {
+        "label": "🐿람보바라기",
+        "url": "https://www.youtube.com/watch?v=js3v3rPgemY",
+        "publishedDate": "2026-03-24",
         "autoDiscovery": true
       }
     ],
