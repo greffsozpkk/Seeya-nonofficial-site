@@ -3,8 +3,6 @@ const {newsList,galleryMoment,archiveView}=require('../shared/views');
 const {homeUpcoming}=require('../shared/home-upcoming');
 const {birthdayPopup}=require('../shared/birthday-popup');
 function home(rows=[],now=new Date()){return `${birthdayPopup()}<div class="home-aespa">
-<a class="home-design-test-link" href="/home/test/" style="display:flex;align-items:center;gap:12px;min-height:48px;margin:16px clamp(18px,4vw,64px);padding:12px 16px;border:1px solid #e8ceda;border-radius:12px;background:#fff6f9;color:#7c3557;text-decoration:none;font-size:16px;font-weight:700;line-height:1.5"><span style="font-size:12px;letter-spacing:.06em;font-weight:600">TEST</span><span>새 메인 디자인 보기</span></a>
-
 <section class="home-visual">
   <img src="https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775079390478-grlcud-0.jpg" alt="씨야 남규리 김연지 이보람 단체 사진">
   <div class="home-copy">
