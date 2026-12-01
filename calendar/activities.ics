@@ -12678,6 +12678,26 @@ URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
  01-boram-six-1700
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-20270103-gyuri-gyulmung-schedule@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20270103T010000Z
+SUMMARY:남규리 · 귤멍 새 영상 공개 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:남규리\n10:00 · 매주 일요일 · 정기 공개\n매주 
+ 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제
+ 목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 
+ 주세요.\n남규리의 귤멍 공식 유튜브: https://www.youtube.com/
+ channel/UC_naRJKw5Isgpv5nF8yNXLw\nhttps://seeya-fanpage.com/archive/?recor
+ d=20270103-gyuri-gyulmung-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
+ 03-gyuri-gyulmung-schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-20270103-boram-six-1500@seeya-fanpage.com
 DTSTAMP:20261104T150000Z
 LAST-MODIFIED:20261104T150000Z
@@ -12781,5 +12801,85 @@ DESCRIPTION:이보람\n20:30 · 공연 시작\n이보람이 시모어 역
  https://seeya-fanpage.com/archive/?record=20270109-boram-six-2030
 URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
  09-boram-six-2030
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20270110-gyuri-gyulmung-schedule@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20270110T010000Z
+SUMMARY:남규리 · 귤멍 새 영상 공개 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:남규리\n10:00 · 매주 일요일 · 정기 공개\n매주 
+ 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제
+ 목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 
+ 주세요.\n남규리의 귤멍 공식 유튜브: https://www.youtube.com/
+ channel/UC_naRJKw5Isgpv5nF8yNXLw\nhttps://seeya-fanpage.com/archive/?recor
+ d=20270110-gyuri-gyulmung-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
+ 10-gyuri-gyulmung-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20270117-gyuri-gyulmung-schedule@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20270117T010000Z
+SUMMARY:남규리 · 귤멍 새 영상 공개 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:남규리\n10:00 · 매주 일요일 · 정기 공개\n매주 
+ 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제
+ 목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 
+ 주세요.\n남규리의 귤멍 공식 유튜브: https://www.youtube.com/
+ channel/UC_naRJKw5Isgpv5nF8yNXLw\nhttps://seeya-fanpage.com/archive/?recor
+ d=20270117-gyuri-gyulmung-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
+ 17-gyuri-gyulmung-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20270124-gyuri-gyulmung-schedule@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20270124T010000Z
+SUMMARY:남규리 · 귤멍 새 영상 공개 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:남규리\n10:00 · 매주 일요일 · 정기 공개\n매주 
+ 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제
+ 목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 
+ 주세요.\n남규리의 귤멍 공식 유튜브: https://www.youtube.com/
+ channel/UC_naRJKw5Isgpv5nF8yNXLw\nhttps://seeya-fanpage.com/archive/?recor
+ d=20270124-gyuri-gyulmung-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
+ 24-gyuri-gyulmung-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20270131-gyuri-gyulmung-schedule@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20270131T010000Z
+SUMMARY:남규리 · 귤멍 새 영상 공개 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:broadcast
+LOCATION:
+DESCRIPTION:남규리\n10:00 · 매주 일요일 · 정기 공개\n매주 
+ 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제
+ 목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 
+ 주세요.\n남규리의 귤멍 공식 유튜브: https://www.youtube.com/
+ channel/UC_naRJKw5Isgpv5nF8yNXLw\nhttps://seeya-fanpage.com/archive/?recor
+ d=20270131-gyuri-gyulmung-schedule
+URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
+ 31-gyuri-gyulmung-schedule
 END:VEVENT
 END:VCALENDAR
