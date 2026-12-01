@@ -11699,8 +11699,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261113-gyuri-mv-fan-invitation@seeya-fanpage.com
-DTSTAMP:20261113T115756Z
-LAST-MODIFIED:20261113T115756Z
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
 SEQUENCE:1
 DTSTART:20261113T040000Z
 SUMMARY:남규리 · 신곡 뮤직비디오 촬영 현장 팬 초대
@@ -11711,14 +11711,19 @@ LOCATION:
 DESCRIPTION:남규리\n13:00 · 1차 13:00 · 2차 15:00\n11월 13일 오
  후 1시와 3시\, 남규리가 신곡 뮤직비디오 촬영 현장에서
   팬들과 만났습니다. 참석자들은 촬영을 지켜보고 라이
- 브와 질의응답을 함께한 이야기를 남겼습니다.\n남규리
- 의 귤멍 공식 · 촬영 현장 초대 공지: https://www.youtube.com/
- post/Ugkxq8hwrQLbrHcHjJHFcOk4t0V46nEDyl55\n씨야 갤러리 · 오후 1시
-  참석 후기: https://gall.dcinside.com/board/view/?id=seeya&no=234758\n
- 씨야 갤러리 · 오후 3시 참석 후기: https://gall.dcinside.com/b
- oard/view/?id=seeya&no=234751\n씨야 갤러리 · 촬영 현장과 라이
- 브 후기: https://gall.dcinside.com/board/view/?id=seeya&no=234755\nhttp
- s://seeya-fanpage.com/archive/?record=20261113-gyuri-mv-fan-invitation
+ 브와 질의응답을 함께한 이야기를 남겼습니다.\n공식 모
+ 집 원문 보완: 11월 13일 13시·15시 각 30명\, 총 60명을 신
+ 청자 중 추첨했습니다. 신청 마감은 11월 8일 23:59\, 당첨 
+ 안내는 11월 9일 오후였으며 현재 모집은 종료됐습니다.\
+ n남규리의 귤멍 공식 · 촬영 현장 초대 공지: https://www.yo
+ utube.com/post/Ugkxq8hwrQLbrHcHjJHFcOk4t0V46nEDyl55\n씨야 갤러리 · 
+ 오후 1시 참석 후기: https://gall.dcinside.com/board/view/?id=seeya&
+ no=234758\n씨야 갤러리 · 오후 3시 참석 후기: https://gall.dci
+ nside.com/board/view/?id=seeya&no=234751\n씨야 갤러리 · 촬영 현
+ 장과 라이브 후기: https://gall.dcinside.com/board/view/?id=seeya&no
+ =234755\n남규리 공식 · 신곡 뮤직비디오 촬영 현장 팬 초
+ 대 모집 원문: https://www.instagram.com/p/Dfdn2G1gqZ1/\nhttps://seeya
+ -fanpage.com/archive/?record=20261113-gyuri-mv-fan-invitation
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  13-gyuri-mv-fan-invitation
 END:VEVENT
@@ -12227,9 +12232,70 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  06-gyuri-gyulmung-schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-20261207-gyuri-first-snow-billboard-event@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261222
+SUMMARY:남규리 · 「첫눈이 뭐길래」 강남 전광판 인증 이
+ 벤트
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:
+DESCRIPTION:남규리\n시간 미정\n참여 기간은 12월 7일부터 21
+ 일까지입니다. 강남 일대 전광판 60여 곳에 등장하는 남
+ 규리를 서로 다른 전광판 9곳 이상에서 촬영해 인증하는
+  이벤트입니다.\n① 서로 다른 전광판 9곳 이상의 인증샷
+  촬영 ② 본인 SNS에 #남규리 #첫눈이뭐길래와 함께 9장 
+ 이상이 확인되도록 업로드 ③ 공식 게시물에 “참여 완
+ 료” 댓글 남기기. 콜라주·슬라이드 등 업로드 형식은 
+ 자유입니다.\n친필 크리스마스 카드 선물이 안내되어 있
+ 습니다. 개별 전광판 위치·송출 시간과 참여 마감 시각
+ 은 이 공지에 없으므로 임의로 표시하지 않습니다.\n남
+ 규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 
+ 안내: https://www.instagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fanpage.co
+ m/archive/?record=20261207-gyuri-first-snow-billboard-event
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 07-gyuri-first-snow-billboard-event
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261209-gyuri-first-snow-entry-deadline@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261209T090000Z
+SUMMARY:남규리 · 「첫눈이 뭐길래」 첫눈 사진·사연 이벤
+ 트 응모 마감
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:
+DESCRIPTION:남규리\n18:00 · 온라인 이벤트 응모 마감 · 공연
+  시각 아님\n모집 기간은 11월 23일 공지부터 12월 9일 오
+ 후 6시까지입니다. 표시 날짜·시각은 응모 마감이며 방
+ 문 공연 날짜가 아닙니다.\n참여 방법은 두 가지 중 하나
+ 를 선택합니다. ① 장소가 보이도록 직접 촬영한 올해 
+ 첫눈 사진·영상을 본인 SNS에 #남규리 #첫눈이뭐길래와 
+ 함께 올리기 ② 올해 첫눈을 만난 장소와 사연을 공식 
+ 게시물 댓글에 남기기.\n선정 제보자에게 친필 사인 폴
+ 라로이드와 선물을 제공하며 공식 계정에서 개별 연락
+ 합니다. 사진·영상·사연은 귤멍에 소개될 수 있습니다.
+  상세주소 등 개인정보는 공개하지 말라는 원문 안내를 
+ 확인해 주세요.\n제보된 장소 중 방문해 신곡을 부를 예
+ 정이나 방문일·장소는 미정입니다.\n남규리 공식 · 첫
+ 눈 사진·영상·사연 모집: https://www.instagram.com/p/DgFPg_PGWl4
+ /\n남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버
+ 스킹 안내: https://www.instagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fan
+ page.com/archive/?record=20261209-gyuri-first-snow-entry-deadline
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 09-gyuri-first-snow-entry-deadline
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-20261209-gyuri-solo-release@seeya-fanpage.com
-DTSTAMP:20261128T150000Z
-LAST-MODIFIED:20261128T150000Z
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
 SEQUENCE:2
 DTSTART:20261209T090000Z
 SUMMARY:남규리 · 「첫눈이 뭐길래」 발매 예정
@@ -12241,23 +12307,28 @@ DESCRIPTION:남규리\n18:00 · 음원 공개 예정\n귤멍 EP.70과 11월
   15일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습
  니다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이
   뭐길래」를 확인했습니다. 11월 29일 귤멍 EP.72 관련 보
- 도에서 공개 시각을 오후 6시로 보완했습니다.\n뉴스1 · 
- 남규리 12월 9일 솔로 신곡 발표 예고: https://www.news1.kr/ent
- ertain/broadcast-tv/6354481\n남규리의 귤멍 EP.70 · 신곡 예고: h
- ttps://www.youtube.com/watch?v=hPKuW6E8Ljc\n일간스포츠 · 남규리\,
-  12월 9일 솔로 신곡 발매 ‘깜짝 스포’ - 일간스포츠: ht
- tp://isplus.live.joins.com/article/view/isp202611150056\n동아일보 · 
- 남규리\, 12월 9일 솔로 신곡 발표 “첫눈 오는 날 커플 
- 질투하는 곡”｜동아일보: https://www.donga.com/news/Entertainme
- nt/article/all/20261115/135027017/1\n톱스타뉴스 · 남규리\, 12월 
- 9일 솔로 신곡 발표 예고…유튜브서 콘셉트 직접 스포 | 
- 김아현 기자 | 톱스타뉴스: https://www.topstarnews.net/news/artic
- leView.html?idxno=16277031\nT2Sound · 첫눈이 뭐길래 음반·방송 
- 심의 정보: https://www.t2sound.com/artists/%EB%82%A8%EA%B7%9C%EB%A6%AC
- /%EC%B2%AB%EB%88%88%EC%9D%B4-%EB%AD%90%EA%B8%B8%EB%9E%98\n톱스타뉴스 
- · 첫눈이 뭐길래 12월 9일 오후 6시 발매 안내: https://www.t
- opstarnews.net/news/articleView.html?idxno=16288832\nhttps://seeya-fanpage
- .com/archive/?record=20261209-gyuri-solo-release
+ 도에서 공개 시각을 오후 6시로 보완했습니다.\n12월 1일 
+ 남규리 공식 계정에서도 「첫눈이 뭐길래」 12월 9일 오
+ 후 6시 발매를 확인했습니다. 첫눈 사연·전광판 인증 이
+ 벤트와 강남아트 버스킹은 별도 일정으로 연결했습니다
+ .\n뉴스1 · 남규리 12월 9일 솔로 신곡 발표 예고: https://ww
+ w.news1.kr/entertain/broadcast-tv/6354481\n남규리의 귤멍 EP.70 · 
+ 신곡 예고: https://www.youtube.com/watch?v=hPKuW6E8Ljc\n일간스포
+ 츠 · 남규리\, 12월 9일 솔로 신곡 발매 ‘깜짝 스포’ - 
+ 일간스포츠: http://isplus.live.joins.com/article/view/isp202611150056
+ \n동아일보 · 남규리\, 12월 9일 솔로 신곡 발표 “첫눈 
+ 오는 날 커플 질투하는 곡”｜동아일보: https://www.donga.co
+ m/news/Entertainment/article/all/20261115/135027017/1\n톱스타뉴스 · 
+ 남규리\, 12월 9일 솔로 신곡 발표 예고…유튜브서 콘셉
+ 트 직접 스포 | 김아현 기자 | 톱스타뉴스: https://www.topsta
+ rnews.net/news/articleView.html?idxno=16277031\nT2Sound · 첫눈이 뭐
+ 길래 음반·방송 심의 정보: https://www.t2sound.com/artists/%EB%8
+ 2%A8%EA%B7%9C%EB%A6%AC/%EC%B2%AB%EB%88%88%EC%9D%B4-%EB%AD%90%EA%B8%B8%EB%9
+ E%98\n톱스타뉴스 · 첫눈이 뭐길래 12월 9일 오후 6시 발매
+  안내: https://www.topstarnews.net/news/articleView.html?idxno=16288832\
+ n남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스
+ 킹 안내: https://www.instagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fanpag
+ e.com/archive/?record=20261209-gyuri-solo-release
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  09-gyuri-solo-release
 END:VEVENT
@@ -12284,6 +12355,87 @@ DESCRIPTION:이보람\n21:00–23:00 · BTN라디오 정규 편성\n매주
  record=20261209-boram-btn-dream-schedule
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  09-boram-btn-dream-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261211-gyuri-gangnam-art-coex-1700@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261211T080000Z
+SUMMARY:남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측
+ 광장 1회
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:코엑스 동측광장
+DESCRIPTION:남규리\n17:00 · 1회 공연 · 이날 17:00·18:00·19:00 
+ 총 3회\n남규리 공식 계정이 안내한 12월 11일 게릴라 버
+ 스킹입니다. 장소는 코엑스 동측광장이며\, 오후 5시·6
+ 시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입
+ 니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 
+ 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트
+ 는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 
+ 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게
+ 시물을 확인해 주세요.\n남규리 공식 인스타그램 · 첫눈
+  이벤트·강남아트 버스킹 안내: https://www.instagram.com/p/DgZ
+ xjiQGR6V/\nhttps://seeya-fanpage.com/archive/?record=20261211-gyuri-gangna
+ m-art-coex-1700
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 11-gyuri-gangnam-art-coex-1700
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261211-gyuri-gangnam-art-coex-1800@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261211T090000Z
+SUMMARY:남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측
+ 광장 2회
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:코엑스 동측광장
+DESCRIPTION:남규리\n18:00 · 2회 공연 · 이날 17:00·18:00·19:00 
+ 총 3회\n남규리 공식 계정이 안내한 12월 11일 게릴라 버
+ 스킹입니다. 장소는 코엑스 동측광장이며\, 오후 5시·6
+ 시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입
+ 니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 
+ 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트
+ 는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 
+ 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게
+ 시물을 확인해 주세요.\n남규리 공식 인스타그램 · 첫눈
+  이벤트·강남아트 버스킹 안내: https://www.instagram.com/p/DgZ
+ xjiQGR6V/\nhttps://seeya-fanpage.com/archive/?record=20261211-gyuri-gangna
+ m-art-coex-1800
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 11-gyuri-gangnam-art-coex-1800
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261211-gyuri-gangnam-art-coex-1900@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261211T100000Z
+SUMMARY:남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측
+ 광장 3회
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:코엑스 동측광장
+DESCRIPTION:남규리\n19:00 · 3회 공연 · 이날 17:00·18:00·19:00 
+ 총 3회\n남규리 공식 계정이 안내한 12월 11일 게릴라 버
+ 스킹입니다. 장소는 코엑스 동측광장이며\, 오후 5시·6
+ 시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입
+ 니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 
+ 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트
+ 는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 
+ 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게
+ 시물을 확인해 주세요.\n남규리 공식 인스타그램 · 첫눈
+  이벤트·강남아트 버스킹 안내: https://www.instagram.com/p/DgZ
+ xjiQGR6V/\nhttps://seeya-fanpage.com/archive/?record=20261211-gyuri-gangna
+ m-art-coex-1900
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 11-gyuri-gangnam-art-coex-1900
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261213-gyuri-gyulmung-schedule@seeya-fanpage.com
@@ -12372,6 +12524,62 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  17-boram-six-2000
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-20261218-gyuri-gangnam-art-gangnam-square-1700@seeya-fanpage.c
+ om
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261218T080000Z
+SUMMARY:남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 1
+ 회
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:강남스퀘어 (강남역 11번 출구)
+DESCRIPTION:남규리\n17:00 · 1회 공연 · 이날 17:00·18:00·19:00 
+ 총 3회\n남규리 공식 계정이 안내한 12월 18일 게릴라 버
+ 스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며\
+ , 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(1
+ 7:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습
+ 니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전
+ 체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와
+ 는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항
+ 은 공식 게시물을 확인해 주세요.\n남규리 공식 인스타
+ 그램 · 첫눈 이벤트·강남아트 버스킹 안내: https://www.ins
+ tagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fanpage.com/archive/?record=20261
+ 218-gyuri-gangnam-art-gangnam-square-1700
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 18-gyuri-gangnam-art-gangnam-square-1700
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261218-gyuri-gangnam-art-gangnam-square-1800@seeya-fanpage.c
+ om
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261218T090000Z
+SUMMARY:남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 2
+ 회
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:강남스퀘어 (강남역 11번 출구)
+DESCRIPTION:남규리\n18:00 · 2회 공연 · 이날 17:00·18:00·19:00 
+ 총 3회\n남규리 공식 계정이 안내한 12월 18일 게릴라 버
+ 스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며\
+ , 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(1
+ 8:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습
+ 니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전
+ 체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와
+ 는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항
+ 은 공식 게시물을 확인해 주세요.\n남규리 공식 인스타
+ 그램 · 첫눈 이벤트·강남아트 버스킹 안내: https://www.ins
+ tagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fanpage.com/archive/?record=20261
+ 218-gyuri-gangnam-art-gangnam-square-1800
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 18-gyuri-gangnam-art-gangnam-square-1800
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-20261218-boram-moifin-live@seeya-fanpage.com
 DTSTAMP:20261128T150000Z
 LAST-MODIFIED:20261128T150000Z
@@ -12395,6 +12603,34 @@ DESCRIPTION:이보람\n18:30 · 공연 시작\n12월 18일 오후 6시 30
  ://seeya-fanpage.com/archive/?record=20261218-boram-moifin-live
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  18-boram-moifin-live
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261218-gyuri-gangnam-art-gangnam-square-1900@seeya-fanpage.c
+ om
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261218T100000Z
+SUMMARY:남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 3
+ 회
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:강남스퀘어 (강남역 11번 출구)
+DESCRIPTION:남규리\n19:00 · 3회 공연 · 이날 17:00·18:00·19:00 
+ 총 3회\n남규리 공식 계정이 안내한 12월 18일 게릴라 버
+ 스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며\
+ , 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(1
+ 9:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습
+ 니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전
+ 체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와
+ 는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항
+ 은 공식 게시물을 확인해 주세요.\n남규리 공식 인스타
+ 그램 · 첫눈 이벤트·강남아트 버스킹 안내: https://www.ins
+ tagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fanpage.com/archive/?record=20261
+ 218-gyuri-gangnam-art-gangnam-square-1900
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 18-gyuri-gangnam-art-gangnam-square-1900
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261219-boram-six-1700@seeya-fanpage.com
@@ -12567,6 +12803,36 @@ DESCRIPTION:이보람\n20:30 · 공연 시작\n이보람이 시모어 역
  261225-boram-six-2030
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  25-boram-six-2030
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261226-seeya-hwacheon-lighting@seeya-fanpage.com
+DTSTAMP:20261130T150000Z
+LAST-MODIFIED:20261130T150000Z
+SEQUENCE:0
+DTSTART:20261226T093500Z
+SUMMARY:씨야 · 화천 산천어축제 선등거리 점등식 축하공
+ 연 예정
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:화천 선등거리 특설무대
+DESCRIPTION:남규리 · 김연지 · 이보람\n18:35 · 축하공연 전
+ 체 시작 · 씨야 개별 순서·시각 미공개\n공식 홈페이지
+ 에서 12월 26일 선등거리 특설무대 점등식과 씨야 출연을
+  확인했습니다. 행사 시작은 오후 6시\, 축하공연 구간은
+  오후 6시 35분부터입니다.\n축하공연 출연진은 임창정·
+ 씨야·김수찬이며\, 18:35는 축하공연 전체 시작 시각입니
+ 다. 씨야의 개별 출연 순서·시각과 종료 시각은 공개되
+ 지 않았습니다.\n춘천MBC 라디오 점등식 특집 공개방송으
+ 로 진행되며 행사 내용과 출연진은 변경될 수 있습니다.
+  현장 일정이며 라디오 송출 날짜·시각은 별도 확인이 
+ 필요합니다.\n화천 산천어축제 공식 · 선등거리 점등식 
+ 일정표: https://www.narafestival.com/01_icenara/?wr_id=70\n씨야 갤
+ 러리 · 공식 점등식 안내 공유: https://gall.dcinside.com/board/
+ view/?id=seeya&no=261441\nhttps://seeya-fanpage.com/archive/?record=202612
+ 26-seeya-hwacheon-lighting
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 26-seeya-hwacheon-lighting
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261227-gyuri-gyulmung-schedule@seeya-fanpage.com

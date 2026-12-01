@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-01",
+  "officialInstagram": "namgyuri_official",
+  "officialPost": "DgZxjiQGR6V",
+  "officialPostPublishedKST": "2026-12-01T19:33:20+09:00",
+  "newIds": [
+    "20261211-gyuri-gangnam-art-coex-1700",
+    "20261211-gyuri-gangnam-art-coex-1800",
+    "20261211-gyuri-gangnam-art-coex-1900",
+    "20261218-gyuri-gangnam-art-gangnam-square-1700",
+    "20261218-gyuri-gangnam-art-gangnam-square-1800",
+    "20261218-gyuri-gangnam-art-gangnam-square-1900",
+    "20261209-gyuri-first-snow-entry-deadline",
+    "20261207-gyuri-first-snow-billboard-event",
+    "20261226-seeya-hwacheon-lighting"
+  ],
+  "updatedIds": [
+    "20261209-gyuri-solo-release",
+    "20261113-gyuri-mv-fan-invitation"
+  ],
+  "notes": [
+    "개인 계정 nam_gyuri 외 공식 공지 계정 namgyuri_official을 함께 확인해야 함.",
+    "버스킹 날짜별 3회, 총 6회 일정을 분리.",
+    "화천 18:35는 축하공연 구간 시작이며 씨야 개별 시각 아님.",
+    "갤러리 261310의 12/2 티저는 원문 근거 미확인·곡명도 불일치하여 확정 일정으로 추가하지 않음.",
+    "갤러리 261432의 2027 남규리 생일카페는 진행 여부 설문 단계이며 확정 행사로 등록하지 않음.",
+    "갤러리 최신 3페이지와 12월 달력을 대조. 공식 이벤트 공지는 팬 직촬 갤러리 게시물로 등록하지 않음."
+  ],
+  "fanGalleryReview": {
+    "profilesChecked": 15,
+    "profileFailures": 0,
+    "newPublished": 0,
+    "newBlocked": [
+      {
+        "id": "DgZ1DBIyw72",
+        "account": "_jerry.j_ramficial",
+        "postedOn": "2026-12-01",
+        "reason": "작성자·멤버 영상 확인. Instagram 개별 삽입 응답의 copyright_blocked=true로 공개 갤러리 추가 보류."
+      }
+    ]
+  }
+}

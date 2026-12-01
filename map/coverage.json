@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 171,
-    "venues": 147,
+    "records": 178,
+    "venues": 150,
     "linked": 103,
-    "pending": 68,
+    "pending": 75,
     "unreviewed": 0
   },
   "rows": [
@@ -1496,6 +1496,62 @@
       "placeIds": [],
       "status": "pending",
       "reason": "주최 측이 양평읍 양근리 334 일원으로 안내했습니다. 야외 행사 구역의 정확한 좌표를 확인한 뒤 지도 핀에 연결합니다. 12월 5일 예정 공연으로 방문 완료 기록이 아닙니다."
+    },
+    {
+      "recordId": "20261211-gyuri-gangnam-art-coex-1700",
+      "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 1회",
+      "venue": "코엑스 동측광장",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261211-gyuri-gangnam-art-coex-1800",
+      "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 2회",
+      "venue": "코엑스 동측광장",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261211-gyuri-gangnam-art-coex-1900",
+      "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 3회",
+      "venue": "코엑스 동측광장",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1700",
+      "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 1회",
+      "venue": "강남스퀘어 (강남역 11번 출구)",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1800",
+      "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 2회",
+      "venue": "강남스퀘어 (강남역 11번 출구)",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1900",
+      "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 3회",
+      "venue": "강남스퀘어 (강남역 11번 출구)",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261226-seeya-hwacheon-lighting",
+      "title": "씨야 · 화천 산천어축제 선등거리 점등식 축하공연 예정",
+      "venue": "화천 선등거리 특설무대",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
     }
   ]
 }
