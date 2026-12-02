@@ -171,7 +171,7 @@
     "id": "20261209-gyuri-solo-release",
     "date": "2026-12-09",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "title": "남규리 · 「첫눈이 뭐길래」 발매 예정",
     "program": "남규리 · 첫눈이 뭐길래",
     "type": "album",
@@ -222,6 +222,16 @@
         "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
         "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
         "publishedDate": "2026-12-01"
+      },
+      {
+        "label": "이데일리 · 첫눈이 뭐길래 발매·박근태 작곡·편곡 안내",
+        "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02833926645674584",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "매일경제 · 첫눈이 뭐길래 티저·12월 9일 발매 안내",
+        "url": "https://www.mk.co.kr/news/entertain/12223843",
+        "publishedDate": "2026-12-02"
       }
     ],
     "status": "documented",
@@ -232,7 +242,7 @@
       "남규리 솔로 신곡",
       "예정"
     ],
-    "note": "귤멍 EP.70과 11월 15일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습니다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이 뭐길래」를 확인했습니다. 11월 29일 귤멍 EP.72 관련 보도에서 공개 시각을 오후 6시로 보완했습니다.\n12월 1일 남규리 공식 계정에서도 「첫눈이 뭐길래」 12월 9일 오후 6시 발매를 확인했습니다. 첫눈 사연·전광판 인증 이벤트와 강남아트 버스킹은 별도 일정으로 연결했습니다.",
+    "note": "귤멍 EP.70과 11월 15일 보도에서 12월 9일 솔로 신곡 발매 예정을 확인했습니다.\nT2Sound의 음반·방송 심의 정보에서 곡명 「첫눈이 뭐길래」를 확인했습니다. 11월 29일 귤멍 EP.72 관련 보도에서 공개 시각을 오후 6시로 보완했습니다.\n12월 1일 남규리 공식 계정에서도 「첫눈이 뭐길래」 12월 9일 오후 6시 발매를 확인했습니다. 첫눈 사연·전광판 인증 이벤트와 강남아트 버스킹은 별도 일정으로 연결했습니다.\n12월 2일 공식 뮤직비디오 티저에서 12월 9일 오후 6시 발매를 재확인했습니다. 티저 공개는 12월 2일 별도 기록으로 정리했습니다.",
     "eventState": "scheduled",
     "calendar": {
       "enabled": true,
@@ -861,7 +871,7 @@
     "id": "20261113-gyuri-mv-fan-invitation",
     "date": "2026-11-13",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "title": "남규리 · 신곡 뮤직비디오 촬영 현장 팬 초대",
     "program": "남규리 신곡 발매 사전 프로모션",
     "type": "event",
@@ -896,6 +906,21 @@
         "label": "남규리 공식 · 신곡 뮤직비디오 촬영 현장 팬 초대 모집 원문",
         "url": "https://www.instagram.com/p/Dfdn2G1gqZ1/",
         "publishedDate": "2026-11-08"
+      },
+      {
+        "label": "gyuljam0426 · 11월 13일 첫눈이 뭐길래 촬영 현장 팬 사진 1",
+        "url": "https://www.instagram.com/p/DgcNZ9kE04c/",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "gyuljam0426 · 11월 13일 첫눈이 뭐길래 촬영 현장 팬 사진 2",
+        "url": "https://www.instagram.com/p/DgcMlsNk7H-/",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "gyuljam0426 · 11월 13일 첫눈이 뭐길래 촬영 현장 팬 사진 3",
+        "url": "https://www.instagram.com/p/DgcMTNikzLi/",
+        "publishedDate": "2026-12-02"
       }
     ],
     "status": "documented",
@@ -906,7 +931,7 @@
       "뮤직비디오",
       "팬 초대"
     ],
-    "note": "11월 13일 오후 1시와 3시, 남규리가 신곡 뮤직비디오 촬영 현장에서 팬들과 만났습니다. 참석자들은 촬영을 지켜보고 라이브와 질의응답을 함께한 이야기를 남겼습니다.\n공식 모집 원문 보완: 11월 13일 13시·15시 각 30명, 총 60명을 신청자 중 추첨했습니다. 신청 마감은 11월 8일 23:59, 당첨 안내는 11월 9일 오후였으며 현재 모집은 종료됐습니다.",
+    "note": "11월 13일 오후 1시와 3시, 남규리가 신곡 뮤직비디오 촬영 현장에서 팬들과 만났습니다. 참석자들은 촬영을 지켜보고 라이브와 질의응답을 함께한 이야기를 남겼습니다.\n공식 모집 원문 보완: 11월 13일 13시·15시 각 30명, 총 60명을 신청자 중 추첨했습니다. 신청 마감은 11월 8일 23:59, 당첨 안내는 11월 9일 오후였으며 현재 모집은 종료됐습니다.\n12월 2일 공개된 gyuljam0426의 현장 사진 3개 게시물을 추가했습니다. 자료 공개일은 12월 2일이며, 촬영 현장 팬 초대 행사일은 11월 13일로 유지합니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": true,
@@ -61141,7 +61166,7 @@
     "id": "20261125-boram-btn-dream-schedule",
     "date": "2026-11-25",
     "addedAt": "2026-11-01",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-02",
     "title": "이보람 · 한밤의 꿈 이보람입니다 31회",
     "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
     "type": "radio",
@@ -61176,7 +61201,7 @@
       "라디오",
       "보이는 라디오"
     ],
-    "note": "11월 25일 밤 9시 BTN라디오에서 최초 공개된 「한밤의 꿈 이보람입니다」 31회입니다. 공식 채널의 방송 종료와 보이는 라디오 다시보기 공개를 확인했습니다. 영상 길이는 1시간 57분 16초입니다.",
+    "note": "11월 25일 밤 9시 BTN라디오에서 공개한 「한밤의 꿈 이보람입니다」 31회입니다. 공식 채널의 보이는 라디오 다시보기로 연결합니다.\n12월 2일 재확인한 현재 공개 영상 길이는 57분 1초입니다. 최초 방송 전체 시간과는 구분합니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": true,
@@ -63889,7 +63914,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -63902,18 +63927,25 @@
         "label": "BTN라디오 공식 · 12월 2일 사연 접수 안내",
         "url": "https://www.instagram.com/p/DgW9h4OPzhP/",
         "publishedDate": "2026-11-30"
+      },
+      {
+        "label": "BTN라디오 공식 · 12월 2일 이병찬 초대석 안내",
+        "url": "https://www.instagram.com/p/DgWr_SgP1vW/",
+        "publishedDate": "2026-11-30"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "tags": [
       "2026",
-      "예정"
+      "라디오",
+      "보이는 라디오",
+      "이병찬"
     ],
-    "eventState": "scheduled",
+    "eventState": "ongoing",
     "id": "20261202-boram-btn-dream-schedule",
     "date": "2026-12-02",
-    "title": "이보람 · 한밤의 꿈 이보람입니다 · 이병찬 초대석 예정",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 32회 · 이병찬 초대석",
     "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
     "type": "radio",
     "members": [
@@ -63921,18 +63953,18 @@
     ],
     "dateBasis": "broadcast",
     "source": {
-      "label": "BTN라디오 공식 · 12월 2일 이병찬 초대석 안내",
-      "url": "https://www.instagram.com/p/DgWr_SgP1vW/",
-      "publishedDate": "2026-11-30"
+      "label": "BTN라디오 공식 · 한밤의 꿈 이보람입니다 32회 보이는 라디오",
+      "url": "https://www.youtube.com/watch?v=HeZWm7Qvebw",
+      "publishedDate": "2026-12-02"
     },
-    "note": "12월 2일 수요일 밤 9시 BTN라디오 생방송 예정입니다. 1부 초대석에 새 앨범 「ㄴㅇㄱ」으로 돌아온 이병찬이 함께합니다.\n울림앱·유튜브 BTN라디오·네이버TV로 청취할 수 있습니다.\n사연은 12월 2일 오후 5시까지 공식 게시물 댓글 또는 radio@btn.co.kr로 접수합니다. 코너는 「지금, 어디 계세요~?」, 「금주의 명장면」, 「FT 상담소」입니다.\n아직 방송 전이며 다시보기 영상은 공개 확인 후 연결합니다.",
+    "note": "12월 2일 밤 9시 BTN라디오 「한밤의 꿈 이보람입니다」 32회 방송입니다. 1부 초대석에는 이병찬이 함께합니다.\n12월 2일 22시대 확인 당시 공식 YouTube에서 생방송 중이었으며, 해당 보이는 라디오 영상을 연결했습니다. 방송 종료 여부와 최종 다시보기 길이는 이 확인 시점에 확정하지 않았습니다.",
     "calendar": {
       "enabled": true,
       "type": "broadcast",
       "time": "21:00",
       "endTime": "23:00",
       "timeLabel": "BTN라디오 생방송 · 1부 이병찬",
-      "sequence": 1
+      "sequence": 2
     }
   },
   {
@@ -64779,7 +64811,7 @@
     "id": "20261205-gyuri-yangpyeong-ypmas",
     "date": "2026-12-05",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연 예정",
     "program": "2026 양평 청소년대축제 · YP-MAS CONCERT",
     "type": "event",
@@ -64799,6 +64831,11 @@
         "label": "양평청소년문화의집 공식 · 축제 시간·주소·프로그램",
         "url": "https://www.instagram.com/p/DgY2nCskkjC/",
         "publishedDate": "2026-12-01"
+      },
+      {
+        "label": "양평청소년문화의집 공식 · YP-MAS 놀이기구 운영 변경 안내",
+        "url": "https://www.instagram.com/p/DgcSoCyqc4A/",
+        "publishedDate": "2026-12-02"
       }
     ],
     "status": "documented",
@@ -64810,7 +64847,7 @@
       "양평",
       "청소년대축제"
     ],
-    "note": "양평군이 주최하고 양평청소년문화의집이 주관하는 YP-MAS 청소년대축제의 남규리 특별공연입니다.\n12월 5일 토요일 남규리 출연은 오후 5시 40분부터로 안내됐습니다. 전체 축제는 오후 3시~8시이며 남규리의 공연 종료 시각과는 구분합니다.\n장소: 양평군청 앞 남한강 테라스, 경기 양평군 양평읍 양근리 334 일원. 세부 운영은 현장 상황에 따라 변경될 수 있습니다.",
+    "note": "양평군이 주최하고 양평청소년문화의집이 주관하는 YP-MAS 청소년대축제의 남규리 특별공연입니다.\n12월 5일 토요일 남규리 출연은 오후 5시 40분부터로 안내됐습니다. 전체 축제는 오후 3시~8시이며 남규리의 공연 종료 시각과는 구분합니다.\n장소: 양평군청 앞 남한강 테라스, 경기 양평군 양평읍 양근리 334 일원. 세부 운영은 현장 상황에 따라 변경될 수 있습니다.\n12월 2일 주최 측은 놀이기구 운영 종료를 19:30으로 변경하고 무궤도 기차를 회전 우주비행선으로 교체한다고 안내했습니다. 놀이기구 운영 변경이며 남규리 공연 시작 시각(17:40)의 변경 공지는 아닙니다.",
     "venue": "양평군청 앞 남한강 테라스",
     "eventState": "scheduled",
     "calendar": {
@@ -65136,14 +65173,13 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
-    "title": "씨야 · 화천 산천어축제 선등거리 점등식 축하공연 예정",
+    "updatedAt": "2026-12-02",
+    "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연 예정",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
     "members": [
       "남규리",
-      "김연지",
-      "이보람"
+      "김연지"
     ],
     "songs": [],
     "album": "",
@@ -65157,6 +65193,11 @@
         "label": "씨야 갤러리 · 공식 점등식 안내 공유",
         "url": "https://gall.dcinside.com/board/view/?id=seeya&no=261441",
         "publishedDate": "2026-12-01"
+      },
+      {
+        "label": "씨야 갤러리 · 메이저나인 공식 스토리 이보람 불참 공지 공유",
+        "url": "https://gall.dcinside.com/board/view/?id=seeya&no=261460",
+        "publishedDate": "2026-12-02"
       }
     ],
     "status": "documented",
@@ -65167,13 +65208,70 @@
       "2026",
       "예정"
     ],
-    "note": "공식 홈페이지에서 12월 26일 선등거리 특설무대 점등식과 씨야 출연을 확인했습니다. 행사 시작은 오후 6시, 축하공연 구간은 오후 6시 35분부터입니다.\n축하공연 출연진은 임창정·씨야·김수찬이며, 18:35는 축하공연 전체 시작 시각입니다. 씨야의 개별 출연 순서·시각과 종료 시각은 공개되지 않았습니다.\n춘천MBC 라디오 점등식 특집 공개방송으로 진행되며 행사 내용과 출연진은 변경될 수 있습니다. 현장 일정이며 라디오 송출 날짜·시각은 별도 확인이 필요합니다.",
+    "note": "공식 홈페이지에서 12월 26일 선등거리 특설무대 점등식과 씨야 출연을 확인했습니다. 행사 시작은 오후 6시, 축하공연 구간은 오후 6시 35분부터입니다.\n축하공연 출연진은 임창정·씨야·김수찬이며, 18:35는 축하공연 전체 시작 시각입니다. 씨야의 개별 출연 순서·시각과 종료 시각은 공개되지 않았습니다.\n춘천MBC 라디오 점등식 특집 공개방송으로 진행되며 행사 내용과 출연진은 변경될 수 있습니다. 현장 일정이며 라디오 송출 날짜·시각은 별도 확인이 필요합니다.\n12월 2일 메이저나인(major9_official) 공식 스토리 공지의 갤러리 공유본을 확인했습니다. 이보람은 내부 일정으로 불참한다고 안내하여 출연 멤버를 남규리·김연지로 정정했습니다. 공식 스토리 공유본과 12월 2일 갱신된 일정표를 근거로 하며, 스토리 원문은 상시 보존 링크가 아닙니다.",
     "venue": "화천 선등거리 특설무대",
     "calendar": {
       "enabled": true,
       "type": "performance",
       "time": "18:35",
-      "timeLabel": "축하공연 전체 시작 · 씨야 개별 순서·시각 미공개"
+      "timeLabel": "축하공연 전체 시작 · 남규리·김연지 개별 시각 미공개",
+      "sequence": 1
+    }
+  },
+  {
+    "id": "20261202-gyuri-first-snow-teaser",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "title": "남규리 · 첫눈이 뭐길래 뮤직비디오 티저",
+    "program": "남규리 · 첫눈이 뭐길래",
+    "type": "official",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 · 첫눈이 뭐길래 뮤직비디오 티저",
+      "url": "https://www.youtube.com/watch?v=rzmAW93VSZk",
+      "publishedDate": "2026-12-02"
+    },
+    "additionalSources": [
+      {
+        "label": "1theK 공식 · First Snow Blues 티저",
+        "url": "https://www.youtube.com/watch?v=I9uTMOJd3ew",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "남규리 인스타그램 · 첫눈이 뭐길래 티저 공개 안내",
+        "url": "https://www.instagram.com/p/DgcLamKk2dO/",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "매일경제 · 첫눈이 뭐길래 티저·12월 9일 발매 안내",
+        "url": "https://www.mk.co.kr/news/entertain/12223843",
+        "publishedDate": "2026-12-02"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "공식 영상",
+      "뮤직비디오 티저",
+      "첫눈이 뭐길래"
+    ],
+    "note": "12월 2일 오후 6시 남규리 공식 아티스트 채널과 1theK에서 공개한 「첫눈이 뭐길래」 뮤직비디오 티저입니다. 본편·음원 발매와 구분하며, 정식 음원은 12월 9일 오후 6시 공개 예정입니다.",
+    "calendar": {
+      "enabled": true,
+      "type": "release",
+      "time": "18:00",
+      "timeLabel": "뮤직비디오 티저 공개 · 정식 발매는 12월 9일"
     }
   }
 ]
