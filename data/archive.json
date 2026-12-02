@@ -17236,6 +17236,12 @@
         "label": "SBS Radio 에라오 · [LIVE] 남규리(Nam Gyu ri) - December Dream(디셈버드림) | 두시탈출 컬투쇼",
         "url": "https://www.youtube.com/watch?v=lYUFBpGRF78",
         "publishedDate": "2026-01-04"
+      },
+      {
+        "label": "뚝딱이 PD",
+        "url": "https://www.youtube.com/watch?v=-9EXONzZjvE",
+        "publishedDate": "2026-01-07",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -17247,7 +17253,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
     "publishedDate": "2026-01-04",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-02T21:52:33.102451+00:00"
   },
   {
     "id": "v488-audit-012",
@@ -57804,7 +57810,7 @@
     "id": "20261122-boram-worldmom-seocho",
     "date": "2026-11-22",
     "addedAt": "2026-10-21",
-    "updatedAt": "2026-11-30T08:50:33.591836+00:00",
+    "updatedAt": "2026-12-02T21:52:33.102451+00:00",
     "title": "이보람 · 세상을 바꾸는 여자들 서초 공연",
     "program": "세상을 바꾸는 여자들 · 서초",
     "type": "event",
@@ -58083,6 +58089,18 @@
         "label": "Gotorope",
         "url": "https://www.youtube.com/watch?v=1lGS7kZLoRw",
         "publishedDate": "2026-11-29",
+        "autoDiscovery": true
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=raWXjFDddk4",
+        "publishedDate": "2026-12-02",
+        "autoDiscovery": true
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=B0j5x-CfrOM",
+        "publishedDate": "2026-12-02",
         "autoDiscovery": true
       }
     ],
@@ -63914,7 +63932,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-02T21:52:33.102451+00:00",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -63932,6 +63950,12 @@
         "label": "BTN라디오 공식 · 12월 2일 이병찬 초대석 안내",
         "url": "https://www.instagram.com/p/DgWr_SgP1vW/",
         "publishedDate": "2026-11-30"
+      },
+      {
+        "label": "레몬챠니",
+        "url": "https://www.youtube.com/watch?v=F2dDd3B65es",
+        "publishedDate": "2026-12-02",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
