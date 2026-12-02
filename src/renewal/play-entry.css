@@ -1,0 +1,47 @@
+@import url('/renewal/test/assets/tokens.css');
+/* This stylesheet is disabled as soon as gameplay/results appear. */
+@media screen {
+html:has(body[data-renewal-entry]){background:var(--surface);min-height:0}
+body[data-renewal-entry]{margin:0!important;padding:0!important;min-height:0!important;background:var(--surface)!important;color:var(--ink)!important;font:400 14px/1.7 var(--font-sans)!important;display:block!important}
+body[data-renewal-entry]>:not(#app):not(script):not(dialog){display:none!important}
+body[data-renewal-entry] #app,body[data-renewal-entry] #app>.page,body[data-renewal-entry] .wrap,body[data-renewal-entry] .wc-shell,body[data-renewal-entry] .clinic-shell,body[data-renewal-entry] .lyric-game-shell,body[data-renewal-entry] .lyric-game-page{margin:0!important;padding:0!important;width:100%!important;max-width:none!important;min-height:0!important;border:0!important;box-shadow:none!important;background:var(--surface)!important}
+body[data-renewal-entry] *,body[data-renewal-entry] *:before,body[data-renewal-entry] *:after{box-sizing:border-box;box-shadow:none!important;text-shadow:none!important;font-family:var(--font-sans)!important}
+body[data-renewal-entry] :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+body[data-renewal-entry] .game-back,body[data-renewal-entry] .lyric-game-hero,body[data-renewal-entry] .lyric-game-art-footer,body[data-renewal-entry] .lyric-game-page>.notice,body[data-renewal-entry] .exam-welcome>h1,body[data-renewal-entry] .exam-kicker,body[data-renewal-entry] .exam-lead,body[data-renewal-entry] .exam-art,body[data-renewal-entry] .wc-heading,body[data-renewal-entry] .wc-top,body[data-renewal-entry] .wc-art,body[data-renewal-entry] .clinic-intro,body[data-renewal-entry] .clinic-shell>a,body[data-renewal-entry] .clinic-note,body[data-renewal-entry] .clinic-start>figure,body[data-renewal-entry] .clinic-start>h2,body[data-renewal-entry] .clinic-start>p:first-of-type,body[data-renewal-entry] .lyric-rule{display:none!important}
+body[data-renewal-entry] button,body[data-renewal-entry] input,body[data-renewal-entry] select,body[data-renewal-entry] summary{font-family:var(--font-sans)!important}
+body[data-renewal-entry] button,body[data-renewal-entry] summary{min-height:var(--touch-min);cursor:pointer}
+body[data-renewal-entry] button{border:1px solid var(--line-strong)!important;border-radius:var(--radius-sm)!important;background:var(--surface)!important;color:var(--ink)!important;padding:var(--space-3) var(--space-4)!important;transform:none!important;font-size:14px!important;line-height:1.6!important}
+body[data-renewal-entry] button:hover{border-color:var(--plum)!important;background:var(--surface-soft)!important}
+body[data-renewal-entry] button[aria-pressed=true],body[data-renewal-entry] button[data-start],body[data-renewal-entry] .wc-primary{color:var(--on-plum)!important;background:var(--plum-deep)!important;border-color:var(--plum-deep)!important}
+body[data-renewal-entry] button:disabled{opacity:.6}
+body[data-renewal-entry] h2{color:var(--ink)!important;font:700 20px/1.5 var(--font-sans)!important;letter-spacing:normal!important;margin:0 0 var(--space-4)!important}
+body[data-renewal-entry] h3,body[data-renewal-entry] strong,body[data-renewal-entry] b{color:inherit!important;font-family:var(--font-sans)!important}
+body[data-renewal-entry] p,body[data-renewal-entry] small{color:var(--ink-muted)!important;line-height:1.8!important;letter-spacing:normal!important}
+body[data-renewal-entry] p{font-family:var(--font-sans)!important;font-size:14px!important}
+body[data-renewal-entry] small{font-size:12px!important}
+body[data-renewal-entry] button[aria-pressed=true] small,body[data-renewal-entry] button[aria-pressed=true] span{color:var(--on-plum-muted)!important}
+body[data-renewal-entry] a{color:var(--plum-deep)!important}
+body[data-renewal-entry] input:not([type=checkbox]):not([type=radio]){border:1px solid var(--line-strong)!important;border-radius:var(--radius-sm)!important;background:var(--surface)!important;color:var(--ink)!important;min-height:48px!important;font-size:16px!important;padding:var(--space-3)!important;width:100%!important}
+body[data-renewal-entry] input[type=checkbox],body[data-renewal-entry] input[type=radio]{accent-color:var(--plum-deep);width:18px;height:18px;flex:none}
+body[data-renewal-entry] .lyric-level-select,body[data-renewal-entry] .exam-welcome,body[data-renewal-entry] .exam-welcome-body,body[data-renewal-entry] .clinic-start,body[data-renewal-entry] .wc-type-select,body[data-renewal-entry] .wc-start{border:0!important;padding:0!important;margin:0!important;max-width:none!important;background:transparent!important;display:block!important;text-align:left!important}
+body[data-renewal-entry] .lyric-level-grid,body[data-renewal-entry] .clinic-modes{display:grid!important;grid-template-columns:1fr!important;gap:var(--space-4)!important}
+body[data-renewal-entry] .lyric-level-card{padding:var(--space-5)!important;text-align:left!important;background:var(--surface-soft)!important;min-height:0!important}
+body[data-renewal-entry] .lyric-level-card small{font-family:var(--font-latin)!important;color:var(--plum)!important;letter-spacing:.08em!important}.lyric-level-card h3{font-size:17px!important}
+body[data-renewal-entry] .lyric-level-title{display:block!important;margin-bottom:var(--space-5)!important}.lyric-level-title span{font-family:var(--font-latin);font-size:11px!important;color:var(--plum)!important}
+body[data-renewal-entry] .exam-areas{gap:var(--space-2)!important;margin-block:var(--space-4)!important}.exam-areas>button{min-width:0!important}
+body[data-renewal-entry] .exam-area-summary,body[data-renewal-entry] .exam-facts,body[data-renewal-entry] .clinic-mode,body[data-renewal-entry] .wc-start fieldset label,body[data-renewal-entry] .wc-type-card,body[data-renewal-entry] .play-passport-pref{background:var(--surface-soft)!important;border:1px solid var(--line)!important;border-radius:var(--radius-md)!important;padding:var(--space-4)!important;color:var(--ink)!important}
+body[data-renewal-entry] .exam-facts{gap:var(--space-2)!important}.exam-facts dd{color:var(--ink)!important;font-size:14px!important}
+body[data-renewal-entry] .exam-actions{display:flex;flex-wrap:wrap;gap:var(--space-2)}body[data-renewal-entry] .exam-actions button{flex:1;white-space:normal}
+body[data-renewal-entry] .clinic-mode{display:grid;grid-template-columns:1fr auto;gap:var(--space-2)}body[data-renewal-entry] .clinic-mode>p{grid-column:1/-1;margin:0 0 var(--space-2)}body[data-renewal-entry] .clinic-mode>button{grid-column:1/-1;margin:0}body[data-renewal-entry] .clinic-mode h3{margin:0;font-size:17px}body[data-renewal-entry] .clinic-mode>b{font-family:var(--font-latin);font-size:18px}
+body[data-renewal-entry] .wc-type-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:var(--space-4)!important}
+body[data-renewal-entry] .wc-type-card{display:flex!important;flex-direction:column!important;gap:var(--space-2)!important;text-align:left!important;min-height:0!important}.wc-type-card>span:not(.wc-type-number):not(.wc-label){font-size:13px!important}.wc-type-card>strong{font-size:17px!important}.wc-type-card .wc-type-number{position:static!important;font-size:12px!important;line-height:1!important;align-self:flex-end}
+body[data-renewal-entry] .wc-welcome{display:block!important}.wc-intro{display:block!important}.wc-intro-copy{padding:0!important}.wc-intro-copy h2{margin-top:var(--space-4)!important}
+body[data-renewal-entry] .wc-start fieldset{border:0!important;margin:var(--space-5) 0!important;display:flex;flex-wrap:wrap;gap:var(--space-3)}.wc-start fieldset legend{font-size:14px;font-weight:700}.wc-start fieldset label{display:flex;gap:var(--space-2);align-items:center}
+body[data-renewal-entry] .wc-label,body[data-renewal-entry] .wc-type-number{color:var(--plum)!important;font-family:var(--font-latin)!important}
+body[data-renewal-entry] .wc-stat-opt{display:flex;align-items:flex-start;gap:var(--space-3);border:1px solid var(--line)!important;padding:var(--space-4)!important;border-radius:var(--radius-md)!important;background:var(--surface-soft)!important}
+body[data-renewal-entry] .wc-member-summary span,body[data-renewal-entry] .wc-guidance,body[data-renewal-entry] .wc-catalog{background:var(--surface-soft)!important;border-color:var(--line)!important;color:var(--ink)!important}
+body[data-renewal-entry] .wc-footnote{margin:var(--space-6) 0!important;color:var(--ink-muted)!important;font-size:12px!important}
+body[data-renewal-entry].rp-large-type p,body[data-renewal-entry].rp-large-type button{font-size:16px!important}
+@media(max-width:600px){body[data-renewal-entry] .wc-type-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:var(--space-3)!important}body[data-renewal-entry] .wc-type-card{padding:var(--space-3)!important}.exam-areas{grid-template-columns:1fr!important}.exam-areas>button{display:flex!important;align-items:center;justify-content:space-between;gap:var(--space-2)}}
+@media(max-width:360px){body[data-renewal-entry] .wc-type-grid{grid-template-columns:1fr!important}}
+}

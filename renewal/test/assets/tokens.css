@@ -1,0 +1,56 @@
+/* 씨야 아카이브 — tokens.json에서 만든 CSS 변수 */
+:root {
+  --surface: #ffffff;
+  --surface-soft: #fcf5f8;
+  --surface-tint: #f6e6ee;
+  --line: #eedde5;
+  --line-strong: #e3ccd7;
+  --ink: #2a2025;
+  --ink-muted: #6f6168;
+  --plum: #8c4462;
+  --plum-deep: #4e2238;
+  --on-plum: #ffffff;
+  --on-plum-muted: #f1d4e0;
+  --photo-warm: #e9d8cc;
+  --correct: #2f6b57;
+  --correct-soft: #e4f1ea;
+  --wrong: #9e3a3a;
+  --wrong-soft: #f8e4e4;
+  --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-latin: "Outfit", "Noto Sans KR", sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-10: 40px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --sidebar-width: 232px;
+  --content-max: 1120px;
+  --touch-min: 44px;
+  /* Type values from tokens.json; rem units also support the shared text-size control. */
+  --type-display: 2.5rem;
+  --type-title-mobile: 1.625rem;
+  --type-section: 1.5rem;
+  --type-section-sm: 1.25rem;
+  --type-item: 1.0625rem;
+  --type-body: .875rem;
+  --type-lede: .9375rem;
+  --type-caption: .75rem;
+  --type-eyebrow: .6875rem;
+  --type-numeral: 1.375rem;
+  --space-half: 2px;
+  --space-1-half: 6px;
+  --space-2-half: 10px;
+  --space-3-half: 14px;
+  --radius-xs: 6px;
+  --radius-tab: 12px;
+  --radius-share: 18px;
+  --header-height: 64px;
+  --tabbar-height: 76px;
+}
