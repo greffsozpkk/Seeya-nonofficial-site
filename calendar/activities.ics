@@ -12278,13 +12278,13 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261207-gyuri-first-snow-billboard-event@seeya-fanpage.com
-DTSTAMP:20261130T150000Z
-LAST-MODIFIED:20261130T150000Z
-SEQUENCE:0
+DTSTAMP:20261202T150000Z
+LAST-MODIFIED:20261202T150000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261208
 SUMMARY:남규리 · 「첫눈이 뭐길래」 강남 전광판 인증 이
- 벤트
+ 벤트 · 시작
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
@@ -12744,6 +12744,36 @@ DESCRIPTION:남규리\n10:00 · 매주 일요일 · 정기 공개\n매주
  d=20261220-gyuri-gyulmung-schedule
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  20-gyuri-gyulmung-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:activity-20261207-gyuri-first-snow-billboard-event-end@seeya-fanpage.co
+ m
+DTSTAMP:20261202T150000Z
+LAST-MODIFIED:20261202T150000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:남규리 · 「첫눈이 뭐길래」 강남 전광판 인증 이
+ 벤트 · 마감
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:
+DESCRIPTION:남규리\n시간 미정\n참여 기간은 12월 7일부터 21
+ 일까지입니다. 강남 일대 전광판 60여 곳에 등장하는 남
+ 규리를 서로 다른 전광판 9곳 이상에서 촬영해 인증하는
+  이벤트입니다.\n① 서로 다른 전광판 9곳 이상의 인증샷
+  촬영 ② 본인 SNS에 #남규리 #첫눈이뭐길래와 함께 9장 
+ 이상이 확인되도록 업로드 ③ 공식 게시물에 “참여 완
+ 료” 댓글 남기기. 콜라주·슬라이드 등 업로드 형식은 
+ 자유입니다.\n친필 크리스마스 카드 선물이 안내되어 있
+ 습니다. 개별 전광판 위치·송출 시간과 참여 마감 시각
+ 은 이 공지에 없으므로 임의로 표시하지 않습니다.\n남
+ 규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 
+ 안내: https://www.instagram.com/p/DgZxjiQGR6V/\nhttps://seeya-fanpage.co
+ m/archive/?record=20261207-gyuri-first-snow-billboard-event
+URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
+ 07-gyuri-first-snow-billboard-event-end
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261222-boram-six-2000@seeya-fanpage.com

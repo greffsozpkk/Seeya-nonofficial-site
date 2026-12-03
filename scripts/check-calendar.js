@@ -8,7 +8,7 @@ const {defaultDay,selectionFromURL}=require('../src/shared/calendar-state');
 const data=json('calendar/events.json'),archive=json('data/archive.json');
 assert(data.events.length>400);assert.equal(data.anniversaries.length,11);assert.equal(new Set([...data.events,...data.anniversaries].map(e=>e.id)).size,data.events.length+data.anniversaries.length);
 const byId=new Map(archive.map(r=>[r.id,r]));
-for(const e of data.events)for(const id of e.recordIds){const r=byId.get(id);assert(r);assert.equal(e.date,r.date);assert.equal(r.dateStatus,'confirmed');assert(['event','broadcast','release','recording'].includes(r.dateBasis)||(r.dateBasis==='video-published'&&r.calendar?.enabled===true));}
+for(const e of data.events)for(const id of e.recordIds){const r=byId.get(id);assert(r);assert.equal(e.date,r.calendar?.boundariesOnly&&e.id.endsWith('-end')?(r.calendar.endDate||r.endDate):r.date);assert.equal(r.dateStatus,'confirmed');assert(['event','broadcast','release','recording'].includes(r.dateBasis)||(r.dateBasis==='video-published'&&r.calendar?.enabled===true));}
 assert.equal(data.events.filter(e=>e.recordIds.includes('v480-stage-040')).length,1);assert(data.events.find(e=>e.recordIds.includes('v480-stage-040')).recordIds.includes('20091204-seeya-sketchbook30'));
 assert(!data.events.some(e=>e.recordIds.includes('20261215-boram-six-season')));
 const base={id:'test',date:'2026-10-02',dateStatus:'confirmed',dateBasis:'event',type:'event',title:'행사',members:['김연지'],source:{label:'공식',url:'https://example.com/'},addedAt:'2026-09-30'};
@@ -58,3 +58,24 @@ assert.equal(pending.state,"tentative");
 assert(eventCard(pending).includes("확인 중"));
 assert(calendarICS([pending]).includes("STATUS:TENTATIVE"));
 assert(calendarICS([pending]).includes("[확인 중]"));
+
+const billboardId='20261207-gyuri-first-snow-billboard-event';
+const billboard=data.events.filter(e=>e.recordIds.includes(billboardId));
+assert.deepEqual(billboard.map(e=>[e.date,e.endDate]),[['2026-12-07','2026-12-07'],['2026-12-21','2026-12-21']]);
+assert.equal(billboard[0].id,'activity-'+billboardId);
+assert(billboard[0].sequence>=1);
+assert(billboard[0].title.endsWith(' · 시작'));assert(billboard[1].title.endsWith(' · 마감'));
+for(let day=8;day<=20;day++)assert.equal(monthContent(billboard,{month:'2026-12',day:'2026-12-'+String(day).padStart(2,'0')}).count,0);
+const boundaryICS=calendarICS(billboard).replace(/\r\n /g,'');
+assert(boundaryICS.includes('DTEND;VALUE=DATE:20261208'));
+assert(boundaryICS.includes('DTSTART;VALUE=DATE:20261221'));
+assert(boundaryICS.includes('DTEND;VALUE=DATE:20261222'));
+console.log('PASS billboard boundaries: start/end only, stable start UID and no intervening calendar days.');
+
+const {todayEvents}=require('../integrations/push-test/schedule.cjs');
+for(let day=7;day<=21;day++){
+ const date='2026-12-'+String(day).padStart(2,'0');
+ const notices=todayEvents({events:billboard},new Date(date+'T09:00:00+09:00'));
+ assert.equal(notices.length,day===7||day===21?1:0,'Billboard push schedule on '+date);
+}
+console.log('PASS billboard notification selection: only December 7 and 21.');

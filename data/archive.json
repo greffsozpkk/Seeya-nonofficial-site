@@ -65161,7 +65161,7 @@
     "id": "20261207-gyuri-first-snow-billboard-event",
     "date": "2026-12-07",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 「첫눈이 뭐길래」 강남 전광판 인증 이벤트",
     "program": "첫눈이 뭐길래 · 강남 전광판 인증",
     "type": "event",
@@ -65190,7 +65190,9 @@
     "calendar": {
       "enabled": true,
       "type": "performance",
-      "timeLabel": "12/7~12/21 참여 · 세부 마감 시각 미공지"
+      "timeLabel": "12/7~12/21 참여 · 세부 마감 시각 미공지",
+      "boundariesOnly": true,
+      "sequence": 1
     }
   },
   {

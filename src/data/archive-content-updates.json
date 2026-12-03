@@ -14484,5 +14484,35 @@
         "noteAppend": "12월 2일 주최 측은 놀이기구 운영 종료를 19:30으로 변경하고 무궤도 기차를 회전 우주비행선으로 교체한다고 안내했습니다. 놀이기구 운영 변경이며 남규리 공연 시작 시각(17:40)의 변경 공지는 아닙니다."
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-03-billboard-boundary-dates",
+    "checkedAt": "2026-12-03",
+    "additions": [],
+    "updates": [
+      {
+        "id": "20261207-gyuri-first-snow-billboard-event",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "calendar": {
+              "enabled": true,
+              "type": "performance",
+              "timeLabel": "12/7~12/21 참여 · 세부 마감 시각 미공지"
+            }
+          },
+          "values": {
+            "calendar": {
+              "enabled": true,
+              "type": "performance",
+              "timeLabel": "12/7~12/21 참여 · 세부 마감 시각 미공지",
+              "boundariesOnly": true,
+              "sequence": 1
+            }
+          }
+        }
+      }
+    ]
   }
 ]
