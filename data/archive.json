@@ -171,7 +171,7 @@
     "id": "20261209-gyuri-solo-release",
     "date": "2026-12-09",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 「첫눈이 뭐길래」 발매 예정",
     "program": "남규리 · 첫눈이 뭐길래",
     "type": "album",
@@ -232,6 +232,21 @@
         "label": "매일경제 · 첫눈이 뭐길래 티저·12월 9일 발매 안내",
         "url": "https://www.mk.co.kr/news/entertain/12223843",
         "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "남규리 개인 계정 · 신곡 발매·버스킹 안내",
+        "url": "https://www.instagram.com/p/DgfKkxcz4uq/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "남규리 공식 · 발매 기념 이벤트 안내 영상",
+        "url": "https://www.instagram.com/p/Dge1iJgzQyV/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "앳스타일 · 남규리 전광판 인증·컴백 이벤트 보도",
+        "url": "https://www.atstar1.com/news/articleView.html?idxno=6041452",
+        "publishedDate": "2026-12-03"
       }
     ],
     "status": "documented",
@@ -698,7 +713,7 @@
     "id": "20261218-boram-moifin-live",
     "date": "2026-12-18",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-03",
     "title": "DK·이보람 · 여수 모이핀 라이브",
     "program": "MOIFIN LIVE",
     "type": "event",
@@ -709,13 +724,18 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "모이핀 공식 · 공연·티켓 후속 안내 계정",
-      "url": "https://www.instagram.com/cafe_moifin/"
+      "label": "모이핀 공식 · 스카이 특별무대·현장 판매·입장 안내",
+      "url": "https://www.instagram.com/p/DgeqMsYkhwd/",
+      "publishedDate": "2026-12-03"
     },
     "additionalSources": [
       {
         "label": "모이핀 공식 · DK·이보람 공연 안내",
         "url": "https://www.instagram.com/p/DfgNPRbSC_D/"
+      },
+      {
+        "label": "모이핀 공식 · 공연·티켓 후속 안내 계정",
+        "url": "https://www.instagram.com/cafe_moifin/"
       }
     ],
     "status": "documented",
@@ -726,17 +746,18 @@
       "예정",
       "MOIFIN LIVE"
     ],
-    "note": "12월 18일 오후 6시 30분, 모이핀 오션점 1층 전시관에서 DK와 이보람의 유료 라이브 공연이 예정되어 있습니다.\n11월 29일 재확인한 공식 공연 공지는 티켓 구매 방법과 입장 시간을 추후 별도로 안내한다고 명시합니다. 이전 현장 판매 시각·가격 안내 게시물은 현재 확인되지 않아 확정 정보에서 제외했습니다. 최신 판매·입장 안내는 모이핀 공식 계정을 확인해 주세요.",
-    "eventState": "scheduled",
+    "note": "12월 18일(금) 오후 6시 30분, DK와 이보람의 MOIFIN LIVE가 열립니다. 12월 3일 공식 후속 안내의 장소는 모이핀 스카이 특별무대(야외)이며, 이전 오션점 1층 전시관 안내를 정정합니다.\n입장 17:00 시작·18:00 마감, 공연은 약 90분으로 안내됐습니다.\n티켓은 당일 12:00~17:00 모이핀 기프트샵에서 현장 판매합니다. 1매 50,000원·1인 최대 2매, 전석 지정좌석이며 구매 시 잔여 좌석을 선택합니다.\n기프트샵 앞 주차는 불가하므로 오션점 주차 후 계단으로 기프트샵에 이동하고, 티켓 구매 후 안내 배너를 따라 특별무대로 이동합니다. 방한용품을 준비하고 입장 팔찌는 공연 종료까지 착용해 주세요. 우천 시 장소 변경·매진 여부는 공식 계정에서 안내합니다.",
+    "eventState": "changed",
     "calendar": {
       "enabled": true,
       "time": "18:30",
       "timeLabel": "공연 시작",
-      "sequence": 2
+      "sequence": 3,
+      "state": "changed"
     },
-    "venue": "모이핀 오션점 1층 전시관",
+    "venue": "모이핀 스카이 특별무대",
     "homeActions": {
-      "notice": "https://www.instagram.com/p/DfgNPRbSC_D/"
+      "notice": "https://www.instagram.com/p/DgeqMsYkhwd/"
     }
   },
   {
@@ -871,7 +892,7 @@
     "id": "20261113-gyuri-mv-fan-invitation",
     "date": "2026-11-13",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 신곡 뮤직비디오 촬영 현장 팬 초대",
     "program": "남규리 신곡 발매 사전 프로모션",
     "type": "event",
@@ -920,6 +941,36 @@
       {
         "label": "gyuljam0426 · 11월 13일 첫눈이 뭐길래 촬영 현장 팬 사진 3",
         "url": "https://www.instagram.com/p/DgcMTNikzLi/",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "seeya_tree.weathered · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
+        "url": "https://www.instagram.com/p/DgdEP1qEguu/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
+        "url": "https://www.instagram.com/reel/DgfFuxjzTWX/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
+        "url": "https://www.instagram.com/p/Dge1xTdEkZu/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
+        "url": "https://www.instagram.com/reel/Dgcd1b2Sstq/",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
+        "url": "https://www.instagram.com/p/DgcXZvtEsG5/",
+        "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
+        "url": "https://www.instagram.com/p/DgcSx4xkvIC/",
         "publishedDate": "2026-12-02"
       }
     ],
@@ -63932,7 +63983,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-02T21:52:33.102451+00:00",
+    "updatedAt": "2026-12-03",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -63966,7 +64017,7 @@
       "보이는 라디오",
       "이병찬"
     ],
-    "eventState": "ongoing",
+    "eventState": "completed",
     "id": "20261202-boram-btn-dream-schedule",
     "date": "2026-12-02",
     "title": "이보람 · 한밤의 꿈 이보람입니다 32회 · 이병찬 초대석",
@@ -63981,7 +64032,7 @@
       "url": "https://www.youtube.com/watch?v=HeZWm7Qvebw",
       "publishedDate": "2026-12-02"
     },
-    "note": "12월 2일 밤 9시 BTN라디오 「한밤의 꿈 이보람입니다」 32회 방송입니다. 1부 초대석에는 이병찬이 함께합니다.\n12월 2일 22시대 확인 당시 공식 YouTube에서 생방송 중이었으며, 해당 보이는 라디오 영상을 연결했습니다. 방송 종료 여부와 최종 다시보기 길이는 이 확인 시점에 확정하지 않았습니다.",
+    "note": "12월 2일 밤 9시 BTN라디오 「한밤의 꿈 이보람입니다」 32회 방송입니다. 1부 초대석에는 이병찬이 함께합니다.\n12월 3일 공식 YouTube의 방송 종료와 공개 다시보기를 확인했습니다. 현재 공개 영상은 약 2시간이며, 라디오 모아듣기에서 같은 영상으로 다시 들을 수 있습니다.",
     "calendar": {
       "enabled": true,
       "type": "broadcast",
@@ -64137,20 +64188,26 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-03",
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
+        "url": "https://www.instagram.com/p/DgPbnVypcaz/",
+        "publishedDate": "2026-11-27"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "tags": [
       "2026",
       "예정"
     ],
-    "eventState": "scheduled",
+    "eventState": "changed",
     "id": "20261204-yeonji-for-rest-booking",
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "title": "김연지 · 숲세권 라이브 「은목서」 예매 오픈",
     "program": "숲세권 라이브 · 김연지 팬미팅 은목서",
     "type": "official",
@@ -64159,29 +64216,36 @@
     ],
     "dateBasis": "event",
     "source": {
-      "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
-      "url": "https://www.instagram.com/p/DgPbnVypcaz/",
-      "publishedDate": "2026-11-27"
+      "label": "숲세권 라이브 공식 · 은목서 티켓 오픈 일정 변경",
+      "url": "https://www.instagram.com/p/Dgeuuftp4Vy/",
+      "publishedDate": "2026-12-03"
     },
-    "note": "김연지 팬미팅 「은목서」의 티켓 예매가 12월 4일 오후 8시 멜론티켓에서 열립니다.\n공연은 12월 23일 오후 8시, 숲세권 라이브 카인드스퀘어점입니다. 예매 77,000원·현장 80,000원으로 안내됐습니다. 공연별 예매 주소는 공개 확인 후 연결합니다.",
+    "note": "김연지 팬미팅 「은목서」 티켓 오픈이 12월 4일에서 12월 10일(목) 오후 8시로 변경됐습니다. 12월 3일 주최 측 재공지를 기준으로 정정했습니다.\n멜론티켓에서 예매하며, 공연은 12월 23일 오후 8시 숲세권 라이브 카인드스퀘어점입니다. 예매 77,000원·현장 80,000원입니다.",
     "calendar": {
       "enabled": true,
       "type": "booking",
       "time": "20:00",
       "timeLabel": "멜론티켓 오픈",
-      "sequence": 1
+      "sequence": 2,
+      "state": "changed"
     },
     "homeActions": {
-      "notice": "https://www.instagram.com/p/DgPbnVypcaz/"
+      "notice": "https://www.instagram.com/p/Dgeuuftp4Vy/"
     }
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-03",
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
+        "url": "https://www.instagram.com/p/DgPbnVypcaz/",
+        "publishedDate": "2026-11-27"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "tags": [
@@ -64199,12 +64263,12 @@
     ],
     "dateBasis": "event",
     "source": {
-      "label": "숲세권 라이브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내",
-      "url": "https://www.instagram.com/p/DgPbnVypcaz/",
-      "publishedDate": "2026-11-27"
+      "label": "숲세권 라이브 공식 · 은목서 티켓 오픈 일정 변경",
+      "url": "https://www.instagram.com/p/Dgeuuftp4Vy/",
+      "publishedDate": "2026-12-03"
     },
     "venue": "숲세권 라이브 카인드스퀘어점",
-    "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 4일 오후 8시 멜론티켓에서 시작합니다.",
+    "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 10일(목) 오후 8시 멜론티켓에서 시작합니다. 12월 3일 재공지로 예매 시작일이 변경됐으며, 팬미팅 날짜와 시작 시각은 동일합니다.",
     "calendar": {
       "enabled": true,
       "type": "performance",
@@ -64213,7 +64277,7 @@
       "sequence": 1
     },
     "homeActions": {
-      "notice": "https://www.instagram.com/p/DgPbnVypcaz/"
+      "notice": "https://www.instagram.com/p/Dgeuuftp4Vy/"
     }
   },
   {
@@ -64885,7 +64949,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1700",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 1회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -64902,7 +64966,18 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+        "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "강남구 관광 공식 · 남규리와 강남아트 안내",
+        "url": "https://www.instagram.com/p/DgehGJ9o-sp/",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -64911,7 +64986,7 @@
       "2026",
       "예정"
     ],
-    "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+    "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
     "venue": "코엑스 동측광장",
     "calendar": {
       "enabled": true,
@@ -64924,7 +64999,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1800",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 2회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -64941,7 +65016,18 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+        "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "강남구 관광 공식 · 남규리와 강남아트 안내",
+        "url": "https://www.instagram.com/p/DgehGJ9o-sp/",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -64950,7 +65036,7 @@
       "2026",
       "예정"
     ],
-    "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+    "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
     "venue": "코엑스 동측광장",
     "calendar": {
       "enabled": true,
@@ -64963,7 +65049,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1900",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 3회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -64980,7 +65066,18 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+        "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "강남구 관광 공식 · 남규리와 강남아트 안내",
+        "url": "https://www.instagram.com/p/DgehGJ9o-sp/",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -64989,7 +65086,7 @@
       "2026",
       "예정"
     ],
-    "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+    "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
     "venue": "코엑스 동측광장",
     "calendar": {
       "enabled": true,
@@ -65002,7 +65099,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1700",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 1회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65019,7 +65116,18 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+        "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "강남구 관광 공식 · 남규리와 강남아트 안내",
+        "url": "https://www.instagram.com/p/DgehGJ9o-sp/",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -65028,7 +65136,7 @@
       "2026",
       "예정"
     ],
-    "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+    "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
     "venue": "강남스퀘어 (강남역 11번 출구)",
     "calendar": {
       "enabled": true,
@@ -65041,7 +65149,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1800",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 2회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65058,7 +65166,18 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+        "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "강남구 관광 공식 · 남규리와 강남아트 안내",
+        "url": "https://www.instagram.com/p/DgehGJ9o-sp/",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -65067,7 +65186,7 @@
       "2026",
       "예정"
     ],
-    "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+    "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
     "venue": "강남스퀘어 (강남역 11번 출구)",
     "calendar": {
       "enabled": true,
@@ -65080,7 +65199,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 3회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65097,7 +65216,18 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+        "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+        "publishedDate": "2026-12-03"
+      },
+      {
+        "label": "강남구 관광 공식 · 남규리와 강남아트 안내",
+        "url": "https://www.instagram.com/p/DgehGJ9o-sp/",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -65106,7 +65236,7 @@
       "2026",
       "예정"
     ],
-    "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 신곡 「첫눈이 뭐길래」 라이브가 예고됐으며 전체 셋리스트는 미공개입니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+    "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
     "venue": "강남스퀘어 (강남역 11번 출구)",
     "calendar": {
       "enabled": true,
@@ -65176,7 +65306,13 @@
       "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
       "publishedDate": "2026-12-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "앳스타일 · 남규리 전광판 인증·컴백 이벤트 보도",
+        "url": "https://www.atstar1.com/news/articleView.html?idxno=6041452",
+        "publishedDate": "2026-12-03"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -65248,7 +65384,7 @@
     "id": "20261202-gyuri-first-snow-teaser",
     "date": "2026-12-02",
     "addedAt": "2026-12-02",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "title": "남규리 · 첫눈이 뭐길래 뮤직비디오 티저",
     "program": "남규리 · 첫눈이 뭐길래",
     "type": "official",
@@ -65280,6 +65416,11 @@
         "label": "매일경제 · 첫눈이 뭐길래 티저·12월 9일 발매 안내",
         "url": "https://www.mk.co.kr/news/entertain/12223843",
         "publishedDate": "2026-12-02"
+      },
+      {
+        "label": "남규리 개인 계정 · 첫눈이 뭐길래 홍보 영상",
+        "url": "https://www.instagram.com/p/DgfKkxcz4uq/",
+        "publishedDate": "2026-12-03"
       }
     ],
     "status": "available",
@@ -65298,6 +65439,150 @@
       "type": "release",
       "time": "18:00",
       "timeLabel": "뮤직비디오 티저 공개 · 정식 발매는 12월 9일"
+    }
+  },
+  {
+    "id": "20261218-boram-moifin-ticket-sales",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "title": "DK·이보람 · 모이핀 라이브 티켓 현장 판매",
+    "program": "MOIFIN LIVE",
+    "type": "official",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "모이핀 공식 · 스카이 특별무대·현장 판매·입장 안내",
+      "url": "https://www.instagram.com/p/DgeqMsYkhwd/",
+      "publishedDate": "2026-12-03"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "tags": [
+      "2026"
+    ],
+    "note": "12월 18일 12:00~17:00 모이핀 기프트샵에서 현장 판매합니다. 1매 50,000원·1인 최대 2매, 전석 지정좌석이며 남아 있는 좌석을 선택합니다.\n온라인 예매가 아닌 당일 현장 판매입니다. 오션점에 주차한 뒤 기프트샵으로 이동합니다. 공연은 18:30 모이핀 스카이 특별무대에서 시작합니다.",
+    "eventState": "scheduled",
+    "calendar": {
+      "enabled": true,
+      "type": "booking",
+      "time": "12:00",
+      "endTime": "17:00",
+      "timeLabel": "모이핀 기프트샵 현장 판매"
+    },
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DgeqMsYkhwd/"
+    }
+  },
+  {
+    "id": "20261211-gyuri-photozone-coex",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "title": "남규리 · 강남아트 버스킹 무대 포토존 · 코엑스",
+    "program": "",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+      "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+      "publishedDate": "2026-12-03"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "tags": [
+      "2026"
+    ],
+    "note": "공연 후 버스킹 무대가 포토존으로 운영됩니다. 운영 기간은 2026-12-11~2026-12-16입니다.\n#남규리 #첫눈이뭐길래 해시태그로 인증샷을 올린 참여자 중 추첨 선물을 안내했습니다. 포토존 운영 기간이며 남규리가 매일 출연하는 일정이 아닙니다. 세부 운영 시간과 별도의 응모 마감 시각은 공지되지 않았습니다.",
+    "endDate": "2026-12-16",
+    "venue": "코엑스 동측광장",
+    "eventState": "scheduled",
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "boundariesOnly": true,
+      "timeLabel": "포토존 운영 시작·종료일 · 공연 출연일 아님"
+    }
+  },
+  {
+    "id": "20261218-gyuri-photozone-gangnam-square",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "title": "남규리 · 강남아트 버스킹 무대 포토존 · 강남스퀘어",
+    "program": "",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+      "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+      "publishedDate": "2026-12-03"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "tags": [
+      "2026"
+    ],
+    "note": "공연 후 버스킹 무대가 포토존으로 운영됩니다. 운영 기간은 2026-12-18~2026-12-26입니다.\n#남규리 #첫눈이뭐길래 해시태그로 인증샷을 올린 참여자 중 추첨 선물을 안내했습니다. 포토존 운영 기간이며 남규리가 매일 출연하는 일정이 아닙니다. 세부 운영 시간과 별도의 응모 마감 시각은 공지되지 않았습니다.",
+    "endDate": "2026-12-26",
+    "venue": "강남스퀘어 (강남역 11번 출구)",
+    "eventState": "scheduled",
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "boundariesOnly": true,
+      "timeLabel": "포토존 운영 시작·종료일 · 공연 출연일 아님"
+    }
+  },
+  {
+    "id": "20261203-boram-six-booking-reel",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "title": "이보람 · 식스 더 뮤지컬 예매 안내 릴스",
+    "program": "식스 더 뮤지컬",
+    "type": "official",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 예매 안내 릴스",
+      "url": "https://www.instagram.com/p/DgeyU4rhVD3/",
+      "publishedDate": "2026-12-03"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "tags": [
+      "2026"
+    ],
+    "note": "식스 더 뮤지컬 공식 계정이 공개한 예매 안내 짧은 영상입니다. 이보람이 다른 출연 배우들과 함께 등장합니다. 공개일 기준의 홍보 콘텐츠이며, 무대 공연일이나 방송 출연 일정으로 등록하지 않습니다.",
+    "calendar": {
+      "enabled": false
     }
   }
 ]

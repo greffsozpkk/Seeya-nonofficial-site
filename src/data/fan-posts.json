@@ -59,9 +59,62 @@
     {
       "handle": "juxxu_k",
       "name": "juxxu_k"
+    },
+    {
+      "handle": "seeyaho_gyul",
+      "name": "seeyaho_gyul"
     }
   ],
   "posts": [
+    {
+      "id": "DgdEP1qEguu",
+      "account": "seeya_tree.weathered",
+      "postedOn": "2026-12-03",
+      "label": "남규리",
+      "kind": "post"
+    },
+    {
+      "id": "Dgekz9QSaXp",
+      "account": "nam_hee0928",
+      "postedOn": "2026-12-03",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgfFuxjzTWX",
+      "account": "seeyaho_gyul",
+      "postedOn": "2026-12-03",
+      "label": "남규리",
+      "kind": "reel"
+    },
+    {
+      "id": "Dge1xTdEkZu",
+      "account": "seeyaho_gyul",
+      "postedOn": "2026-12-03",
+      "label": "남규리",
+      "kind": "post"
+    },
+    {
+      "id": "Dgcd1b2Sstq",
+      "account": "seeyaho_gyul",
+      "postedOn": "2026-12-02",
+      "label": "남규리",
+      "kind": "reel"
+    },
+    {
+      "id": "DgcXZvtEsG5",
+      "account": "seeyaho_gyul",
+      "postedOn": "2026-12-02",
+      "label": "남규리",
+      "kind": "post"
+    },
+    {
+      "id": "DgcSx4xkvIC",
+      "account": "seeyaho_gyul",
+      "postedOn": "2026-12-02",
+      "label": "남규리",
+      "kind": "post"
+    },
     {
       "id": "DgcNZ9kE04c",
       "account": "gyuljam0426",

@@ -139,7 +139,8 @@
     "오푸": "oafu-seongsu",
     "소문난 성수감자탕": "somunnan-seongsu-gamjatang",
     "영월 서부시장": "yeongwol-seobu-market",
-    "영월 서부아침시장": "yeongwol-seobu-market"
+    "영월 서부아침시장": "yeongwol-seobu-market",
+    "모이핀 스카이 특별무대": "yeosu-moifin-sky"
   },
   "records": {
     "20260829-the-fan-seoul": [
@@ -354,6 +355,9 @@
     ],
     "20261129-gyuri-gyulmung72": [
       "yeongwol-seobu-market"
+    ],
+    "20261218-boram-moifin-live": [
+      "yeosu-moifin-ocean"
     ]
   }
 }

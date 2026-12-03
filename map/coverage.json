@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 178,
+    "records": 180,
     "venues": 150,
     "linked": 103,
-    "pending": 75,
+    "pending": 77,
     "unreviewed": 0
   },
   "rows": [
@@ -48,9 +48,10 @@
     {
       "recordId": "20261218-boram-moifin-live",
       "title": "DK·이보람 · 여수 모이핀 라이브",
-      "venue": "모이핀 오션점 1층 전시관",
+      "venue": "모이핀 스카이 특별무대",
       "placeIds": [
-        "yeosu-moifin-ocean"
+        "yeosu-moifin-ocean",
+        "yeosu-moifin-sky"
       ],
       "status": "linked"
     },
@@ -1549,6 +1550,22 @@
       "recordId": "20261226-seeya-hwacheon-lighting",
       "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연 예정",
       "venue": "화천 선등거리 특설무대",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261211-gyuri-photozone-coex",
+      "title": "남규리 · 강남아트 버스킹 무대 포토존 · 코엑스",
+      "venue": "코엑스 동측광장",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261218-gyuri-photozone-gangnam-square",
+      "title": "남규리 · 강남아트 버스킹 무대 포토존 · 강남스퀘어",
+      "venue": "강남스퀘어 (강남역 11번 출구)",
       "placeIds": [],
       "status": "pending",
       "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."

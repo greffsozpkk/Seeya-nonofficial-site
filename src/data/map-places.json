@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-12-03",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   "places": [
     {
@@ -4303,15 +4303,16 @@
       ],
       "date": "2026-12-18",
       "dateBasis": "공연 예정일",
-      "story": "12월 18일 오후 6시 30분, 여수 모이핀 오션점 1층 전시관에서 DK와 이보람이 라이브 공연을 엽니다. 유료 공연으로, 티켓 구매 방법과 입장 시간은 모이핀 공식 계정에서 추후 안내합니다.",
+      "story": "12월 18일 DK·이보람 공연의 주차 안내 지점입니다. 12월 3일 공식 후속 안내에서 공연 장소는 모이핀 스카이 특별무대로 정정됐습니다. 오션점에 주차한 뒤 계단으로 기프트샵에 이동해 티켓을 구매하고, 안내 배너를 따라 특별무대로 이동합니다. 이 핀은 오션점 위치이며 실제 공연 무대가 아닙니다.",
       "source": {
-        "label": "모이핀 공식 · DK·이보람 공연 안내",
-        "url": "https://www.instagram.com/p/DfgNPRbSC_D/"
+        "label": "모이핀 공식 · 스카이 특별무대·현장 판매·입장 안내",
+        "url": "https://www.instagram.com/p/DgeqMsYkhwd/",
+        "publishedDate": "2026-12-03"
       },
       "addressSource": "https://www.yeosu.go.kr/mice/meeting/unique_conference_info/moifin",
       "coordinateSource": "https://www.placeview.co.kr/id/MTg2MDMyMTg0",
       "recordId": "20261218-boram-moifin-live",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-12-03"
     },
     {
       "id": "cafe-dasique-seongsu",
@@ -4550,6 +4551,45 @@
       "recordId": "20261129-gyuri-gyulmung72",
       "checkedAt": "2026-11-29",
       "locationPrecision": "area"
+    },
+    {
+      "id": "yeosu-moifin-sky",
+      "name": "모이핀 스카이",
+      "city": "여수",
+      "region": "전남",
+      "address": "여수시 돌산읍 무술목길 59",
+      "coordinates": [
+        34.68901111941262,
+        127.7791913056219
+      ],
+      "category": "카페",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "공연"
+      ],
+      "date": "2026-12-18",
+      "dateBasis": "공연 예정일",
+      "story": "12월 18일 오후 6시 30분 DK·이보람 MOIFIN LIVE가 예정된 시설입니다. 12월 3일 공식 안내 기준 스카이 특별무대에서 열리는 야외 공연입니다. 오션점 주차·기프트샵 티켓 구매 후 안내 배너를 따라 이동해 주세요.",
+      "note": "핀은 스카이점 건물 위치입니다. 특별무대의 정확한 입구·구역은 공식 좌석 배치도와 현장 안내를 확인해 주세요.",
+      "source": {
+        "label": "모이핀 공식 · 스카이 특별무대·현장 판매·입장 안내",
+        "url": "https://www.instagram.com/p/DgeqMsYkhwd/",
+        "publishedDate": "2026-12-03"
+      },
+      "addressSource": "https://www.placeview.co.kr/id/MjA3MTY5MzQzMCAg",
+      "coordinateSource": "https://www.placeview.co.kr/id/MjA3MTY5MzQzMCAg",
+      "evidence": [
+        {
+          "label": "여수시 관광 공식 · 모이핀 스카이",
+          "url": "https://yeosu.go.kr/tour/travel/mt_temple?idx=6834&mode=view"
+        }
+      ],
+      "recordId": "20261218-boram-moifin-live",
+      "checkedAt": "2026-12-03",
+      "archiveOnly": true
     }
   ],
   "researchQueue": [
@@ -6182,7 +6222,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-03",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -6911,6 +6951,11 @@
         "recordId": "20261129-gyuri-gyulmung72",
         "status": "linked",
         "note": "귤멍 EP.72 영상 공개 기록과 영월 서부시장 방문을 연결"
+      },
+      {
+        "placeId": "yeosu-moifin-sky",
+        "recordId": "20261218-boram-moifin-live",
+        "status": "linked"
       }
     ]
   }
