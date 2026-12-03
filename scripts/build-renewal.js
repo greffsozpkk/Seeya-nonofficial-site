@@ -5,6 +5,7 @@ const root=path.resolve(__dirname,'..'), output=path.join(root,'renewal/test');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
 const {render}=require('../src/renewal/shell'), pages=require('../src/renewal/pages');
 Object.assign(pages,require('../src/renewal/extra-pages'));
+const adapters=require('../src/renewal/feature-adapters');
 const play=require('../src/renewal/play');pages.play=play.play;
 const {completed}=require('../src/renewal/navigation'), {calendar}=require('../src/renewal/model');
 const allRows=JSON.parse(read('data/archive.json')), today=calendar.koreaDate();
@@ -18,7 +19,8 @@ const logo=read('src/template.html').match(/class="[^"\n]*logo-brand[^"\n]*"[\s\
 if(!logo)throw Error('Existing SEEYA logo not found');
 fs.mkdirSync(path.join(output,'assets'),{recursive:true});
 fs.writeFileSync(path.join(output,'assets/seeya-logo.png'),Buffer.from(logo[1],'base64'));
-for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','client.js','play.css','play-entry.css','play-client.js','play-runtime.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
+for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','client.js','play.css','play-entry.css','play-client.js','play-runtime.js','review.css','ui.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
+for(const name of fs.readdirSync(path.join(root,'src/renewal/assets')))fs.copyFileSync(path.join(root,'src/renewal/assets',name),path.join(output,'assets',name));
 const svg=d=>`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const icons={'▶':svg('m8 5 11 7-11 7z'),'❚❚':svg('M8 5v14M16 5v14'),'↶':svg('M4 5v6h6M4 11a8 8 0 1 1 2 8'),'↷':svg('M20 5v6h-6M20 11a8 8 0 1 0-2 8'),'♫':svg('M9 18V5l10-2v13M9 18a3 3 0 1 1-3-3h3M19 16a3 3 0 1 1-3-3h3'),'◖◗':svg('M4 14v-3a8 8 0 0 1 16 0v3M4 12H2v8h4v-8zM20 12h2v8h-4v-8z'),'⌕':svg('M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6'),'ıllı':svg('M4 9v6M9 4v16M14 7v10M19 10v4')};
 function adaptRadio(source){
@@ -33,14 +35,14 @@ function bundle(entry,transform=s=>s){
  visit(entry);return `(function(){'use strict';const modules={${[...modules].map(([id,s])=>JSON.stringify(id)+':function(module,exports,__require){\n'+s+'\n}').join(',\n')}};const cache={};function __require(id){if(cache[id])return cache[id].exports;const m=cache[id]={exports:{}};modules[id](m,m.exports,__require);return m.exports;}__require(${JSON.stringify(entry)});})();`;
 }
 fs.writeFileSync(path.join(output,'assets/pages-client.js'),bundle('src/renewal/pages-client.js'));
-fs.writeFileSync(path.join(output,'assets/radio-client.js'),bundle('src/client/radio.js',adaptRadio));
+fs.writeFileSync(path.join(output,'assets/radio-client.js'),bundle('src/client/radio.js',s=>adapters.radio(adaptRadio(s))));
 fs.writeFileSync(path.join(output,'assets/extra-client.js'),bundle('src/renewal/extra-client.js'));
 const mapPlaces=require('../src/shared/seeya-map').resolvePlaces(JSON.parse(read('src/data/map-places.json')),allRows);
 const diaryCatalog=require('../src/shared/passport-catalog')(allRows,events,mapPlaces,JSON.parse(read('src/data/concerts.json')).find(c=>c.id==='the-fan-2026'),today);
 const examBanks=require('../src/shared/exam').banks;
 diaryCatalog.playFormats={lyrics:{total:10,maxScore:10},exam:{total:examBanks[0].questions.length,maxScore:examBanks[0].questions.length*examBanks[0].points}};
 const testLinks=s=>s.replaceAll('/passport/test/','/renewal/test/diary/').replaceAll('/diary/','/renewal/test/diary/').replaceAll('/renewal/test/renewal/test/','/renewal/test/').replaceAll('/renewal/test/diary/privacy/','/diary/privacy/').replaceAll('/archive/','/renewal/test/archive/').replaceAll('/map/','/renewal/test/map/').replaceAll('/calendar/','/renewal/test/calendar/');
-pages.map=()=>testLinks(require('../src/pages/map')(allRows));
+pages.map=()=>adapters.mapIcons(testLinks(require('../src/pages/map')(allRows)));
 pages.diary=()=>testLinks(require('../src/pages/passport')(diaryCatalog)).replace(/<h1>[\s\S]*?<\/h1>/,'<h1>씨야 다이어리</h1>').replace('<section class="passport-page">','<section class="passport-page"><aside class="sa-preview-note"><b>테스트 다이어리</b><p>공개 다이어리와 별도로 저장해요. 기존 기록은 바꾸지 않아요. 이 화면에서는 파일 백업·복원을 이용해 주세요.</p></aside>');
 function diaryTransform(source){
  source=testLinks(source).replaceAll('seeya-passport-','seeya-renewal-passport-').replaceAll('seeya-diary-','seeya-renewal-diary-').replaceAll('seeya-play-','seeya-renewal-play-');
@@ -48,14 +50,14 @@ function diaryTransform(source){
  source=source.replace(/^if\('serviceWorker' in navigator[\s\S]*?;\s*$/m,"document.getElementById('ppOffline').textContent='리뉴얼 테스트는 온라인에서 확인해 주세요.';");
  return source;
 }
-fs.writeFileSync(path.join(output,'assets/map-client.js'),bundle('src/client/seeya-map.js',testLinks));
-fs.writeFileSync(path.join(output,'assets/diary-client.js'),bundle('src/client/passport.js',diaryTransform));
+fs.writeFileSync(path.join(output,'assets/map-client.js'),bundle('src/client/seeya-map.js',s=>adapters.map(testLinks(s))));
+fs.writeFileSync(path.join(output,'assets/diary-client.js'),bundle('src/client/passport.js',s=>adapters.diary(diaryTransform(s))));
 // Translate the inherited feature palette into the handoff tokens. Public CSS stays untouched.
 function tokenCss(source){return source.replace(/#[a-f0-9]{3,8}\b/gi,hex=>{let s=hex.slice(1);if(s.length===3)s=s.split('').map(c=>c+c).join('');if(s.length!==6&&s.length!==8)return 'var(--ink)';const rgb=[0,2,4].map(i=>parseInt(s.slice(i,i+2),16)),v=rgb.reduce((a,b)=>a+b)/3;return v>247?'var(--surface)':v>231?'var(--surface-soft)':v>209?'var(--line)':v>171?'var(--line-strong)':v>120?'var(--ink-muted)':v<60?'var(--ink)':'var(--plum)';}).replace(/Arial,'Noto Sans KR',sans-serif/g,'var(--font-sans)');}
-fs.writeFileSync(path.join(output,'assets/map.css'),tokenCss(read('src/styles/seeya-map.css')));
+fs.writeFileSync(path.join(output,'assets/map.css'),adapters.typeCss(tokenCss(read('src/styles/seeya-map.css'))));
 const fonts=[['Passport Dodum','GowunDodum-Regular','passport-fonts',400],['Passport Batang','GowunBatang-Regular','passport-fonts',400],['Passport Pen','NanumPenScript-Regular','passport-fonts',400],['Concert Jua','Jua-Regular','concert-fonts',400],['Concert Yeon Sung','YeonSung-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Bold','concert-fonts',700]];
 const fontCss=fonts.map(([family,name,folder,weight])=>{fs.copyFileSync(path.join(root,'src/vendor',folder,name+'.woff2'),path.join(output,'assets',name+'.woff2'));return `@font-face{font-family:'${family}';src:url('/renewal/test/assets/${name}.woff2') format('woff2');font-weight:${weight};font-display:swap}`;}).join('\n');
-fs.writeFileSync(path.join(output,'assets/diary.css'),fontCss+'\n'+tokenCss(read('src/styles/passport.css')));
+fs.writeFileSync(path.join(output,'assets/diary.css'),fontCss+'\n'+adapters.typeCss(tokenCss(read('src/styles/passport.css'))));
 function writePage(target,html){
  if(target!=='home/test/index.html'&&!target.startsWith('renewal/test/'))throw Error('Refusing public output: '+target);
  if(target==='home/test/index.html'&&fs.existsSync(path.join(root,target))&&!fs.existsSync(path.join(root,'validation/renewal/home-test-before-stage2.html')))fs.copyFileSync(path.join(root,target),path.join(root,'validation/renewal/home-test-before-stage2.html'));

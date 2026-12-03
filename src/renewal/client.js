@@ -63,7 +63,7 @@
     if (document.body.dataset.screen) return;
     event.preventDefault();
     const url = new URL(link.href);
-    history.pushState({}, '', url);
+    history.replaceState(history.state, '', url);
     const menuWasOpen = dialog.open;
     focusContentAfterClose = menuWasOpen;
     closeMenu();

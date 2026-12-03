@@ -8,7 +8,7 @@ const html = read('renewal/test/index.html');
 const { groups, items } = require('../src/renewal/navigation');
 assert.equal(groups.length, 5);
 assert.equal(new Set(items.map(item => item.key)).size, items.length);
-assert(items.every(item => item.path === '/home/test/' || item.path.startsWith('/renewal/test/')));
+assert(items.every(item => item.path === '/home/test/' || item.path.startsWith('/renewal/test/') || (item.key==='letters'&&item.path==='/fan-letters/') || (item.key==='magazine'&&item.path==='/archive/magazine/first-again/')));
 assert(html.includes('content="noindex,nofollow"'));
 assert(!/googletagmanager|analytics\.js|serviceWorker\.register|visitor-count/.test(html), 'Preview must not send analytics or register a worker');
 for (const match of html.matchAll(/(?:src|href)="(\/renewal\/test\/assets\/[^"?]+)"/g)) assert(fs.existsSync(path.join(root, match[1])));
