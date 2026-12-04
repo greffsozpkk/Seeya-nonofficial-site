@@ -15045,5 +15045,339 @@
         ]
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-05-radio-six-followups",
+    "checkedAt": "2026-12-05",
+    "separateOccurrences": [
+      "20261207-boram-kbs-volume",
+      "20261210-gyuri-kbs-gayo",
+      "20261205-boram-six-starfield-sale"
+    ],
+    "additions": [
+      {
+        "id": "20261207-boram-kbs-volume",
+        "date": "2026-12-07",
+        "addedAt": "2026-12-05",
+        "updatedAt": "2026-12-05",
+        "title": "이보람 · 오마이걸 효정의 볼륨을 높여요 출연 예정",
+        "program": "오마이걸 효정의 볼륨을 높여요",
+        "type": "radio",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "볼륨을 높여요 공식 · 12월 7일 김지우·이보람 출연 예고",
+          "url": "https://www.instagram.com/p/DghARg2BhlO/",
+          "publishedDate": "2026-12-04"
+        },
+        "additionalSources": [
+          {
+            "label": "KBS 공식 · Cool FM 편성표·보이는 라디오",
+            "url": "https://onair.kbs.co.kr/index.html?bora=on&ch_code=25&ch_type=radioList&chat=on&sname=onair&stype=live"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "broadcast",
+        "tags": [
+          "2026"
+        ],
+        "note": "2026-12-07 KBS Cool FM 「오마이걸 효정의 볼륨을 높여요」에 김지우·이보람의 출연이 예고됐습니다. 보이는 라디오로 진행합니다.\n표시 시간 20:00~22:00는 프로그램 전체 방송 시간입니다. 게스트의 정확한 출연 시작 시각은 별도로 공지되지 않았습니다. 다시보기 영상이 공개되기 전의 출연 예고입니다.",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "broadcast",
+          "time": "20:00",
+          "endTime": "22:00",
+          "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/DghARg2BhlO/"
+        }
+      },
+      {
+        "id": "20261210-gyuri-kbs-gayo",
+        "date": "2026-12-10",
+        "addedAt": "2026-12-05",
+        "updatedAt": "2026-12-05",
+        "title": "남규리 · 폴킴의 가요광장 출연 예정",
+        "program": "폴킴의 가요광장",
+        "type": "radio",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "가요광장 공식 · 12월 10일 남규리·효린 출연 예고",
+          "url": "https://www.instagram.com/p/DggpW6zquXI/",
+          "publishedDate": "2026-12-04"
+        },
+        "additionalSources": [
+          {
+            "label": "KBS 공식 · Cool FM 편성표·보이는 라디오",
+            "url": "https://onair.kbs.co.kr/index.html?bora=on&ch_code=25&ch_type=radioList&chat=on&sname=onair&stype=live"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "broadcast",
+        "tags": [
+          "2026"
+        ],
+        "note": "2026-12-10 KBS Cool FM 「폴킴의 가요광장」에 남규리·효린의 출연이 예고됐습니다. 보이는 라디오로 진행합니다.\n표시 시간 12:00~14:00는 프로그램 전체 방송 시간입니다. 게스트의 정확한 출연 시작 시각은 별도로 공지되지 않았습니다. 다시보기 영상이 공개되기 전의 출연 예고입니다.",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "broadcast",
+          "time": "12:00",
+          "endTime": "14:00",
+          "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/DggpW6zquXI/"
+        }
+      },
+      {
+        "id": "20261205-boram-six-starfield-sale",
+        "date": "2026-12-05",
+        "addedAt": "2026-12-05",
+        "updatedAt": "2026-12-05",
+        "title": "이보람 · 식스 더 뮤지컬 타임세일 예매",
+        "program": "식스 더 뮤지컬",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 스타필드 미니 콘서트 기념 타임세일",
+          "url": "https://www.instagram.com/p/DghOdQUpNFg/",
+          "publishedDate": "2026-12-04"
+        },
+        "additionalSources": [
+          {
+            "label": "NOL티켓 · 식스 더 뮤지컬 예매",
+            "url": "https://nol.yanolja.com/ticket/products/26016751"
+          },
+          {
+            "label": "YES24 · 식스 더 뮤지컬 예매",
+            "url": "https://ticket.yes24.com/perf/60484"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "tags": [
+          "2026"
+        ],
+        "note": "12월 5일 10:00부터 12월 6일 23:59까지 진행하는 식스 더 뮤지컬 할인 예매입니다. 대상 공연은 12월 15일~27일, 전석 35% 할인·1인 4매이며 다른 할인과 중복 적용되지 않습니다. 예매 시 「스타필드 스페셜에서 우리 봤죠?」 권종을 선택합니다.\n이보람 출연 회차는 개별 캐스팅표를 확인해 주세요. 할인 행사 이름에 포함된 스타필드 미니 콘서트에 이보람이 출연한다는 뜻은 아닙니다.",
+        "endDate": "2026-12-06",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "booking",
+          "time": "10:00",
+          "endTime": "23:59",
+          "boundariesOnly": true,
+          "timeLabel": "할인 예매 시작·마감"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/DghOdQUpNFg/"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261215-boram-six-season",
+        "sources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · 스타필드 미니 콘서트 기념 타임세일",
+            "url": "https://www.instagram.com/p/DghOdQUpNFg/",
+            "publishedDate": "2026-12-04"
+          }
+        ],
+        "noteAppend": "12월 5일 10:00부터 12월 6일 23:59까지 진행하는 식스 더 뮤지컬 할인 예매입니다. 대상 공연은 12월 15일~27일, 전석 35% 할인·1인 4매이며 다른 할인과 중복 적용되지 않습니다. 예매 시 「스타필드 스페셜에서 우리 봤죠?」 권종을 선택합니다.\n이보람 출연 회차는 개별 캐스팅표를 확인해 주세요. 할인 행사 이름에 포함된 스타필드 미니 콘서트에 이보람이 출연한다는 뜻은 아닙니다."
+      },
+      {
+        "id": "20261128-yeonji-happy-dk-talk",
+        "sources": [
+          {
+            "label": "행복한대규 공식 · 김연지 토크 2부 (23분 25초)",
+            "url": "https://www.youtube.com/watch?v=f5kx8yLV9jo",
+            "publishedDate": "2026-12-04"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=v3UuHcS3Unk",
+          "expected": {
+            "title": "김연지 · 행복한대규 토크 1부와 DK 「혼자 왔어요」 듀엣"
+          },
+          "values": {
+            "title": "김연지 · 행복한대규 토크 1·2부와 DK 「혼자 왔어요」 듀엣"
+          }
+        },
+        "noteAppend": "12월 4일 토크 2부 「성대 치료 후 안 나오던 소리까지 나온다(ft. 씨야 김연지)」가 공개됐습니다. 같은 출연의 후속 영상으로 연결했으며, 실제 녹화일을 공개일로 바꾸지 않았습니다."
+      },
+      {
+        "id": "20261003-boram-artforrest-six",
+        "sources": [
+          {
+            "label": "아트포레스트페스티벌 공식 · 식스 출연진 안내",
+            "url": "https://www.instagram.com/p/Ddk7wqjxAkO/"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/Ddk7wqjxAkO/",
+          "expected": {
+            "source": {
+              "label": "아트포레스트페스티벌 공식 · 식스 출연진 안내",
+              "url": "https://www.instagram.com/p/Ddk7wqjxAkO/"
+            },
+            "songs": []
+          },
+          "values": {
+            "source": {
+              "label": "제이키아웃 JAYKEEOUT · 아트포레스트 공식 전체 영상 (식스 20:18부터)",
+              "url": "https://www.youtube.com/watch?v=aWXhNNauJNs&t=1218s",
+              "publishedDate": "2026-12-04"
+            },
+            "songs": [
+              "Ex-Wives",
+              "SIX",
+              "Mega Six"
+            ]
+          }
+        },
+        "noteAppend": "12월 4일 제이키아웃 공식 채널에 행사 전체 영상이 공개됐습니다. 영상 설명 기준 식스 무대는 20:18 Ex-Wives, 26:34 SIX, 31:05 Mega Six입니다. 공연일은 10월 3일로 유지하며 영상 게시일에 별도 공연을 만들지 않았습니다."
+      },
+      {
+        "id": "20261209-gyuri-solo-release",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1700",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1800",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1900",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1700",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1800",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 신곡·강남아트 버스킹 회차 안내",
+            "url": "https://sports.khan.co.kr/article/202612041136003",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261113-gyuri-mv-fan-invitation",
+        "sources": [
+          {
+            "label": "gyuljam0426 · 첫눈이 뭐길래 촬영 현장 팬 사진",
+            "url": "https://www.instagram.com/p/DghzlVmk7ov/",
+            "publishedDate": "2026-12-04"
+          },
+          {
+            "label": "gyuljam0426 · 첫눈이 뭐길래 촬영 현장 팬 사진",
+            "url": "https://www.instagram.com/p/DghzBGvk7in/",
+            "publishedDate": "2026-12-04"
+          },
+          {
+            "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진",
+            "url": "https://www.instagram.com/p/Dghi8EVkgtH/",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261127-boram-six-lush-preview",
+        "sources": [
+          {
+            "label": "nam_hee0928 · 식스 × 러쉬 프리뷰 팬 영상",
+            "url": "https://www.instagram.com/reel/DghkJrgypH-/",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20260829-the-fan-seoul",
+        "sources": [
+          {
+            "label": "nam_hee0928 · 8월 29일 서울 콘서트 Hot Girl 팬 영상",
+            "url": "https://www.instagram.com/reel/DghEMWhS0ZJ/",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261202-boram-btn-dream-schedule",
+        "sources": [
+          {
+            "label": "cup_soohans · 한밤의 꿈 32회 팬 편집 클립",
+            "url": "https://www.instagram.com/reel/DghfTgfBvjy/",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      }
+    ]
   }
 ]
