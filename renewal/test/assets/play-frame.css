@@ -1,0 +1,14 @@
+/* Only the document surround changes. Game controls, reports, dialogs and export
+   canvases retain their original styles. Print layouts are also untouched. */
+@media screen {
+ body[data-renewal-embedded]:not([data-renewal-entry]) {margin:0;padding:0;background:var(--rp-surface,white);}
+ body[data-renewal-embedded]>aside,
+ body[data-renewal-embedded]>.mobile,
+ body[data-renewal-embedded]>.site-seo-nav,
+ body[data-renewal-embedded]>.mobile-tabs {display:none!important;}
+ body[data-renewal-embedded] #app {margin:0;min-width:0;}
+ body[data-renewal-embedded]:not([data-renewal-entry]) #app>.page {padding:28px 24px 48px;}
+ @media(max-width:700px){
+  body[data-renewal-embedded]:not([data-renewal-entry]) #app>.page {padding:20px 12px 32px;}
+ }
+}

@@ -2,6 +2,7 @@
 (() => {
  'use strict';
  if(parent===window){document.getElementById('renewal-entry-style').disabled=true;return;}
+ document.body.setAttribute('data-renewal-embedded','');
  const kind=document.body.dataset.renewalGame,style=document.getElementById('renewal-entry-style');
  const q=s=>document.querySelector(s);let scheduled=false,last='',entry=false;
  function fold(container,title,children){
@@ -54,7 +55,7 @@
  new MutationObserver(queue).observe(document.getElementById('app'),{childList:true,subtree:true,attributes:true,attributeFilter:['class','style','hidden']});
  new ResizeObserver(queue).observe(document.getElementById('app'));
  window.addEventListener('resize',queue);document.fonts.ready.then(queue);
- window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin)return;if(event.data?.type==='renewal-open-storage'&&kind==='our-stage'){q('[data-action="storage"]')?.click();return;}if(event.data?.type!=='renewal-font')return;document.body.classList.toggle('rp-large-type',!!event.data.large);queue();});
+ window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin)return;if(event.data?.type==='renewal-open-storage'&&kind==='our-stage'){q('[data-action="storage"]')?.click();return;}if(event.data?.type!=='renewal-font')return;document.body.classList.toggle('rp-large-type',!!event.data.large);if(/^#[a-f\d]{3,8}$/i.test(event.data.surface||''))document.body.style.setProperty('--rp-surface',event.data.surface);queue();});
  // Keep navigation within the preview where a matching test page exists.
  document.addEventListener('click',event=>{const a=event.target.closest('a[href]');if(!a||a.target==='_blank')return;const url=new URL(a.href,location.href);if(url.origin!==location.origin)return;
   const routes={'/game/':'/renewal/test/play/','/game/test/':'/renewal/test/play/','/diary/':'/renewal/test/diary/','/':'/home/test/','/archive/':'/renewal/test/archive/','/music/':'/renewal/test/music/','/calendar/':'/renewal/test/calendar/'};

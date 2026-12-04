@@ -44,7 +44,7 @@
     focusContentAfterClose = false;
   });
   function selectScreen(key, moveFocus = false) {
-    const selected = items.find(item => item.key === key) || ({recap:'2026 리캡',stages:'곡별 무대',fanchant:'응원법',live:'라이브 도감'}[key] ? {key,label:{recap:'2026 리캡',stages:'곡별 무대',fanchant:'응원법',live:'라이브 도감'}[key]} : items[0]);
+    const selected = items.find(item => item.key === key) || ({stages:'곡별 무대',fanchant:'응원법',live:'라이브 도감'}[key] ? {key,label:{stages:'곡별 무대',fanchant:'응원법',live:'라이브 도감'}[key]} : items[0]);
     document.querySelectorAll('[data-nav-key]').forEach(link => {
       if (link.dataset.navKey === (['stages','fanchant','live'].includes(selected.key)?'music':selected.key)) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');

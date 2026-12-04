@@ -1,5 +1,5 @@
 @charset "UTF-8";
-.map-workspace{color-scheme:light;--ink:var(--ink);--muted:var(--ink-muted);--pink:var(--ink-muted);--pink-dark:var(--plum);--line:var(--line);--paper:var(--surface)}.map-workspace *{box-sizing:border-box}
+.map-workspace{color-scheme:light;--muted:var(--ink-muted);--pink:var(--ink-muted);--pink-dark:var(--plum);--paper:var(--surface)}.map-workspace *{box-sizing:border-box}
 .map-workspace button,.map-workspace input,.map-workspace select{font:inherit;color:inherit}
 .map-workspace button,.map-workspace a,.map-workspace input,.map-workspace select{-webkit-tap-highlight-color:transparent}
 .map-workspace button,.map-workspace a{touch-action:manipulation}

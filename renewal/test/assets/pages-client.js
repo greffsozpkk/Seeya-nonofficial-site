@@ -42,6 +42,19 @@ if(screen==='music'){const cards=[...$('album-list').children],select=$('album-s
 if(screen==='history')document.querySelectorAll('.sa-history-nav a').forEach(a=>a.onclick=e=>{e.preventDefault();history.replaceState(history.state,'',a.hash);document.querySelector(a.hash)?.scrollIntoView({block:'start'});document.querySelectorAll('.sa-history-nav a').forEach(b=>b.toggleAttribute('aria-current',b===a));});
 document.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{if(img.closest('.sa-member-photo')){img.src='/images/members/seeya-members-character.png';img.alt='씨야 멤버 일러스트 · 프로필 사진을 불러오지 못했어요';}else{img.classList.add('sa-image-unavailable');img.alt+=' · 이미지를 불러오지 못했어요';}},{once:true}));
 
+if(screen==='home'){
+ const tabs=[...document.querySelectorAll('[data-week-date]')];
+ const choose=tab=>{tabs.forEach(b=>{const active=b===tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;$(b.getAttribute('aria-controls')).hidden=!active;});};
+ tabs.forEach((tab,i)=>{
+  tab.addEventListener('click',()=>choose(tab));
+  tab.addEventListener('keydown',e=>{
+   const delta=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+   if(!delta&&e.key!=='Home'&&e.key!=='End')return;
+   e.preventDefault();const next=e.key==='Home'?tabs[0]:e.key==='End'?tabs.at(-1):tabs[(i+delta+tabs.length)%tabs.length];choose(next);next.focus({preventScroll:true});
+  });
+ });
+}
+
 },
 "src/renewal/model.js":function(module,exports,__require){
 'use strict';

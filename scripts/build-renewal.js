@@ -2,6 +2,9 @@
 // Isolated preview build: never invoke the public-site build from this entry point.
 const fs=require('node:fs'), path=require('node:path'), crypto=require('node:crypto');
 const root=path.resolve(__dirname,'..'), output=path.join(root,'renewal/test');
+// Remove the retired preview page when rebuilding an existing output directory.
+const retiredRecap=path.join(output,'recap/index.html');
+if(fs.existsSync(retiredRecap))fs.unlinkSync(retiredRecap);
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
 const {render}=require('../src/renewal/shell'), pages=require('../src/renewal/pages');
 Object.assign(pages,require('../src/renewal/extra-pages'));
@@ -21,7 +24,7 @@ const logo=read('src/template.html').match(/class="[^"\n]*logo-brand[^"\n]*"[\s\
 if(!logo)throw Error('Existing SEEYA logo not found');
 fs.mkdirSync(path.join(output,'assets'),{recursive:true});
 fs.writeFileSync(path.join(output,'assets/seeya-logo.png'),Buffer.from(logo[1],'base64'));
-for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','client.js','play.css','play-entry.css','play-client.js','play-runtime.js','review.css','ui.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
+for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','client.js','play.css','play-entry.css','play-client.js','play-runtime.js','play-frame.css','review.css','ui.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
 for(const name of fs.readdirSync(path.join(root,'src/renewal/assets')))fs.copyFileSync(path.join(root,'src/renewal/assets',name),path.join(output,'assets',name));
 const svg=d=>`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const icons={'▶':svg('m8 5 11 7-11 7z'),'❚❚':svg('M8 5v14M16 5v14'),'↶':svg('M4 5v6h6M4 11a8 8 0 1 1 2 8'),'↷':svg('M20 5v6h-6M20 11a8 8 0 1 0-2 8'),'♫':svg('M9 18V5l10-2v13M9 18a3 3 0 1 1-3-3h3M19 16a3 3 0 1 1-3-3h3'),'◖◗':svg('M4 14v-3a8 8 0 0 1 16 0v3M4 12H2v8h4v-8zM20 12h2v8h-4v-8z'),'⌕':svg('M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6'),'ıllı':svg('M4 9v6M9 4v16M14 7v10M19 10v4')};
@@ -56,7 +59,7 @@ function diaryTransform(source){
 fs.writeFileSync(path.join(output,'assets/map-client.js'),bundle('src/client/seeya-map.js',s=>adapters.map(testLinks(s))));
 fs.writeFileSync(path.join(output,'assets/diary-client.js'),bundle('src/client/passport.js',s=>adapters.diary(diaryTransform(s))));
 // Translate the inherited feature palette into the handoff tokens. Public CSS stays untouched.
-function tokenCss(source){return source.replace(/#[a-f0-9]{3,8}\b/gi,hex=>{let s=hex.slice(1);if(s.length===3)s=s.split('').map(c=>c+c).join('');if(s.length!==6&&s.length!==8)return 'var(--ink)';const rgb=[0,2,4].map(i=>parseInt(s.slice(i,i+2),16)),v=rgb.reduce((a,b)=>a+b)/3;return v>247?'var(--surface)':v>231?'var(--surface-soft)':v>209?'var(--line)':v>171?'var(--line-strong)':v>120?'var(--ink-muted)':v<60?'var(--ink)':'var(--plum)';}).replace(/Arial,'Noto Sans KR',sans-serif/g,'var(--font-sans)');}
+function tokenCss(source){return source.replace(/#[a-f0-9]{3,8}\b/gi,hex=>{let s=hex.slice(1);if(s.length===3)s=s.split('').map(c=>c+c).join('');if(s.length!==6&&s.length!==8)return 'var(--ink)';const rgb=[0,2,4].map(i=>parseInt(s.slice(i,i+2),16)),v=rgb.reduce((a,b)=>a+b)/3;return v>247?'var(--surface)':v>231?'var(--surface-soft)':v>209?'var(--line)':v>171?'var(--line-strong)':v>120?'var(--ink-muted)':v<60?'var(--ink)':'var(--plum)';}).replace(/Arial,'Noto Sans KR',sans-serif/g,'var(--font-sans)').replace(/(--[\w-]+)\s*:\s*var\(\1\)\s*;?/g,'');}
 fs.writeFileSync(path.join(output,'assets/map.css'),adapters.typeCss(tokenCss(read('src/styles/seeya-map.css'))));
 const fonts=[['Passport Dodum','GowunDodum-Regular','passport-fonts',400],['Passport Batang','GowunBatang-Regular','passport-fonts',400],['Passport Pen','NanumPenScript-Regular','passport-fonts',400],['Concert Jua','Jua-Regular','concert-fonts',400],['Concert Yeon Sung','YeonSung-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Bold','concert-fonts',700]];
 const fontCss=fonts.map(([family,name,folder,weight])=>{fs.copyFileSync(path.join(root,'src/vendor',folder,name+'.woff2'),path.join(output,'assets',name+'.woff2'));return `@font-face{font-family:'${family}';src:url('/renewal/test/assets/${name}.woff2') format('woff2');font-weight:${weight};font-display:swap}`;}).join('\n');
@@ -86,7 +89,7 @@ for(const game of play.games){
  .replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,'')
  .replace(/<link\b[^>]*rel="(?:canonical|manifest)"[^>]*>/g,'')
  .replace(/<meta\b[^>]*name="robots"[^>]*>/g,'')
- .replace('</head>','<meta name="robots" content="noindex,nofollow"><link id="renewal-entry-style" rel="stylesheet" href="/renewal/test/assets/play-entry.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700&display=swap"></head>')
+ .replace('</head>','<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="/renewal/test/assets/play-frame.css"><link id="renewal-entry-style" rel="stylesheet" href="/renewal/test/assets/play-entry.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700&display=swap"></head>')
  .replace('<body ',`<body data-renewal-game="${game.id}" ${['my-concert','our-stage'].includes(game.id)?'':'data-renewal-entry'} `)
  .replace('</body>','<script defer src="/renewal/test/assets/play-runtime.js"></script></body>');
  if(game.id==='worldcup')runtime=runtime.replace(/(<script type="application\/json" id="worldcupData">)([\s\S]*?)(<\/script>)/,(_,a,json,b)=>{const d=JSON.parse(json);d.stats.environment='test';return a+JSON.stringify(d).replace(/</g,'\\u003c')+b;});

@@ -4,6 +4,11 @@ const root=path.resolve(__dirname,'..');process.chdir(root);
 const B=require('../src/renewal/preview-boundary');
 assert.equal(B.links('href="https://example.org/archive/a"'),'href="https://example.org/archive/a"');
 assert.equal(B.links(B.links('href="/archive/concerts/the-fan-2026/"')),'href="/renewal/test/archive/concerts/the-fan-2026/"');
+// Data requests keep the shared endpoint while page links enter the preview.
+for(const url of ['/game/my-concert/catalog.json','/game/worldcup/catalog.json?v=1','/archive/records.json']){
+ assert.equal(B.links(`fetch('${url}')`),`fetch('${url}')`);
+}
+assert.equal(B.links('href="/game/my-concert/"'),'href="/renewal/test/play/my-concert/"');
 // Run the same transformed saving modules as the generated games, without browser state.
 const cache={};function load(file){file=path.resolve(file);if(cache[file])return cache[file].exports;const m={exports:{}};cache[file]=m;
  if(file.endsWith('.json'))m.exports=JSON.parse(fs.readFileSync(file));else vm.runInThisContext('(function(require,module,exports){'+B.storage(B.links(fs.readFileSync(file,'utf8')))+'\n})',{filename:file})(ref=>load(path.resolve(path.dirname(file),ref)+(path.extname(ref)?'':'.js')),m,m.exports);return m.exports;}

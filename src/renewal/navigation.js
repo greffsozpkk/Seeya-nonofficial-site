@@ -26,6 +26,6 @@ const groups = [
 
 const items = groups.flatMap(group => group.items);
 // Until each page is implemented, links stay inside this common-shell preview.
-const completed = ['home', 'archive', 'calendar', 'members', 'history', 'music', 'radio', 'news', 'today', 'gallery', 'fans', 'map', 'diary', 'guide', 'about', 'recap', 'play', 'stages', 'fanchant', 'live', 'magazine', 'letters'];
+const completed = ['home', 'archive', 'calendar', 'members', 'history', 'music', 'radio', 'news', 'today', 'gallery', 'fans', 'map', 'diary', 'guide', 'about', 'play', 'stages', 'fanchant', 'live', 'magazine', 'letters'];
 const previewHref = key => completed.includes(key) ? (items.find(item => item.key === key)?.path || ({stages:'/renewal/test/music/stages/',fanchant:'/renewal/test/music/fanchant/',live:'/renewal/test/music/live/'}[key]) || `/renewal/test/${key}/`) : `/renewal/test/?screen=${encodeURIComponent(key)}`;
 module.exports = { groups, items, previewHref, completed };

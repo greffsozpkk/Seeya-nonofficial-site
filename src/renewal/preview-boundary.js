@@ -16,7 +16,12 @@ const pages={
  '/today/':'/renewal/test/today/'
 };
 function links(source){
- return source.replace(/(["'`])\/(?:passport\/test|diary|archive|map|calendar|music|radio|about|game\/test|game|fan-letters)\//g,(match,quote)=>quote+routes[match.slice(1)])
+ return source.replace(/(["'`])\/(?:passport\/test|diary|archive|map|calendar|music|radio|about|game\/test|game|fan-letters)\//g,(match,quote,offset)=>{
+  // Read-only data endpoints are shared; only page navigation enters the preview.
+  const tail=source.slice(offset+match.length);
+  if(/^[^"'`\r\n]*\.json(?:[?#][^"'`\r\n]*)?["'`]/.test(tail))return match;
+  return quote+routes[match.slice(1)];
+ })
   .replace(/(["'`])(\/(?:guide\/dictionary|guide|news|history|members|gallery\/fans|gallery|today)\/)(?=["'`])/g,(_,quote,url)=>quote+pages[url]);
 }
 function storage(source){
