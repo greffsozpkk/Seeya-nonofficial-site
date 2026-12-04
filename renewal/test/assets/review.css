@@ -18,6 +18,7 @@
 .sa-disabled-reason { flex-basis:100%; margin:0; font-size:var(--type-caption); color:var(--ink-muted); text-align:center; }
 .sa-root :is(.sa-chips,.sa-music-tabs,.sa-history-nav,.sa-chip-list[role="group"],.radio-members) { display:flex; flex-wrap:nowrap; gap:var(--space-2); overflow-x:auto; scrollbar-width:thin; min-width:0; }
 .sa-music-tabs,.sa-history-nav { margin:0; padding:0; }
+@media(max-width:767px){.sa-root .sa-content .sa-music-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:0;padding-inline:0;overflow:visible}}
 .sa-content>.sa-page-heading:has(+.sa-music-tabs),.sa-content>.sa-page-heading:has(+.sa-history-nav),.sa-content>.sa-page-heading:has(+.sa-chip-list) { margin-bottom:calc(var(--space-5) - var(--section-gap)); }
 .sa-root .sa-pagination,.sa-root .radio-pagination,.sa-root .pp-pagination { margin:0; padding:0; gap:var(--space-2); }
 .sa-paged { display:flex; flex-direction:column; gap:var(--space-8); }

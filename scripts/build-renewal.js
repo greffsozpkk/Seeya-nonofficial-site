@@ -5,6 +5,8 @@ const root=path.resolve(__dirname,'..'), output=path.join(root,'renewal/test');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
 const {render}=require('../src/renewal/shell'), pages=require('../src/renewal/pages');
 Object.assign(pages,require('../src/renewal/extra-pages'));
+const library=require('../src/renewal/library-pages');
+for(const key of Object.keys(library.paths))pages[key]=library[key];
 const adapters=require('../src/renewal/feature-adapters');
 const play=require('../src/renewal/play');pages.play=play.play;
 const {completed}=require('../src/renewal/navigation'), {calendar}=require('../src/renewal/model');
@@ -58,6 +60,11 @@ fs.writeFileSync(path.join(output,'assets/map.css'),adapters.typeCss(tokenCss(re
 const fonts=[['Passport Dodum','GowunDodum-Regular','passport-fonts',400],['Passport Batang','GowunBatang-Regular','passport-fonts',400],['Passport Pen','NanumPenScript-Regular','passport-fonts',400],['Concert Jua','Jua-Regular','concert-fonts',400],['Concert Yeon Sung','YeonSung-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Bold','concert-fonts',700]];
 const fontCss=fonts.map(([family,name,folder,weight])=>{fs.copyFileSync(path.join(root,'src/vendor',folder,name+'.woff2'),path.join(output,'assets',name+'.woff2'));return `@font-face{font-family:'${family}';src:url('/renewal/test/assets/${name}.woff2') format('woff2');font-weight:${weight};font-display:swap}`;}).join('\n');
 fs.writeFileSync(path.join(output,'assets/diary.css'),fontCss+'\n'+adapters.typeCss(tokenCss(read('src/styles/passport.css'))));
+fs.writeFileSync(path.join(output,'assets/library-client.js'),bundle('src/renewal/library-client.js',s=>library.links(s)));
+fs.writeFileSync(path.join(output,'assets/letters-client.js'),bundle('src/client/galaxy.js',s=>library.links(s).replaceAll('seeya-galaxy-prototype-v1','seeya-renewal-galaxy-v1').replaceAll('seeya-passport-','seeya-renewal-passport-').replaceAll('seeya-diary-','seeya-renewal-diary-')));
+const libraryCss=adapters.typeCss(tokenCss(read('src/styles/stages.css')+'\n'+read('src/styles/live.css')).replace(/--(?:ink|line):var\(--(?:ink|line)\);/g,''))+'\n'+read('src/renewal/library.css');
+fs.writeFileSync(path.join(output,'assets/library.css'),libraryCss);
+fs.writeFileSync(path.join(output,'assets/letters.css'),read('src/styles/galaxy.css')+'\n'+read('src/renewal/letters.css'));
 function writePage(target,html){
  if(target!=='home/test/index.html'&&!target.startsWith('renewal/test/'))throw Error('Refusing public output: '+target);
  if(target==='home/test/index.html'&&fs.existsSync(path.join(root,target))&&!fs.existsSync(path.join(root,'validation/renewal/home-test-before-stage2.html')))fs.copyFileSync(path.join(root,target),path.join(root,'validation/renewal/home-test-before-stage2.html'));
@@ -65,7 +72,8 @@ function writePage(target,html){
  fs.mkdirSync(path.dirname(path.join(root,target)),{recursive:true});fs.writeFileSync(path.join(root,target),html);
 }
 writePage('renewal/test/index.html',render({rows:[...rows].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6),total:rows.length}));
-for(const key of completed){let content=pages[key]({rows,allRows,events,today,hero});if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:['map','diary','play'].includes(key)?key+'.css':''}));}
+for(const key of completed){let content=pages[key]({rows,allRows,events,today,hero,diaryCatalog});if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
+for(const song of require('../src/shared/stage-data').songs){writePage(`renewal/test/music/stages/${song.id}/index.html`,render({key:'stages',content:library.song(song.id,allRows),script:'library-client.js',featureCss:'library.css'}));}
 for(const game of play.games){
  const base=`renewal/test/play/${game.id}/`;
  let entry=render({key:'play',content:play.entry(game),script:'play-client.js',featureCss:'play.css'});

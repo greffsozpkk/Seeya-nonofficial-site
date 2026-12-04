@@ -21,7 +21,7 @@ assert.equal(m.monthEvents([spanning],'2026-12').length,1);assert(m.agenda([span
 assert.equal((m.calendarGrid([],'2028-02','','2028-02-01').match(/class="sa-day-number"/g)||[]).length,29);
 const ids=new Set();
 for(const key of completed){
- const file=key==='home'?'home/test/index.html':`renewal/test/${key}/index.html`,html=fs.readFileSync(file,'utf8');
+ const file=key==='home'?'home/test/index.html':require('../src/renewal/library-pages').paths[key]?require('../src/renewal/library-pages').paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,html=fs.readFileSync(file,'utf8');
  assert(html.includes('content="noindex,nofollow"'),file);assert(!/googletagmanager|serviceWorker\.register|visitor-count/.test(html),file);
  assert(html.includes('seeya-logo.png'));assert.equal((html.match(/<h1\b/g)||[]).length,1,file);
  ids.clear();for(const [,id] of html.matchAll(/\sid="([^"]+)"/g)){assert(!ids.has(id),`${file}: duplicate ${id}`);ids.add(id);}
@@ -32,7 +32,7 @@ for(const key of completed){
 }
 const radio=fs.readFileSync('renewal/test/assets/radio-client.js','utf8');assert(radio.includes('seeya-renewal-radio-v1'));assert(!radio.includes("key='seeya-radio-v1'"));assert(radio.includes('/renewal/test/archive/'));
 const archiveHtml=fs.readFileSync('renewal/test/archive/index.html','utf8');const payload=JSON.parse(archiveHtml.match(/id="renewal-page-data"[^>]*>([\s\S]*?)<\/script>/)[1]);assert(payload.details.some(r=>r.date>'2026-12-02'),'Future calendar records must be openable in detail');
-const before=JSON.parse(fs.readFileSync('validation/renewal/before.json','utf8'));
+const before=JSON.parse(fs.readFileSync(process.env.RENEWAL_BASELINE || 'validation/renewal/before.json','utf8'));
 const changed=Object.entries(before).filter(([file,hash])=>file!=='home/test/index.html'&&(!fs.existsSync(file)||crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')!==hash)).map(([file])=>file);
 assert.deepEqual(changed,[],'Public tracked files must remain unchanged');
 console.log('Stage 2 passed: filters, deduped pagination, safe details, calendar dates, 7 page routes/assets, JSON, separate radio storage, public-file preservation.');
