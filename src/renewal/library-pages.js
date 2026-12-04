@@ -6,7 +6,7 @@ const labels={stages:'곡별 무대',fanchant:'응원법',live:'라이브 도감
 const heading=(eye,title,desc)=>`<header class="sa-page-heading"><p class="sa-eyebrow">${eye}</p><h1 class="sa-h1">${title}</h1><p class="sa-lede">${desc}</p></header>`;
 const nav=active=>`<nav class="sa-music-tabs sa-chips" aria-label="음악 메뉴">${[['music','디스코그래피'],['stages','곡별 무대'],['fanchant','응원법'],['live','라이브 도감']].map(([key,label])=>`<a class="sa-chip" href="${paths[key]||'/renewal/test/music/'}"${key===active?' aria-current="page"':''}>${label}</a>`).join('')}</nav>`;
 // Rewrite only known local destinations; external source URLs are never modified.
-function links(s){return s.replace(/(["'`])\/music\/stages\//g,'$1'+paths.stages).replace(/(["'`])\/music\/fanchant\//g,'$1'+paths.fanchant).replace(/(["'`])\/music\/live\//g,'$1'+paths.live).replace(/(["'`])\/music\//g,'$1/renewal/test/music/').replace(/(["'`])\/diary\//g,'$1/renewal/test/diary/').replace(/(["'`])\/archive\/\?/g,'$1/renewal/test/archive/?');}
+const {links}=require('./preview-boundary');
 const unwrap=s=>s.replace(/^<div class="page">/,'').replace(/<\/div>$/,'');
 function stages({allRows}){let s=unwrap(require('../pages/stages')({},allRows));s=s.replace(/<section class="stage-heading">[\s\S]*?<\/section>/,heading('SONG STAGES','곡별 무대','좋아하는 한 곡으로, 씨야가 노래했던 순간들을 만나봐요.')+nav('stages'));return links(s);}
 function song(id,allRows){let s=unwrap(require('../pages/song')({songId:id},allRows));s=s.replace(/<div class="eye">MUSIC · LIVE ARCHIVE<\/div>/,'').replace(/<nav class="music-subnav"[\s\S]*?<\/nav>/,nav('stages'));return links(s);}

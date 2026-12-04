@@ -15,17 +15,22 @@ for(const game of games){
  assert(entry.includes('content="noindex,nofollow"')&&runtime.includes('content="noindex,nofollow"'));
  assert(!/googletagmanager|\/analytics\.js|\/visitor-count\.js|\/pwa\.[^" ]+\.js|\/offline\.[^" ]+\.js/.test(runtime));
  const keep=scripts(original).filter(s=>!/(googletagmanager|analytics|visitor-count|\/pwa\.|\/offline\.)/.test(s));
- assert.deepEqual(scripts(runtime).filter(s=>!s.startsWith('/renewal/')),keep,`${game.id}: original game bundles must be reused`);
+ const boundary=require('../src/renewal/preview-boundary');
+ for(const url of keep){
+  const copy='/renewal/test/assets/game-'+path.basename(url);
+  assert(scripts(runtime).some(s=>s.split('?')[0]===copy),`${game.id}: preview game bundle missing`);
+  assert.equal(read(copy.slice(1)),boundary.storage(boundary.links(read(url.slice(1)))),`${game.id}: only routes and storage may change`);
+ }
  assert.deepEqual(styles(runtime),styles(original),`${game.id}: original game styles must be reused`);
  for(const url of [...keep,...styles(original),game.art])if(url.startsWith('/'))assert(fs.existsSync(path.join(root,url.split('?')[0])),url);
  assert(entry.includes(game.art));
  assert(runtime.includes('id="renewal-entry-style"'));
  if(['my-concert','our-stage'].includes(game.id)){assert(entry.includes(`data-src="/${base}runtime/"`));assert(!entry.includes(` src="/${base}runtime/"`),'No game/state initialization until explicit start');}
- if(game.id==='worldcup'){const data=JSON.parse(runtime.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1]);assert.equal(data.stats.environment,'test');assert.deepEqual(data.collections,JSON.parse(original.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1]).collections);}
+ if(game.id==='worldcup'){const data=JSON.parse(runtime.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1]);assert.equal(data.stats.environment,'test');assert.deepEqual(data.collections,JSON.parse(boundary.links(original.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1])).collections);}
 }
 assert(lobby.includes('/images/game/our-stage/seeya-pixel-base.png'));
 for(const file of ['play-client.js','play-runtime.js'])new vm.Script(read('src/renewal/'+file),{filename:file});
 // Entry styles must never leak into running games or exports.
 const runtimeSource=read('src/renewal/play-runtime.js');assert(runtimeSource.includes('style.disabled=!entry'));
 assert(runtimeSource.includes("opt.checked=false"),'Statistics must require an explicit test opt-in');
-console.log('PLAY passed: 6 entries, original gameplay/result assets preserved, real artwork, lazy game start, test-only statistics, no tracking/PWA, syntax.');
+console.log('PLAY passed: 6 entries, gameplay/result logic and CSS preserved with isolated routes/storage, real artwork, lazy game start, test-only statistics, no tracking/PWA, syntax.');

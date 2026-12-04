@@ -1,14 +1,14 @@
 (() => {
  'use strict';
  const saved=key=>{try{const x=JSON.parse(localStorage.getItem(key));return x&&typeof x==='object'?x:null;}catch{return null;}};
- const stage=saved('seeya-our-stage-public-v1');
+ const stage=saved('seeya-renewal-our-stage-public-v1');
  const resume=document.getElementById('rpContinue');if(resume&&stage?.version)resume.hidden=false;
  const host=document.querySelector('[data-game]');if(!host)return;
  const frame=document.getElementById('rpRuntime'),loading=document.getElementById('rpLoading'),error=document.getElementById('rpError'),launch=document.getElementById('rpLaunch');
  const direct=!!launch;let ready=false,armed=!direct,timer,command=null;
  document.title=host.querySelector('h1').textContent+' · SEEYA PLAY 리뉴얼 테스트';
  const crumb=document.querySelector('[data-page-label]');if(crumb)crumb.textContent='SEEYA PLAY / '+host.querySelector('h1').textContent;
- const record=host.dataset.game==='our-stage'?stage:saved('seeya-my-concert-test-v1');
+ const record=host.dataset.game==='our-stage'?stage:saved('seeya-renewal-my-concert-test-v1');
  if(direct&&record){document.getElementById('rpSaved').hidden=false;launch.textContent=host.dataset.game==='our-stage'?'이어서 연습실로':'이어서 콘서트 만들기';}
  function timeout(){clearTimeout(timer);timer=setTimeout(()=>{if(!ready){loading.hidden=true;error.hidden=false;}},20000);}
  if(!direct)timeout();

@@ -36,6 +36,7 @@ function bundle(entry,transform=s=>s){
  function visit(file){if(modules.has(file))return;modules.set(file,'');let source=read(file);if(file.endsWith('.json'))source='module.exports='+JSON.stringify(JSON.parse(source))+';';else source=transform(source).replace(/require\(['"]([^'"]+)['"]\)/g,(_,ref)=>{if(!ref.startsWith('.'))throw Error('Only local modules supported');let dep=path.posix.normalize(path.posix.join(path.posix.dirname(file),ref));if(!path.posix.extname(dep))dep+='.js';if(dep.startsWith('../'))throw Error('Module outside project');visit(dep);return '__require('+JSON.stringify(dep)+')';});modules.set(file,source);}
  visit(entry);return `(function(){'use strict';const modules={${[...modules].map(([id,s])=>JSON.stringify(id)+':function(module,exports,__require){\n'+s+'\n}').join(',\n')}};const cache={};function __require(id){if(cache[id])return cache[id].exports;const m=cache[id]={exports:{}};modules[id](m,m.exports,__require);return m.exports;}__require(${JSON.stringify(entry)});})();`;
 }
+fs.writeFileSync(path.join(output,'assets/play-client.js'),require('../src/renewal/preview-boundary').storage(read('src/renewal/play-client.js')));
 fs.writeFileSync(path.join(output,'assets/pages-client.js'),bundle('src/renewal/pages-client.js'));
 fs.writeFileSync(path.join(output,'assets/radio-client.js'),bundle('src/client/radio.js',s=>adapters.radio(adaptRadio(s))));
 fs.writeFileSync(path.join(output,'assets/extra-client.js'),bundle('src/renewal/extra-client.js'));
@@ -43,11 +44,11 @@ const mapPlaces=require('../src/shared/seeya-map').resolvePlaces(JSON.parse(read
 const diaryCatalog=require('../src/shared/passport-catalog')(allRows,events,mapPlaces,JSON.parse(read('src/data/concerts.json')).find(c=>c.id==='the-fan-2026'),today);
 const examBanks=require('../src/shared/exam').banks;
 diaryCatalog.playFormats={lyrics:{total:10,maxScore:10},exam:{total:examBanks[0].questions.length,maxScore:examBanks[0].questions.length*examBanks[0].points}};
-const testLinks=s=>s.replaceAll('/passport/test/','/renewal/test/diary/').replaceAll('/diary/','/renewal/test/diary/').replaceAll('/renewal/test/renewal/test/','/renewal/test/').replaceAll('/renewal/test/diary/privacy/','/diary/privacy/').replaceAll('/archive/','/renewal/test/archive/').replaceAll('/map/','/renewal/test/map/').replaceAll('/calendar/','/renewal/test/calendar/');
+const boundary=require('../src/renewal/preview-boundary'),testLinks=boundary.links;
 pages.map=()=>adapters.mapIcons(testLinks(require('../src/pages/map')(allRows)));
 pages.diary=()=>testLinks(require('../src/pages/passport')(diaryCatalog)).replace(/<h1>[\s\S]*?<\/h1>/,'<h1>씨야 다이어리</h1>').replace('<section class="passport-page">','<section class="passport-page"><aside class="sa-preview-note"><b>테스트 다이어리</b><p>공개 다이어리와 별도로 저장해요. 기존 기록은 바꾸지 않아요. 이 화면에서는 파일 백업·복원을 이용해 주세요.</p></aside>');
 function diaryTransform(source){
- source=testLinks(source).replaceAll('seeya-passport-','seeya-renewal-passport-').replaceAll('seeya-diary-','seeya-renewal-diary-').replaceAll('seeya-play-','seeya-renewal-play-');
+ source=boundary.storage(testLinks(source));
  source=source.replace("const Drive=require('./diary-drive'),",`const Drive={mount(node){node.innerHTML='<p class="pp-help">테스트 기록은 파일로 백업해 주세요. 공개 다이어리의 Google Drive 백업과 섞이지 않도록 연결을 분리했어요.</p>';return ()=>{};}},`);
  source=source.replace(/^if\('serviceWorker' in navigator[\s\S]*?;\s*$/m,"document.getElementById('ppOffline').textContent='리뉴얼 테스트는 온라인에서 확인해 주세요.';");
  return source;
@@ -72,14 +73,14 @@ function writePage(target,html){
  fs.mkdirSync(path.dirname(path.join(root,target)),{recursive:true});fs.writeFileSync(path.join(root,target),html);
 }
 writePage('renewal/test/index.html',render({rows:[...rows].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6),total:rows.length}));
-for(const key of completed){let content=pages[key]({rows,allRows,events,today,hero,diaryCatalog});if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
+for(const key of completed){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
 for(const song of require('../src/shared/stage-data').songs){writePage(`renewal/test/music/stages/${song.id}/index.html`,render({key:'stages',content:library.song(song.id,allRows),script:'library-client.js',featureCss:'library.css'}));}
 for(const game of play.games){
  const base=`renewal/test/play/${game.id}/`;
  let entry=render({key:'play',content:play.entry(game),script:'play-client.js',featureCss:'play.css'});
  entry=entry.replace(/<title>[^<]*<\/title>/,`<title>${game.title} · SEEYA PLAY 리뉴얼 테스트</title>`);
  writePage(base+'index.html',entry);
- // Reuse the deployed game's exact JS/CSS. Only the entry presentation is overlaid.
+ // Keep gameplay/result logic and CSS; preview copies change only routes and storage keys.
  let runtime=read(`game/${game.id}/index.html`);
  runtime=runtime.replace(/<script\b[^>]*src="[^\"]*(?:googletagmanager|analytics|visitor-count|\/pwa\.|\/offline\.)[^\"]*"[^>]*>[\s\S]*?<\/script>/g,'')
  .replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,'')
@@ -89,6 +90,13 @@ for(const game of play.games){
  .replace('<body ',`<body data-renewal-game="${game.id}" ${['my-concert','our-stage'].includes(game.id)?'':'data-renewal-entry'} `)
  .replace('</body>','<script defer src="/renewal/test/assets/play-runtime.js"></script></body>');
  if(game.id==='worldcup')runtime=runtime.replace(/(<script type="application\/json" id="worldcupData">)([\s\S]*?)(<\/script>)/,(_,a,json,b)=>{const d=JSON.parse(json);d.stats.environment='test';return a+JSON.stringify(d).replace(/</g,'\\u003c')+b;});
+ runtime=boundary.storage(testLinks(runtime));
+ runtime=runtime.replace(/(<script\b[^>]*src=")(\/assets\/[^"?]+\.js)([^"]*")/g,(_,start,url,end)=>{
+  const name='game-'+path.basename(url),code=boundary.storage(testLinks(read(url.slice(1))));
+  fs.writeFileSync(path.join(output,'assets',name),code);
+  return start+'/renewal/test/assets/'+name+end;
+ });
  writePage(base+'runtime/index.html',runtime);
 }
+require('../src/renewal/support-pages').build({allRows,today,writePage,render,bundle,output,tokenCss,read});
 console.log(`Built ${completed.length} renewal test pages. ${rows.length} archive records, ${events.length} calendar entries. Public pages unchanged.`);

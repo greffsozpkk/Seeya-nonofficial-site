@@ -1,4 +1,4 @@
-// Test-only presentation boundary. Gameplay scripts and their original CSS are reused byte for byte.
+// Test-only presentation boundary. Gameplay and original CSS are preserved; links and storage are isolated.
 (() => {
  'use strict';
  if(parent===window){document.getElementById('renewal-entry-style').disabled=true;return;}
@@ -57,8 +57,9 @@
  window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin)return;if(event.data?.type==='renewal-open-storage'&&kind==='our-stage'){q('[data-action="storage"]')?.click();return;}if(event.data?.type!=='renewal-font')return;document.body.classList.toggle('rp-large-type',!!event.data.large);queue();});
  // Keep navigation within the preview where a matching test page exists.
  document.addEventListener('click',event=>{const a=event.target.closest('a[href]');if(!a||a.target==='_blank')return;const url=new URL(a.href,location.href);if(url.origin!==location.origin)return;
-  const routes={'/game/':'/renewal/test/play/','/game/test/':'/renewal/test/play/','/diary/':'/diary/','/':'/home/test/','/archive/':'/renewal/test/archive/','/music/':'/renewal/test/music/','/calendar/':'/renewal/test/calendar/'};
-  if(routes[url.pathname]){event.preventDefault();parent.location.href=routes[url.pathname]+url.search+url.hash;}
+  const routes={'/game/':'/renewal/test/play/','/game/test/':'/renewal/test/play/','/diary/':'/renewal/test/diary/','/':'/home/test/','/archive/':'/renewal/test/archive/','/music/':'/renewal/test/music/','/calendar/':'/renewal/test/calendar/'};
+  const destination=routes[url.pathname]||(url.pathname.startsWith('/renewal/test/')?url.pathname:null);
+  if(destination){event.preventDefault();parent.location.href=destination+url.search+url.hash;}
  });
  queue();
 })();
