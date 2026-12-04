@@ -1,11 +1,11 @@
 {
   "씨야": [
     {
-      "title": "씨야 남규리, 겨울 시즌송으로 솔로 컴백 - m.edaily.co.kr",
-      "source": "m.edaily.co.kr",
+      "title": "씨야 남규리, 겨울 시즌송으로 솔로 컴백 - 이데일리",
+      "source": "이데일리",
       "pubDate": "2026-12-02T02:45:58+00:00",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYlRDb1VHZ0FzRDgxNjZVLWxPOGFLOUVPQTgyNmg2TEFCYlZRdmZDYjRiTGdod1VTeVBxRHJKVmQwVjdFYklkeXNlUE1HOWgzanpOWEpjcnBiVHU0aEhlZzVHU0phYzdadFA5WnR3NGNoRE5Ja2VfakJDWUpPZW5kbw?oc=5",
-      "description": "씨야 남규리, 겨울 시즌송으로 솔로 컴백 m.edaily.co.kr"
+      "description": "씨야 남규리, 겨울 시즌송으로 솔로 컴백 이데일리"
     },
     {
       "title": "핑클·시크릿·씨야 … 추억의 아이돌 줄컴백 - 매일경제",
@@ -147,16 +147,16 @@
       "description": "씨야 이보람, ‘골때녀’ 경기 앞두고 긴장감 가득한 눈빛 톱스타뉴스"
     }
   ],
-  "updatedAt": "2026-12-04T15:52:06.933288+00:00",
-  "lastCheckedAt": "2026-12-04T15:52:06.933288+00:00",
+  "updatedAt": "2026-12-04T15:56:13.337503+00:00",
+  "lastCheckedAt": "2026-12-04T15:56:13.337503+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-04T15:52:06.933288+00:00",
-    "남규리": "2026-12-04T15:52:06.933288+00:00",
-    "김연지": "2026-12-04T15:52:06.933288+00:00",
-    "이보람": "2026-12-04T15:52:06.933288+00:00"
+    "씨야": "2026-12-04T15:56:13.337503+00:00",
+    "남규리": "2026-12-04T15:56:13.337503+00:00",
+    "김연지": "2026-12-04T15:56:13.337503+00:00",
+    "이보람": "2026-12-04T15:56:13.337503+00:00"
   },
   "categoryContentUpdatedAt": {
-    "씨야": "2026-12-04T15:52:06.933288+00:00",
+    "씨야": "2026-12-04T15:56:13.337503+00:00",
     "남규리": "2026-12-04T07:58:00.416915+00:00",
     "이보람": "2026-11-26T21:37:28.411076+00:00",
     "김연지": "2026-12-04T15:52:06.933288+00:00"
@@ -165,14 +165,14 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 57,
+      "accepted": 60,
       "changed": true,
       "status": "changed"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 78,
+      "accepted": 73,
       "changed": false,
       "status": "unchanged"
     },
@@ -180,13 +180,13 @@
       "queries": 4,
       "succeeded": 4,
       "accepted": 11,
-      "changed": true,
-      "status": "changed"
+      "changed": false,
+      "status": "unchanged"
     },
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 30,
+      "accepted": 32,
       "changed": false,
       "status": "unchanged"
     }
