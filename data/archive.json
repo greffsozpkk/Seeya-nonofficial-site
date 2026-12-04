@@ -57861,7 +57861,7 @@
     "id": "20261122-boram-worldmom-seocho",
     "date": "2026-11-22",
     "addedAt": "2026-10-21",
-    "updatedAt": "2026-12-02T21:52:33.102451+00:00",
+    "updatedAt": "2026-12-04T01:20:18.923520+00:00",
     "title": "이보람 · 세상을 바꾸는 여자들 서초 공연",
     "program": "세상을 바꾸는 여자들 · 서초",
     "type": "event",
@@ -58152,6 +58152,12 @@
         "label": "땅콩크림샌드",
         "url": "https://www.youtube.com/watch?v=B0j5x-CfrOM",
         "publishedDate": "2026-12-02",
+        "autoDiscovery": true
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=jOwwcBuHO6w",
+        "publishedDate": "2026-12-03",
         "autoDiscovery": true
       }
     ],
