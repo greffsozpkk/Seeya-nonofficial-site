@@ -2,12 +2,14 @@
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),assert=require('node:assert/strict'),{execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'build-manifest.json'),'utf8'));
-const outputs=[...manifest.files,...manifest.assets,...manifest.auxiliary,'build-manifest.json'];
+const publicOutputs=[...manifest.files,...manifest.assets,...manifest.auxiliary,'build-manifest.json'];
 // Stage actual generated paths in an isolated Git index using each workflow's command.
 // A locally successful build does not prove newly generated files will be deployed.
 for(const name of fs.readdirSync(path.join(root,'.github/workflows'))){
  const source=fs.readFileSync(path.join(root,'.github/workflows',name),'utf8');
  if(!source.includes('node build.js'))continue;
+ const previewFiles=dir=>fs.readdirSync(path.join(root,dir),{withFileTypes:true}).flatMap(e=>e.isDirectory()?previewFiles(dir+'/'+e.name):[dir+'/'+e.name]);
+ const outputs=[...publicOutputs,...(source.includes('node scripts/build-renewal.js')?['home/test/index.html',...previewFiles('renewal/test')]:[])];
  const lines=[...source.matchAll(/^\s+git add (.+)$/gm)];
  assert(lines.length,name+' must save generated outputs');
  const scratch=fs.mkdtempSync(path.join(os.tmpdir(),'seeya-deploy-'));
