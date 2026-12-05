@@ -77,7 +77,7 @@ app.addEventListener('click',async event=>{const b=event.target.closest('button'
  else if(b.dataset.retry){b.disabled=true;await stats.submitAuto(b.dataset.retry,()=>{if(document.getElementById("wcSyncStatus"))renderSync(b.dataset.retry);},true);if(document.getElementById('wcSyncStatus'))renderSync(b.dataset.retry);else outbox();}
  else if(b.dataset.action==='diary'){await saveDiary(b);}
  else if(b.dataset.export)await exportImage(b.dataset.export,b);
- else if(b.dataset.share){const url=location.origin+pageUrl()+'&winner='+encodeURIComponent(b.dataset.share);try{await navigator.clipboard.writeText(url);notice('결과 링크를 복사했어요.');}catch{notice('결과 링크: '+url);}}
+ else if(b.dataset.share){const url=location.origin+pageUrl().replace('/runtime/', '/')+'&winner='+encodeURIComponent(b.dataset.share);try{await navigator.clipboard.writeText(url);notice('결과 링크를 복사했어요.');}catch{notice('결과 링크: '+url);}}
 });
 
 let globalPage=1,globalSize=null,globalCache=null,startBusy=false;

@@ -81,7 +81,7 @@ if(root){
   catch(e){announce(e.message||'이미지 저장을 다시 시도해 주세요.');$('mcPosterStatus').textContent='이미지를 만들지 못했어요. 다시 저장을 눌러주세요.';}
   finally{b.disabled=false;b.textContent='이미지 저장';}
  }
- async function shareLink(){const url=new URL(location.pathname,location.origin);url.searchParams.set('concert',M.encode(shared||draft));try{await navigator.clipboard.writeText(url.href);announce('제목·곡 순서·테마를 담은 공유 링크를 복사했어요.');}catch{$('mcCopy').hidden=false;$('mcCopyLink').value=url.href;$('mcCopyLink').focus();$('mcCopyLink').select();announce('링크를 직접 복사해 주세요.');}}
+ async function shareLink(){const url=new URL(location.pathname.replace('/runtime/', '/'),location.origin);url.searchParams.set('concert',M.encode(shared||draft));try{await navigator.clipboard.writeText(url.href);announce('제목·곡 순서·테마를 담은 공유 링크를 복사했어요.');}catch{$('mcCopy').hidden=false;$('mcCopyLink').value=url.href;$('mcCopyLink').focus();$('mcCopyLink').select();announce('링크를 직접 복사해 주세요.');}}
  async function load(){
   if(loading)return;loading=true;$('mcLoadError').hidden=true;announce('곡 목록을 불러오고 있어요.');
   try{const response=await fetch('/game/my-concert/catalog.json',{cache:'no-cache'});if(!response.ok)throw Error();const data=await response.json();if(data.schema!==1||!Array.isArray(data.songs)||data.songs.length<12||new Set(data.songs.map(s=>s.id)).size!==data.songs.length||!data.songs.every(s=>typeof s.id==='string'&&typeof s.title==='string'&&typeof s.albumId==='string'&&typeof s.albumTitle==='string'&&Array.isArray(s.artistNames)))throw Error();songs=data.songs;

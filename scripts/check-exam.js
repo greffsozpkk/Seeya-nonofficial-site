@@ -93,5 +93,5 @@ assert(read('guide/index.html').includes('href="/game/exam/"'));
 assert(read('src/styles/exam.css').includes('body:is([data-page="exam"],[data-page="exam-preview"])'));
 
 for(const m of html.matchAll(/(?:href|src)="([^"#]+)"/g)){const ref=m[1];if(/^(https?:|data:)/.test(ref))continue;const p=path.join(root,ref.split('?')[0]);assert(fs.existsSync(p),'Preview missing resource '+ref);}
-const hash=s=>crypto.createHash('sha256').update(s).digest('hex');const before=hash(read(file));execFileSync(process.execPath,['build.js'],{cwd:root});assert.equal(hash(read(file)),before);
+const hash=s=>crypto.createHash('sha256').update(s).digest('hex');const before=hash(read(file));execFileSync(process.execPath,['build.js','--legacy-layout'],{cwd:root});assert.equal(hash(read(file)),before);
 console.log('PASS: 3 areas / 75 questions, isolated scoring, aliases, shuffled choices, 3-sheet blank print, unlisted/noindex route, public playable entry and preserved preview, reproducible preview.');

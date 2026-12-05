@@ -1,6 +1,6 @@
 'use strict';
 // Only public application files are cached. Personal entries stay in browser storage.
-const CACHE="seeya-diary-shell-74ccc2db8342",FILES=["/assets/my-concert.3683930a6ef6.css","/assets/Jua-Regular.70ca2195715d.woff2","/assets/YeonSung-Regular.0b4d1d0e50c8.woff2","/assets/Gaegu-Regular.13ff1bfdfd0b.woff2","/assets/Gaegu-Bold.f7accbcc5543.woff2","/assets/GowunDodum-Regular.385f1f238065.woff2","/assets/GowunBatang-Regular.d66f8f3914dc.woff2","/assets/NanumPenScript-Regular.d083eb8197a2.woff2","/diary/","/assets/site.01fd0bbbc5bb.css","/assets/passport.986e895a55c7.css","/assets/diary.f34ba66de31c.js","/assets/mobile-menu.d34f2de4a9e9.js","/manifest.webmanifest","/images/app/favicon-192.png","/assets/apple-touch-icon.62889f813363.png"];
+const CACHE="seeya-diary-shell-f855d95b857b",FILES=["/diary/","/manifest.webmanifest","/images/app/favicon-192.png","/assets/renewal/tokens.css?v=7e2728974c49","/assets/renewal/components.css?v=85787aaca37e","/assets/renewal/layout.css?v=03a069344503","/assets/renewal/diary.css?v=df84534fdf44","/assets/renewal/GowunDodum-Regular.woff2","/assets/renewal/GowunBatang-Regular.woff2","/assets/renewal/NanumPenScript-Regular.woff2","/assets/renewal/Jua-Regular.woff2","/assets/renewal/YeonSung-Regular.woff2","/assets/renewal/Gaegu-Regular.woff2","/assets/renewal/Gaegu-Bold.woff2","/assets/renewal/pages.css?v=f0f315020698","/assets/renewal/extra.css?v=18b63bcdb270","/assets/renewal/review.css?v=ba8d592ef74d","/assets/renewal/ui.js?v=0fdf1c1b616f","/assets/renewal/client.js?v=03b1e7c55af8","/assets/renewal/diary-client.js?v=4578f82cef29","/assets/apple-touch-icon.62889f813363.png","/assets/renewal/seeya-archive-logo.svg"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
  try{for(const file of FILES){const response=await fetch(new Request(file,{cache:'reload'}));if(!response.ok)throw Error('Passport offline preparation failed');await cache.put(file,response);}}
@@ -10,7 +10,7 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const nam
 self.addEventListener('fetch',event=>{
  const req=event.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==self.location.origin)return;
  const document=req.mode==='navigate'&&['/diary/','/diary/index.html','/diary'].includes(u.pathname);
- if(!document&&!FILES.includes(u.pathname))return;
- event.respondWith((async()=>{const cache=await caches.open(CACHE);if(document){try{const response=await fetch(req);if(response.ok)return response;}catch{}return await cache.match('/diary/')||Response.error();}return await cache.match(u.pathname)||fetch(req);})());
+ const asset=FILES.find(file=>new URL(file,self.location.origin).pathname===u.pathname);if(!document&&!asset)return;
+ event.respondWith((async()=>{const cache=await caches.open(CACHE);if(document){try{const response=await fetch(req);if(response.ok)return response;}catch{}return await cache.match('/diary/')||Response.error();}return await cache.match(asset)||fetch(req);})());
 });
 // No forced reload, skipWaiting, third-party cache, or personal data transport.

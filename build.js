@@ -6,7 +6,7 @@ const path=require('node:path');
 const crypto=require('node:crypto');
 const root=__dirname;
 const args=process.argv.slice(2);
-if(args.some(arg=>arg!=='--preview'))throw new Error('Usage: node build.js [--preview]');
+if(args.some(arg=>!['--preview','--legacy-layout'].includes(arg)))throw new Error('Usage: node build.js [--preview] [--legacy-layout]');
 const outputRoot=args.includes('--preview')?require('./scripts/preview-path')(root):root;
 require('./scripts/conflict-markers')(root,['src','data','scripts','build.js']);
 let archiveText;
@@ -208,3 +208,6 @@ write('manifest.webmanifest',JSON.stringify(pwa,null,2)+'\n');
 write('build-manifest.json',JSON.stringify({version:site.version,baseline:site.baseline,files:[...files,'sitemap.xml','manifest.webmanifest','sw.js'],assets,auxiliary:['about/notifications/sw.js','apple-touch-icon.png','apple-touch-icon-precomposed.png',...liveRoutes.map(r=>r.path.slice(1)+'index.html'),ourStageRoute.path.slice(1)+'index.html',galaxyRoute.path.slice(1)+'index.html','game/my-concert/catalog.json',myConcertRoute.path.slice(1)+'index.html','game/worldcup/catalog.json','diary/sw.js','passport/index.html','passport/sw.js','map/coverage.json','offline.html','manage/index.html','calendar/events.json','calendar/activities.ics','calendar/anniversaries.ics',...retiredFiles,worldcupRoute.path.slice(1)+'index.html',gamesTestRoute.path.slice(1)+'index.html',clinicRoute.path.slice(1)+'index.html']},null,2)+'\n');
 console.log(`Built ${routes.length} public pages, ${6+liveRoutes.length} unlisted test pages and ${assets.length} versioned assets.`);
 if(outputRoot!==root)console.log('Local preview prepared. Repository HTML files were not changed.');
+
+// Public builds always include the reviewed renewal. The legacy pass supplies original game runtimes.
+if(outputRoot===root&&!args.includes('--legacy-layout')){require('./scripts/build-renewal');require('./scripts/publish-renewal');}

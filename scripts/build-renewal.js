@@ -73,7 +73,6 @@ fs.writeFileSync(path.join(output,'assets/library.css'),libraryCss);
 fs.writeFileSync(path.join(output,'assets/letters.css'),read('src/styles/galaxy.css')+'\n'+read('src/renewal/letters.css'));
 function writePage(target,html){
  if(target!=='home/test/index.html'&&!target.startsWith('renewal/test/'))throw Error('Refusing public output: '+target);
- if(target==='home/test/index.html'&&fs.existsSync(path.join(root,target))&&!fs.existsSync(path.join(root,'validation/renewal/home-test-before-stage2.html')))fs.copyFileSync(path.join(root,target),path.join(root,'validation/renewal/home-test-before-stage2.html'));
  html=releaseCopy(html);
  html=html.replace(/\/renewal\/test\/assets\/[\w.-]+\.(css|js)(?=")/g,url=>url+'?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,url))).digest('hex').slice(0,10));
  fs.mkdirSync(path.dirname(path.join(root,target)),{recursive:true});fs.writeFileSync(path.join(root,target),html);
@@ -99,7 +98,7 @@ for(const game of play.games){
  .replace('</body>','<script defer src="/renewal/test/assets/play-runtime.js"></script></body>');
  runtime=boundary.storage(testLinks(runtime));
  runtime=runtime.replace(/(<script\b[^>]*src=")(\/assets\/[^"?]+\.js)([^"]*")/g,(_,start,url,end)=>{
-  const name='game-'+path.basename(url),code=releaseCopy(boundary.storage(testLinks(require('../src/renewal/concert-adapter')(read(url.slice(1))))));
+  const name='game-'+path.basename(url),code=releaseCopy(boundary.storage(testLinks(require('../src/renewal/concert-adapter')(read(url.slice(1)))))).replaceAll('location.origin+pageUrl()', "location.origin+pageUrl().replace('/runtime/', '/')").replaceAll('new URL(location.pathname,location.origin)', "new URL(location.pathname.replace('/runtime/', '/'),location.origin)");
   fs.writeFileSync(path.join(output,'assets',name),code);
   return start+'/renewal/test/assets/'+name+end;
  });
