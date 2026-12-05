@@ -2183,9 +2183,15 @@
         "label": "팸타임스 FAM Times · 씨야, 전국 투어 마침표 찍은 인천 콘서트…20주년 마무리 소회",
         "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=704721",
         "publishedDate": "2026-11-13"
+      },
+      {
+        "label": "데굴",
+        "url": "https://www.youtube.com/watch?v=dfxHladbGws",
+        "publishedDate": "2026-12-05",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-05T08:13:51.204669+00:00",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "calendar": {
@@ -45153,6 +45159,12 @@
       {
         "label": "공식 영상",
         "url": "https://www.youtube.com/watch?v=6eBQefDV7Bs"
+      },
+      {
+        "label": "MBCentertainment",
+        "url": "https://www.youtube.com/watch?v=6oJt8kzL-yA",
+        "publishedDate": "2012-08-13",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -45160,7 +45172,8 @@
       "예능"
     ],
     "note": "",
-    "publishedDate": "2012-08-13"
+    "publishedDate": "2012-08-13",
+    "updatedAt": "2026-12-05T08:13:51.204669+00:00"
   },
   {
     "id": "v481-archive-029",
@@ -64028,7 +64041,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-05T08:13:51.204669+00:00",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -64057,6 +64070,12 @@
         "label": "cup_soohans · 한밤의 꿈 32회 팬 편집 클립",
         "url": "https://www.instagram.com/reel/DghfTgfBvjy/",
         "publishedDate": "2026-12-04"
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=fyIYvQkEPSs",
+        "publishedDate": "2026-12-04",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -65812,5 +65831,34 @@
     "homeActions": {
       "notice": "https://www.instagram.com/p/DghOdQUpNFg/"
     }
+  },
+  {
+    "id": "discovered-41666387fad67531",
+    "date": "2011-07-17",
+    "addedAt": "2026-12-05T08:13:51.204669+00:00",
+    "updatedAt": "2026-12-05T08:13:51.204669+00:00",
+    "title": "[씨야/이보람]110704 - LeeBoram - Interview in Falling for EvE Show Case by Etn",
+    "program": "",
+    "type": "interview",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "mena299",
+      "url": "https://www.youtube.com/watch?v=tcLD_fXs8aU",
+      "publishedDate": "2011-07-17",
+      "autoDiscovery": true
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "tags": [],
+    "note": "",
+    "publishedDate": "2011-07-17",
+    "autoDiscovery": true
   }
 ]
