@@ -12,9 +12,8 @@ assert(items.every(item => item.path === '/home/test/' || item.path.startsWith('
 assert(html.includes('content="noindex,nofollow"'));
 assert(!/googletagmanager|analytics\.js|serviceWorker\.register|visitor-count/.test(html), 'Preview must not send analytics or register a worker');
 for (const match of html.matchAll(/(?:src|href)="(\/renewal\/test\/assets\/[^"?]+)"/g)) assert(fs.existsSync(path.join(root, match[1])));
-const select = html.match(/<select id="sample-member"[^>]*>(.*?)<\/select>/s)[1];
-assert.equal((select.match(/<option\b/g) || []).length, 5, 'All members and the group must be selectable');
-assert.equal((select.match(/<\/option>/g) || []).length, 5);
+assert(html.includes('씨야의 모든 순간을'));
+assert(!html.includes('DESIGN PREVIEW'));
 // Verify normal-sized text contrast against all surfaces actually used by these tokens.
 const tokens = Object.fromEntries([...read('src/renewal/tokens.css').matchAll(/--([\w-]+):\s*(#[\da-f]{6});/gi)].map(m => [m[1], m[2]]));
 function luminance(hex) {

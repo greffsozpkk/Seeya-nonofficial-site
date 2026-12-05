@@ -19,7 +19,7 @@ for(const game of games){
  for(const url of keep){
   const copy='/renewal/test/assets/game-'+path.basename(url);
   assert(scripts(runtime).some(s=>s.split('?')[0]===copy),`${game.id}: preview game bundle missing`);
-  assert.equal(read(copy.slice(1)),boundary.storage(boundary.links(require('../src/renewal/concert-adapter')(read(url.slice(1))))),`${game.id}: only approved preview corrections, routes and storage may change`);
+  assert.equal(read(copy.slice(1)),require('../src/renewal/release-copy')(boundary.storage(boundary.links(require('../src/renewal/concert-adapter')(read(url.slice(1)))))),`${game.id}: only approved preview corrections, routes and storage may change`);
  }
  assert.deepEqual(styles(runtime),styles(original),`${game.id}: original game styles must be reused`);
  for(const url of [...keep,...styles(original),game.art])if(url.startsWith('/'))assert(fs.existsSync(path.join(root,url.split('?')[0])),url);

@@ -6,7 +6,7 @@
  const host=document.querySelector('[data-game]');if(!host)return;
  const frame=document.getElementById('rpRuntime'),loading=document.getElementById('rpLoading'),error=document.getElementById('rpError'),launch=document.getElementById('rpLaunch');
  const direct=!!launch;let ready=false,armed=!direct,timer,command=null;
- document.title=host.querySelector('h1').textContent+' · SEEYA PLAY 리뉴얼 테스트';
+ document.title=host.querySelector('h1').textContent+' · SEEYA PLAY';
  const crumb=document.querySelector('[data-page-label]');if(crumb)crumb.textContent='SEEYA PLAY / '+host.querySelector('h1').textContent;
  const record=host.dataset.game==='our-stage'?stage:saved('seeya-my-concert-test-v1');
  if(direct&&record){document.getElementById('rpSaved').hidden=false;launch.textContent=host.dataset.game==='our-stage'?'이어서 연습실로':'이어서 콘서트 만들기';}

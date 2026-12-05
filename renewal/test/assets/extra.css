@@ -38,6 +38,15 @@ body[data-screen="map"] .sa-content{padding:var(--space-6);max-width:none}
 body[data-screen="map"] .map-workspace{--muted:var(--ink-muted);--pink:var(--plum);--pink-dark:var(--plum-deep);--paper:var(--surface-soft);font-family:var(--font-sans);font-size:var(--type-body);height:calc(100dvh - var(--header-height) - 48px);min-height:600px;border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;grid-template-columns:330px minmax(0,1fr)}
 body[data-screen="map"] .map-heading h1{font-size:var(--type-section)}body[data-screen="map"] .map-heading h1 span{display:none}
 body[data-screen="map"] .sa-preview-footer{display:none}
+.sa-about-content{display:flex;flex-direction:column;gap:var(--space-6);}
+.sa-about-content[hidden]{display:none;}
+.sa-about-content .sa-card{line-height:1.9;}
+.sa-about-content :is(h2,h3){line-height:1.45;}
+.sa-about-purpose{display:grid;grid-template-columns:minmax(120px,1fr) minmax(0,3fr);align-items:center;gap:var(--space-6);}
+.sa-about-purpose>img{width:100%;max-width:220px;justify-self:center;}
+.sa-about-policy{display:flex;flex-direction:column;gap:var(--space-4);align-items:flex-start;}
+.sa-about-policy p{margin:0;}
+@media(max-width:600px){.sa-about-purpose{grid-template-columns:minmax(0,1fr);}.sa-about-purpose>img{max-width:160px;}.sa-root[data-screen="about"] .sa-music-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}.sa-root[data-screen="about"] .sa-music-tabs button{white-space:normal;}}
 .map-workspace button:focus-visible,.map-workspace a:focus-visible{outline:2px solid var(--plum-deep);outline-offset:2px}
 /* The diary's established editors remain intact; the shell and dashboard use renewal tokens. */
 body[data-screen="diary"] .passport-page{padding:0;max-width:none;color:var(--ink);font-family:var(--font-sans);font-size:var(--type-body)}

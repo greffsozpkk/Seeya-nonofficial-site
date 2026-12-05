@@ -4,7 +4,7 @@ const Brand=__require("src/data/passport-brand.json");
 const P=__require("src/shared/passport.js"),G=__require("src/shared/passport-goods.js");
 const attachPicker=__require("src/client/passport-picker.js"),Play=__require("src/shared/passport-play.js"),PlayUI=__require("src/client/play-passport.js"),Cal=__require("src/shared/passport-calendar.js");
 const X=__require("src/shared/passport-extra.js"),Share=__require("src/client/passport-share.js"),Maker=__require("src/client/passport-maker.js");
-const Drive={mount(node){node.innerHTML='<p class="pp-help">테스트 기록은 파일로 백업해 주세요. 공개 다이어리의 Google Drive 백업과 섞이지 않도록 연결을 분리했어요.</p>';return ()=>{};}},ConcertDiary=__require("src/client/concert-diary.js");
+const Drive={mount(node){node.innerHTML='<p class="pp-help">기록은 파일로 백업하고 복원할 수 있어요.</p>';return ()=>{};}},ConcertDiary=__require("src/client/concert-diary.js");
 const app=document.getElementById('passportApp'),status=document.getElementById('ppStatus');
 const catalog=JSON.parse(document.getElementById('passportCatalog').textContent),E=P.esc;
 let makerCleanup=null,driveCleanup=null,importRequest=0;
@@ -144,7 +144,7 @@ window.addEventListener('pageshow',event=>{
 });
 window.addEventListener('storage',e=>{if(e.key!==P.KEY)return;if(dirty){say('다른 창에서 수첩이 변경됐어요. 작성 중인 내용을 복사한 뒤 새로고침해 주세요.');return;}try{store=P.storage(localStorage);state=store.get();render();say('다른 화면에서 저장한 기록을 반영했어요.');}catch{say('변경된 기록을 읽지 못했어요. 새로고침해 주세요.');}});
 try{if(location.hash.startsWith('#view=')){viewShare(location.hash.slice(6));}else{store=P.storage(localStorage);state=store.get();render();}}catch(e){say('저장소를 열지 못했습니다. 기존 기록을 덮어쓰지 않았어요.');app.innerHTML=UI.empty('기록을 불러오지 못했어요','브라우저 저장 설정을 확인해 주세요. 기존 기록은 보존했어요.','다시 시도','retry')+'<section class="pp-panel"><h2>기록 보호를 위해 수첩을 멈췄어요.</h2><p>브라우저의 사이트 저장 허용 여부를 확인해 주세요. 저장 내용이 손상된 경우 원본을 먼저 내려받아 보관할 수 있습니다.</p><button id="ppRecover">저장 원본 내려받기</button></section>';document.getElementById('ppRecover').onclick=()=>{try{const raw=localStorage.getItem(P.KEY);if(raw)download(new Blob([raw],{type:'text/plain'}),'seeya-renewal-passport-recovery.txt');else say('저장된 원본이 없습니다.');}catch{say('저장소에 접근할 수 없습니다. 브라우저 설정을 확인해 주세요.');}};}
-document.getElementById('ppOffline').textContent='리뉴얼 테스트는 온라인에서 확인해 주세요.';
+document.getElementById('ppOffline').textContent='인터넷에 연결한 상태에서 이용해 주세요.';
  document.querySelector('.pp-tabs').addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();const action=()=>go(new URL(a.href).hash);if(dirty)confirmDiscard(action);else action();});
 
 },

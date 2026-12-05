@@ -50,7 +50,7 @@
       else link.removeAttribute('aria-current');
     });
     document.querySelector('[data-page-label]').textContent = selected.label;
-    document.title = `${selected.label} · 리뉴얼 테스트 | 씨야 아카이브`;
+    document.title = `${selected.label} | 씨야 아카이브`;
     const note = document.querySelector('.sa-preview-note');
     if (note && key && !document.body.dataset.screen) note.innerHTML = '<strong>' + selected.label + ' · 다음 단계 준비 중</strong><p>아직 새 본문을 연결하지 않은 메뉴예요. 왼쪽 또는 전체 메뉴에서 홈·기록 찾기·일정·멤버·히스토리·음악·라디오를 살펴보세요.</p>';
     const quickKeys = ['home', 'archive', 'calendar'];

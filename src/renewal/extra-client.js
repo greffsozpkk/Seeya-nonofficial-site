@@ -44,7 +44,8 @@ if(screen==='gallery'){
 if(screen==='fans'){const script=document.createElement('script');script.src='https://www.instagram.com/embed.js';script.async=true;script.onload=()=>window.instgrm?.Embeds?.process();document.head.append(script);}
 const tabs=[...document.querySelectorAll('[data-panel]')];
 function panel(id){const selected=tabs.find(b=>b.dataset.panel===id)||tabs[0];if(!selected)return;tabs.forEach(b=>{b.setAttribute('aria-selected',String(b===selected));b.tabIndex=b===selected?0:-1;});document.querySelectorAll('[data-panel-body]').forEach(p=>p.hidden=p.id!==selected.dataset.panel);}
-panel(new URLSearchParams(location.search).get('tab'));
+panel(new URLSearchParams(location.search).get('tab')||document.querySelector('[data-default-about-panel]')?.dataset.defaultAboutPanel);
+if(screen==='about')require('./about-client');
 tabs.forEach((b,i)=>{b.onclick=()=>{panel(b.dataset.panel);UI.query({tab:b.dataset.panel});};b.onkeydown=e=>{const delta=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!delta&&e.key!=='Home'&&e.key!=='End')return;e.preventDefault();const next=e.key==='Home'?tabs[0]:e.key==='End'?tabs.at(-1):tabs[(i+delta+tabs.length)%tabs.length];next.click();next.focus();};});
 $('term-search')?.addEventListener('input',e=>{const q=e.target.value.trim().normalize('NFKC').toLowerCase();let n=0;document.querySelectorAll('[data-term]').forEach(t=>{t.hidden=!t.dataset.term.normalize('NFKC').includes(q);if(!t.hidden)n++;});$('term-count').textContent=n+'개의 표현';UI.query({q:e.target.value});});
 if($('term-search')){$('term-search').value=new URLSearchParams(location.search).get('q')||'';$('term-search').dispatchEvent(new Event('input'));}

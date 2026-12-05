@@ -266,3 +266,10 @@
   .radio-player-panel { padding: var(--space-4); }
   .radio-bottom { gap: var(--space-2); }
 }
+
+/* Keep the artist wordmark inside the photograph; site chrome uses the archive logo. */
+.sa-home-visual{position:relative;min-width:0;margin:0;overflow:hidden;border-radius:var(--radius-lg);isolation:isolate;}
+.sa-home-visual .sa-home-photo{display:block;}
+.sa-home-visual::after{content:'';position:absolute;inset:65% 0 0;background:linear-gradient(transparent,color-mix(in srgb,var(--ink) 45%,transparent));pointer-events:none;}
+.sa-home-photo-logo{position:absolute;left:var(--space-5);bottom:var(--space-5);width:36%;max-width:180px;height:auto;color:var(--on-plum-muted);z-index:1;pointer-events:none;}
+@media(max-width:850px){.sa-home-visual{order:1;}.sa-home-photo-logo{left:var(--space-4);bottom:var(--space-4);}}

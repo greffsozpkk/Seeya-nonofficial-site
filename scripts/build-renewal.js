@@ -11,6 +11,7 @@ Object.assign(pages,require('../src/renewal/extra-pages'));
 const library=require('../src/renewal/library-pages');
 for(const key of Object.keys(library.paths))pages[key]=library[key];
 const adapters=require('../src/renewal/feature-adapters');
+const releaseCopy=require('../src/renewal/release-copy');
 const play=require('../src/renewal/play');pages.play=play.play;
 const {completed}=require('../src/renewal/navigation'), {calendar}=require('../src/renewal/model');
 const allRows=JSON.parse(read('data/archive.json')), today=calendar.koreaDate();
@@ -26,6 +27,7 @@ fs.mkdirSync(path.join(output,'assets'),{recursive:true});
 fs.writeFileSync(path.join(output,'assets/seeya-logo.png'),Buffer.from(logo[1],'base64'));
 for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','client.js','play.css','play-entry.css','play-client.js','play-runtime.js','play-frame.css','review.css','ui.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
 for(const name of fs.readdirSync(path.join(root,'src/renewal/assets')))fs.copyFileSync(path.join(root,'src/renewal/assets',name),path.join(output,'assets',name));
+fs.writeFileSync(path.join(output,'assets/footer-client.js'),read('assets/visitor-count.js'));
 const svg=d=>`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const icons={'▶':svg('m8 5 11 7-11 7z'),'❚❚':svg('M8 5v14M16 5v14'),'↶':svg('M4 5v6h6M4 11a8 8 0 1 1 2 8'),'↷':svg('M20 5v6h-6M20 11a8 8 0 1 0-2 8'),'♫':svg('M9 18V5l10-2v13M9 18a3 3 0 1 1-3-3h3M19 16a3 3 0 1 1-3-3h3'),'◖◗':svg('M4 14v-3a8 8 0 0 1 16 0v3M4 12H2v8h4v-8zM20 12h2v8h-4v-8z'),'⌕':svg('M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6'),'ıllı':svg('M4 9v6M9 4v16M14 7v10M19 10v4')};
 function adaptRadio(source){
@@ -36,7 +38,7 @@ function adaptRadio(source){
 }
 function bundle(entry,transform=s=>s){
  const modules=new Map();
- function visit(file){if(modules.has(file))return;modules.set(file,'');let source=read(file);if(file.endsWith('.json'))source='module.exports='+JSON.stringify(JSON.parse(source))+';';else source=transform(source).replace(/require\(['"]([^'"]+)['"]\)/g,(_,ref)=>{if(!ref.startsWith('.'))throw Error('Only local modules supported');let dep=path.posix.normalize(path.posix.join(path.posix.dirname(file),ref));if(!path.posix.extname(dep))dep+='.js';if(dep.startsWith('../'))throw Error('Module outside project');visit(dep);return '__require('+JSON.stringify(dep)+')';});modules.set(file,source);}
+ function visit(file){if(modules.has(file))return;modules.set(file,'');let source=read(file);if(file.endsWith('.json'))source='module.exports='+JSON.stringify(JSON.parse(source))+';';else source=releaseCopy(transform(source)).replace(/require\(['"]([^'"]+)['"]\)/g,(_,ref)=>{if(!ref.startsWith('.'))throw Error('Only local modules supported');let dep=path.posix.normalize(path.posix.join(path.posix.dirname(file),ref));if(!path.posix.extname(dep))dep+='.js';if(dep.startsWith('../'))throw Error('Module outside project');visit(dep);return '__require('+JSON.stringify(dep)+')';});modules.set(file,source);}
  visit(entry);return `(function(){'use strict';const modules={${[...modules].map(([id,s])=>JSON.stringify(id)+':function(module,exports,__require){\n'+s+'\n}').join(',\n')}};const cache={};function __require(id){if(cache[id])return cache[id].exports;const m=cache[id]={exports:{}};modules[id](m,m.exports,__require);return m.exports;}__require(${JSON.stringify(entry)});})();`;
 }
 fs.writeFileSync(path.join(output,'assets/play-client.js'),require('../src/renewal/preview-boundary').storage(read('src/renewal/play-client.js')));
@@ -49,11 +51,11 @@ const examBanks=require('../src/shared/exam').banks;
 diaryCatalog.playFormats={lyrics:{total:10,maxScore:10},exam:{total:examBanks[0].questions.length,maxScore:examBanks[0].questions.length*examBanks[0].points}};
 const boundary=require('../src/renewal/preview-boundary'),testLinks=boundary.links;
 pages.map=()=>adapters.mapIcons(testLinks(require('../src/pages/map')(allRows)));
-pages.diary=()=>testLinks(require('../src/pages/passport')(diaryCatalog)).replace(/<h1>[\s\S]*?<\/h1>/,'<h1>씨야 다이어리</h1>').replace('<section class="passport-page">','<section class="passport-page"><aside class="sa-preview-note"><b>테스트 다이어리</b><p>공개 다이어리와 별도로 저장해요. 기존 기록은 바꾸지 않아요. 이 화면에서는 파일 백업·복원을 이용해 주세요.</p></aside>');
+pages.diary=()=>testLinks(require('../src/pages/passport')(diaryCatalog)).replace(/<h1>[\s\S]*?<\/h1>/,'<h1>씨야 다이어리</h1>').replace(' Google Drive 백업은 선택해서 연결할 수 있습니다.','');
 function diaryTransform(source){
  source=boundary.storage(testLinks(source));
- source=source.replace("const Drive=require('./diary-drive'),",`const Drive={mount(node){node.innerHTML='<p class="pp-help">테스트 기록은 파일로 백업해 주세요. 공개 다이어리의 Google Drive 백업과 섞이지 않도록 연결을 분리했어요.</p>';return ()=>{};}},`);
- source=source.replace(/^if\('serviceWorker' in navigator[\s\S]*?;\s*$/m,"document.getElementById('ppOffline').textContent='리뉴얼 테스트는 온라인에서 확인해 주세요.';");
+ source=source.replace("const Drive=require('./diary-drive'),",`const Drive={mount(node){node.innerHTML='<p class="pp-help">기록은 파일로 백업하고 복원할 수 있어요.</p>';return ()=>{};}},`);
+ source=source.replace(/^if\('serviceWorker' in navigator[\s\S]*?;\s*$/m,"document.getElementById('ppOffline').textContent='인터넷에 연결한 상태에서 이용해 주세요.';");
  return source;
 }
 fs.writeFileSync(path.join(output,'assets/map-client.js'),bundle('src/client/seeya-map.js',s=>adapters.map(testLinks(s))));
@@ -63,6 +65,7 @@ function tokenCss(source){return source.replace(/#[a-f0-9]{3,8}\b/gi,hex=>{let s
 fs.writeFileSync(path.join(output,'assets/map.css'),adapters.typeCss(tokenCss(read('src/styles/seeya-map.css'))));
 const fonts=[['Passport Dodum','GowunDodum-Regular','passport-fonts',400],['Passport Batang','GowunBatang-Regular','passport-fonts',400],['Passport Pen','NanumPenScript-Regular','passport-fonts',400],['Concert Jua','Jua-Regular','concert-fonts',400],['Concert Yeon Sung','YeonSung-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Regular','concert-fonts',400],['Concert Gaegu','Gaegu-Bold','concert-fonts',700]];
 const fontCss=fonts.map(([family,name,folder,weight])=>{fs.copyFileSync(path.join(root,'src/vendor',folder,name+'.woff2'),path.join(output,'assets',name+'.woff2'));return `@font-face{font-family:'${family}';src:url('/renewal/test/assets/${name}.woff2') format('woff2');font-weight:${weight};font-display:swap}`;}).join('\n');
+fs.writeFileSync(path.join(output,'assets/about.css'),fontCss+'\n'+tokenCss(read('src/styles/letter.css')).replaceAll('#seeya-makers-letter h1','#seeya-makers-letter h2')+'\n'+tokenCss(read('src/styles/notifications.css'))+'\n'+read('src/renewal/support.css')+'\n'+read('src/renewal/about.css'));
 fs.writeFileSync(path.join(output,'assets/diary.css'),fontCss+'\n'+adapters.typeCss(tokenCss(read('src/styles/passport.css'))));
 fs.writeFileSync(path.join(output,'assets/library-client.js'),bundle('src/renewal/library-client.js',s=>library.links(s)));
 fs.writeFileSync(path.join(output,'assets/letters-client.js'),bundle('src/client/galaxy.js',s=>library.links(s).replaceAll('seeya-galaxy-prototype-v1','seeya-renewal-galaxy-v1').replaceAll('seeya-passport-','seeya-renewal-passport-').replaceAll('seeya-diary-','seeya-renewal-diary-')));
@@ -72,17 +75,20 @@ fs.writeFileSync(path.join(output,'assets/letters.css'),read('src/styles/galaxy.
 function writePage(target,html){
  if(target!=='home/test/index.html'&&!target.startsWith('renewal/test/'))throw Error('Refusing public output: '+target);
  if(target==='home/test/index.html'&&fs.existsSync(path.join(root,target))&&!fs.existsSync(path.join(root,'validation/renewal/home-test-before-stage2.html')))fs.copyFileSync(path.join(root,target),path.join(root,'validation/renewal/home-test-before-stage2.html'));
+ html=releaseCopy(html);
  html=html.replace(/\/renewal\/test\/assets\/[\w.-]+\.(css|js)(?=")/g,url=>url+'?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,url))).digest('hex').slice(0,10));
  fs.mkdirSync(path.dirname(path.join(root,target)),{recursive:true});fs.writeFileSync(path.join(root,target),html);
 }
-writePage('renewal/test/index.html',render({rows:[...rows].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6),total:rows.length}));
-for(const key of completed){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
+writePage('renewal/test/index.html',render({key:'home',content:testLinks(pages.home({rows,allRows,events,today,hero,diaryCatalog})),script:'pages-client.js'}));
+for(const key of completed){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:key==='about'?'about.css':key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
 for(const song of require('../src/shared/stage-data').songs){writePage(`renewal/test/music/stages/${song.id}/index.html`,render({key:'stages',content:library.song(song.id,allRows),script:'library-client.js',featureCss:'library.css'}));}
 for(const game of play.games){
  const base=`renewal/test/play/${game.id}/`;
  let entry=render({key:'play',content:play.entry(game),script:'play-client.js',featureCss:'play.css'});
- entry=entry.replace(/<title>[^<]*<\/title>/,`<title>${game.title} · SEEYA PLAY 리뉴얼 테스트</title>`);
+ entry=entry.replace(/<title>[^<]*<\/title>/,`<title>${game.title} · SEEYA PLAY</title>`);
  writePage(base+'index.html',entry);
+ // The former layout-only URL now opens the working exam entry as well.
+ if(game.id==='exam')writePage(base+'layout-preview/index.html',entry);
  // Keep gameplay/result logic and CSS; preview copies change only routes and storage keys.
  let runtime=read(`game/${game.id}/index.html`);
  runtime=runtime.replace(/<script\b[^>]*src="[^\"]*(?:googletagmanager|analytics|visitor-count|\/pwa\.|\/offline\.)[^\"]*"[^>]*>[\s\S]*?<\/script>/g,'')
@@ -95,7 +101,7 @@ for(const game of play.games){
  if(game.id==='worldcup')runtime=runtime.replace(/(<script type="application\/json" id="worldcupData">)([\s\S]*?)(<\/script>)/,(_,a,json,b)=>{const d=JSON.parse(json);d.stats.environment='test';return a+JSON.stringify(d).replace(/</g,'\\u003c')+b;});
  runtime=boundary.storage(testLinks(runtime));
  runtime=runtime.replace(/(<script\b[^>]*src=")(\/assets\/[^"?]+\.js)([^"]*")/g,(_,start,url,end)=>{
-  const name='game-'+path.basename(url),code=boundary.storage(testLinks(require('../src/renewal/concert-adapter')(read(url.slice(1)))));
+  const name='game-'+path.basename(url),code=releaseCopy(boundary.storage(testLinks(require('../src/renewal/concert-adapter')(read(url.slice(1))))));
   fs.writeFileSync(path.join(output,'assets',name),code);
   return start+'/renewal/test/assets/'+name+end;
  });
