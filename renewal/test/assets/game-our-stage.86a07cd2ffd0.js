@@ -7,7 +7,7 @@ const baseModel=isTest?__require("src/shared/our-stage.js").forTest():__require(
 const M=__require("src/shared/our-stage-leisure.js")(__require("src/shared/our-stage-first-release.js")(__require("src/shared/our-stage-simple.js")(baseModel))),root=document.getElementById('ourStage');
 if(!root)return;
 const testTools=isTest?__require("src/shared/our-stage-test-tools.js")(M):null;
-const checkpointKey='seeya-renewal-our-stage-before-test-jump-v1';
+const checkpointKey='seeya-our-stage-before-test-jump-v1';
 const $=q=>root.querySelector(q),art='/images/game/our-stage/';
 const optimizedImages=__require("src/data/our-stage-optimized-images.json");
 const optimized=html=>html.replace(/\/images\/game\/our-stage\/[^\s"'<>]+\.png/g,path=>optimizedImages[path]||path);
@@ -525,9 +525,9 @@ if(isTest&&motions[new URLSearchParams(location.search).get('stagePreview')])mot
 'use strict';
 module.exports=function(pathname){
  const isTest=pathname.replace(/\/$/,'')==='/renewal/test/play/our-stage/test';
- return {isTest,key:isTest?'seeya-renewal-our-stage-local-v1':'seeya-renewal-our-stage-public-v1',
- outfitKey:isTest?'seeya-renewal-our-stage-outfit-v1':'seeya-renewal-our-stage-public-outfit-v1',
- connectKey:isTest?'seeya-renewal-our-stage-connect-v1':'seeya-renewal-our-stage-public-connect-v1'};
+ return {isTest,key:isTest?'seeya-our-stage-local-v1':'seeya-our-stage-public-v1',
+ outfitKey:isTest?'seeya-our-stage-outfit-v1':'seeya-our-stage-public-outfit-v1',
+ connectKey:isTest?'seeya-our-stage-connect-v1':'seeya-our-stage-public-connect-v1'};
 };
 
 },
@@ -2737,7 +2737,7 @@ module.exports=function tile(c){
 },
 "src/client/our-stage-connect.js":function(module,exports,__require){
 'use strict';
-module.exports=function({root,sprite,styles,esc,key='seeya-renewal-our-stage-connect-v1'}){
+module.exports=function({root,sprite,styles,esc,key='seeya-our-stage-connect-v1'}){
  const G=__require("src/shared/our-stage-connect.js");
  let game=null,selected=null,highlight=[],path=null,pathUntil=0,paused=true,last=0,saveAt=0,resetAsked=false,message='',storageFailed=false;
  try{const raw=localStorage.getItem(key);if(raw){const parsed=JSON.parse(raw);if(G.valid(parsed))game=parsed;else message='저장된 판을 읽지 못했어요. 새 판으로 시작해 주세요.';}}catch{message='저장된 판을 불러오지 못했어요. 이 화면에서 새 판을 시작할 수 있어요.';}

@@ -1,4 +1,4 @@
-// Test-only presentation boundary. Gameplay and original CSS are preserved; links and storage are isolated.
+// Test-only presentation boundary. Gameplay and original CSS are preserved; navigation stays in the preview; public records and statistics are shared.
 (() => {
  'use strict';
  if(parent===window){document.getElementById('renewal-entry-style').disabled=true;return;}
@@ -81,7 +81,6 @@
   // its native typography until its existing disabled state signals completion.
   if(exportButton&&!exportButton.disabled){document.body.classList.remove('rp-exporting');exportButton=null;}
   if(!entry)readableText();
-  const opt=q('#wcJoinStats');if(entry&&opt&&!opt.dataset.previewDefault){opt.checked=false;opt.dataset.previewDefault='true';}
   const height=entry?Math.ceil(q('#app').offsetTop+q('#app').offsetHeight+32):0;
   const value=JSON.stringify({type:'renewal-game-state',entry,height});
   if(value!==last){last=value;parent.postMessage(JSON.parse(value),location.origin);}

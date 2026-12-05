@@ -4,7 +4,7 @@ const Brand=__require("src/data/passport-brand.json");
 const P=__require("src/shared/passport.js"),G=__require("src/shared/passport-goods.js");
 const attachPicker=__require("src/client/passport-picker.js"),Play=__require("src/shared/passport-play.js"),PlayUI=__require("src/client/play-passport.js"),Cal=__require("src/shared/passport-calendar.js");
 const X=__require("src/shared/passport-extra.js"),Share=__require("src/client/passport-share.js"),Maker=__require("src/client/passport-maker.js");
-const Drive={mount(node){node.innerHTML='<p class="pp-help">기록은 파일로 백업하고 복원할 수 있어요.</p>';return ()=>{};}},ConcertDiary=__require("src/client/concert-diary.js");
+const Drive=__require("src/client/diary-drive.js"),ConcertDiary=__require("src/client/concert-diary.js");
 const app=document.getElementById('passportApp'),status=document.getElementById('ppStatus');
 const catalog=JSON.parse(document.getElementById('passportCatalog').textContent),E=P.esc;
 let makerCleanup=null,driveCleanup=null,importRequest=0;
@@ -14,7 +14,7 @@ const UI=window.RenewalUI,q=new URLSearchParams(location.search);
  UI.watch('passportApp',{reset:()=>{if(state.entries.length){filterKind='';filterYear='';filterMember='';filterStatus='';page=1;home();}else go('#new');}});
  const say=s=>{status.textContent=s;};
 function backupReminder(){
- try{const key='seeya-renewal-diary-backup-snapshot',current=JSON.stringify({profile:state.profile,entries:state.entries.map(e=>[e.entryId,e.updatedAt])}),prior=JSON.parse(localStorage.getItem(key)||'null'),snooze=localStorage.getItem('seeya-renewal-diary-backup-snooze');if(snooze===current)return '';const old=new Map(prior?.entries||[]);const changed=state.entries.filter(e=>old.get(e.entryId)!==e.updatedAt).length+(prior?.entries||[]).filter(([id])=>!state.entries.some(e=>e.entryId===id)).length+(prior&&JSON.stringify(prior.profile)!==JSON.stringify(state.profile)?1:0);if(changed<5)return '';return '<aside class="pp-backup-reminder"><strong>새 기록과 변경 사항이 쌓였어요. 백업해 둘까요?</strong><p>이 브라우저에만 저장됩니다. 마지막 백업 요청 이후 변경 '+changed+'건 · 파일이 실제 저장됐는지도 확인해 주세요.</p><div class="pp-actions"><button data-action="backup">백업 파일 저장</button><button data-action="backup-later">다음에</button></div></aside>';}catch{return '';}
+ try{const key='seeya-diary-backup-snapshot',current=JSON.stringify({profile:state.profile,entries:state.entries.map(e=>[e.entryId,e.updatedAt])}),prior=JSON.parse(localStorage.getItem(key)||'null'),snooze=localStorage.getItem('seeya-diary-backup-snooze');if(snooze===current)return '';const old=new Map(prior?.entries||[]);const changed=state.entries.filter(e=>old.get(e.entryId)!==e.updatedAt).length+(prior?.entries||[]).filter(([id])=>!state.entries.some(e=>e.entryId===id)).length+(prior&&JSON.stringify(prior.profile)!==JSON.stringify(state.profile)?1:0);if(changed<5)return '';return '<aside class="pp-backup-reminder"><strong>새 기록과 변경 사항이 쌓였어요. 백업해 둘까요?</strong><p>이 브라우저에만 저장됩니다. 마지막 백업 요청 이후 변경 '+changed+'건 · 파일이 실제 저장됐는지도 확인해 주세요.</p><div class="pp-actions"><button data-action="backup">백업 파일 저장</button><button data-action="backup-later">다음에</button></div></aside>';}catch{return '';}
 }
 function backupSnapshot(){return JSON.stringify({profile:state.profile,entries:state.entries.map(e=>[e.entryId,e.updatedAt])});}
 
@@ -117,13 +117,13 @@ function simplifyEditor(f,e){
  f.addEventListener('input',()=>{f.querySelectorAll('.pp-field-error').forEach(n=>n.remove());f.querySelectorAll('[aria-invalid]').forEach(n=>{n.removeAttribute('aria-invalid');n.removeAttribute('aria-describedby');});});
 }
 function editProfile(){const p=state.profile;app.innerHTML=linkBack()+`<section class="pp-panel pp-settings"><h2>나의 신분 카드</h2><form id="ppProfile" class="pp-form-grid">${field('닉네임','nickname',p.nickname,'maxlength="30"')}${field('처음 좋아한 날','since',p.since,'placeholder="2006 또는 2006-03-12" maxlength="10"')}<p class="pp-help pp-wide">데뷔일인 2006년 3월 12일부터 오늘까지 입력할 수 있어요.<br>2006년·2006년 3월처럼 날짜를 모르면 해당 연도나 월까지만 적어도 괜찮아요.</p><label class="pp-field"><span>카드 색</span><select name="color">${options([['rose','로즈'],['violet','바이올렛'],['teal','그린'],['ink','잉크']],p.color)}</select></label><label class="pp-field"><span>최애 멤버</span><select name="favMember">${options(Object.entries(P.MEMBERS),p.favMember)}</select></label><label class="pp-field"><span>최애 곡</span><select name="favSong">${options([['','선택 안 함'],...catalog.songs.map(s=>[s.title,s.title])],p.favSong)}</select></label>${field('응원 문구','motto',p.motto,'maxlength="120"')}<button class="pp-primary" type="submit">신분 카드 저장</button></form></section>`;const f=document.getElementById('ppProfile');f.addEventListener('input',()=>dirty=true);f.addEventListener('submit',e=>{e.preventDefault();try{const p=P.profile(Object.fromEntries(new FormData(f)));if(p.since>P.today().slice(0,p.since.length))throw Error('입덕일은 오늘 이전으로 입력해 주세요.');if(save({...state,profile:p})){go('');setTimeout(()=>say('신분 카드를 저장했어요.'),0);}}catch(e){say(e.message);}});}
-function settings(){let last='';try{last=localStorage.getItem('seeya-renewal-passport-backup-date')||'';}catch{}app.innerHTML=linkBack()+`<div class="pp-settings"><div id="ppPlayPreference"></div><div id="ppDriveBackup"></div><section class="pp-panel"><h2>기록을 안전하게 가져가기</h2><p>현재 이 브라우저에 ${state.entries.length}개의 기록이 있어요. 다른 기기에서는 아래 백업 파일을 가져와 이어 쓸 수 있습니다.</p><button data-action="backup" class="pp-primary">백업 파일 내려받기</button><p class="pp-help">마지막 백업 요청: ${E(last||'아직 없어요')}<br>다운로드 후 파일이 실제로 저장됐는지 확인해 주세요.</p><a href="/renewal/test/about/install/">홈 화면에 추가하는 방법 →</a></section><section class="pp-panel"><h2>백업 복원</h2><p>내용을 먼저 확인한 다음 적용합니다. 잘못된 파일은 기존 기록을 바꾸지 않습니다.</p><input id="ppImport" type="file" accept="application/json,.json" aria-label="백업 JSON 파일 선택"><div id="ppImportPreview"></div></section><section class="pp-panel pp-danger"><h2>이 브라우저의 수첩 비우기</h2><p>신분 카드와 모든 개인 기록을 삭제합니다. 먼저 백업을 내려받아 주세요.</p><label class="pp-field"><span>계속하려면 ‘삭제’를 입력하세요.</span><input id="ppDeleteAllText" autocomplete="off"></label><button data-action="delete-all">전체 삭제</button></section></div>`;PlayUI.mount(document.getElementById('ppPlayPreference'));driveCleanup=Drive.mount(document.getElementById('ppDriveBackup'),{getState:()=>state,onRestore:(value,name,id)=>{if(id!==importRequest)return false;showImport(value,name);},onRestoreStart:()=>{pendingImport=null;const p=document.getElementById('ppImportPreview');if(p)p.textContent='';return ++importRequest;},onBackedUp:snapshot=>{try{localStorage.setItem('seeya-renewal-diary-backup-snapshot',JSON.stringify({profile:snapshot.profile,entries:snapshot.entries.map(e=>[e.entryId,e.updatedAt])}));}catch{}}});document.getElementById('ppImport').addEventListener('change',async ev=>{const requestId=++importRequest;pendingImport=null;const preview=document.getElementById('ppImportPreview');preview.textContent='';const file=ev.target.files[0];if(!file)return;try{if(file.size>8*1024*1024)throw Error('8MB 이하의 백업 파일을 선택해 주세요.');const value=P.validate(JSON.parse(await file.text()));if(!preview.isConnected||requestId!==importRequest)return;showImport(value);}catch(e){say('가져오지 않았습니다. '+(e instanceof SyntaxError?'JSON 백업 파일을 확인해 주세요.':e.message));}});}
+function settings(){let last='';try{last=localStorage.getItem('seeya-passport-backup-date')||'';}catch{}app.innerHTML=linkBack()+`<div class="pp-settings"><div id="ppPlayPreference"></div><div id="ppDriveBackup"></div><section class="pp-panel"><h2>기록을 안전하게 가져가기</h2><p>현재 이 브라우저에 ${state.entries.length}개의 기록이 있어요. 다른 기기에서는 아래 백업 파일을 가져와 이어 쓸 수 있습니다.</p><button data-action="backup" class="pp-primary">백업 파일 내려받기</button><p class="pp-help">마지막 백업 요청: ${E(last||'아직 없어요')}<br>다운로드 후 파일이 실제로 저장됐는지 확인해 주세요.</p><a href="/renewal/test/about/install/">홈 화면에 추가하는 방법 →</a></section><section class="pp-panel"><h2>백업 복원</h2><p>내용을 먼저 확인한 다음 적용합니다. 잘못된 파일은 기존 기록을 바꾸지 않습니다.</p><input id="ppImport" type="file" accept="application/json,.json" aria-label="백업 JSON 파일 선택"><div id="ppImportPreview"></div></section><section class="pp-panel pp-danger"><h2>이 브라우저의 수첩 비우기</h2><p>신분 카드와 모든 개인 기록을 삭제합니다. 먼저 백업을 내려받아 주세요.</p><label class="pp-field"><span>계속하려면 ‘삭제’를 입력하세요.</span><input id="ppDeleteAllText" autocomplete="off"></label><button data-action="delete-all">전체 삭제</button></section></div>`;PlayUI.mount(document.getElementById('ppPlayPreference'));driveCleanup=Drive.mount(document.getElementById('ppDriveBackup'),{getState:()=>state,onRestore:(value,name,id)=>{if(id!==importRequest)return false;showImport(value,name);},onRestoreStart:()=>{pendingImport=null;const p=document.getElementById('ppImportPreview');if(p)p.textContent='';return ++importRequest;},onBackedUp:snapshot=>{try{localStorage.setItem('seeya-diary-backup-snapshot',JSON.stringify({profile:snapshot.profile,entries:snapshot.entries.map(e=>[e.entryId,e.updatedAt])}));}catch{}}});document.getElementById('ppImport').addEventListener('change',async ev=>{const requestId=++importRequest;pendingImport=null;const preview=document.getElementById('ppImportPreview');preview.textContent='';const file=ev.target.files[0];if(!file)return;try{if(file.size>8*1024*1024)throw Error('8MB 이하의 백업 파일을 선택해 주세요.');const value=P.validate(JSON.parse(await file.text()));if(!preview.isConnected||requestId!==importRequest)return;showImport(value);}catch(e){say('가져오지 않았습니다. '+(e instanceof SyntaxError?'JSON 백업 파일을 확인해 주세요.':e.message));}});}
 
 function showImport(value,source=''){const preview=document.getElementById('ppImportPreview');if(!preview)return;const r=P.review(state,value);pendingImport=value;preview.innerHTML=`<div class="pp-confirm"><p>새 기록 ${r.added}건 · 같은 ID ${r.conflicts}건 · 중복 의심 ${r.suspected}건</p><p>가져올 신분 카드: ${E(value.profile.nickname||'이름 없음')}</p><label class="pp-field"><span>같은 ID 처리</span><select id="ppImportMode"><option value="keep">현재 기록 유지</option><option value="replace">가져온 기록으로 교체</option></select></label><label><input id="ppImportProfile" type="checkbox"> 신분 카드도 가져오기</label><p class="pp-help">‘현재 기록 유지’는 같은 ID의 현재 내용을 그대로 두고 새 ID만 추가합니다. ‘가져온 기록으로 교체’는 같은 ID의 내용을 백업 내용으로 바꿉니다. 백업에 없는 현재 기록은 삭제하지 않습니다.<br>다른 ID의 중복 의심 기록은 합치지 않습니다. 적용 전 백업을 권장합니다.</p><button data-action="apply-import" class="pp-primary">확인한 내용 가져오기</button></div>`;if(source){const label=document.createElement('p');label.textContent='Drive 백업: '+source;preview.prepend(label);preview.scrollIntoView({behavior:'smooth',block:'start'});preview.querySelector('select')?.focus({preventScroll:true});}}
 function download(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
-function backup(){download(new Blob([JSON.stringify({...state,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'}),`seeya-renewal-passport-${P.today()}-${state.entries.length}entries.json`);try{localStorage.setItem('seeya-renewal-passport-backup-date',P.today());localStorage.setItem('seeya-renewal-diary-backup-snapshot',backupSnapshot());}catch{}say('백업 다운로드를 요청했어요. 파일 저장을 확인해 주세요.');}
+function backup(){download(new Blob([JSON.stringify({...state,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'}),`seeya-passport-${P.today()}-${state.entries.length}entries.json`);try{localStorage.setItem('seeya-passport-backup-date',P.today());localStorage.setItem('seeya-diary-backup-snapshot',backupSnapshot());}catch{}say('백업 다운로드를 요청했어요. 파일 저장을 확인해 주세요.');}
 function render(){say('');importRequest++;if(driveCleanup){driveCleanup();driveCleanup=null;}if(makerCleanup){makerCleanup();makerCleanup=null;}if(location.hash.startsWith('#view=')){viewShare(location.hash.slice(6));return;}document.querySelector('.pp-tabs').hidden=false;document.querySelectorAll('.pp-tabs a').forEach(a=>{const active=location.hash.startsWith('#make')?'#make':location.hash.startsWith('#new')?'#new':location.hash;const selected=new URL(a.href).hash===active;if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(P.beforeDebut(state.profile.since))say('기존 입덕일이 데뷔일 이전이에요. 신분 카드에서 날짜를 수정해 주세요. 기존 기록은 그대로 보관했습니다.');renderedHash=location.hash;if(exportURL){URL.revokeObjectURL(exportURL);exportURL='';}pendingImport=null;const h=location.hash.slice(1);if(h==='make'||h.startsWith('make=')||h.startsWith('make?'))makerCleanup=Maker(app,state,catalog,say,download,h.startsWith('make=')?h.slice(5):'',{month:new URLSearchParams(h.split('?')[1]||'').get('month'),dirty:v=>dirty=v});else if(h==='share')sharePage();else if(h==='month')monthPage();else if(h==='tour')app.innerHTML=linkBack()+tour();else if(h==='goods'){filterKind='goods';page=1;home();}else if(h==='settings')settings();else if(h==='profile')editProfile();else if(h==='new'||h.startsWith('new?'))editor(null,new URLSearchParams(h.split('?')[1]||''));else if(h.startsWith('edit=')){const e=state.entries.find(x=>x.entryId===h.slice(5));if(e)editor(e);else detail(h.slice(5));}else if(h.startsWith('entry='))detail(h.slice(6));else {if(!h&&filterKind==='goods')filterKind='';home();}}
-app.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||!store)return;if(b.dataset.complete){const row=state.entries.find(e=>e.entryId===b.dataset.complete);if(row&&save({...state,entries:state.entries.map(e=>e===row?{...e,status:'done',updatedAt:new Date().toISOString()}:e)})){render();say('완료한 기록으로 바꿨어요.');}return;}if(b.dataset.action==='copy-summary'){copyText(X.summaryText(state));return;}if(b.dataset.event){go('#new?event='+encodeURIComponent(b.dataset.event));return;}if(b.dataset.page){page=Number(b.dataset.page);home();return;}if(b.dataset.delete){if(save({...state,entries:state.entries.filter(x=>x.entryId!==b.dataset.delete)})){go('');setTimeout(()=>say('기록을 삭제했어요.'),0);}return;}switch(b.dataset.action){case 'backup-later':try{localStorage.setItem('seeya-renewal-diary-backup-snooze',backupSnapshot());}catch{}home();break;case 'view':listMode=!listMode;home();break;case 'show-delete':document.getElementById('ppDelete').hidden=false;break;case 'backup':backup();break;case 'delete-all':if(document.getElementById('ppDeleteAllText').value!=='삭제'){say('확인란에 ‘삭제’를 입력해 주세요.');break;}if(save(P.empty())){Maker.clearDraft();go('');setTimeout(()=>say('이 브라우저의 개인 수첩을 비웠어요.'),0);}break;case 'apply-import':if(pendingImport){try{const counts=P.review(state,pendingImport),replace=document.getElementById('ppImportMode').value==='replace',next=P.merge(state,pendingImport,replace,document.getElementById('ppImportProfile').checked);if(save(next)){go('');setTimeout(()=>say('새 기록 '+counts.added+'건 추가 · 기존 기록 '+counts.conflicts+'건 '+(replace?'교체':'유지')+' · 다른 ID의 기록은 유지했어요.'),0);}}catch(e){say(e.message);}}break;}});
+app.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||!store)return;if(b.dataset.complete){const row=state.entries.find(e=>e.entryId===b.dataset.complete);if(row&&save({...state,entries:state.entries.map(e=>e===row?{...e,status:'done',updatedAt:new Date().toISOString()}:e)})){render();say('완료한 기록으로 바꿨어요.');}return;}if(b.dataset.action==='copy-summary'){copyText(X.summaryText(state));return;}if(b.dataset.event){go('#new?event='+encodeURIComponent(b.dataset.event));return;}if(b.dataset.page){page=Number(b.dataset.page);home();return;}if(b.dataset.delete){if(save({...state,entries:state.entries.filter(x=>x.entryId!==b.dataset.delete)})){go('');setTimeout(()=>say('기록을 삭제했어요.'),0);}return;}switch(b.dataset.action){case 'backup-later':try{localStorage.setItem('seeya-diary-backup-snooze',backupSnapshot());}catch{}home();break;case 'view':listMode=!listMode;home();break;case 'show-delete':document.getElementById('ppDelete').hidden=false;break;case 'backup':backup();break;case 'delete-all':if(document.getElementById('ppDeleteAllText').value!=='삭제'){say('확인란에 ‘삭제’를 입력해 주세요.');break;}if(save(P.empty())){Maker.clearDraft();go('');setTimeout(()=>say('이 브라우저의 개인 수첩을 비웠어요.'),0);}break;case 'apply-import':if(pendingImport){try{const counts=P.review(state,pendingImport),replace=document.getElementById('ppImportMode').value==='replace',next=P.merge(state,pendingImport,replace,document.getElementById('ppImportProfile').checked);if(save(next)){go('');setTimeout(()=>say('새 기록 '+counts.added+'건 추가 · 기존 기록 '+counts.conflicts+'건 '+(replace?'교체':'유지')+' · 다른 ID의 기록은 유지했어요.'),0);}}catch(e){say(e.message);}}break;}});
 app.addEventListener('change',e=>{if(e.target.id==='ppStatusFilter'){filterStatus=e.target.value;page=1;home();}if(e.target.id==='ppMemberFilter'){filterMember=e.target.value;page=1;home();}if(e.target.id==='ppKindFilter'){filterKind=e.target.value;page=1;home();}if(e.target.id==='ppYearFilter'){filterYear=e.target.value;page=1;home();}});
 function confirmDiscard(leave){
  if(document.getElementById('ppDiscard'))return;
@@ -143,7 +143,7 @@ window.addEventListener('pageshow',event=>{
  catch{say('저장한 기록을 다시 불러오지 못했어요. 새로고침해 주세요.');}
 });
 window.addEventListener('storage',e=>{if(e.key!==P.KEY)return;if(dirty){say('다른 창에서 수첩이 변경됐어요. 작성 중인 내용을 복사한 뒤 새로고침해 주세요.');return;}try{store=P.storage(localStorage);state=store.get();render();say('다른 화면에서 저장한 기록을 반영했어요.');}catch{say('변경된 기록을 읽지 못했어요. 새로고침해 주세요.');}});
-try{if(location.hash.startsWith('#view=')){viewShare(location.hash.slice(6));}else{store=P.storage(localStorage);state=store.get();render();}}catch(e){say('저장소를 열지 못했습니다. 기존 기록을 덮어쓰지 않았어요.');app.innerHTML=UI.empty('기록을 불러오지 못했어요','브라우저 저장 설정을 확인해 주세요. 기존 기록은 보존했어요.','다시 시도','retry')+'<section class="pp-panel"><h2>기록 보호를 위해 수첩을 멈췄어요.</h2><p>브라우저의 사이트 저장 허용 여부를 확인해 주세요. 저장 내용이 손상된 경우 원본을 먼저 내려받아 보관할 수 있습니다.</p><button id="ppRecover">저장 원본 내려받기</button></section>';document.getElementById('ppRecover').onclick=()=>{try{const raw=localStorage.getItem(P.KEY);if(raw)download(new Blob([raw],{type:'text/plain'}),'seeya-renewal-passport-recovery.txt');else say('저장된 원본이 없습니다.');}catch{say('저장소에 접근할 수 없습니다. 브라우저 설정을 확인해 주세요.');}};}
+try{if(location.hash.startsWith('#view=')){viewShare(location.hash.slice(6));}else{store=P.storage(localStorage);state=store.get();render();}}catch(e){say('저장소를 열지 못했습니다. 기존 기록을 덮어쓰지 않았어요.');app.innerHTML=UI.empty('기록을 불러오지 못했어요','브라우저 저장 설정을 확인해 주세요. 기존 기록은 보존했어요.','다시 시도','retry')+'<section class="pp-panel"><h2>기록 보호를 위해 수첩을 멈췄어요.</h2><p>브라우저의 사이트 저장 허용 여부를 확인해 주세요. 저장 내용이 손상된 경우 원본을 먼저 내려받아 보관할 수 있습니다.</p><button id="ppRecover">저장 원본 내려받기</button></section>';document.getElementById('ppRecover').onclick=()=>{try{const raw=localStorage.getItem(P.KEY);if(raw)download(new Blob([raw],{type:'text/plain'}),'seeya-passport-recovery.txt');else say('저장된 원본이 없습니다.');}catch{say('저장소에 접근할 수 없습니다. 브라우저 설정을 확인해 주세요.');}};}
 document.getElementById('ppOffline').textContent='인터넷에 연결한 상태에서 이용해 주세요.';
  document.querySelector('.pp-tabs').addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();const action=()=>go(new URL(a.href).hash);if(dirty)confirmDiscard(action);else action();});
 
@@ -154,7 +154,7 @@ module.exports={"logo":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA1IAAADPCA
 "src/shared/passport.js":function(module,exports,__require){
 'use strict';
 const G=__require("src/shared/passport-goods.js"),Play=__require("src/shared/passport-play.js"),Concert=__require("src/shared/concert-diary.js");
-const KEY='seeya-renewal-passport-v1';
+const KEY='seeya-passport-v1';
 const DEBUT='2006-03-12';
 const defaultStatus=(date,day=today())=>date&&date<day.slice(0,date.length)?'done':'planned';
 const beforeDebut=since=>!!since&&since<DEBUT.slice(0,since.length);
@@ -319,7 +319,7 @@ function mount(host,record=null){
  async function save(){
   if(!record||busy)return;busy=true;if(button)button.disabled=true;
   try{
-   const task=()=>S.save(localStorage,record),saved=navigator.locks?await navigator.locks.request('seeya-renewal-passport-save',task):task();
+   const task=()=>S.save(localStorage,record),saved=navigator.locks?await navigator.locks.request('seeya-passport-save',task):task();
    status.textContent=saved.already?'이미 저장한 결과입니다.':'다이어리에 결과를 저장했어요.';
    const a=host.querySelector('a');a.href='/renewal/test/diary/#entry='+encodeURIComponent(saved.id);a.textContent='저장한 기록 보기 →';
    if(button)button.textContent='저장 완료';
@@ -335,7 +335,7 @@ module.exports={mount,result:S.result};
 "src/shared/passport-play-save.js":function(module,exports,__require){
 'use strict';
 const P=__require("src/shared/passport.js"),Play=__require("src/shared/passport-play.js");
-const PREF='seeya-renewal-passport-play-auto-v1';
+const PREF='seeya-passport-play-auto-v1';
 const enabled=adapter=>adapter.getItem(PREF)==='true';
 const preference=(adapter,value)=>adapter.setItem(PREF,value?'true':'false');
 function result(id,details,at=new Date()){
@@ -1237,7 +1237,7 @@ const Brand=__require("src/data/passport-brand.json");
 const Viewport=__require("src/client/passport-viewport.js");
 const P=__require("src/shared/passport.js"),R=__require("src/shared/passport-image.js"),D=__require("src/shared/passport-image-edit.js"),E=P.esc;
 // Text/layout drafts stay in this tab; photo pixels never enter browser storage or a server.
-const DRAFT_KEY='seeya-renewal-diary-image-draft-v1';
+const DRAFT_KEY='seeya-diary-image-draft-v1';
 let memoryDraft=null,memoryPhotos=[];
 module.exports=function maker(app,state,catalog,say,download,entryId='',context={}){
  let recovered=memoryDraft;try{recovered ||= JSON.parse(sessionStorage.getItem(DRAFT_KEY)||'null');}catch{}
@@ -1560,6 +1560,143 @@ function moveBlock(kind,b,dx,dy){return {[kind+'X']:clamp((b.x-20+dx)/Math.max(1
 module.exports={moveBlock,movePhoto,moveMotto,resizePhoto};
 
 },
+"src/client/diary-drive.js":function(module,exports,__require){
+'use strict';
+const P=__require("src/shared/passport.js"),API=__require("src/client/diary-drive-api.js"),config=__require("src/data/diary-drive.json");
+const service=API.create(config.clientId,{fetch:(...args)=>fetch(...args)}),E=P.esc;
+let ready=false,loading=null,busy=false,notice='',files=[],next='',listed=false;
+const listeners=new Set(),refresh=()=>listeners.forEach(fn=>fn());
+const dateLabel=value=>{const d=new Date(value);return Number.isFinite(d.getTime())?d.toLocaleString('ko-KR'):'날짜 확인 필요';};
+function loadGoogle(){
+ if(window.google?.accounts?.oauth2)return Promise.resolve(window.google);
+ if(loading)return loading;
+ loading=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='https://accounts.google.com/gsi/client';script.async=true;script.referrerPolicy='no-referrer';let done=false;const finish=error=>{if(done)return;done=true;clearTimeout(timer);if(error){script.remove();loading=null;reject(error);}else resolve(window.google);};const timer=setTimeout(()=>finish(Error('Google 연결 화면을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.')),15000);script.onload=()=>finish(window.google?.accounts?.oauth2?null:Error('Google 연결을 준비하지 못했어요.'));script.onerror=()=>finish(Error('Google 연결 화면을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.'));document.head.append(script);});
+ return loading;
+}
+function mount(root,{getState,onRestore,onRestoreStart,onBackedUp}){
+ const configured=API.validClientId(config.clientId);
+ function render(){
+  if(!root.isConnected)return;
+  const account=service.account();let last=null;try{last=JSON.parse(localStorage.getItem('seeya-diary-drive-last')||'null');}catch{}
+  root.innerHTML=`<section class="pp-panel pp-drive"><div class="pp-drive-heading"><span class="pp-label">MY PRIVATE BACKUP</span><span class="pp-drive-badge">${!configured?'연결 준비 중':account?'연결됨':'선택 기능'}</span></div><h2>Google Drive에 백업</h2><p>내 구글 드라이브에 다이어리를 보관하고, 다른 기기에서도 백업을 불러올 수 있어요.</p><p class="pp-help">신분 카드와 모든 기록을 저장합니다. 메모·좌석·동행인·구매 금액도 포함돼요. 사진과 이미지 편집 초안은 포함되지 않습니다.</p>${!configured?'<div class="pp-drive-note">구글 연결을 준비하고 있어요. 지금은 아래의 파일 백업을 이용해 주세요.</div><button disabled>Google Drive 연결 준비 중</button>':`<div class="pp-drive-account">${account?`<b>${E(account.emailAddress)}</b><span>이 계정의 내 드라이브에 저장합니다.</span>`:'구글 연결은 선택 사항입니다. 연결하지 않아도 다이어리를 사용할 수 있어요.'}</div><div class="pp-actions">${account?`<button data-drive="backup" class="pp-primary" ${busy?'disabled':''}>지금 백업 (${getState().entries.length}개 기록)</button><button data-drive="list" ${busy?'disabled':''}>백업 목록 보기</button><button data-drive="disconnect" ${busy?'disabled':''}>이 창 연결 해제</button>`:`<button data-drive="connect" class="pp-primary" ${busy?'disabled':''}>${ready?'Google 계정 선택':'Google Drive 연결'}</button>`}</div>`}<p class="pp-drive-status" role="status" aria-live="polite">${E(notice)}</p>${last?`<p class="pp-help">이 브라우저에서 마지막 백업 성공: ${E(dateLabel(last.at))} · ${Number(last.count)||0}개 기록</p>`:''}<p class="pp-help">버튼을 눌러 백업한 시점의 기록을 날짜별 새 파일로 보관합니다. 자동 백업·기기 간 자동 동기화는 하지 않습니다. 새로고침하거나 연결 시간이 지나면 다시 연결해 주세요.</p><details class="pp-drive-details"><summary>백업과 개인정보 안내</summary><p>연결한 계정에 저장하며 사이트 운영자에게 기록을 보내지 않습니다. 백업 파일은 자동으로 공유하지 않습니다. 개인 Drive에서 파일을 직접 공유하면 그 파일의 내용도 상대방에게 전달됩니다.</p><p>이 창 연결 해제는 구글 계정 로그아웃이나 백업 삭제가 아닙니다. 접근 권한은 <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google 계정의 연결 관리</a>에서 취소할 수 있어요.</p><p><a href="/renewal/test/diary/privacy/">다이어리 개인정보 처리 안내</a></p></details>${account&&listed?`<div class="pp-drive-files"><h3>백업 목록</h3><p class="pp-help">이 사이트에서 해당 계정에 만든 백업을 최신순으로 표시해요. 예전 백업은 자동 삭제하지 않습니다. 불필요한 파일은 내 Drive에서 정리해 주세요.</p>${files.length?files.map((file,i)=>`<div class="pp-drive-file"><div><strong>${E(dateLabel(file.createdTime))}</strong><span>${E(file.appProperties?.entries||'?')}개 기록 · ${E(file.name)}</span></div><button data-drive="restore" data-index="${i}" ${busy?'disabled':''}>내용 확인</button></div>`).join(''):'<p>저장된 백업이 아직 없어요. 지금 백업으로 첫 기록을 보관해 보세요.</p>'}${next?`<button data-drive="more" ${busy?'disabled':''}>이전 백업 더 보기</button>`:''}</div>`:''}</section>`;
+ }
+ listeners.add(render);render();
+ async function act(ev){
+  const button=ev.target.closest('[data-drive]');if(!button||busy)return;
+  const action=button.dataset.drive;
+  if(action==='disconnect'){service.disconnect();files=[];next='';listed=false;notice='이 창의 연결을 해제했어요. 기록과 Drive 백업은 그대로 남아 있습니다.';refresh();return;}
+  if(navigator.onLine===false){notice='인터넷에 연결한 뒤 이용해 주세요. 기기에 저장한 기록은 그대로예요.';refresh();return;}
+  const selected=files[Number(button.dataset.index)];busy=true;notice=action==='backup'?'백업 파일을 저장하고 내용을 확인하고 있어요. 이 창을 닫지 마세요.':'불러오는 중이에요.';
+  // The OAuth popup must be requested synchronously from the account-selection click.
+  let connection;if(action==='connect'&&ready){try{connection=service.connect();}catch(e){connection=Promise.reject(e);}}
+  refresh();
+  try{
+   if(action==='connect'){
+    if(!ready){service.prepare(await loadGoogle());ready=true;notice='준비됐어요. ‘Google 계정 선택’을 눌러 연결해 주세요.';}
+    else{await connection;files=[];next='';listed=false;notice='계정을 연결했어요. 지금 백업하거나 기존 백업 목록을 확인해 주세요.';}
+   }else if(action==='backup'){
+    const snapshot=P.validate(getState()),result=await service.backup(snapshot);
+    try{localStorage.setItem('seeya-diary-drive-last',JSON.stringify({at:result.exportedAt,count:result.count}));}catch{}
+    onBackedUp(snapshot);notice=`${result.count}개 기록을 백업하고 저장 내용을 확인했어요.`;
+    files=[];next='';listed=false;
+   }else if(action==='list'||action==='more'){
+    const result=await service.list(action==='more'?next:'');files=action==='more'?[...files,...(result.files||[])]:result.files||[];next=result.nextPageToken||'';listed=true;notice='백업을 선택하면 적용 전에 내용을 확인할 수 있어요.';
+   }else if(action==='restore'){
+    const requestId=onRestoreStart();const value=await service.read(selected);
+    if(root.isConnected){notice=onRestore(value,selected.name,requestId)===false?'다른 백업 선택으로 이번 복원 확인을 취소했어요.':'아래 복원 확인란에서 내용을 확인하고 적용해 주세요.';}
+    else notice='백업 내용을 읽었지만 화면을 이동하여 복원 확인을 취소했어요. 다시 선택해 주세요.';
+   }
+  }catch(e){notice=e.message||'요청을 완료하지 못했어요. 기존 기록은 바뀌지 않았습니다.';if(!service.connected()){files=[];next='';listed=false;}}
+  finally{busy=false;refresh();}
+ }
+ root.addEventListener('click',act);
+ return ()=>{listeners.delete(render);root.removeEventListener('click',act);};
+}
+module.exports={mount};
+
+},
+"src/client/diary-drive-api.js":function(module,exports,__require){
+'use strict';
+const P=__require("src/shared/passport.js");
+const SCOPE='https://www.googleapis.com/auth/drive.file',MARKER='seeya-diary-v1',MAX_BYTES=8*1024*1024;
+const validClientId=id=>typeof id==='string'&&/^\d+-[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(id);
+// Credentials live only in this module instance, never in browser storage or URLs.
+function create(clientId,env){
+ let token='',expires=0,user=null,oauth=null,serial=0;
+ const now=()=>env.now?env.now():Date.now();
+ const connected=()=>!!token&&now()<expires;
+ const disconnect=()=>{serial++;token='';expires=0;user=null;};
+ const requireToken=()=>{if(!connected()){disconnect();throw Error('연결 시간이 지났어요. Google 계정을 다시 연결해 주세요.');}return token;};
+ async function request(url,options={}){
+  const u=new URL(url);if(u.origin!=='https://www.googleapis.com'||!/^\/(?:upload\/)?drive\/v3\//.test(u.pathname))throw Error('지원하지 않는 백업 주소입니다.');
+  const usedToken=requireToken(),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),45000);
+  try{
+   const response=await env.fetch(u.href,{...options,headers:{...options.headers,Authorization:'Bearer '+usedToken},credentials:'omit',cache:'no-store',redirect:'error',signal:controller.signal});
+   if(token!==usedToken)throw Error('연결 계정이 바뀌었어요. 다시 시도해 주세요.');
+   if(!response.ok){
+    if(response.status===401){disconnect();throw Error('연결 시간이 지났어요. Google 계정을 다시 연결해 주세요.');}
+    let reason='';try{reason=(await response.json()).error?.errors?.[0]?.reason||'';}catch{}
+    if(reason==='storageQuotaExceeded')throw Error('Google Drive 저장 공간이 부족해요. 공간을 확보한 뒤 다시 시도해 주세요.');
+    if(response.status===403)throw Error('Google Drive 접근을 허용하지 못했어요. 계정 권한이나 사이트 연결 설정을 확인해 주세요.');
+    if(response.status===404)throw Error('백업 파일을 찾지 못했어요. 삭제됐거나 다른 계정의 파일일 수 있어요.');
+    if(response.status===429||response.status>=500)throw Error('Google Drive가 잠시 응답하지 않아요. 조금 뒤 다시 시도해 주세요.');
+    throw Error('Google Drive 요청을 완료하지 못했어요. 다시 시도해 주세요.');
+   }
+   return response;
+  }catch(e){if(e.name==='AbortError'||e instanceof TypeError)throw Error('인터넷 연결이 끊겼거나 응답이 늦어요. 완료 여부를 목록에서 확인한 뒤 다시 시도해 주세요.');throw e;}finally{clearTimeout(timer);}
+ }
+ function prepare(google){
+  if(!validClientId(clientId))throw Error('Google Drive 연결을 준비 중입니다. 파일 백업을 이용해 주세요.');
+  oauth=google.accounts.oauth2;
+ }
+ function connect(){
+  if(!oauth)throw Error('Google 연결 화면을 먼저 준비해 주세요.');
+  disconnect();const attempt=serial;
+  return new Promise((resolve,reject)=>{
+   let settled=false;const finish=(error,value)=>{if(settled)return;settled=true;clearTimeout(timer);error?reject(error):resolve(value);};
+   const timer=setTimeout(()=>{if(serial===attempt)disconnect();finish(Error('연결 시간이 길어졌어요. 계정 선택 창을 닫고 다시 연결해 주세요.'));},120000);
+   let client;try{client=oauth.initTokenClient({client_id:clientId,scope:SCOPE,include_granted_scopes:false,
+    callback:async result=>{
+     if(settled||serial!==attempt)return;
+     if(result.error||!result.access_token||!oauth.hasGrantedAllScopes(result,SCOPE)){finish(Error('Google Drive 연결이 취소됐거나 저장 권한이 허용되지 않았어요.'));return;}
+     token=result.access_token;expires=now()+Math.max(0,Number(result.expires_in)*1000-60000);
+     try{const data=await (await request('https://www.googleapis.com/drive/v3/about?fields=user(displayName,emailAddress)')).json();if(settled||serial!==attempt)return;user=data.user;if(!user?.emailAddress)throw Error('연결된 계정을 확인하지 못했어요.');finish(null,{...user});}catch(e){if(serial===attempt)disconnect();finish(e);}
+    },error_callback:e=>finish(Error(e.type==='popup_failed_to_open'?'계정 선택 창이 차단됐어요. 팝업을 허용한 뒤 다시 연결해 주세요.':'Google 계정 연결을 취소했어요.'))});}catch{finish(Error('Google 연결 설정을 확인해 주세요.'));return;}
+   try{client.requestAccessToken({prompt:'select_account'});}catch{finish(Error('Google 계정 선택 창을 열지 못했어요. 다시 시도해 주세요.'));}
+  });
+ }
+ async function list(pageToken=''){
+  const query=new URLSearchParams({q:"trashed = false and 'me' in owners and appProperties has { key='seeyaBackup' and value='"+MARKER+"' }",spaces:'drive',orderBy:'createdTime desc',pageSize:'20',fields:'nextPageToken,files(id,name,createdTime,size,mimeType,appProperties)'});
+  if(pageToken)query.set('pageToken',pageToken);
+  return (await request('https://www.googleapis.com/drive/v3/files?'+query)).json();
+ }
+ async function read(file){
+  if(!file||!/^[-\w]+$/.test(file.id)||file.mimeType!=='application/json'||file.appProperties?.seeyaBackup!==MARKER)throw Error('다이어리 백업 파일을 선택해 주세요.');
+  if(Number(file.size)>MAX_BYTES)throw Error('8MB 이하의 백업만 가져올 수 있어요.');
+  const response=await request('https://www.googleapis.com/drive/v3/files/'+encodeURIComponent(file.id)+'?alt=media');
+  const blob=await response.blob();if(blob.size>MAX_BYTES)throw Error('8MB 이하의 백업만 가져올 수 있어요.');
+  try{return P.validate(JSON.parse(await blob.text()));}catch(e){throw Error('백업 내용을 읽지 못했어요. '+(e instanceof SyntaxError?'파일 형식이 올바르지 않습니다.':e.message));}
+ }
+ async function backup(state){
+  const value=P.validate(state),exportedAt=new Date(now()).toISOString(),data=JSON.stringify({...value,exportedAt},null,2),body=new Blob([data],{type:'application/json'});
+  if(body.size>MAX_BYTES)throw Error('백업이 8MB를 넘어요. 파일 내려받기로 보관해 주세요.');
+  // Create independent snapshots: an empty or stale device cannot overwrite another backup.
+  const metadata={name:'SEEYA-Diary-'+exportedAt.replace(/[:.]/g,'-')+'.json',mimeType:'application/json',appProperties:{seeyaBackup:MARKER,entries:String(value.entries.length),exportedAt}};
+  const started=await request('https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&fields=id,name,createdTime,size,mimeType,appProperties',{method:'POST',headers:{'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Type':'application/json','X-Upload-Content-Length':String(body.size)},body:JSON.stringify(metadata)});
+  const url=started.headers.get('Location');if(!url)throw Error('백업 저장을 시작하지 못했어요.');
+  const file=await (await request(url,{method:'PUT',headers:{'Content-Type':'application/json'},body})).json();
+  if(!file.id)throw Error('백업 완료를 확인하지 못했어요. 목록에서 확인해 주세요.');
+  try{const checked=await read(file);if(JSON.stringify(checked)!==JSON.stringify(value))throw Error('저장된 내용이 다릅니다.');}catch{throw Error('백업 파일은 전송했지만 내용 확인을 마치지 못했어요. 백업 목록에서 다시 확인해 주세요.');}
+  return {file,exportedAt,count:value.entries.length};
+ }
+ return {prepare,connect,disconnect,connected,account:()=>connected()?user:null,list,read,backup};
+}
+module.exports={create,validClientId,SCOPE,MARKER,MAX_BYTES};
+
+},
+"src/data/diary-drive.json":function(module,exports,__require){
+module.exports={"clientId":""};
+},
 "src/client/concert-diary.js":function(module,exports,__require){
 'use strict';
 const C=__require("src/shared/concert-diary.js"),P=__require("src/shared/passport.js"),Save=__require("src/shared/passport-play-save.js"),Poster=__require("src/client/my-concert-poster.js");
@@ -1568,7 +1705,7 @@ async function save(d,songs){
  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(json)))).map(v=>v.toString(16).padStart(2,'0')).join('');
  const at=new Date(),record=P.entry({entryId:'concert-'+hash,kind:'play',status:'done',date:P.today(),title:d.title,members:['seeya'],play:{game:'other',level:'나만의 씨야 콘서트',mode:Object.values(d.sections).flat().length+'곡',source:'result'},note:'직접 구성한 가상 콘서트의 셋리스트와 포스터입니다.',concertPoster,createdAt:at.toISOString(),updatedAt:at.toISOString()});
  const task=()=>Save.save(localStorage,record);
- return navigator.locks?navigator.locks.request('seeya-renewal-passport-save',task):task();
+ return navigator.locks?navigator.locks.request('seeya-passport-save',task):task();
 }
 async function mount(host,value,download){
  host.innerHTML='<h3>나의 콘서트 포스터</h3><p role="status">포스터를 불러오고 있어요.</p>';
@@ -1577,7 +1714,7 @@ async function mount(host,value,download){
   canvas.setAttribute('role','img');canvas.setAttribute('aria-label',recipe.draft.title+' 콘서트 셋리스트 포스터');canvas.style.cssText='width:100%;height:auto;display:block;border-radius:12px';
   host.querySelector('p').textContent='저장 당시의 셋리스트와 디자인입니다. 다이어리 백업에도 함께 포함돼요.';host.append(canvas);
   const button=document.createElement('button');button.type='button';button.textContent='콘서트 포스터 저장';host.append(button);
-  button.onclick=async()=>{button.disabled=true;try{download(await Poster.png(canvas),'seeya-renewal-diary-concert.png');}catch(e){host.querySelector('p').textContent=e.message;}finally{button.disabled=false;}};
+  button.onclick=async()=>{button.disabled=true;try{download(await Poster.png(canvas),'seeya-diary-concert.png');}catch(e){host.querySelector('p').textContent=e.message;}finally{button.disabled=false;}};
  }catch(e){if(host.isConnected)host.querySelector('p').textContent='포스터를 불러오지 못했어요. '+e.message;}
 }
 module.exports={save,mount};
@@ -1768,7 +1905,7 @@ module.exports={wrap,layout,draw,render,png};
 const Show=__require("src/shared/my-concert-show.js");
 const SECTIONS=[{id:'opening',name:'OPENING',ko:'오프닝',limit:3},{id:'main',name:'MAIN STAGE',ko:'본 무대',limit:25},{id:'encore',name:'ENCORE',ko:'앙코르',limit:4}];
 const design=__require("src/shared/my-concert-design.js");
-const THEMES=Object.keys(design.themes),KEY='seeya-renewal-my-concert-test-v1';
+const THEMES=Object.keys(design.themes),KEY='seeya-my-concert-test-v1';
 const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter('ko',{granularity:'grapheme'}):null;
 const chars=s=>segmenter?[...segmenter.segment(String(s))].map(x=>x.segment):Array.from(String(s));
 const clean=s=>typeof s==='string'?s.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g,''):'';

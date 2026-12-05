@@ -27,15 +27,15 @@ for(const game of games){
  assert(runtime.includes('id="renewal-entry-style"'));
  assert(runtime.includes('/renewal/test/assets/play-frame.css'),`${game.id}: missing outer frame styles`);
  if(['my-concert','our-stage'].includes(game.id)){assert(entry.includes(`data-src="/${base}runtime/"`));assert(!entry.includes(` src="/${base}runtime/"`),'No game/state initialization until explicit start');}
- if(game.id==='worldcup'){const data=JSON.parse(runtime.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1]);assert.equal(data.stats.environment,'test');assert.deepEqual(data.collections,JSON.parse(boundary.links(original.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1])).collections);}
+ if(game.id==='worldcup'){const data=JSON.parse(runtime.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1]);assert.deepEqual(data.stats,JSON.parse(original.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1]).stats);assert.deepEqual(data.collections,JSON.parse(boundary.links(original.match(/id="worldcupData">([\s\S]*?)<\/script>/)[1])).collections);}
 }
 assert(lobby.includes('/images/game/our-stage/seeya-pixel-base.png'));
 for(const file of ['play-client.js','play-runtime.js'])new vm.Script(read('src/renewal/'+file),{filename:file});
 // Entry styles must never leak into running games or exports.
 const runtimeSource=read('src/renewal/play-runtime.js');assert(runtimeSource.includes('style.disabled=!entry'));
-assert(runtimeSource.includes("opt.checked=false"),'Statistics must require an explicit test opt-in');
+assert(!runtimeSource.includes("opt.checked=false"),'Keep the original statistics participation control');
 // Palette adapters must inherit tokens rather than creating invalid self references.
 for(const file of fs.readdirSync(path.join(root,'renewal/test/assets')).filter(f=>f.endsWith('.css'))){
  assert(!/(--[\w-]+)\s*:\s*var\(\1\)/.test(read('renewal/test/assets/'+file)),`${file}: circular color token`);
 }
-console.log('PLAY passed: 6 entries, gameplay/result logic and CSS preserved with isolated routes/storage, real artwork, lazy game start, test-only statistics, no tracking/PWA, syntax.');
+console.log('PLAY passed: 6 entries, gameplay/result logic and CSS preserved with preview routes/shared public storage, real artwork, lazy game start, public statistics, no tracking/PWA, syntax.');

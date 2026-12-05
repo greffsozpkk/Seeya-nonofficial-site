@@ -116,7 +116,7 @@ async function globalRanks(useCache=false){
   app.innerHTML=head+`<p>집계된 게임 <b>${d.total}판</b> · 사람 수가 아닌 완료한 게임 수입니다.</p><p class="wc-small">${E(new Date(d.updatedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}))} 기준<br>우승 비율 = 우승 횟수 ÷ 해당 라운드 완료 게임 수. 출전 대비 승률은 아닙니다.</p>${d.total?`<div class="wc-table-scroll"><table><thead><tr><th>순위</th><th>후보</th><th>우승</th><th>비율</th></tr></thead><tbody>${d.rows.slice((globalPage-1)*20,globalPage*20).map(x=>`<tr><td>${x.wins?x.rank:'—'}</td><th>${E(byId[x.id].title)}</th><td>${x.wins}회</td><td>${x.percent.toFixed(1)}%</td></tr>`).join('')}</tbody></table></div><div class="wc-actions"><button data-global-page="${globalPage-1}" ${globalPage===1?'disabled':''}>이전</button><span>${globalPage} / ${pages}</span><button data-global-page="${globalPage+1}" ${globalPage===pages?'disabled':''}>다음</button></div>`:'<p class="wc-empty">아직 집계된 게임이 없습니다.</p>'}<button class="wc-text-button" data-action="global-rank">최신 순위 새로고침</button>`+tail;
  }catch(e){if(token===generation)app.innerHTML=head+`<div class="wc-empty"><p>순위를 불러오지 못했어요. ${E(e.message)}</p><button class="wc-secondary" data-action="global-rank">다시 불러오기</button></div>`+tail;}
 }
-async function saveDiary(button){if(!game)return;const state=G.replay(game,ids,data.version);if(!state.winner)return;button.disabled=true;try{const r=byId[state.winner],at=storedResults().find(x=>x.id===game.id)?.at||new Date().toISOString();const record=Diary.result('wc-'+game.id,{game:'other',level:P.title(data,true),mode:roundName(mode())},new Date(at));record.title=P.title(data,true)+' · '+r.title;record.note=(G.nickname(game.nickname)?'닉네임: '+G.nickname(game.nickname)+'\n':'')+'나의 최종 선택: '+r.title+'\n'+(r.artist||'씨야')+' · '+r.album+'\n'+roundName(mode());record.members=data.id==='film'?['gyuri']:['seeya'];const saveResult=()=>Diary.save(localStorage,record);const saved=navigator.locks?await navigator.locks.request('seeya-renewal-passport-save',saveResult):saveResult();button.textContent=saved.already?'이미 다이어리에 저장됨':'다이어리에 저장 완료';notice('같은 게임 결과는 다이어리에 한 번만 저장됩니다.');}catch(e){notice('다이어리에 저장하지 못했어요. '+e.message);button.disabled=false;}}
+async function saveDiary(button){if(!game)return;const state=G.replay(game,ids,data.version);if(!state.winner)return;button.disabled=true;try{const r=byId[state.winner],at=storedResults().find(x=>x.id===game.id)?.at||new Date().toISOString();const record=Diary.result('wc-'+game.id,{game:'other',level:P.title(data,true),mode:roundName(mode())},new Date(at));record.title=P.title(data,true)+' · '+r.title;record.note=(G.nickname(game.nickname)?'닉네임: '+G.nickname(game.nickname)+'\n':'')+'나의 최종 선택: '+r.title+'\n'+(r.artist||'씨야')+' · '+r.album+'\n'+roundName(mode());record.members=data.id==='film'?['gyuri']:['seeya'];const saveResult=()=>Diary.save(localStorage,record);const saved=navigator.locks?await navigator.locks.request('seeya-passport-save',saveResult):saveResult();button.textContent=saved.already?'이미 다이어리에 저장됨':'다이어리에 저장 완료';notice('같은 게임 결과는 다이어리에 한 번만 저장됩니다.');}catch(e){notice('다이어리에 저장하지 못했어요. '+e.message);button.disabled=false;}}
 
 window.addEventListener('pagehide',stop);
 function openFromUrl(){const params=new URLSearchParams(location.search),shared=params.get('winner'),type=params.get('type');if(type&&collections.some(c=>c.id===type)){selectCollection(type);if(shared&&byId[shared])result(shared,true);else welcome();}else if(shared&&collections[0].candidates.some(r=>r.id===shared)){selectCollection(collections[0].id);result(shared,true);}else if(!payload.collections){selectCollection(collections[0].id);welcome();}else hub();}
@@ -261,7 +261,7 @@ function create(config,{fetch:request=(...args)=>window.fetch(...args),storage=l
  const key='seeya-worldcup-'+environment+'-outbox-v1';let inflight=new Map();
  function read(){try{const a=JSON.parse(storage.getItem(key)||'[]');return Array.isArray(a)?a.map(r=>r.status==='sending'&&!inflight.has(r.id)?{...r,status:'pending',message:'이전 등록 결과를 다시 확인합니다.'}:r):[];}catch{return [];}}
  function write(rows){storage.setItem(key,JSON.stringify(rows));}
- function client(){const k='seeya-renewal-worldcup-anonymous-v1';let value=storage.getItem(k);if(!/^[\w-]{8,100}$/.test(value||'')){value=uuid();storage.setItem(k,value);}return value;}
+ function client(){const k='seeya-worldcup-anonymous-v1';let value=storage.getItem(k);if(!/^[\w-]{8,100}$/.test(value||'')){value=uuid();storage.setItem(k,value);}return value;}
  async function call(q){if(!enabled)throw Object.assign(Error('전체 통계 연결을 준비 중이에요.'),{code:'UNCONFIGURED'});const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),Math.min(Math.max(config.timeoutMs||35000,35000),45000));
   try{const response=await request(endpoint,{method:'POST',credentials:'omit',redirect:'follow',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({...q,environment}),signal:controller.signal});if(!response.ok||response.type==='opaque')throw Error('서버 응답을 확인하지 못했어요.');const d=await response.json();if(!d.ok)throw Object.assign(Error(d.message||'통계 요청을 처리하지 못했어요.'),{code:d.code||'SERVER'});if(d.environment!==environment)throw Object.assign(Error('통계 서버 연결 설정이 서로 달라요.'),{code:'ENVIRONMENT'});return d;
   }catch(e){if(e.name==='AbortError')throw Object.assign(Error('응답이 늦어 결과 확인을 기다리고 있어요.'),{code:'NETWORK'});throw e;}finally{clearTimeout(timer);}
@@ -295,7 +295,7 @@ module.exports={create};
 "src/shared/passport-play-save.js":function(module,exports,__require){
 'use strict';
 const P=__require("src/shared/passport.js"),Play=__require("src/shared/passport-play.js");
-const PREF='seeya-renewal-passport-play-auto-v1';
+const PREF='seeya-passport-play-auto-v1';
 const enabled=adapter=>adapter.getItem(PREF)==='true';
 const preference=(adapter,value)=>adapter.setItem(PREF,value?'true':'false');
 function result(id,details,at=new Date()){
@@ -314,7 +314,7 @@ module.exports={PREF,enabled,preference,result,save};
 "src/shared/passport.js":function(module,exports,__require){
 'use strict';
 const G=__require("src/shared/passport-goods.js"),Play=__require("src/shared/passport-play.js"),Concert=__require("src/shared/concert-diary.js");
-const KEY='seeya-renewal-passport-v1';
+const KEY='seeya-passport-v1';
 const DEBUT='2006-03-12';
 const defaultStatus=(date,day=today())=>date&&date<day.slice(0,date.length)?'done':'planned';
 const beforeDebut=since=>!!since&&since<DEBUT.slice(0,since.length);

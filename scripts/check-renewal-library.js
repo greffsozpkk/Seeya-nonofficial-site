@@ -19,12 +19,12 @@ assert.equal((chants.match(/data-chant="\d+"/g)||[]).length,require('../src/data
 const mag=read(library.paths.magazine.slice(1)+'index.html');
 assert.equal((mag.match(/<figure\b/g)||[]).length,13);
 for(let i=1;i<=13;i++)assert(mag.includes(`id="page-${i}"`));
-const live=read(library.paths.live.slice(1)+'index.html');assert(live.includes('seeya-renewal-passport-'));
+const live=read(library.paths.live.slice(1)+'index.html');assert(live.includes('seeya-passport-'));
 const letters=read('renewal/test/assets/letters-client.js');
-assert(letters.includes('seeya-renewal-galaxy-v1'));assert(letters.includes('seeya-renewal-passport-'));
-assert(!letters.includes("'seeya-passport-"));assert(!letters.includes('seeya-galaxy-prototype-v1'));
+assert(letters.includes('seeya-galaxy-prototype-v1'));assert(letters.includes('seeya-passport-'));
+assert(!letters.includes('seeya-renewal-galaxy-v1'));assert(!letters.includes('seeya-renewal-passport-'));
 assert(letters.includes("document.body.dataset.page==='fan-letters'"));
-assert(!read(library.paths.letters.slice(1)+'index.html').includes('data-page="fan-letters"'));
+assert(read(library.paths.letters.slice(1)+'index.html').includes('data-page="fan-letters"'));
 for(const name of ['library-client','letters-client'])new vm.Script(read(`renewal/test/assets/${name}.js`));
 assert.equal(library.links('href="https://example.com/music/stages/"'),'href="https://example.com/music/stages/"');
-console.log(`Library passed: 5 routes, ${songs.length} song details, 12 chants, 13 magazine pages, separate test letter/diary storage, safe links and bundle syntax.`);
+console.log(`Library passed: 5 routes, ${songs.length} song details, 12 chants, 13 magazine pages, shared public letter/diary storage, safe links and bundle syntax.`);

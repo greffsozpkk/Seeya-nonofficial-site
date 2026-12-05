@@ -6,7 +6,7 @@ let iframe=byId('radioPlayer');
 const list=byId('radioList'),search=byId('radioSearch'),sort=byId('radioSort'),seek=byId('radioSeek'),play=byId('radioPlay'),speed=byId('radioSpeed');
 const isPodcast=row=>row?.provider==='spotify';
 const mediaId=row=>isPodcast(row)?row.episodeId:row?.videoId;
-const key='seeya-renewal-radio-v1';let saved=[],positions={},last='';
+const key='seeya-radio-v1';let saved=[],positions={},last='';
 try{const value=JSON.parse(localStorage.getItem(key)||'{}');saved=Array.isArray(value.saved)?value.saved.filter(id=>rows.some(r=>r.id===id)):[];last=typeof value.last==='string'?value.last:'';for(const row of rows){const p=value.positions?.[row.id];if(p&&p.videoId===mediaId(row)&&Number.isFinite(p.time)&&p.time>=0&&p.time<86400)positions[row.id]=p;}}catch{}
 let selected=rows.find(r=>r.id===last)||rows[0],state={member:'전체',query:'',sort:'newest',format:'all',page:1},api=null,ready=false,failed=false,dragging=false,lastPersist=0,rateSignature='';
 const UI=window.RenewalUI,q=new URLSearchParams(location.search);

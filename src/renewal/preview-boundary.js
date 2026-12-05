@@ -24,8 +24,8 @@ function links(source){
  })
   .replace(/(["'`])(\/(?:guide\/dictionary|guide|news|history|members|gallery\/fans|gallery|today)\/)(?=["'`])/g,(_,quote,url)=>quote+pages[url]);
 }
-function storage(source){
- return source.replace(/seeya-(passport|diary|play)-/g,'seeya-renewal-$1-')
-  .replace(/(['"`])seeya-((?:my-concert|our-stage|clinic|worldcup)-[a-z0-9-]*v\d+(?:-(?:brief|detailed))?)(['"`])/g,'$1seeya-renewal-$2$3');
-}
+// Preview changes presentation/routes only. Use the public storage namespace as-is.
+// Never copy old renewal test records into a visitor's existing public diary/game.
+function storage(source){return source;}
+
 module.exports={links,storage,routes};

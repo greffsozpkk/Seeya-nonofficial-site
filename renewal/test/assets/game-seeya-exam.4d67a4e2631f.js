@@ -152,7 +152,7 @@ function mount(host,record=null){
  async function save(){
   if(!record||busy)return;busy=true;if(button)button.disabled=true;
   try{
-   const task=()=>S.save(localStorage,record),saved=navigator.locks?await navigator.locks.request('seeya-renewal-passport-save',task):task();
+   const task=()=>S.save(localStorage,record),saved=navigator.locks?await navigator.locks.request('seeya-passport-save',task):task();
    status.textContent=saved.already?'이미 저장한 결과입니다.':'다이어리에 결과를 저장했어요.';
    const a=host.querySelector('a');a.href='/renewal/test/diary/#entry='+encodeURIComponent(saved.id);a.textContent='저장한 기록 보기 →';
    if(button)button.textContent='저장 완료';
@@ -168,7 +168,7 @@ module.exports={mount,result:S.result};
 "src/shared/passport-play-save.js":function(module,exports,__require){
 'use strict';
 const P=__require("src/shared/passport.js"),Play=__require("src/shared/passport-play.js");
-const PREF='seeya-renewal-passport-play-auto-v1';
+const PREF='seeya-passport-play-auto-v1';
 const enabled=adapter=>adapter.getItem(PREF)==='true';
 const preference=(adapter,value)=>adapter.setItem(PREF,value?'true':'false');
 function result(id,details,at=new Date()){
@@ -187,7 +187,7 @@ module.exports={PREF,enabled,preference,result,save};
 "src/shared/passport.js":function(module,exports,__require){
 'use strict';
 const G=__require("src/shared/passport-goods.js"),Play=__require("src/shared/passport-play.js"),Concert=__require("src/shared/concert-diary.js");
-const KEY='seeya-renewal-passport-v1';
+const KEY='seeya-passport-v1';
 const DEBUT='2006-03-12';
 const defaultStatus=(date,day=today())=>date&&date<day.slice(0,date.length)?'done':'planned';
 const beforeDebut=since=>!!since&&since<DEBUT.slice(0,since.length);

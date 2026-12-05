@@ -9,11 +9,11 @@ const app=document.getElementById('clinicApp');
 if(app){
  const isTest=app.dataset?.clinicEnvironment==='test';
  const printer=printExport.install(()=>document.getElementById('clinicCertificate'));
- const KEY=isTest?'seeya-renewal-clinic-test-progress-v2':'seeya-renewal-clinic-progress-v1',savedModes={},legacy={};const storageKey=mode=>mode==='max'?KEY:KEY+'-'+mode;let state=null,error='',imageUrl=null,storageWarning='',exporting=false;
+ const KEY=isTest?'seeya-clinic-test-progress-v2':'seeya-clinic-progress-v1',savedModes={},legacy={};const storageKey=mode=>mode==='max'?KEY:KEY+'-'+mode;let state=null,error='',imageUrl=null,storageWarning='',exporting=false;
  const notice=t=>{const n=document.getElementById('clinicNotice');n.textContent=t;n.hidden=!t;};
  function write(){state.updatedAt=new Date().toISOString();try{localStorage.setItem(storageKey(state.mode),JSON.stringify(state));savedModes[state.mode]=state;}catch{storageWarning='이 브라우저에 저장하지 못했어요. 창을 닫으면 진행 내용이 사라질 수 있습니다.';notice(storageWarning);}}
  for(const mode of Object.keys(C.forms.modes)){try{const raw=localStorage.getItem(storageKey(mode));if(raw){const saved=C.restore(JSON.parse(raw));if(saved.mode!==mode)throw Error('모드 불일치');savedModes[mode]=saved;}}catch{error='이전 진행 기록 중 읽을 수 없거나 문항 버전이 달라진 기록이 있습니다. 다른 검사는 계속할 수 있어요.';}}state=Object.values(savedModes).sort((a,b)=>Date.parse(b.updatedAt)-Date.parse(a.updatedAt))[0]||null;
- if(isTest)for(const key of ['seeya-renewal-clinic-test-progress-v1','seeya-renewal-clinic-test-progress-v1-brief','seeya-renewal-clinic-test-progress-v1-detailed']){try{const raw=localStorage.getItem(key);if(raw)legacy[key]=raw;}catch{}}
+ if(isTest)for(const key of ['seeya-clinic-test-progress-v1','seeya-clinic-test-progress-v1-brief','seeya-clinic-test-progress-v1-detailed']){try{const raw=localStorage.getItem(key);if(raw)legacy[key]=raw;}catch{}}
  const scoringNote='미응답·기능 미사용·판단 불가는 0점으로 계산합니다. 마음·행동 점수를 각각 반올림해 합산합니다.';
  const modeLabel=()=>C.forms.modes[state.mode].label;
  function inventoryText(q,value){const s=C.engine.inventory(q,value);return `씨야용 ${s.selected}개 · 기능 미사용 ${s.unused}개 · 미선택 ${s.unanswered}개`+(q.id==='BEH-01'?'\n화면·프로필·소리는 각각 한 영역으로 묶어 최대 5점만 반영해요.':'\n이 항목은 결과 설명용으로 점수에는 넣지 않아요.');}

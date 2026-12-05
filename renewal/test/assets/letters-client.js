@@ -2,7 +2,7 @@
 (() => {
  const {layout}=__require("src/shared/galaxy-layout.js");
  const root=document.getElementById('galaxy');if(!root)return;
- const $=id=>document.getElementById(id),key='seeya-renewal-galaxy-v1';
+ const $=id=>document.getElementById(id),key='seeya-galaxy-prototype-v1';
  const samples=[
  ['씨야','오래된 이어폰','처음 씨야의 노래를 듣던 날 쓰던 이어폰은 이제 없지만, 그때의 마음은 아직 그대로예요.\n\n다시 같은 무대에서 세 사람의 목소리를 들을 수 있어서 참 행복합니다. 앞으로의 페이지도 함께 채워가요.'],
  ['남규리','귤빛 오후','무대 위에서 노래하는 모습도, 일상을 조곤조곤 들려주는 모습도 좋아해요.\n보여주는 모든 모습이 오래도록 편안한 기억이 되었으면 좋겠어요.'],
@@ -65,7 +65,7 @@
  async function updateDiary(id,letter){
   const task=()=>__require("src/shared/galaxy-diary.js").update(localStorage,id,letter);
   try{
-   const entryId=navigator.locks?await navigator.locks.request('seeya-renewal-passport-save',task):task();
+   const entryId=navigator.locks?await navigator.locks.request('seeya-passport-save',task):task();
    if(letter){
     notice('은하수와 이 기기의 다이어리에 편지를 저장했어요.');
     const link=$('glDiaryLink');link.href='/renewal/test/diary/#entry='+encodeURIComponent(entryId);link.hidden=false;
@@ -514,7 +514,7 @@ module.exports = {update};
 "src/shared/passport.js":function(module,exports,__require){
 'use strict';
 const G=__require("src/shared/passport-goods.js"),Play=__require("src/shared/passport-play.js"),Concert=__require("src/shared/concert-diary.js");
-const KEY='seeya-renewal-passport-v1';
+const KEY='seeya-passport-v1';
 const DEBUT='2006-03-12';
 const defaultStatus=(date,day=today())=>date&&date<day.slice(0,date.length)?'done':'planned';
 const beforeDebut=since=>!!since&&since<DEBUT.slice(0,since.length);

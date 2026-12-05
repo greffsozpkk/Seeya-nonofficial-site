@@ -1,5 +1,5 @@
 'use strict';
-// Isolated preview build: never invoke the public-site build from this entry point.
+// Preview routes with shared public data: never build or replace public pages here.
 const fs=require('node:fs'), path=require('node:path'), crypto=require('node:crypto');
 const root=path.resolve(__dirname,'..'), output=path.join(root,'renewal/test');
 // Remove the retired preview page when rebuilding an existing output directory.
@@ -31,7 +31,7 @@ fs.writeFileSync(path.join(output,'assets/footer-client.js'),read('assets/visito
 const svg=d=>`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const icons={'▶':svg('m8 5 11 7-11 7z'),'❚❚':svg('M8 5v14M16 5v14'),'↶':svg('M4 5v6h6M4 11a8 8 0 1 1 2 8'),'↷':svg('M20 5v6h-6M20 11a8 8 0 1 0-2 8'),'♫':svg('M9 18V5l10-2v13M9 18a3 3 0 1 1-3-3h3M19 16a3 3 0 1 1-3-3h3'),'◖◗':svg('M4 14v-3a8 8 0 0 1 16 0v3M4 12H2v8h4v-8zM20 12h2v8h-4v-8z'),'⌕':svg('M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6'),'ıllı':svg('M4 9v6M9 4v16M14 7v10M19 10v4')};
 function adaptRadio(source){
- source=source.replaceAll('seeya-radio-v1','seeya-renewal-radio-v1').replaceAll('/archive/','/renewal/test/archive/');
+ source=source.replaceAll('/archive/','/renewal/test/archive/');
  source=source.replaceAll('♥ 저장됨','저장됨').replaceAll('♡ 저장','저장').replaceAll(' ↗','').replaceAll(' →','').replaceAll(' ↑','').replaceAll('↻ 새로고침','새로고침');
  for(const [glyph,markup] of Object.entries(icons))source=source.replaceAll(glyph,markup);
  return source;
@@ -51,10 +51,9 @@ const examBanks=require('../src/shared/exam').banks;
 diaryCatalog.playFormats={lyrics:{total:10,maxScore:10},exam:{total:examBanks[0].questions.length,maxScore:examBanks[0].questions.length*examBanks[0].points}};
 const boundary=require('../src/renewal/preview-boundary'),testLinks=boundary.links;
 pages.map=()=>adapters.mapIcons(testLinks(require('../src/pages/map')(allRows)));
-pages.diary=()=>testLinks(require('../src/pages/passport')(diaryCatalog)).replace(/<h1>[\s\S]*?<\/h1>/,'<h1>씨야 다이어리</h1>').replace(' Google Drive 백업은 선택해서 연결할 수 있습니다.','');
+pages.diary=()=>testLinks(require('../src/pages/passport')(diaryCatalog)).replace(/<h1>[\s\S]*?<\/h1>/,'<h1>씨야 다이어리</h1>');
 function diaryTransform(source){
  source=boundary.storage(testLinks(source));
- source=source.replace("const Drive=require('./diary-drive'),",`const Drive={mount(node){node.innerHTML='<p class="pp-help">기록은 파일로 백업하고 복원할 수 있어요.</p>';return ()=>{};}},`);
  source=source.replace(/^if\('serviceWorker' in navigator[\s\S]*?;\s*$/m,"document.getElementById('ppOffline').textContent='인터넷에 연결한 상태에서 이용해 주세요.';");
  return source;
 }
@@ -68,7 +67,7 @@ const fontCss=fonts.map(([family,name,folder,weight])=>{fs.copyFileSync(path.joi
 fs.writeFileSync(path.join(output,'assets/about.css'),fontCss+'\n'+tokenCss(read('src/styles/letter.css')).replaceAll('#seeya-makers-letter h1','#seeya-makers-letter h2')+'\n'+tokenCss(read('src/styles/notifications.css'))+'\n'+read('src/renewal/support.css')+'\n'+read('src/renewal/about.css'));
 fs.writeFileSync(path.join(output,'assets/diary.css'),fontCss+'\n'+adapters.typeCss(tokenCss(read('src/styles/passport.css'))));
 fs.writeFileSync(path.join(output,'assets/library-client.js'),bundle('src/renewal/library-client.js',s=>library.links(s)));
-fs.writeFileSync(path.join(output,'assets/letters-client.js'),bundle('src/client/galaxy.js',s=>library.links(s).replaceAll('seeya-galaxy-prototype-v1','seeya-renewal-galaxy-v1').replaceAll('seeya-passport-','seeya-renewal-passport-').replaceAll('seeya-diary-','seeya-renewal-diary-')));
+fs.writeFileSync(path.join(output,'assets/letters-client.js'),bundle('src/client/galaxy.js',s=>library.links(s)));
 const libraryCss=adapters.typeCss(tokenCss(read('src/styles/stages.css')+'\n'+read('src/styles/live.css')).replace(/--(?:ink|line):var\(--(?:ink|line)\);/g,''))+'\n'+read('src/renewal/library.css');
 fs.writeFileSync(path.join(output,'assets/library.css'),libraryCss);
 fs.writeFileSync(path.join(output,'assets/letters.css'),read('src/styles/galaxy.css')+'\n'+read('src/renewal/letters.css'));
@@ -89,7 +88,7 @@ for(const game of play.games){
  writePage(base+'index.html',entry);
  // The former layout-only URL now opens the working exam entry as well.
  if(game.id==='exam')writePage(base+'layout-preview/index.html',entry);
- // Keep gameplay/result logic and CSS; preview copies change only routes and storage keys.
+ // Keep gameplay/results and public storage/statistics; preview copies change presentation and routes.
  let runtime=read(`game/${game.id}/index.html`);
  runtime=runtime.replace(/<script\b[^>]*src="[^\"]*(?:googletagmanager|analytics|visitor-count|\/pwa\.|\/offline\.)[^\"]*"[^>]*>[\s\S]*?<\/script>/g,'')
  .replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,'')
@@ -98,7 +97,6 @@ for(const game of play.games){
  .replace('</head>','<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="/renewal/test/assets/play-frame.css"><link id="renewal-entry-style" rel="stylesheet" href="/renewal/test/assets/play-entry.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700&display=swap"></head>')
  .replace('<body ',`<body data-renewal-game="${game.id}" ${['my-concert','our-stage'].includes(game.id)?'':'data-renewal-entry'} `)
  .replace('</body>','<script defer src="/renewal/test/assets/play-runtime.js"></script></body>');
- if(game.id==='worldcup')runtime=runtime.replace(/(<script type="application\/json" id="worldcupData">)([\s\S]*?)(<\/script>)/,(_,a,json,b)=>{const d=JSON.parse(json);d.stats.environment='test';return a+JSON.stringify(d).replace(/</g,'\\u003c')+b;});
  runtime=boundary.storage(testLinks(runtime));
  runtime=runtime.replace(/(<script\b[^>]*src=")(\/assets\/[^"?]+\.js)([^"]*")/g,(_,start,url,end)=>{
   const name='game-'+path.basename(url),code=releaseCopy(boundary.storage(testLinks(require('../src/renewal/concert-adapter')(read(url.slice(1))))));
