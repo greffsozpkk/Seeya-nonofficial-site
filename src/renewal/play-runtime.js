@@ -5,6 +5,35 @@
  document.body.setAttribute('data-renewal-embedded','');
  const kind=document.body.dataset.renewalGame,style=document.getElementById('renewal-entry-style');
  const q=s=>document.querySelector(s);let scheduled=false,last='',entry=false;
+ let textNodes=new WeakSet(),exportButton=null;
+ function readableText(){
+  const nodes=[...document.querySelectorAll('#app *,dialog *')].filter(el=>
+   !textNodes.has(el)&&el.getClientRects().length&&!el.closest('svg,canvas,[aria-hidden="true"],.clinic-print-root')&&
+   (el.matches('input:not([type="checkbox"]):not([type="radio"]),textarea,select')||[...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim())));
+  if(!nodes.length)return;
+  const large=document.body.classList.contains('rp-large-type');
+  document.body.classList.remove('rp-large-type');
+  const sizes=nodes.map(el=>parseFloat(getComputedStyle(el).fontSize));
+  nodes.forEach((el,i)=>{if(!sizes[i])return;el.style.setProperty('--rp-readable-size',Math.max(sizes[i]*1.2,el.matches('button,input,textarea,select,label,p,li')?18:16)+'px');el.setAttribute('data-rp-text','');textNodes.add(el);});
+  document.body.classList.toggle('rp-large-type',large);
+ }
+ function compactGame(){
+  document.querySelectorAll('.lyric-game-hero,.exam-heading,.clinic-intro,.wc-heading,.mc-hero,.os-heading').forEach(header=>{
+   if(header.dataset.rpGameCompact)return;header.dataset.rpGameCompact='true';
+   const title=header.querySelector('h1');if(!title)return;
+   const copy=[...title.parentElement.children].filter(el=>el.tagName==='P');
+   const box=fold(title.parentElement,'게임 안내',copy);if(box)box.className='rp-game-help';
+  });
+ }
+ function saveDialogs(){
+  document.querySelectorAll('.wc-image-preview,.clinic-image-dialog').forEach(dialog=>{
+   if(dialog.dataset.rpSave)return;dialog.dataset.rpSave='true';
+   const footer=dialog.lastElementChild;footer.classList.add('rp-save-actions');
+   const preview=document.createElement('div');preview.className='rp-save-scroll';
+   [...dialog.children].filter(el=>el.tagName!=='H2'&&el!==footer).forEach(el=>preview.append(el));
+   footer.before(preview);
+  });
+ }
  function fold(container,title,children){
   const nodes=children.filter(Boolean);if(!nodes.length)return;
   const box=document.createElement('details');box.className='rp-entry-fold';
@@ -43,18 +72,29 @@
   const node=intro?q(intro):null;
   entry=!!node&&(kind!=='lyrics'||node.style.display!=='none');
   // Do not announce readiness until the original dynamic intro has mounted.
-  if(!entry&&((kind==='clinic'&&!q('.clinic-question,.clinic-result,.clinic-review'))||(kind==='worldcup'&&!q('#worldcupApp button'))))return;
+  if(!entry&&((kind==='clinic'&&!q('.clinic-question,.clinic-result,.clinic-review,#clinicCertificate'))||(kind==='worldcup'&&!q('#worldcupApp button'))))return;
   style.disabled=!entry;document.body.toggleAttribute('data-renewal-entry',entry);
   if(entry)compactEntry(node);
+  else compactGame();
+  saveDialogs();
+  // The original certificate exporter measures the live DOM. Temporarily use
+  // its native typography until its existing disabled state signals completion.
+  if(exportButton&&!exportButton.disabled){document.body.classList.remove('rp-exporting');exportButton=null;}
+  if(!entry)readableText();
   const opt=q('#wcJoinStats');if(entry&&opt&&!opt.dataset.previewDefault){opt.checked=false;opt.dataset.previewDefault='true';}
   const height=entry?Math.ceil(q('#app').offsetTop+q('#app').offsetHeight+32):0;
   const value=JSON.stringify({type:'renewal-game-state',entry,height});
   if(value!==last){last=value;parent.postMessage(JSON.parse(value),location.origin);}
  }
  function queue(){if(!scheduled){scheduled=true;requestAnimationFrame(update);}}
- new MutationObserver(queue).observe(document.getElementById('app'),{childList:true,subtree:true,attributes:true,attributeFilter:['class','style','hidden']});
+ new MutationObserver(queue).observe(document.getElementById('app'),{childList:true,subtree:true,attributes:true,attributeFilter:['class','style','hidden','disabled']});
+ new MutationObserver(queue).observe(document.body,{childList:true});
  new ResizeObserver(queue).observe(document.getElementById('app'));
- window.addEventListener('resize',queue);document.fonts.ready.then(queue);
+ window.addEventListener('resize',()=>{textNodes=new WeakSet();queue();});document.fonts.ready.then(queue);
+ document.addEventListener('click',event=>{
+  const button=event.target.closest('#clinicApp [data-action="png"],#clinicApp [data-action="print"]');
+  if(!button||button.disabled)return;exportButton=button;document.body.classList.add('rp-exporting');queue();
+ },true);
  window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin)return;if(event.data?.type==='renewal-open-storage'&&kind==='our-stage'){q('[data-action="storage"]')?.click();return;}if(event.data?.type!=='renewal-font')return;document.body.classList.toggle('rp-large-type',!!event.data.large);if(/^#[a-f\d]{3,8}$/i.test(event.data.surface||''))document.body.style.setProperty('--rp-surface',event.data.surface);queue();});
  // Keep navigation within the preview where a matching test page exists.
  document.addEventListener('click',event=>{const a=event.target.closest('a[href]');if(!a||a.target==='_blank')return;const url=new URL(a.href,location.href);if(url.origin!==location.origin)return;
