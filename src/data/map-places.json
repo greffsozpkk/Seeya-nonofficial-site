@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-06",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   "places": [
     {
@@ -4590,6 +4590,36 @@
       "recordId": "20261218-boram-moifin-live",
       "checkedAt": "2026-12-03",
       "archiveOnly": true
+    },
+    {
+      "id": "yangpyeong-namhangang-terrace",
+      "name": "양평군청 앞 남한강 테라스",
+      "region": "경기",
+      "city": "양평",
+      "locality": "경기도 양평군 양평읍",
+      "address": "경기도 양평군 양평읍 양근리 334 일원",
+      "coordinates": [
+        37.490795,
+        127.487527
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.instagram.com/p/DgY2nCskkjC/",
+      "coordinateSource": "https://qbh.purpleo.kr/article/195545",
+      "archiveOnly": true,
+      "recordId": "20261205-gyuri-yangpyeong-ypmas",
+      "story": "2026년 12월 5일 남규리가 YP-MAS 청소년대축제 특별공연으로 팬들을 만난 남한강변의 야외 공간입니다.",
+      "note": "핀은 주최 측이 안내한 양근리 334 일원의 군청 앞길 대표 위치입니다. 임시 공연 무대의 정확한 위치나 현재 설치 여부를 뜻하지 않습니다.",
+      "evidence": [
+        {
+          "label": "양평군 공식 · 남한강 테라스 공간 안내",
+          "url": "https://www.yp21.go.kr/www/selectBbsNttView.do?bbsNo=2&key=1112&nttNo=308945"
+        }
+      ]
     }
   ],
   "researchQueue": [
@@ -6222,7 +6252,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-06",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -6956,6 +6986,12 @@
         "placeId": "yeosu-moifin-sky",
         "recordId": "20261218-boram-moifin-live",
         "status": "linked"
+      },
+      {
+        "placeId": "yangpyeong-namhangang-terrace",
+        "recordId": "20261205-gyuri-yangpyeong-ypmas",
+        "status": "linked",
+        "note": "주최 측 주소와 공개 군청 앞길 좌표를 대조한 대표 구역 핀. 실제 공연 자료와 연결."
       }
     ]
   }

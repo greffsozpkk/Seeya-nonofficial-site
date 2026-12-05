@@ -15379,5 +15379,258 @@
         ]
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-06-yangpyeong-dk-fans",
+    "checkedAt": "2026-12-06",
+    "additions": [
+      {
+        "id": "20261205-gyuri-fans-message",
+        "date": "2026-12-05",
+        "addedAt": "2026-12-06",
+        "updatedAt": "2026-12-06",
+        "title": "남규리 · 팬들에게 전한 감사 인사",
+        "program": "남규리 공식 인스타그램",
+        "type": "official",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 본인 계정 · 팬들에게 전한 인사",
+          "url": "https://www.instagram.com/p/DgkJZEnRG99/",
+          "publishedDate": "2026-12-05"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "post-published",
+        "publishedDate": "2026-12-05",
+        "tags": [
+          "2026",
+          "인스타그램",
+          "팬 메시지"
+        ],
+        "note": "남규리가 본인 인스타그램에 밤하늘 사진과 함께 팬들을 향한 감사와 앞으로의 다짐을 남겼습니다. 게시일 기준의 공식 소통 기록입니다.",
+        "eventState": "completed",
+        "calendar": {
+          "enabled": false
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261205-gyuri-yangpyeong-ypmas",
+        "sources": [
+          {
+            "label": "seeyaho_gyul · 양평 특별공연 팬 사진 1",
+            "url": "https://www.instagram.com/p/Dgkr-x2EmBD/",
+            "publishedDate": "2026-12-06"
+          },
+          {
+            "label": "seeyaho_gyul · 양평 특별공연 팬 사진 2",
+            "url": "https://www.instagram.com/p/Dgkqs6GEkpW/",
+            "publishedDate": "2026-12-06"
+          },
+          {
+            "label": "seeyaho_gyul · 사랑의 인사 캐럴 버전 현장 영상",
+            "url": "https://www.instagram.com/reel/DgkfS-YzhAv/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "seeyaho_gyul · 양평 공연 후 팬 인사 영상",
+            "url": "https://www.instagram.com/reel/DgkS7W7zVd6/",
+            "publishedDate": "2026-12-05"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgWnUPDvAlD/",
+          "expected": {
+            "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연 예정",
+            "eventState": "scheduled",
+            "songs": [],
+            "tags": [
+              "2026",
+              "예정",
+              "양평",
+              "청소년대축제"
+            ],
+            "calendar": {
+              "enabled": true,
+              "type": "performance",
+              "time": "17:40",
+              "timeLabel": "남규리 특별공연 시작 예정"
+            }
+          },
+          "values": {
+            "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연",
+            "eventState": "completed",
+            "songs": [
+              "사랑의 인사"
+            ],
+            "tags": [
+              "2026",
+              "양평",
+              "청소년대축제"
+            ],
+            "calendar": {
+              "enabled": true,
+              "type": "performance",
+              "time": "17:40",
+              "timeLabel": "남규리 특별공연 · 사전 공지 시작 시각"
+            }
+          }
+        },
+        "noteAppend": "12월 5일 공연 현장 사진과 「사랑의 인사」 캐럴 버전 영상을 확인해 공연 완료 기록으로 전환했습니다. 12월 6일에 게시된 팬 사진도 실제 공연일인 12월 5일 기록에 연결했습니다. 17:40은 사전 공지 시각이며 실제 시작·종료 시각을 확인한 것은 아닙니다."
+      },
+      {
+        "id": "20261128-yeonji-happy-dk-talk",
+        "sources": [
+          {
+            "label": "행복한대규 공식 · DK × 김연지 미친 사랑의 노래 풀 라이브 (3분 51초)",
+            "url": "https://www.youtube.com/watch?v=_qtM-1O_fpE",
+            "publishedDate": "2026-12-05"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=v3UuHcS3Unk",
+          "expected": {
+            "title": "김연지 · 행복한대규 토크 1·2부와 DK 「혼자 왔어요」 듀엣",
+            "songs": [
+              "혼자 왔어요"
+            ]
+          },
+          "values": {
+            "title": "김연지 · 행복한대규 토크 1·2부와 DK 듀엣 라이브",
+            "songs": [
+              "혼자 왔어요",
+              "미친 사랑의 노래"
+            ]
+          }
+        },
+        "noteAppend": "12월 5일 「미친 사랑의 노래」 듀엣 풀 라이브(3분 51초)가 같은 공식 채널에 공개됐습니다. 기존 출연 기록에 후속 노래 영상을 연결하며, 공개일은 자료별로 구분합니다."
+      },
+      {
+        "id": "20261113-gyuri-mv-fan-invitation",
+        "sources": [
+          {
+            "label": "seeyaho_gyul · 11월 13일 뮤직비디오 촬영 후 팬 인사",
+            "url": "https://www.instagram.com/reel/DggfGTYzGdS/",
+            "publishedDate": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "id": "20261202-gyuri-first-snow-teaser",
+        "sources": [
+          {
+            "label": "terry.seo_93 · 첫눈이 뭐길래 티저 팬 게시물",
+            "url": "https://www.instagram.com/p/Dgcnn73oFUU/",
+            "publishedDate": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1700",
+        "sources": [
+          {
+            "label": "남규리 본인 계정 · 12월 11일·18일 회차별 버스킹 재안내",
+            "url": "https://www.instagram.com/p/DgkVZvck-8Y/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
+            "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+          },
+          {
+            "label": "코엑스 공식 · 동문 강남스타일 동상 옆 공연 안내",
+            "url": "https://www.coex.co.kr/exhibitions/%EB%82%A8%EA%B7%9C%EB%A6%AC-x-%EA%B0%95%EB%82%A8%EC%95%84%ED%8A%B8-%EA%B2%8C%EB%A6%B4%EB%9D%BC-%EB%B2%84%EC%8A%A4%ED%82%B9/?cm=12&cy=2026&list_type=CAL&var_page=-1"
+          }
+        ],
+        "noteAppend": "코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1800",
+        "sources": [
+          {
+            "label": "남규리 본인 계정 · 12월 11일·18일 회차별 버스킹 재안내",
+            "url": "https://www.instagram.com/p/DgkVZvck-8Y/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
+            "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+          },
+          {
+            "label": "코엑스 공식 · 동문 강남스타일 동상 옆 공연 안내",
+            "url": "https://www.coex.co.kr/exhibitions/%EB%82%A8%EA%B7%9C%EB%A6%AC-x-%EA%B0%95%EB%82%A8%EC%95%84%ED%8A%B8-%EA%B2%8C%EB%A6%B4%EB%9D%BC-%EB%B2%84%EC%8A%A4%ED%82%B9/?cm=12&cy=2026&list_type=CAL&var_page=-1"
+          }
+        ],
+        "noteAppend": "코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1900",
+        "sources": [
+          {
+            "label": "남규리 본인 계정 · 12월 11일·18일 회차별 버스킹 재안내",
+            "url": "https://www.instagram.com/p/DgkVZvck-8Y/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
+            "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+          },
+          {
+            "label": "코엑스 공식 · 동문 강남스타일 동상 옆 공연 안내",
+            "url": "https://www.coex.co.kr/exhibitions/%EB%82%A8%EA%B7%9C%EB%A6%AC-x-%EA%B0%95%EB%82%A8%EC%95%84%ED%8A%B8-%EA%B2%8C%EB%A6%B4%EB%9D%BC-%EB%B2%84%EC%8A%A4%ED%82%B9/?cm=12&cy=2026&list_type=CAL&var_page=-1"
+          }
+        ],
+        "noteAppend": "코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1700",
+        "sources": [
+          {
+            "label": "남규리 본인 계정 · 12월 11일·18일 회차별 버스킹 재안내",
+            "url": "https://www.instagram.com/p/DgkVZvck-8Y/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
+            "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1800",
+        "sources": [
+          {
+            "label": "남규리 본인 계정 · 12월 11일·18일 회차별 버스킹 재안내",
+            "url": "https://www.instagram.com/p/DgkVZvck-8Y/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
+            "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
+        "sources": [
+          {
+            "label": "남규리 본인 계정 · 12월 11일·18일 회차별 버스킹 재안내",
+            "url": "https://www.instagram.com/p/DgkVZvck-8Y/",
+            "publishedDate": "2026-12-05"
+          },
+          {
+            "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
+            "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+          }
+        ]
+      }
+    ]
   }
 ]

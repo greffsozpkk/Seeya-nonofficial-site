@@ -3385,5 +3385,15 @@
     "scope": "excerpt",
     "category": "concert",
     "basis": "2026-11-24 ADMIN 후보 검토: 원본 제목의 곡명·출연자·공연일을 대조했습니다. 무반주/메들리/Shorts는 발췌로 구분합니다."
+  },
+  {
+    "archiveId": "20261128-yeonji-happy-dk-talk",
+    "url": "https://www.youtube.com/watch?v=_qtM-1O_fpE",
+    "songIds": [
+      "crazy-love-song"
+    ],
+    "scope": "single",
+    "category": "live",
+    "basis": "행복한대규 공식 채널의 DK × 김연지 「미친 사랑의 노래」 풀 라이브(3분 51초). 영상 공개일 2026-12-05, 실제 녹화일 미확인. 2026-12-06 확인."
   }
 ]
