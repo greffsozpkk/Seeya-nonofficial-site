@@ -747,6 +747,10 @@ const Show=__require("src/shared/my-concert-show.js");
 const M=__require("src/shared/my-concert.js");
 module.exports=function specials({root,$,esc,getDraft,getSongs,getTarget,apply,announce}){
  const dialog=$('mcSpecial'),fields=$('mcSpecialFields');
+ function clearSpecialError(){$('mcSpecialError').textContent='';}
+ dialog.addEventListener('close',clearSpecialError);
+ fields.addEventListener('input',clearSpecialError);
+ fields.addEventListener('change',clearSpecialError);
  let kind,slot,vIndex,selectedVideo,page=1;
  const pageSize=6;
  function options(items,selected){return items.map(([v,name])=>'<option value="'+esc(v)+'"'+(v===selected?' selected':'')+'>'+esc(name)+'</option>').join('');}
@@ -820,7 +824,7 @@ module.exports=function specials({root,$,esc,getDraft,getSongs,getTarget,apply,a
  fields.addEventListener('click',event=>{
   const b=event.target.closest('button');if(!b)return;
   if(b.dataset.vpage){page+=Number(b.dataset.vpage);renderVcr();$('mcVcrList').querySelector('button')?.focus();}
-  if(b.dataset.video){selectedVideo=b.dataset.video;renderVcr();$('mcVcrList').querySelector('[aria-pressed="true"]')?.focus();}
+  if(b.dataset.video){clearSpecialError();selectedVideo=b.dataset.video;renderVcr();$('mcVcrList').querySelector('[aria-pressed="true"]')?.focus();}
  });
  function commit(){
   const d=JSON.parse(JSON.stringify(getDraft()));
@@ -860,7 +864,7 @@ module.exports=function specials({root,$,esc,getDraft,getSongs,getTarget,apply,a
     else{let prev=index-1;while(prev>=0&&d.vcrs[prev].after!==d.vcrs[index].after)prev--;if(prev>=0)[d.vcrs[index],d.vcrs[prev]]=[d.vcrs[prev],d.vcrs[index]];}
     apply(d);
    }
-  }catch(e){$('mcSpecialError').textContent=e.message;announce(e.message);}
+  }catch(e){$('mcSpecialError').textContent=e.message;}
  });
  function gapRows(d,number){
   if(number>=M.count(d) && !d.vcrs?.some(v=>v.after===number))return '';

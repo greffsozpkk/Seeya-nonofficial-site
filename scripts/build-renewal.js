@@ -95,7 +95,7 @@ for(const game of play.games){
  if(game.id==='worldcup')runtime=runtime.replace(/(<script type="application\/json" id="worldcupData">)([\s\S]*?)(<\/script>)/,(_,a,json,b)=>{const d=JSON.parse(json);d.stats.environment='test';return a+JSON.stringify(d).replace(/</g,'\\u003c')+b;});
  runtime=boundary.storage(testLinks(runtime));
  runtime=runtime.replace(/(<script\b[^>]*src=")(\/assets\/[^"?]+\.js)([^"]*")/g,(_,start,url,end)=>{
-  const name='game-'+path.basename(url),code=boundary.storage(testLinks(read(url.slice(1))));
+  const name='game-'+path.basename(url),code=boundary.storage(testLinks(require('../src/renewal/concert-adapter')(read(url.slice(1)))));
   fs.writeFileSync(path.join(output,'assets',name),code);
   return start+'/renewal/test/assets/'+name+end;
  });
