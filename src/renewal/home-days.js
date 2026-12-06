@@ -25,6 +25,6 @@ function refreshHomeDays(root=document){
  });
 }
 function renderHomeDays(today=koreaDate()){
- return `<dl class="sa-home-days" aria-label="씨야와 함께한 시간 · 시작일을 1일째로 계산">${milestones.map(m=>`<div><dt>${m.label}</dt><dd><span class="sa-home-day-value"><strong data-home-day-start="${m.date}">${daysSince(m.date,today).toLocaleString('ko-KR')}</strong>일째</span><span class="sa-home-day-date"><time datetime="${m.date}">${m.date.replaceAll('-','.')}</time> · ${m.note}</span></dd></div>`).join('')}</dl>`;
+ return `<dl class="sa-home-days" aria-label="씨야와 함께한 시간 · 시작일을 1일째로 계산">${milestones.map(m=>`<div title="${m.date.replaceAll('-','.')} · ${m.note}"><dt>${m.label}</dt><dd><span class="sa-home-day-value"><strong data-home-day-start="${m.date}">${daysSince(m.date,today).toLocaleString('ko-KR')}</strong>일째</span><span class="sa-visually-hidden"> · <time datetime="${m.date}">${m.date.replaceAll('-','.')}</time> ${m.note} 기준</span></dd></div>`).join('')}</dl>`;
 }
 module.exports={daysSince,untilNextKoreaDay,refreshHomeDays,renderHomeDays};
