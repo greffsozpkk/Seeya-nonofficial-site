@@ -38,6 +38,13 @@
   ],
   "남규리": [
     {
+      "title": "남규리, 한밤중 아궁이 불 잔뜩 땠다가 “통닭구이 될 뻔” (귤멍) - 뉴스엔",
+      "source": "뉴스엔",
+      "pubDate": "2026-12-06T06:03:27+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IREVKZm9LU29fcnJPY1RCdXBxVnRubDRpaUFTckEwbFJRVG5OOWptVU55NVk5RUhTUDA3enFTTEhGVExOTEdxOXJWMjE5Mkxua2FuQkV3c3N0ajl3QUFSNURiRTh6N0hNRFNvcE8tS0twMU1xV2h0eURDZw?oc=5",
+      "description": "남규리, 한밤중 아궁이 불 잔뜩 땠다가 “통닭구이 될 뻔” (귤멍) 뉴스엔"
+    },
+    {
       "title": "‘신곡 D-5’ 남규리, 겨울 버스킹 예고 - 스페셜타임스",
       "source": "스페셜타임스",
       "pubDate": "2026-12-04T02:40:58+00:00",
@@ -64,13 +71,6 @@
       "pubDate": "2026-12-03T23:59:27+00:00",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlekZrUkgxTVJBTjRqcEUtMDZ2VnBIWlhKN2pkX0I1aEVWNGIxSEVQUHNMemJBRzdYUTRBNnpJVElJZU5pNzJ1R19NWkFMdW4zQmVMdlhaOTZNWjN3UzFHNTVHRVBvNUZTOUE0VnlBZVE1MHFY?oc=5",
       "description": "남규리, 신곡 발매 기념 강남서 게릴라 버스킹 개최…코엑스·강남역서 공연 스타데일리뉴스"
-    },
-    {
-      "title": "남규리, '첫눈이 뭐길래' 9일 발매 - bnt뉴스",
-      "source": "bnt뉴스",
-      "pubDate": "2026-12-02T23:31:22+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5ZUZDY185ZWd0R1daVE5BSzhmYzAyZ0s0S2lHeU9oZ1J0bC0zck0wUjFrTXllVV9zNk1NNjAzV3Q3UUlQaWRMM1N2bXpLYi1SaTctUHMxTmMtQ29PZ3FNY0luMlE?oc=5",
-      "description": "남규리, '첫눈이 뭐길래' 9일 발매 bnt뉴스"
     }
   ],
   "김연지": [
@@ -147,17 +147,17 @@
       "description": "씨야 이보람, ‘골때녀’ 경기 앞두고 긴장감 가득한 눈빛 톱스타뉴스"
     }
   ],
-  "updatedAt": "2026-12-05T20:33:26.002523+00:00",
-  "lastCheckedAt": "2026-12-05T20:33:26.002523+00:00",
+  "updatedAt": "2026-12-06T07:39:14.846318+00:00",
+  "lastCheckedAt": "2026-12-06T07:39:14.846318+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-05T20:33:26.002523+00:00",
-    "남규리": "2026-12-05T20:33:26.002523+00:00",
-    "김연지": "2026-12-05T20:33:26.002523+00:00",
-    "이보람": "2026-12-05T20:33:26.002523+00:00"
+    "씨야": "2026-12-06T07:39:14.846318+00:00",
+    "남규리": "2026-12-06T07:39:14.846318+00:00",
+    "김연지": "2026-12-06T07:39:14.846318+00:00",
+    "이보람": "2026-12-06T07:39:14.846318+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-05T18:27:20.155908+00:00",
-    "남규리": "2026-12-04T07:58:00.416915+00:00",
+    "남규리": "2026-12-06T07:39:14.846318+00:00",
     "이보람": "2026-11-26T21:37:28.411076+00:00",
     "김연지": "2026-12-04T15:52:06.933288+00:00"
   },
@@ -165,16 +165,16 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 64,
+      "accepted": 65,
       "changed": false,
       "status": "unchanged"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 80,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 78,
+      "changed": true,
+      "status": "changed"
     },
     "김연지": {
       "queries": 4,
@@ -186,7 +186,7 @@
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 30,
+      "accepted": 31,
       "changed": false,
       "status": "unchanged"
     }
