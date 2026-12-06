@@ -12,6 +12,8 @@ for(const file of [...release.pages,...release.runtime]){
  assert(!html.includes('/renewal/test/')&&!html.includes('/home/test/'),file+' contains preview navigation');
  assert(html.includes(runtime?'data-renewal-game':'class="sa-root"'),file+' missing renewal shell');
  if(!runtime){
+  assert.equal((html.match(/<dl class="sa-home-days"/g)||[]).length,1,file+' shared day counters');
+  assert(html.includes('sa-topbar sa-topbar--with-days'),file+' counter header layout');
   assert(!/<meta name="robots" content="noindex/.test(html),file+' incorrectly hidden from search');
   assert(html.includes('rel="canonical"'),file+' missing canonical');
   assert.equal((html.match(/class="sa-preview-footer sa-site-footer"/g)||[]).length,file==='index.html'?1:0,file+' footer visibility');

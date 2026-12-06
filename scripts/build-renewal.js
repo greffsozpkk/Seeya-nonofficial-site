@@ -25,7 +25,7 @@ const logo=read('src/template.html').match(/class="[^"\n]*logo-brand[^"\n]*"[\s\
 if(!logo)throw Error('Existing SEEYA logo not found');
 fs.mkdirSync(path.join(output,'assets'),{recursive:true});
 fs.writeFileSync(path.join(output,'assets/seeya-logo.png'),Buffer.from(logo[1],'base64'));
-for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','client.js','play.css','play-entry.css','play-client.js','play-runtime.js','play-frame.css','review.css','ui.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
+for(const file of ['tokens.css','components.css','layout.css','pages.css','extra.css','play.css','play-entry.css','play-client.js','play-runtime.js','play-frame.css','review.css','ui.js'])fs.copyFileSync(path.join(root,'src/renewal',file),path.join(output,'assets',file));
 for(const name of fs.readdirSync(path.join(root,'src/renewal/assets')))fs.copyFileSync(path.join(root,'src/renewal/assets',name),path.join(output,'assets',name));
 fs.writeFileSync(path.join(output,'assets/footer-client.js'),read('assets/visitor-count.js'));
 const svg=d=>`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
@@ -42,6 +42,7 @@ function bundle(entry,transform=s=>s){
  visit(entry);return `(function(){'use strict';const modules={${[...modules].map(([id,s])=>JSON.stringify(id)+':function(module,exports,__require){\n'+s+'\n}').join(',\n')}};const cache={};function __require(id){if(cache[id])return cache[id].exports;const m=cache[id]={exports:{}};modules[id](m,m.exports,__require);return m.exports;}__require(${JSON.stringify(entry)});})();`;
 }
 fs.writeFileSync(path.join(output,'assets/play-client.js'),require('../src/renewal/preview-boundary').storage(read('src/renewal/play-client.js')));
+fs.writeFileSync(path.join(output,'assets/client.js'),bundle('src/renewal/client.js'));
 fs.writeFileSync(path.join(output,'assets/pages-client.js'),bundle('src/renewal/pages-client.js'));
 fs.writeFileSync(path.join(output,'assets/radio-client.js'),bundle('src/client/radio.js',s=>adapters.radio(adaptRadio(s))));
 fs.writeFileSync(path.join(output,'assets/extra-client.js'),bundle('src/renewal/extra-client.js'));

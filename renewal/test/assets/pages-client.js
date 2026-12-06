@@ -43,12 +43,6 @@ if(screen==='history')document.querySelectorAll('.sa-history-nav a').forEach(a=>
 document.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{if(img.closest('.sa-member-photo')){img.src='/images/members/seeya-members-character.png';img.alt='씨야 멤버 일러스트 · 프로필 사진을 불러오지 못했어요';}else{img.classList.add('sa-image-unavailable');img.alt+=' · 이미지를 불러오지 못했어요';}},{once:true}));
 
 if(screen==='home'){
- const {refreshHomeDays,untilNextKoreaDay}=__require("src/renewal/home-days.js");
- let dayTimer;
- const updateDays=()=>{clearTimeout(dayTimer);refreshHomeDays();dayTimer=setTimeout(updateDays,untilNextKoreaDay());};
- updateDays();
- addEventListener('pageshow',updateDays);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateDays();});
  const tabs=[...document.querySelectorAll('[data-week-date]')];
  const choose=tab=>{tabs.forEach(b=>{const active=b===tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;$(b.getAttribute('aria-controls')).hidden=!active;});};
  tabs.forEach((tab,i)=>{
@@ -170,37 +164,4 @@ module.exports={weekBounds,MEMBERS,TYPES,exactDate,koreaDate,addDays,safeUrl,bui
 },
 "src/data/archive-types.json":function(module,exports,__require){
 module.exports={"all":"전체","album":"앨범·음원","music-show":"음악방송·무대","concert":"공연","milestone":"주요 기록","event":"행사","variety":"예능","radio":"라디오","interview":"인터뷰","news":"기사","official":"공식","etc":"기타"};
-},
-"src/renewal/home-days.js":function(module,exports,__require){
-'use strict';
-const {exactDate,koreaDate}=__require("src/shared/calendar-data.js");
-const DAY=86400000;
-const milestones=[
- {label:'데뷔',date:'2006-03-12',note:'첫 방송'},
- // Public reunion announcement, not the March 30 single/fan meeting.
- // Source: https://www.khan.co.kr/article/202603121616001
- {label:'다시 함께',date:'2026-03-12',note:'재결합 공식 발표'}
-];
-
-// Count calendar dates in Korea, including the starting date as day one.
-function daysSince(start,today=koreaDate()){
- if(!exactDate(start)||!exactDate(today))return null;
- return Math.max(0,Math.round((Date.parse(today+'T00:00:00Z')-Date.parse(start+'T00:00:00Z'))/DAY)+1);
-}
-function untilNextKoreaDay(now=new Date()){
- const next=Date.parse(koreaDate(now)+'T00:00:00+09:00')+DAY;
- return Math.max(1000,next-now.getTime()+100);
-}
-function refreshHomeDays(root=document){
- const today=koreaDate();
- root.querySelectorAll('[data-home-day-start]').forEach(item=>{
-  const days=daysSince(item.dataset.homeDayStart,today);
-  if(days!==null)item.textContent=days.toLocaleString('ko-KR');
- });
-}
-function renderHomeDays(today=koreaDate()){
- return `<dl class="sa-home-days" aria-label="씨야와 함께한 시간 · 시작일을 1일째로 계산">${milestones.map(m=>`<div title="${m.date.replaceAll('-','.')} · ${m.note}"><dt>${m.label}</dt><dd><span class="sa-home-day-value"><strong data-home-day-start="${m.date}">${daysSince(m.date,today).toLocaleString('ko-KR')}</strong>일째</span><span class="sa-visually-hidden"> · <time datetime="${m.date}">${m.date.replaceAll('-','.')}</time> ${m.note} 기준</span></dd></div>`).join('')}</dl>`;
-}
-module.exports={daysSince,untilNextKoreaDay,refreshHomeDays,renderHomeDays};
-
 }};const cache={};function __require(id){if(cache[id])return cache[id].exports;const m=cache[id]={exports:{}};modules[id](m,m.exports,__require);return m.exports;}__require("src/renewal/pages-client.js");})();

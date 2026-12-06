@@ -1,5 +1,12 @@
 (() => {
   'use strict';
+ const {refreshHomeDays,untilNextKoreaDay}=require('./home-days');
+ let dayTimer;
+ const updateDays=()=>{clearTimeout(dayTimer);refreshHomeDays();dayTimer=setTimeout(updateDays,untilNextKoreaDay());};
+ updateDays();
+ addEventListener('pageshow',updateDays);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateDays();});
+
   const items = JSON.parse(document.getElementById('renewal-navigation').textContent);
   const dialog = document.getElementById('renewal-menu');
   const openButtons = [...document.querySelectorAll('[data-menu-open]')];
