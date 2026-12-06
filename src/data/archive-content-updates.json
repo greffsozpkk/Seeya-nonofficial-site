@@ -15632,5 +15632,222 @@
         ]
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-06-gyulmung73-radio-jinju",
+    "checkedAt": "2026-12-06",
+    "separateOccurrences": [
+      "20261207-gyuri-kbs-radioshow",
+      "20270122-boram-sebayeo-jinju"
+    ],
+    "additions": [
+      {
+        "id": "20261207-gyuri-kbs-radioshow",
+        "date": "2026-12-07",
+        "addedAt": "2026-12-06",
+        "updatedAt": "2026-12-06",
+        "title": "남규리 · 박명수의 라디오쇼 출연 예정",
+        "program": "박명수의 라디오쇼",
+        "type": "radio",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "박명수의 라디오쇼 공식 · 12월 7일 남규리·나윤권 출연 예고",
+          "url": "https://www.instagram.com/p/DgmDWL8TKvN/",
+          "publishedDate": "2026-12-06"
+        },
+        "additionalSources": [
+          {
+            "label": "박명수의 라디오쇼 공식 · 12월 7~13일 주간 게스트",
+            "url": "https://www.instagram.com/p/DgmCE-UE_Et/",
+            "publishedDate": "2026-12-06"
+          },
+          {
+            "label": "KBS 공식 · Cool FM 편성표·보이는 라디오",
+            "url": "https://onair.kbs.co.kr/index.html?bora=on&ch_code=25&ch_type=radioList&chat=on&sname=onair&stype=live"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "broadcast",
+        "tags": [
+          "2026"
+        ],
+        "note": "12월 7일 KBS Cool FM 「박명수의 라디오쇼」에 남규리·나윤권이 출연합니다. 생방송·보이는 라디오·오픈 스튜디오로 안내됐습니다.\n11:00~12:00는 프로그램 전체 방송 시간이며, 남규리의 정확한 출연 시작 시각은 별도 공지되지 않았습니다.",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "broadcast",
+          "time": "11:00",
+          "endTime": "12:00",
+          "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/DgmDWL8TKvN/"
+        }
+      },
+      {
+        "id": "20270122-boram-sebayeo-jinju",
+        "date": "2027-01-22",
+        "addedAt": "2026-12-06",
+        "updatedAt": "2026-12-06",
+        "title": "이보람 · 세상을 바꾸는 여자들 진주 공연 예정",
+        "program": "세상을 바꾸는 여자들",
+        "type": "event",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "세상을 바꾸는 여자들 공식 · 2027년 1월 22일 이보람 진주 공연",
+          "url": "https://www.instagram.com/p/Dgg-FRbsTQx/"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "tags": [
+          "2027"
+        ],
+        "note": "공식 포스터에 2027년 1월 22일(금) 19:20, 진주, 사전예약 중·장소 추후 공지로 안내된 이보람 단독 초청 무료공연입니다.\n19:20은 행사 시작 안내 시각이며, 이보람의 개별 무대 시작 시각은 별도 공지되지 않았습니다. 후원사 홍보가 포함된 행사이며 1인 1좌석으로 동반자도 개별 신청해야 합니다. 장소와 신청 조건은 주최 측 원문에서 확인해 주세요.",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "19:20",
+          "timeLabel": "행사 시작 시각 · 진주, 장소 추후 공지"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/Dgg-FRbsTQx/"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261206-gyuri-gyulmung-schedule",
+        "sources": [
+          {
+            "label": "bnt뉴스 · 영월 전기카트·달빛동물원·청령포 여행",
+            "url": "https://img.bntnews.co.kr/article/view/bnt202612060071",
+            "publishedDate": "2026-12-06"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
+          "expected": {
+            "title": "남규리 · 귤멍 새 영상 공개 예정",
+            "program": "남규리의 귤멍",
+            "status": "documented",
+            "dateBasis": "broadcast",
+            "eventState": "scheduled",
+            "source": {
+              "label": "남규리의 귤멍 공식 유튜브",
+              "url": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+            },
+            "note": "매주 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 주세요.",
+            "tags": [
+              "2026",
+              "예정",
+              "정기 공개"
+            ],
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "10:00",
+              "timeLabel": "매주 일요일 · 정기 공개"
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
+              "notice": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+            }
+          },
+          "values": {
+            "title": "남규리 · 귤멍 EP.73 영월 여행 둘째 날",
+            "program": "남규리의 귤멍 EP.73",
+            "status": "available",
+            "dateBasis": "video-published",
+            "publishedDate": "2026-12-06",
+            "eventState": "completed",
+            "source": {
+              "label": "남규리의 귤멍 공식 · EP.73 영월 여행 둘째 날",
+              "url": "https://www.youtube.com/watch?v=94rtP6Vw9Ek",
+              "publishedDate": "2026-12-06"
+            },
+            "note": "강원도 영월 여행 2편입니다. 전기카트를 타고 달빛동물원에서 동물 먹이 주기를 체험한 뒤 청령포를 둘러봤습니다.\n달빛동물원은 9분 14초, 청령포는 14분 30초부터 본인이 장소명을 소개합니다. 전기카트 체험장의 정확한 상호는 확인 중입니다.\n표시 날짜는 12월 6일 오전 10시 영상 공개일입니다. 실제 방문·촬영일은 공개되지 않았습니다.",
+            "tags": [
+              "2026",
+              "유튜브",
+              "브이로그",
+              "영월",
+              "달빛동물원",
+              "청령포"
+            ],
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "10:00",
+              "timeLabel": "영상 공개 시각 · 촬영일 아님"
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=94rtP6Vw9Ek",
+              "notice": "https://www.youtube.com/watch?v=94rtP6Vw9Ek"
+            }
+          }
+        }
+      },
+      {
+        "id": "20261210-gyuri-kbs-gayo",
+        "sources": [
+          {
+            "label": "폴킴의 가요광장 공식 · 12월 7~13일 주간 게스트",
+            "url": "https://www.instagram.com/p/DgmFyqak2Pt/",
+            "publishedDate": "2026-12-06"
+          }
+        ],
+        "noteAppend": "12월 6일 공개된 공식 주간 게스트 안내에서도 12월 10일 남규리·효린 출연을 재확인했습니다. 보이는 라디오·오픈 스튜디오로 진행합니다."
+      },
+      {
+        "id": "20261205-gyuri-yangpyeong-ypmas",
+        "sources": [
+          {
+            "label": "seeya_tree.weathered · 양평 특별공연 팬 사진",
+            "url": "https://www.instagram.com/p/DglAdaOkq-o/",
+            "publishedDate": "2026-12-06"
+          },
+          {
+            "label": "seeyaho_gyul · 양평 특별공연 미친사랑의노래 팬 영상",
+            "url": "https://www.instagram.com/reel/DgmTDGdzUfr/",
+            "publishedDate": "2026-12-06"
+          },
+          {
+            "label": "seeyaho_gyul · 양평 특별공연 기댈곳 팬 영상",
+            "url": "https://www.instagram.com/reel/DgmHQ36TLgA/",
+            "publishedDate": "2026-12-06"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgWnUPDvAlD/",
+          "expected": {
+            "songs": [
+              "사랑의 인사"
+            ]
+          },
+          "values": {
+            "songs": [
+              "사랑의 인사",
+              "미친사랑의노래",
+              "기댈곳"
+            ]
+          }
+        },
+        "noteAppend": "12월 6일 공개된 양평 공연 팬 사진과 「미친사랑의노래」·「기댈곳」 무대 영상을 추가했습니다. 실제 공연일인 12월 5일 기록에 함께 연결합니다."
+      }
+    ]
   }
 ]

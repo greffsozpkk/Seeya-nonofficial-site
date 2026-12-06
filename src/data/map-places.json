@@ -4620,6 +4620,86 @@
           "url": "https://www.yp21.go.kr/www/selectBbsNttView.do?bbsNo=2&key=1112&nttNo=308945"
         }
       ]
+    },
+    {
+      "id": "yeongwol-moonlight-zoo",
+      "name": "펫힐링 달빛동물원",
+      "address": "강원특별자치도 영월군 남면 연당리 662-2",
+      "coordinates": [
+        37.1745681697,
+        128.4017867178
+      ],
+      "relations": [
+        "영상 방문",
+        "촬영지"
+      ],
+      "story": "귤멍 EP.73에서 남규리가 동물원 이름을 직접 소개하고 당근 등 먹이 주기를 체험한 장소입니다.",
+      "source": {
+        "label": "남규리의 귤멍 EP.73 · 장소 소개",
+        "url": "https://www.youtube.com/watch?v=94rtP6Vw9Ek&t=554s",
+        "publishedDate": "2026-12-06"
+      },
+      "addressSource": "https://m.oneulbamn.com/tours/2654759",
+      "coordinateSource": "https://m.oneulbamn.com/tours/2654759",
+      "evidence": [
+        {
+          "label": "영월군 문화관광 · 장소 안내",
+          "url": "https://www.yw.go.kr/tour/contents.do?key=1180"
+        }
+      ],
+      "note": "날짜는 영상 공개일이며 실제 방문일은 확인되지 않았습니다. 핀은 동물원 시설의 대표 위치입니다. 주소·좌표는 한국관광공사 관광정보를 제공하는 오늘밤엔 안내를 대조했습니다.",
+      "city": "영월",
+      "region": "강원",
+      "category": "여행·자연",
+      "members": [
+        "남규리"
+      ],
+      "group": "",
+      "date": "2026-12-06",
+      "dateBasis": "영상 게시일",
+      "recordId": "20261206-gyuri-gyulmung-schedule",
+      "checkedAt": "2026-12-06",
+      "locationPrecision": "area"
+    },
+    {
+      "id": "yeongwol-cheongnyeongpo",
+      "name": "청령포",
+      "address": "강원특별자치도 영월군 영월읍 청령포로 133",
+      "coordinates": [
+        37.177551,
+        128.447777
+      ],
+      "relations": [
+        "영상 방문",
+        "촬영지"
+      ],
+      "story": "귤멍 EP.73에서 남규리가 배를 타고 들어가 단종 유배지와 관음송·노산대를 둘러본 장소입니다.",
+      "source": {
+        "label": "남규리의 귤멍 EP.73 · 장소 소개",
+        "url": "https://www.youtube.com/watch?v=94rtP6Vw9Ek&t=870s",
+        "publishedDate": "2026-12-06"
+      },
+      "addressSource": "https://www.yw.go.kr/tour/selectTourCntntsWebView.do?ctgry=2&key=1086&pageUnit=9&searchCnd=all&tourNo=642",
+      "coordinateSource": "https://www.yw.go.kr/tour/selectTourCntntsWebView.do?ctgry=2&key=1086&pageUnit=9&searchCnd=all&tourNo=642",
+      "evidence": [
+        {
+          "label": "영월군 문화관광 · 장소 안내",
+          "url": "https://www.yw.go.kr/tour/selectTourCntntsWebView.do?ctgry=2&key=1086&pageUnit=9&searchCnd=all&tourNo=642"
+        }
+      ],
+      "note": "날짜는 영상 공개일이며 실제 방문일은 확인되지 않았습니다. 핀은 관광 안내의 대표 위치입니다. 청령포 매표·승선 안내를 확인해 주세요. 동서강정원 청령포원과는 별개의 장소입니다.",
+      "city": "영월",
+      "region": "강원",
+      "category": "여행·자연",
+      "members": [
+        "남규리"
+      ],
+      "group": "",
+      "date": "2026-12-06",
+      "dateBasis": "영상 게시일",
+      "recordId": "20261206-gyuri-gyulmung-schedule",
+      "checkedAt": "2026-12-06",
+      "locationPrecision": "area"
     }
   ],
   "researchQueue": [
@@ -5266,6 +5346,20 @@
         {
           "name": "산골초가펜션 (미확정)",
           "url": "https://www.sangolchoga.com/company/company.html"
+        }
+      ]
+    },
+    {
+      "name": "귤멍 EP.73 영월 전기카트 체험장",
+      "member": "남규리",
+      "reason": "영상에서 전기카트 체험은 확인되지만 상호를 직접 확인하지 못했습니다. 한반도 전기카트 체험장을 후보로 조사했으며 장소를 확정하지 않았습니다.",
+      "url": "https://www.youtube.com/watch?v=94rtP6Vw9Ek&t=340s",
+      "recordId": "20261206-gyuri-gyulmung-schedule",
+      "checkedAt": "2026-12-06",
+      "candidates": [
+        {
+          "name": "한반도 전기카트 체험장 (미확정)",
+          "url": "https://www.yw.go.kr/tour/selectTourCntntsWebView.do?ctgry=2&key=563&pageUnit=9&searchCnd=all&tourNo=671"
         }
       ]
     }
@@ -6992,6 +7086,16 @@
         "recordId": "20261205-gyuri-yangpyeong-ypmas",
         "status": "linked",
         "note": "주최 측 주소와 공개 군청 앞길 좌표를 대조한 대표 구역 핀. 실제 공연 자료와 연결."
+      },
+      {
+        "placeId": "yeongwol-moonlight-zoo",
+        "recordId": "20261206-gyuri-gyulmung-schedule",
+        "status": "existing"
+      },
+      {
+        "placeId": "yeongwol-cheongnyeongpo",
+        "recordId": "20261206-gyuri-gyulmung-schedule",
+        "status": "existing"
       }
     ]
   }
