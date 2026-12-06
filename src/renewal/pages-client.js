@@ -42,6 +42,12 @@ if(screen==='history')document.querySelectorAll('.sa-history-nav a').forEach(a=>
 document.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{if(img.closest('.sa-member-photo')){img.src='/images/members/seeya-members-character.png';img.alt='씨야 멤버 일러스트 · 프로필 사진을 불러오지 못했어요';}else{img.classList.add('sa-image-unavailable');img.alt+=' · 이미지를 불러오지 못했어요';}},{once:true}));
 
 if(screen==='home'){
+ const {refreshHomeDays,untilNextKoreaDay}=require('./home-days');
+ let dayTimer;
+ const updateDays=()=>{clearTimeout(dayTimer);refreshHomeDays();dayTimer=setTimeout(updateDays,untilNextKoreaDay());};
+ updateDays();
+ addEventListener('pageshow',updateDays);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateDays();});
  const tabs=[...document.querySelectorAll('[data-week-date]')];
  const choose=tab=>{tabs.forEach(b=>{const active=b===tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;$(b.getAttribute('aria-controls')).hidden=!active;});};
  tabs.forEach((tab,i)=>{
