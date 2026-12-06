@@ -272,4 +272,12 @@
 .sa-home-visual .sa-home-photo{display:block;}
 .sa-home-visual::after{content:'';position:absolute;inset:65% 0 0;background:linear-gradient(transparent,color-mix(in srgb,var(--ink) 45%,transparent));pointer-events:none;}
 .sa-home-photo-logo{position:absolute;left:var(--space-5);bottom:var(--space-5);width:36%;max-width:180px;height:auto;color:var(--on-plum-muted);z-index:1;pointer-events:none;}
+.sa-home-days{grid-column:1/-1;order:5;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:var(--space-4) 0;border-block:1px solid var(--line);gap:var(--space-4);}
+.sa-home-days>div{min-width:0;text-align:center;}
+.sa-home-days>div+div{border-left:1px solid var(--line);padding-left:var(--space-4);}
+.sa-home-days dt{font-size:var(--type-body);color:var(--ink-muted);}
+.sa-home-days dd{margin:0;}
+.sa-home-day-value{display:block;color:var(--plum-deep);font-size:var(--type-body);}
+.sa-home-day-value strong{font-family:var(--font-latin);font-size:var(--type-numeral);font-variant-numeric:tabular-nums;margin-right:var(--space-1);}
+.sa-home-day-date{display:block;color:var(--ink-muted);font-size:var(--type-caption);margin-top:var(--space-1);word-break:keep-all;text-wrap:balance;}
 @media(max-width:850px){.sa-home-visual{order:1;}.sa-home-photo-logo{left:var(--space-4);bottom:var(--space-4);}}
