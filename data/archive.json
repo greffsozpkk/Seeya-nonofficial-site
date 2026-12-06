@@ -64989,7 +64989,7 @@
     "id": "20261205-gyuri-yangpyeong-ypmas",
     "date": "2026-12-05",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-06T07:58:28.350021+00:00",
     "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연",
     "program": "2026 양평 청소년대축제 · YP-MAS CONCERT",
     "type": "event",
@@ -65036,6 +65036,12 @@
         "label": "seeyaho_gyul · 양평 공연 후 팬 인사 영상",
         "url": "https://www.instagram.com/reel/DgkS7W7zVd6/",
         "publishedDate": "2026-12-05"
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=1BsH2kdUH24",
+        "publishedDate": "2026-12-05",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
