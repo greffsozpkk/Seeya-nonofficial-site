@@ -1,5 +1,27 @@
 [
   {
+    "recordId": "20261207-gyuri-kbs-radioshow",
+    "youtubeId": "6P0hk-WN3eo",
+    "kind": "replay",
+    "channel": "KBS CoolFM",
+    "channelUrl": "https://www.youtube.com/channel/UCbVRtqsTmYh1xhrDSTfSQLg",
+    "channelStatus": "official-channel-checked",
+    "checkedAt": "2026-12-07",
+    "basis": "KBS CoolFM 공식 채널의 방송일·출연자와 출연분 다시보기 공개, 삽입 허용 상태를 확인했습니다. 프로그램 전체본과 구분하며, 기기별 재생 보증은 아닙니다.",
+    "sourceTitle": "박명수의 휘낭시에 with 나윤권, 남규리 / [박명수의 라디오쇼] | KBS 261207 방송"
+  },
+  {
+    "recordId": "20261207-boram-kbs-volume",
+    "youtubeId": "AMMcGvxAAIM",
+    "kind": "replay",
+    "channel": "KBS CoolFM",
+    "channelUrl": "https://www.youtube.com/channel/UCbVRtqsTmYh1xhrDSTfSQLg",
+    "channelStatus": "official-channel-checked",
+    "checkedAt": "2026-12-07",
+    "basis": "KBS CoolFM 공식 채널의 방송일·출연자와 출연분 다시보기 공개, 삽입 허용 상태를 확인했습니다. 프로그램 전체본과 구분하며, 기기별 재생 보증은 아닙니다.",
+    "sourceTitle": "[오마이걸 효정의 볼륨을 높여요] 최효정의 비밀정원 with 김지우, 이보람 '식스 더 뮤지컬'  | KBS 261207 (월) 방송"
+  },
+  {
     "recordId": "20261202-boram-btn-dream-schedule",
     "youtubeId": "HeZWm7Qvebw",
     "kind": "replay",

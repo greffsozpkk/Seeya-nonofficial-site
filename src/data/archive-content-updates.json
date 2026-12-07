@@ -15849,5 +15849,247 @@
         "noteAppend": "12월 6일 공개된 양평 공연 팬 사진과 「미친사랑의노래」·「기댈곳」 무대 영상을 추가했습니다. 실제 공연일인 12월 5일 기록에 함께 연결합니다."
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-07-kbs-radio-six-fans",
+    "checkedAt": "2026-12-07",
+    "separateOccurrences": [
+      "20261207-boram-six-naver-sale"
+    ],
+    "additions": [
+      {
+        "id": "20261207-boram-six-naver-sale",
+        "date": "2026-12-07",
+        "endDate": "2026-12-13",
+        "addedAt": "2026-12-07",
+        "updatedAt": "2026-12-07",
+        "title": "이보람 · 식스 더 뮤지컬 네이버 특가 예매",
+        "program": "식스 더 뮤지컬",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 네이버 예약 전석 30% 특가",
+          "url": "https://www.instagram.com/p/DgoBHGbzR8j/",
+          "publishedDate": "2026-12-07"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "tags": [
+          "2026",
+          "뮤지컬",
+          "예매",
+          "할인"
+        ],
+        "note": "예매 기간은 12월 7일 10:00부터 12월 13일 23:59까지이며, 네이버 예약에서 전석 30% 할인을 안내했습니다. 적용 공연은 2026년 12월 15일~2027년 1월 3일입니다.\n이보람의 출연 여부는 각 회차의 캐스팅표를 확인해 주세요. 표시 날짜는 공연일이 아닌 할인 예매 시작일입니다. 캘린더에는 시작일과 종료일만 표시합니다.",
+        "calendar": {
+          "enabled": true,
+          "type": "booking",
+          "time": "10:00",
+          "endTime": "23:59",
+          "timeLabel": "12/7 10:00~12/13 23:59 할인 예매",
+          "boundariesOnly": true
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/DgoBHGbzR8j/"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261207-gyuri-kbs-radioshow",
+        "sources": [
+          {
+            "label": "박명수의 라디오쇼 공식 · 12월 7일 남규리·나윤권 출연 예고",
+            "url": "https://www.instagram.com/p/DgmDWL8TKvN/",
+            "publishedDate": "2026-12-06"
+          },
+          {
+            "label": "KBS CoolFM 공식 · 첫눈이 뭐길래 라이브",
+            "url": "https://www.youtube.com/watch?v=ku4ck1O9M1E",
+            "publishedDate": "2026-12-07"
+          },
+          {
+            "label": "박명수의 라디오쇼 공식 · 남규리·나윤권 출연 사진",
+            "url": "https://www.instagram.com/p/DgokVqVTppe/",
+            "publishedDate": "2026-12-07"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgmDWL8TKvN/",
+          "expected": {
+            "title": "남규리 · 박명수의 라디오쇼 출연 예정",
+            "status": "documented",
+            "eventState": "scheduled",
+            "source": {
+              "label": "박명수의 라디오쇼 공식 · 12월 7일 남규리·나윤권 출연 예고",
+              "url": "https://www.instagram.com/p/DgmDWL8TKvN/",
+              "publishedDate": "2026-12-06"
+            },
+            "note": "12월 7일 KBS Cool FM 「박명수의 라디오쇼」에 남규리·나윤권이 출연합니다. 생방송·보이는 라디오·오픈 스튜디오로 안내됐습니다.\n11:00~12:00는 프로그램 전체 방송 시간이며, 남규리의 정확한 출연 시작 시각은 별도 공지되지 않았습니다.",
+            "tags": [
+              "2026"
+            ],
+            "homeActions": {
+              "notice": "https://www.instagram.com/p/DgmDWL8TKvN/"
+            },
+            "songs": []
+          },
+          "values": {
+            "title": "남규리 · 박명수의 라디오쇼 · 박명수의 휘낭시에",
+            "status": "available",
+            "eventState": "completed",
+            "publishedDate": "2026-12-07",
+            "source": {
+              "label": "KBS CoolFM 공식 · 출연분 다시보기",
+              "url": "https://www.youtube.com/watch?v=6P0hk-WN3eo",
+              "publishedDate": "2026-12-07"
+            },
+            "note": "남규리·나윤권이 출연한 12월 7일 방송의 공식 출연분 다시보기입니다. 남규리의 신곡 「첫눈이 뭐길래」 라이브 영상도 별도로 연결했습니다.\n11:00~12:00는 프로그램 전체 방송 시간이며, 공개된 출연분 영상은 31분 40초입니다.",
+            "tags": [
+              "2026",
+              "라디오",
+              "KBS CoolFM",
+              "다시보기"
+            ],
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=6P0hk-WN3eo",
+              "notice": "https://www.instagram.com/p/DgmDWL8TKvN/"
+            },
+            "songs": [
+              "첫눈이 뭐길래"
+            ]
+          }
+        }
+      },
+      {
+        "id": "20261207-boram-kbs-volume",
+        "sources": [
+          {
+            "label": "볼륨을 높여요 공식 · 12월 7일 김지우·이보람 출연 예고",
+            "url": "https://www.instagram.com/p/DghARg2BhlO/",
+            "publishedDate": "2026-12-04"
+          },
+          {
+            "label": "식스 더 뮤지컬 공식 · 12월 7일 21시 출연 안내",
+            "url": "https://www.instagram.com/p/DgoBZ1OzybO/",
+            "publishedDate": "2026-12-07"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DghARg2BhlO/",
+          "expected": {
+            "title": "이보람 · 오마이걸 효정의 볼륨을 높여요 출연 예정",
+            "status": "documented",
+            "eventState": "scheduled",
+            "source": {
+              "label": "볼륨을 높여요 공식 · 12월 7일 김지우·이보람 출연 예고",
+              "url": "https://www.instagram.com/p/DghARg2BhlO/",
+              "publishedDate": "2026-12-04"
+            },
+            "note": "2026-12-07 KBS Cool FM 「오마이걸 효정의 볼륨을 높여요」에 김지우·이보람의 출연이 예고됐습니다. 보이는 라디오로 진행합니다.\n표시 시간 20:00~22:00는 프로그램 전체 방송 시간입니다. 게스트의 정확한 출연 시작 시각은 별도로 공지되지 않았습니다. 다시보기 영상이 공개되기 전의 출연 예고입니다.",
+            "tags": [
+              "2026"
+            ],
+            "homeActions": {
+              "notice": "https://www.instagram.com/p/DghARg2BhlO/"
+            },
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "20:00",
+              "endTime": "22:00",
+              "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
+            }
+          },
+          "values": {
+            "title": "이보람 · 오마이걸 효정의 볼륨을 높여요 · 최효정의 비밀정원",
+            "status": "available",
+            "eventState": "completed",
+            "publishedDate": "2026-12-07",
+            "source": {
+              "label": "KBS CoolFM 공식 · 출연분 다시보기",
+              "url": "https://www.youtube.com/watch?v=AMMcGvxAAIM",
+              "publishedDate": "2026-12-07"
+            },
+            "note": "김지우·이보람이 「식스 더 뮤지컬」 출연자로 함께한 12월 7일 보이는 라디오의 공식 다시보기입니다.\n식스 공식 출연 안내에 따라 출연 시작 시각을 21:00로 보정했습니다. 프로그램 전체 편성은 20:00~22:00이며, 공개된 게스트 출연분 영상은 55분 30초입니다.",
+            "tags": [
+              "2026",
+              "라디오",
+              "KBS CoolFM",
+              "다시보기"
+            ],
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=AMMcGvxAAIM",
+              "notice": "https://www.instagram.com/p/DghARg2BhlO/"
+            },
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "21:00",
+              "timeLabel": "공식 안내의 게스트 출연 시작 시각",
+              "sequence": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "20261215-boram-six-season",
+        "sources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · 네이버 예약 전석 30% 특가",
+            "url": "https://www.instagram.com/p/DgoBHGbzR8j/",
+            "publishedDate": "2026-12-07"
+          }
+        ],
+        "noteAppend": "예매 기간은 12월 7일 10:00부터 12월 13일 23:59까지이며, 네이버 예약에서 전석 30% 할인을 안내했습니다. 적용 공연은 2026년 12월 15일~2027년 1월 3일입니다.\n이보람의 출연 여부는 각 회차의 캐스팅표를 확인해 주세요. 표시 날짜는 공연일이 아닌 할인 예매 시작일입니다. 캘린더에는 시작일과 종료일만 표시합니다."
+      },
+      {
+        "id": "20260829-the-fan-seoul",
+        "sources": [
+          {
+            "label": "nam_hee0928 · 8월 30일 서울 콘서트 팬 사진",
+            "url": "https://www.instagram.com/p/Dgo5by7EwMM/",
+            "publishedDate": "2026-12-07"
+          }
+        ],
+        "noteAppend": "12월 7일 공개된 8월 30일 서울 콘서트 팬 사진을 추가했습니다. 게시일과 실제 공연일을 구분해 기존 서울 공연 기록에 연결합니다."
+      },
+      {
+        "id": "20261205-gyuri-yangpyeong-ypmas",
+        "sources": [
+          {
+            "label": "seeyaho_gyul · 양평 공연 첫눈이 뭐길래 팬 영상",
+            "url": "https://www.instagram.com/reel/Dgow9V4zvTB/",
+            "publishedDate": "2026-12-07"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgWnUPDvAlD/",
+          "expected": {
+            "songs": [
+              "사랑의 인사",
+              "미친사랑의노래",
+              "기댈곳"
+            ]
+          },
+          "values": {
+            "songs": [
+              "사랑의 인사",
+              "미친사랑의노래",
+              "기댈곳",
+              "첫눈이 뭐길래"
+            ]
+          }
+        },
+        "noteAppend": "12월 7일 공개된 「첫눈이 뭐길래」 팬 영상을 추가했습니다. 실제 공연일인 12월 5일 기록에 연결합니다."
+      }
+    ]
   }
 ]
