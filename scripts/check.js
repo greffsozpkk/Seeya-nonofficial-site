@@ -1,6 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto'),{execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const manifest=JSON.parse(read('build-manifest.json'));
+require('./check-radio-connection');
 if(manifest.renewalRelease){require('./check-renewal-public');return;}
 require('./check-regular-schedules');
 // Inspect the current files before rebuilding: a rebuild can erase HTML markers.
