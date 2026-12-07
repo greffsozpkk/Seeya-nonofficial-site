@@ -65000,7 +65000,7 @@
     "id": "20261205-gyuri-yangpyeong-ypmas",
     "date": "2026-12-05",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-06T07:58:28.350021+00:00",
+    "updatedAt": "2026-12-07T08:45:32.925484+00:00",
     "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연",
     "program": "2026 양평 청소년대축제 · YP-MAS CONCERT",
     "type": "event",
@@ -65070,6 +65070,12 @@
         "label": "seeyaho_gyul · 양평 특별공연 기댈곳 팬 영상",
         "url": "https://www.instagram.com/reel/DgmHQ36TLgA/",
         "publishedDate": "2026-12-06"
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=6ViqzMujNtE",
+        "publishedDate": "2026-12-07",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -66042,7 +66048,7 @@
     "id": "20261207-gyuri-kbs-radioshow",
     "date": "2026-12-07",
     "addedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-07T08:45:32.925484+00:00",
     "title": "남규리 · 박명수의 라디오쇼 출연 예정",
     "program": "박명수의 라디오쇼",
     "type": "radio",
@@ -66066,6 +66072,12 @@
       {
         "label": "KBS 공식 · Cool FM 편성표·보이는 라디오",
         "url": "https://onair.kbs.co.kr/index.html?bora=on&ch_code=25&ch_type=radioList&chat=on&sname=onair&stype=live"
+      },
+      {
+        "label": "KBS CoolFM",
+        "url": "https://www.youtube.com/watch?v=6P0hk-WN3eo",
+        "publishedDate": "2026-12-07",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
