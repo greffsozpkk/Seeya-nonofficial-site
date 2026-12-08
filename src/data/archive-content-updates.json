@@ -16091,5 +16091,236 @@
         "noteAppend": "12월 7일 공개된 「첫눈이 뭐길래」 팬 영상을 추가했습니다. 실제 공연일인 12월 5일 기록에 연결합니다."
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-08-golden-glove-radio-fans",
+    "checkedAt": "2026-12-08",
+    "separateOccurrences": [
+      "20261208-gyuri-kbo-golden-glove",
+      "20261208-boram-btn-dream-dk-questions"
+    ],
+    "additions": [
+      {
+        "id": "20261208-gyuri-kbo-golden-glove",
+        "date": "2026-12-08",
+        "addedAt": "2026-12-08",
+        "updatedAt": "2026-12-08",
+        "title": "남규리 · 2026 KBO 골든글러브 시상자 참석",
+        "program": "2026 신한 SOL KBO 골든글러브",
+        "type": "event",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스탐 · 2026 골든글러브 2루수 부문 시상 영상",
+          "url": "https://www.youtube.com/watch?v=yrxZSRJ_m5Y",
+          "publishedDate": "2026-12-08"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴스엔 · 남규리 골든글러브 시상자 참석 사진",
+            "url": "https://www.newsen.com/news_view.php?code=100100&uid=202612081751249410",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "KBO 공식 · 시상식 일시·장소 안내",
+            "url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12260",
+            "publishedDate": "2026-12-03"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "completed",
+        "tags": [
+          "2026",
+          "시상식",
+          "골든글러브"
+        ],
+        "venue": "서울 롯데호텔 월드 크리스탈 볼룸",
+        "calendar": {
+          "enabled": true,
+          "type": "broadcast",
+          "time": "17:20",
+          "timeLabel": "시상식 전체 시작 시각 · 남규리 등장 시각 아님"
+        },
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=yrxZSRJ_m5Y",
+          "notice": "https://www.newsen.com/news_view.php?code=100100&uid=202612081751249410"
+        },
+        "note": "12월 8일 롯데호텔 월드에서 열린 골든글러브 시상식에 남규리가 시상자로 참석했습니다. 2루수 부문 박민우 시상 영상 앞부분에서 남규리의 시상 장면을 확인했습니다.\n17:20은 KBO가 안내한 행사 전체 시작 시각이며 남규리의 개별 등장 시각은 아닙니다. 축하공연 기록과 구분합니다."
+      },
+      {
+        "id": "20261208-boram-btn-dream-dk-questions",
+        "date": "2026-12-08",
+        "addedAt": "2026-12-08",
+        "updatedAt": "2026-12-08",
+        "title": "이보람 · 한밤의 꿈 사연·스페셜 초대석 DK 질문 모집",
+        "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "BTN라디오 공식 · 한밤의 꿈 사연·DK 질문 모집",
+          "url": "https://www.instagram.com/p/DgraeRDvVBy/",
+          "publishedDate": "2026-12-08"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "tags": [
+          "2026",
+          "라디오",
+          "사연 모집"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "BTN라디오가 12월 8일 공개한 사연 모집 공지입니다. 금주의 명장면, FT 상담소와 스페셜 초대석 DK에게 보낼 질문을 모집하며 마감은 12월 10일 15:00입니다.\n공지의 마감 시각을 방송 시각으로 표시하지 않습니다. DK 출연 방송일은 이 공지에 적혀 있지 않아 특정 회차에 배정하지 않았습니다. 사연은 공식 게시물 댓글 또는 안내된 라디오 이메일로 보낼 수 있습니다."
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261207-gyuri-kbs-radioshow",
+        "sources": [
+          {
+            "label": "KBS CoolFM 공식 · 강남역 전광판 이야기 클립",
+            "url": "https://www.youtube.com/watch?v=A9kLiPzrxTQ",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "KBS CoolFM 공식 · 나윤권·남규리 토크 클립",
+            "url": "https://www.youtube.com/watch?v=TDPHFB75ka4",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "박명수의 라디오쇼 공식 · 강남역 전광판 이야기",
+            "url": "https://www.instagram.com/p/Dgq1HwCzJzG/",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "박명수의 라디오쇼 공식 · 출연자 토크",
+            "url": "https://www.instagram.com/p/Dgq0z66T2En/",
+            "publishedDate": "2026-12-08"
+          }
+        ],
+        "noteAppend": "12월 8일 공개된 공식 토크 클립을 12월 7일 방송 기록에 추가했습니다. 출연분 다시보기와 짧은 클립을 구분합니다."
+      },
+      {
+        "id": "20261207-boram-kbs-volume",
+        "sources": [
+          {
+            "label": "KBS CoolFM 공식 · 출연분 편집본 39분 1초",
+            "url": "https://www.youtube.com/watch?v=E9Pyk8TDV5Y",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "KBS CoolFM 공식 · 김지우·이보람·효정 SIX 풀 라이브",
+            "url": "https://www.youtube.com/watch?v=HahsdkuwsJU",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "KBS CoolFM 공식 · 이보람 CLOSER 짧은 커버",
+            "url": "https://www.youtube.com/watch?v=XJC5g0h14bM",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "KBS CoolFM 공식 · SIX 라이브 하이라이트",
+            "url": "https://www.youtube.com/watch?v=sls2yCFeBfE",
+            "publishedDate": "2026-12-08"
+          },
+          {
+            "label": "볼륨을 높여요 공식 · 김지우·이보람 출연 사진",
+            "url": "https://www.instagram.com/p/Dgpo6KPPBkF/",
+            "publishedDate": "2026-12-07"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=AMMcGvxAAIM",
+          "expected": {
+            "songs": []
+          },
+          "values": {
+            "songs": [
+              "SIX",
+              "CLOSER"
+            ]
+          }
+        },
+        "noteAppend": "12월 8일 공개된 출연분 편집본(39분 1초), SIX 풀 라이브(4분 3초), CLOSER 짧은 커버(48초), SIX 하이라이트(1분 3초)를 추가했습니다. 기존 55분 30초 다시보기는 유지하며, 짧은 커버를 완곡으로 표시하지 않습니다."
+      },
+      {
+        "id": "20261209-boram-btn-dream-schedule",
+        "sources": [
+          {
+            "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+            "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg",
+          "expected": {
+            "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 9일 방송 예정",
+            "source": {
+              "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+              "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+            },
+            "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다."
+          },
+          "values": {
+            "title": "이보람 · 한밤의 꿈 이보람입니다 · 33회 방송 예정",
+            "source": {
+              "label": "BTN라디오 공식 · 12월 9일 한밤의 꿈 33회 대기 영상",
+              "url": "https://www.youtube.com/watch?v=RVX7qtiwp_E",
+              "publishedDate": "2026-12-08"
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=RVX7qtiwp_E"
+            },
+            "note": "BTN라디오 공식 채널에 12월 9일 21:00 시작 예정인 33회 보이는 라디오 링크가 공개됐습니다. 21:00~23:00은 프로그램 정규 편성입니다.\n12월 8일 확인 시 아직 시작 전 대기 영상으로, 다시보기나 재생 가능한 라디오 목록에는 추가하지 않았습니다. DK 사연 모집 공지는 방송일이 명시되지 않아 이 회차의 게스트로 단정하지 않습니다."
+          }
+        }
+      },
+      {
+        "id": "20261209-gyuri-solo-release",
+        "sources": [
+          {
+            "label": "남규리 개인 계정 · 12월 9일 18시 발매 재안내",
+            "url": "https://www.instagram.com/p/DgrFVk4zkvb/",
+            "publishedDate": "2026-12-08"
+          }
+        ],
+        "noteAppend": "12월 8일 남규리 개인 계정의 신곡 홍보 영상에서도 12월 9일 오후 6시 발매를 재확인했습니다."
+      },
+      {
+        "id": "20261202-gyuri-first-snow-teaser",
+        "sources": [
+          {
+            "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 영상",
+            "url": "https://www.instagram.com/p/Dgp23-Xzt7y/",
+            "publishedDate": "2026-12-08"
+          }
+        ],
+        "noteAppend": "12월 8일 공개된 촬영 현장 팬 영상을 관련 자료로 추가했습니다. 팬이 표기한 촬영일은 공식 일정으로 새로 등록하지 않았습니다."
+      },
+      {
+        "id": "20261206-gyuri-gyulmung-schedule",
+        "sources": [
+          {
+            "label": "스포츠경향 · EP.73 영월 여행 후속 기사",
+            "url": "https://sports.khan.co.kr/article/202612070454003",
+            "publishedDate": "2026-12-07"
+          }
+        ]
+      }
+    ]
   }
 ]

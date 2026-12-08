@@ -1,10 +1,10 @@
 {
   "summary": {
-    "records": 180,
-    "venues": 150,
+    "records": 181,
+    "venues": 151,
     "linked": 104,
     "pending": 76,
-    "unreviewed": 0
+    "unreviewed": 1
   },
   "rows": [
     {
@@ -1570,6 +1570,14 @@
       "placeIds": [],
       "status": "pending",
       "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+    },
+    {
+      "recordId": "20261208-gyuri-kbo-golden-glove",
+      "title": "남규리 · 2026 KBO 골든글러브 시상자 참석",
+      "venue": "서울 롯데호텔 월드 크리스탈 볼룸",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     }
   ]
 }
