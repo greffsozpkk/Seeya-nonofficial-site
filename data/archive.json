@@ -7397,9 +7397,39 @@
         "url": "https://www.youtube.com/watch?v=uqLLjL4PPLk",
         "publishedDate": "2026-09-26",
         "autoDiscovery": true
+      },
+      {
+        "label": "강피디와 함께하는 팔도여행",
+        "url": "https://www.youtube.com/watch?v=gdIUAy2UFDA",
+        "publishedDate": "2026-12-08",
+        "autoDiscovery": true
+      },
+      {
+        "label": "강피디와 함께하는 팔도여행",
+        "url": "https://www.youtube.com/watch?v=VuhHjRE8Kgk",
+        "publishedDate": "2026-12-08",
+        "autoDiscovery": true
+      },
+      {
+        "label": "강피디와 함께하는 팔도여행",
+        "url": "https://www.youtube.com/watch?v=BUHh-fP6Lkw",
+        "publishedDate": "2026-12-08",
+        "autoDiscovery": true
+      },
+      {
+        "label": "강피디와 함께하는 팔도여행",
+        "url": "https://www.youtube.com/watch?v=Wqlw7a0HkjE",
+        "publishedDate": "2026-12-08",
+        "autoDiscovery": true
+      },
+      {
+        "label": "강피디와 함께하는 팔도여행",
+        "url": "https://www.youtube.com/watch?v=bwfLDRrj7sw",
+        "publishedDate": "2026-12-08",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-09-30T13:59:14.662333+00:00"
+    "updatedAt": "2026-12-08T11:07:28.594869+00:00"
   },
   {
     "id": "20260918-yeonji-voicejaekook-story",
@@ -65857,7 +65887,7 @@
     "id": "20261207-boram-kbs-volume",
     "date": "2026-12-07",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08T11:07:28.594869+00:00",
     "title": "이보람 · 오마이걸 효정의 볼륨을 높여요 · 최효정의 비밀정원",
     "program": "오마이걸 효정의 볼륨을 높여요",
     "type": "radio",
@@ -65886,6 +65916,12 @@
         "label": "식스 더 뮤지컬 공식 · 12월 7일 21시 출연 안내",
         "url": "https://www.instagram.com/p/DgoBZ1OzybO/",
         "publishedDate": "2026-12-07"
+      },
+      {
+        "label": "KBS CoolFM",
+        "url": "https://www.youtube.com/watch?v=E9Pyk8TDV5Y",
+        "publishedDate": "2026-12-08",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -66231,5 +66267,34 @@
     "homeActions": {
       "notice": "https://www.instagram.com/p/DgoBHGbzR8j/"
     }
+  },
+  {
+    "id": "discovered-813d7892efa37c66",
+    "date": "2011-07-28",
+    "addedAt": "2026-12-08T11:07:28.594869+00:00",
+    "updatedAt": "2026-12-08T11:07:28.594869+00:00",
+    "title": "[씨야/이보람]110727 - LeeBoram - Interview in Falling for EvE Show by YStar NEWS",
+    "program": "",
+    "type": "interview",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "mena299",
+      "url": "https://www.youtube.com/watch?v=niM8iHT9NsU",
+      "publishedDate": "2011-07-28",
+      "autoDiscovery": true
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "tags": [],
+    "note": "",
+    "publishedDate": "2011-07-28",
+    "autoDiscovery": true
   }
 ]
