@@ -171,7 +171,7 @@
     "id": "20261209-gyuri-solo-release",
     "date": "2026-12-09",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-09T11:50:43.670108+00:00",
     "title": "남규리 · 「첫눈이 뭐길래」 발매 예정",
     "program": "남규리 · 첫눈이 뭐길래",
     "type": "album",
@@ -257,6 +257,12 @@
         "label": "남규리 개인 계정 · 12월 9일 18시 발매 재안내",
         "url": "https://www.instagram.com/p/DgrFVk4zkvb/",
         "publishedDate": "2026-12-08"
+      },
+      {
+        "label": "귤잼",
+        "url": "https://www.youtube.com/watch?v=lWjoi2fcaDQ",
+        "publishedDate": "2026-12-09",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -66449,5 +66455,34 @@
       "enabled": false
     },
     "note": "BTN라디오가 12월 8일 공개한 사연 모집 공지입니다. 금주의 명장면, FT 상담소와 스페셜 초대석 DK에게 보낼 질문을 모집하며 마감은 12월 10일 15:00입니다.\n공지의 마감 시각을 방송 시각으로 표시하지 않습니다. DK 출연 방송일은 이 공지에 적혀 있지 않아 특정 회차에 배정하지 않았습니다. 사연은 공식 게시물 댓글 또는 안내된 라디오 이메일로 보낼 수 있습니다."
+  },
+  {
+    "id": "discovered-5aa6366b222d91a6",
+    "date": "2012-02-01",
+    "addedAt": "2026-12-09T11:50:43.670108+00:00",
+    "updatedAt": "2026-12-09T11:50:43.670108+00:00",
+    "title": "[씨야/김연지]KimYeonji - Interview by StarN news [120131]",
+    "program": "",
+    "type": "interview",
+    "members": [
+      "김연지"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "mena299",
+      "url": "https://www.youtube.com/watch?v=qekqLb85Beg",
+      "publishedDate": "2012-02-01",
+      "autoDiscovery": true
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "tags": [],
+    "note": "",
+    "publishedDate": "2012-02-01",
+    "autoDiscovery": true
   }
 ]
