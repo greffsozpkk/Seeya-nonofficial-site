@@ -147,13 +147,13 @@
       "description": "이보람, ‘욕망의 덫’ OST 오늘 발매 톱스타뉴스"
     }
   ],
-  "updatedAt": "2026-12-09T11:30:15.266325+00:00",
-  "lastCheckedAt": "2026-12-09T11:30:15.266325+00:00",
+  "updatedAt": "2026-12-09T12:01:29.385557+00:00",
+  "lastCheckedAt": "2026-12-09T12:01:29.385557+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-09T11:30:15.266325+00:00",
-    "남규리": "2026-12-09T11:30:15.266325+00:00",
-    "김연지": "2026-12-09T11:30:15.266325+00:00",
-    "이보람": "2026-12-09T11:30:15.266325+00:00"
+    "씨야": "2026-12-09T12:01:29.385557+00:00",
+    "남규리": "2026-12-09T12:01:29.385557+00:00",
+    "김연지": "2026-12-09T12:01:29.385557+00:00",
+    "이보람": "2026-12-09T12:01:29.385557+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-09T11:30:15.266325+00:00",
@@ -165,16 +165,16 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 56,
-      "changed": true,
-      "status": "changed"
+      "accepted": 58,
+      "changed": false,
+      "status": "unchanged"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
       "accepted": 72,
-      "changed": true,
-      "status": "changed"
+      "changed": false,
+      "status": "unchanged"
     },
     "김연지": {
       "queries": 4,
@@ -186,9 +186,9 @@
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 40,
-      "changed": true,
-      "status": "changed"
+      "accepted": 41,
+      "changed": false,
+      "status": "unchanged"
     }
   }
 }
