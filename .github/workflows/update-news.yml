@@ -46,6 +46,8 @@ jobs:
           node scripts/build-renewal.js
           node scripts/publish-renewal.js
           node scripts/check-renewal-public.js
+          node scripts/check-pages-assets.js
+          node scripts/prepare-pages-assets.js --check
       - name: Commit news and generated files together
         run: |
           git config user.name 'github-actions[bot]'
@@ -53,6 +55,7 @@ jobs:
           git add apple-touch-icon.png apple-touch-icon-precomposed.png data/archive.json data/archive-update-log.json data/news.json '*.html' assets calendar sitemap.xml manifest.webmanifest sw.js about/notifications/sw.js diary/sw.js passport/sw.js build-manifest.json map/coverage.json game/worldcup/catalog.json game/my-concert/catalog.json
           if [ -f data/visitors.json ]; then git add data/visitors.json; fi
           git add home/test renewal/test
+          git add _config.yml
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'chore: update news and prerendered pages'
           git push

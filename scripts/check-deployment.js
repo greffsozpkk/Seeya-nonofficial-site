@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),assert=require('node:assert/strict'),{execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'build-manifest.json'),'utf8'));
-const publicOutputs=[...manifest.files,...manifest.assets,...manifest.auxiliary,'build-manifest.json'];
+const publicOutputs=[...manifest.files,...manifest.assets,...manifest.auxiliary,'build-manifest.json','_config.yml'];
 // Stage actual generated paths in an isolated Git index using each workflow's command.
 // A locally successful build does not prove newly generated files will be deployed.
 for(const name of fs.readdirSync(path.join(root,'.github/workflows'))){
