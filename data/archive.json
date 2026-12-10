@@ -171,7 +171,7 @@
     "id": "20261209-gyuri-solo-release",
     "date": "2026-12-09",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-12-09T11:50:43.670108+00:00",
+    "updatedAt": "2026-12-10T14:43:17.947810+00:00",
     "title": "남규리 · 「첫눈이 뭐길래」 발매 예정",
     "program": "남규리 · 첫눈이 뭐길래",
     "type": "album",
@@ -261,6 +261,12 @@
       {
         "label": "귤잼",
         "url": "https://www.youtube.com/watch?v=lWjoi2fcaDQ",
+        "publishedDate": "2026-12-09",
+        "autoDiscovery": true
+      },
+      {
+        "label": "귤잼",
+        "url": "https://www.youtube.com/watch?v=n5dWb0rPDEs",
         "publishedDate": "2026-12-09",
         "autoDiscovery": true
       }
@@ -66005,7 +66011,7 @@
     "id": "20261210-gyuri-kbs-gayo",
     "date": "2026-12-10",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-10T14:43:17.947810+00:00",
     "title": "남규리 · 폴킴의 가요광장 출연 예정",
     "program": "폴킴의 가요광장",
     "type": "radio",
@@ -66029,6 +66035,48 @@
         "label": "폴킴의 가요광장 공식 · 12월 7~13일 주간 게스트",
         "url": "https://www.instagram.com/p/DgmFyqak2Pt/",
         "publishedDate": "2026-12-06"
+      },
+      {
+        "label": "KBS CoolFM",
+        "url": "https://www.youtube.com/watch?v=sJ8O3BZPeNU",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=lPIWXgLC3V4",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
+      },
+      {
+        "label": "KBS CoolFM",
+        "url": "https://www.youtube.com/watch?v=6Xd5zKkFBZE",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
+      },
+      {
+        "label": "KBS CoolFM",
+        "url": "https://www.youtube.com/watch?v=CZrfRM15cJE",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
+      },
+      {
+        "label": "빛나는별들",
+        "url": "https://www.youtube.com/watch?v=6IKhjKEdfpM",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=OTwVCSva-Xk",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=fD03hP3vggk",
+        "publishedDate": "2026-12-10",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
