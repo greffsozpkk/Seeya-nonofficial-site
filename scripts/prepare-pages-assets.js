@@ -46,8 +46,10 @@ function inventory(base){
  const names=new Set(execFileSync('git',['ls-files','-z'],{cwd:base,encoding:'utf8'}).split('\0').filter(Boolean));
  const manifest=JSON.parse(fs.readFileSync(path.join(base,'build-manifest.json'),'utf8'));
  for(const p of [...manifest.files,...manifest.assets,...(manifest.auxiliary||[])])names.add(p);
- // Newly generated assets have not been staged when this runs in CI.
- function walk(dir){if(!fs.existsSync(path.join(base,dir)))return;for(const e of fs.readdirSync(path.join(base,dir),{withFileTypes:true})){const p=dir+'/'+e.name;if(e.isDirectory())walk(p);else if(e.isFile())names.add(p);}}
+ const generatedNames=new Set(manifest.assets.map(p=>path.posix.basename(p)));
+ // Include new manifest assets and their preview copies before CI stages them.
+ // Untracked old bundles belong to other local work, not the deployed inventory.
+ function walk(dir){if(!fs.existsSync(path.join(base,dir)))return;for(const e of fs.readdirSync(path.join(base,dir),{withFileTypes:true})){const p=dir+'/'+e.name;if(e.isDirectory())walk(p);else if(e.isFile()&&(!isVersioned(p)||generatedNames.has(e.name)))names.add(p);}}
  walk('assets');walk('renewal/test');names.add('home/test/index.html');
  return sorted([...names].filter(p=>fs.existsSync(path.join(base,p))&&fs.statSync(path.join(base,p)).isFile()));
 }
@@ -67,4 +69,4 @@ function prepare({check=false,base=root}={}){
  return result;
 }
 if(require.main===module)prepare({check:process.argv.includes('--check')});
-module.exports={plan,prepare,isVersioned};
+module.exports={plan,prepare,isVersioned,inventory};
