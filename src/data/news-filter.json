@@ -124,5 +124,11 @@
     "concert",
     "music",
     "comeback"
-  ]
+  ],
+  "excludedMemberTopics": {
+    "이보람": [
+      "욕망의 덫",
+      "가지 마 이렇게 가지 마"
+    ]
+  }
 }

@@ -33,6 +33,9 @@ def relevant_news(item, category):
     title = byline.sub('', strip(item.get('title')))
     description = byline.sub('', strip(item.get('description')))
     text = (title + ' ' + description).lower()
+    for member, topics in POLICY.get('excludedMemberTopics', {}).items():
+        if member in text and any(topic.lower() in text for topic in topics):
+            return False
     context = [term for term in POLICY['artistContext'] if term not in ('씨야', 'SeeYa')]
     if category == '씨야':
         return group_mention(title) and any(context_mention(text, term) for term in context + POLICY['groupContext'])

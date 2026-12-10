@@ -17,7 +17,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from news_filter import relevant_news
+from news_filter import relevant_news, POLICY
 from update_news import parse as parse_news
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -154,6 +154,8 @@ def discover(config, now, api_key='', fetcher=get_bytes):
 def classify(row):
     title, desc = clean(row.get('title')), clean(row.get('description'))
     text = title + ' ' + desc
+    if any(member in text and any(topic in text for topic in topics) for member, topics in POLICY.get('excludedMemberTopics', {}).items()):
+        return None
     members = [m for m in MEMBERS if m in text]
     group = '씨야' in text or bool(re.search(r'\bseeya\b', text, re.I))
     # These titles identify comedian Yoo Sang-moo's spouse, not the SEEYA singer.

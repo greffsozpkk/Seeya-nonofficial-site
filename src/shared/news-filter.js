@@ -18,6 +18,7 @@ function relevantNews(item,category){
   const byline=new RegExp(category+'\\s*(?:'+policy.bylineRoles.join('|')+')','g');
   const headline=title.replace(byline,'');
   const text=(headline+' '+description.replace(byline,'')).toLowerCase();
+  if(Object.entries(policy.excludedMemberTopics||{}).some(([member,topics])=>text.includes(member)&&topics.some(topic=>text.includes(topic.toLowerCase()))))return false;
   if(category==='씨야')return groupMention(headline)&&[...policy.artistContext.filter(t=>!['씨야','SeeYa'].includes(t)),...policy.groupContext].some(term=>contextMention(text,term));
   // A name appearing only in a reporter credit or RSS description is insufficient.
   return headline.includes(category)&&(groupMention(text)||[...policy.artistContext.filter(t=>!['씨야','SeeYa'].includes(t)),...(policy.memberContext?.[category]||[])].some(term=>contextMention(text,term)));

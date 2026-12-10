@@ -23,6 +23,11 @@ def record(url='https://youtube.com/watch?v=abcdefghijk&t=4'):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_boram_homonym_ost_is_excluded(self):
+        for title in ['이보람 욕망의 덫 OST 발매', '이보람 가지 마 이렇게 가지 마']:
+            self.assertIsNone(d.classify(video(title=title)))
+        self.assertIsNotNone(d.classify(video(title='씨야 이보람 빛의 반대편에서')))
+
     def test_known_homonym_spouse_is_not_seeya_member(self):
         for title in ["[라디오스타] 유상무보다 인기 많은 아내 '주작녀' 김연지!", '유상무의 아내 김연지의 특급 내조']:
             self.assertIsNone(d.classify(video(title=title)))
