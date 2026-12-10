@@ -23,6 +23,7 @@ require('./check-radio');
 require('./check-podcasts');
 require('./check-on-this-day');
 require('./check-birthday-popup');
+require('./check-home-event');
 
 require('./check-stages');
 require('./check-live-atlas');

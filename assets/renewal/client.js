@@ -1,6 +1,7 @@
 (function(){'use strict';const modules={"src/renewal/client.js":function(module,exports,__require){
 (() => {
   'use strict';
+  __require("src/renewal/home-event-client.js").initHomeEvent();
  const {refreshHomeDays,untilNextKoreaDay}=__require("src/renewal/home-days.js");
  let dayTimer;
  const updateDays=()=>{clearTimeout(dayTimer);refreshHomeDays();dayTimer=setTimeout(updateDays,untilNextKoreaDay());};
@@ -101,6 +102,59 @@
   document.querySelectorAll('[data-search-term]').forEach(chip => chip.addEventListener('click', () => { search.value = chip.dataset.searchTerm; filter(); }));
   document.getElementById('clear-search').addEventListener('click', () => { form.reset(); filter(); search.focus(); });
 })();
+
+},
+"src/renewal/home-event-client.js":function(module,exports,__require){
+'use strict';
+const {EVENT,STORAGE_KEY,koreaDay,active,suppressed}=__require("src/renewal/home-event.js");
+function initHomeEvent(doc=document,win=window,now=()=>new Date()){
+ const dialog=doc.getElementById('homeEvent');
+ if(!dialog||typeof dialog.showModal!=='function'||!active(now()))return;
+ let memory=null,timer;
+ const saved=()=>{try{return win.localStorage.getItem(STORAGE_KEY)||memory;}catch{return memory;}};
+ if(suppressed(saved(),now()))return;
+ const cleanup=()=>{win.clearTimeout(timer);doc.documentElement.classList.remove('sa-home-event-open');};
+ const close=()=>{if(dialog.open)dialog.close();cleanup();};
+ const expire=()=>{if(!active(now())||suppressed(saved(),now()))close();};
+ for(const button of dialog.querySelectorAll('[data-event-dismiss]'))button.addEventListener('click',()=>{
+  const mode=button.dataset.eventDismiss;
+  if(mode==='today'||mode==='never'){
+   memory=mode==='never'?'never':koreaDay(now());
+   try{win.localStorage.setItem(STORAGE_KEY,memory);}catch{/* Closing still works with storage disabled. */}
+  }
+  close();
+ });
+ dialog.addEventListener('close',cleanup);
+ dialog.addEventListener('cancel',e=>{e.preventDefault();close();});
+ doc.addEventListener('visibilitychange',expire);
+ win.addEventListener('pageshow',expire);
+ win.addEventListener('storage',e=>{if(e.key===STORAGE_KEY||e.key===null)expire();});
+ const tick=()=>{expire();if(dialog.open)timer=win.setTimeout(tick,Math.max(1,Math.min(60000,Date.parse(EVENT.end)-now().getTime())));};
+ dialog.showModal();doc.documentElement.classList.add('sa-home-event-open');tick();
+}
+module.exports={initHomeEvent};
+
+},
+"src/renewal/home-event.js":function(module,exports,__require){
+'use strict';
+const EVENT={
+ id:'gyuri-billboard-20261207',
+ start:'2026-12-07T00:00:00+09:00',
+ end:'2026-12-22T00:00:00+09:00',
+ url:'https://www.instagram.com/p/DgZxjiQGR6V/'
+};
+const STORAGE_KEY='seeya-home-event:'+EVENT.id;
+function koreaDay(date){return new Date(date.getTime()+9*60*60*1000).toISOString().slice(0,10);}
+function active(date){const time=date.getTime();return Number.isFinite(time)&&time>=Date.parse(EVENT.start)&&time<Date.parse(EVENT.end);}
+function suppressed(value,date){return value==='never'||value===koreaDay(date);}
+function render(){return `<dialog class="sa-home-event" id="homeEvent" aria-labelledby="homeEventTitle" aria-describedby="homeEventPeriod">
+ <button class="sa-icon-button sa-home-event-close" type="button" data-event-dismiss="close" aria-label="이벤트 안내 닫기" autofocus>×</button>
+ <div class="sa-home-event-body"><p class="sa-eyebrow">NAM GYU RI · EVENT</p><p class="sa-home-event-song">첫눈이 뭐길래</p><h2 id="homeEventTitle">강남에서 만나는 남규리<br>전광판 인증 이벤트</h2><p class="sa-home-event-period" id="homeEventPeriod">2026.12.07 – 12.21</p>
+ <p>서로 다른 전광판 9곳 이상에서 남규리를 찾아<br>인증샷을 남겨주세요.</p><p class="sa-meta">참여 방법과 선물 안내는 공식 공지에서 확인해 주세요.</p>
+ <a class="sa-btn sa-btn--primary" href="${EVENT.url}" target="_blank" rel="noopener noreferrer">인스타그램 이벤트 보러 가기 ↗</a></div>
+ <div class="sa-home-event-actions"><button type="button" data-event-dismiss="today">오늘 하루 보지 않기</button><button type="button" data-event-dismiss="never">다시 보지 않기</button></div>
+</dialog>`;}
+module.exports={EVENT,STORAGE_KEY,koreaDay,active,suppressed,render};
 
 },
 "src/renewal/home-days.js":function(module,exports,__require){

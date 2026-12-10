@@ -1,5 +1,6 @@
 (() => {
   'use strict';
+  require('./home-event-client').initHomeEvent();
  const {refreshHomeDays,untilNextKoreaDay}=require('./home-days');
  let dayTimer;
  const updateDays=()=>{clearTimeout(dayTimer);refreshHomeDays();dayTimer=setTimeout(updateDays,untilNextKoreaDay());};
