@@ -1109,5 +1109,27 @@
     "checkedAt": "2026-11-24",
     "basis": "방송사 공식 채널과 영상 제목·설명의 방송일을 확인했습니다. 전체 방송과 짧은 메들리 클립을 구분합니다.",
     "sourceTitle": "이보람 겨울 노래 한소절 메들리"
+  },
+  {
+    "recordId": "20261209-boram-btn-dream-schedule",
+    "youtubeId": "RVX7qtiwp_E",
+    "kind": "replay",
+    "channel": "BTN라디오",
+    "channelUrl": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg",
+    "channelStatus": "official-channel-checked",
+    "checkedAt": "2026-12-11",
+    "basis": "방송사 공식 채널의 게시물 제목·방송일과 종료 후 공개 다시보기를 확인했습니다. 삽입 허용 메타데이터를 확인했으며 실제 재생은 기기·지역에 따라 달라질 수 있습니다.",
+    "sourceTitle": "한밤의 꿈 이보람입니다🌃 / 보이는라디오 2026.12.09 (33회)"
+  },
+  {
+    "recordId": "20261210-gyuri-kbs-gayo",
+    "youtubeId": "6Xd5zKkFBZE",
+    "kind": "replay",
+    "channel": "KBS CoolFM",
+    "channelUrl": "https://www.youtube.com/channel/UCbVRtqsTmYh1xhrDSTfSQLg",
+    "channelStatus": "official-channel-checked",
+    "checkedAt": "2026-12-11",
+    "basis": "방송사 공식 채널의 게시물 제목·방송일과 종료 후 공개 다시보기를 확인했습니다. 삽입 허용 메타데이터를 확인했으며 실제 재생은 기기·지역에 따라 달라질 수 있습니다.",
+    "sourceTitle": "폴킴의 가요광장🎙💜｜가광초대석, 너를 만나~ with 남규리, 효린 | KBS 261210(목) 방송"
   }
 ]
