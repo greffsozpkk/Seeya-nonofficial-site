@@ -3,8 +3,8 @@
   "metric": "totalUsers",
   "timeZone": "Asia/Seoul",
   "date": "2026-12-10",
-  "users": 7,
-  "updatedAt": "2026-12-10T12:09:33.214825+09:00",
+  "users": 22,
+  "updatedAt": "2026-12-10T17:17:31.846814+09:00",
   "history": [
     {
       "date": "2026-12-03",
@@ -36,7 +36,7 @@
     },
     {
       "date": "2026-12-10",
-      "users": 7
+      "users": 22
     }
   ],
   "limited": false
