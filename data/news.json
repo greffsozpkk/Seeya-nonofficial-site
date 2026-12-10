@@ -147,13 +147,13 @@
       "description": "‘명품 보컬리스트’ 이보람, 오늘(9일) 드라마 ‘욕망의 덫’ OST ‘가지 마 이렇게 가지 마’ 발매 RNX뉴스"
     }
   ],
-  "updatedAt": "2026-12-10T14:20:21.691130+00:00",
-  "lastCheckedAt": "2026-12-10T14:20:21.691130+00:00",
+  "updatedAt": "2026-12-10T14:57:25.904382+00:00",
+  "lastCheckedAt": "2026-12-10T14:57:25.904382+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-10T14:20:21.691130+00:00",
-    "남규리": "2026-12-10T14:20:21.691130+00:00",
-    "김연지": "2026-12-10T14:20:21.691130+00:00",
-    "이보람": "2026-12-10T14:20:21.691130+00:00"
+    "씨야": "2026-12-10T14:57:25.904382+00:00",
+    "남규리": "2026-12-10T14:57:25.904382+00:00",
+    "김연지": "2026-12-10T14:57:25.904382+00:00",
+    "이보람": "2026-12-10T14:57:25.904382+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-09T11:30:15.266325+00:00",
@@ -171,24 +171,24 @@
     },
     "남규리": {
       "queries": 3,
-      "succeeded": 3,
-      "accepted": 78,
-      "changed": true,
-      "status": "changed"
+      "succeeded": 2,
+      "accepted": 59,
+      "changed": false,
+      "status": "partial"
     },
     "김연지": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 14,
+      "accepted": 13,
       "changed": false,
       "status": "unchanged"
     },
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 58,
-      "changed": true,
-      "status": "changed"
+      "accepted": 57,
+      "changed": false,
+      "status": "unchanged"
     }
   }
 }
