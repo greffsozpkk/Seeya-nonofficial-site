@@ -6,7 +6,7 @@ __require("src/client/live.js");
  const dialog=document.getElementById('rlChantDialog');
  if(dialog){
   const data=JSON.parse(document.getElementById('rlChants').textContent);let index=0,trigger,startX;
-  const draw=()=>{const x=data[index];document.getElementById('rlChantTitle').textContent=x.title;const image=document.getElementById('rlChantImage');image.src='/'+x.image;image.alt=x.title+' 응원법';document.getElementById('rlChantOriginal').href='/'+x.image;document.getElementById('rlChantCount').textContent=`${index+1} / ${data.length}`;dialog.querySelector('.rl-image-scroll').scrollTo(0,0);};
+  const draw=()=>{const x=data[index];document.getElementById('rlChantTitle').textContent=x.title;const image=document.getElementById('rlChantImage');image.src='/'+x.image;image.alt=x.title+' 응원법';document.getElementById('rlChantOriginal').href='/'+x.image;const source=document.getElementById('rlChantSource');source.hidden=!x.source;if(x.source)source.href=x.source;else source.removeAttribute('href');document.getElementById('rlChantCount').textContent=`${index+1} / ${data.length}`;dialog.querySelector('.rl-image-scroll').scrollTo(0,0);};
   const move=step=>{index=(index+step+data.length)%data.length;draw();};
   document.querySelectorAll('[data-chant]').forEach(b=>b.addEventListener('click',()=>{trigger=b;index=Number(b.dataset.chant);draw();dialog.showModal();}));
   dialog.querySelector('[data-chant-close]').onclick=()=>dialog.close();
