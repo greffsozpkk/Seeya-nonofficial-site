@@ -16812,5 +16812,666 @@
         "noteAppend": "12월 10일 공개된 영월 여행 코스 쇼츠를 기존 EP.73 기록의 관련 영상으로 연결했습니다. 같은 여행을 새 일정으로 중복 추가하지 않습니다."
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-11-evening-busking",
+    "checkedAt": "2026-12-11",
+    "separateOccurrences": [
+      "20261211-gyuri-first-snow-ralral",
+      "20261211-gyuri-first-snow-lee-jinsung",
+      "20261211-gyuri-woody-ne",
+      "20261217-boram-six-third-booking",
+      "20270112-boram-six-2000",
+      "20270113-boram-six-2000",
+      "20270116-boram-six-1700",
+      "20270116-boram-six-2030",
+      "20270120-boram-six-2000",
+      "20270121-boram-six-2000",
+      "20270123-boram-six-1700",
+      "20270123-boram-six-2030"
+    ],
+    "additions": [
+      {
+        "id": "20261211-gyuri-first-snow-ralral",
+        "date": "2026-12-11",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "남규리 · 랄랄와 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 · 랄랄 챌린지",
+          "url": "https://www.youtube.com/watch?v=BwARc9bBhEg",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 · 랄랄 챌린지",
+            "url": "https://www.instagram.com/p/DgytpCMsBGE/",
+            "publishedDate": "2026-12-11"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리 공식 유튜브와 공식 인스타그램에서 확인한 짧은 신곡 챌린지입니다. 완곡 라이브와 구분하며 공개일 기준으로 기록합니다."
+      },
+      {
+        "id": "20261211-gyuri-first-snow-lee-jinsung",
+        "date": "2026-12-11",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "남규리 · 이진성와 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 · 이진성 챌린지",
+          "url": "https://www.youtube.com/watch?v=IIHqBDcd8UA",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 · 이진성 챌린지",
+            "url": "https://www.instagram.com/p/DgzW0n8sU8z/",
+            "publishedDate": "2026-12-11"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리 공식 유튜브와 공식 인스타그램에서 확인한 짧은 신곡 챌린지입니다. 완곡 라이브와 구분하며 공개일 기준으로 기록합니다."
+      },
+      {
+        "id": "20261211-gyuri-woody-ne",
+        "date": "2026-12-11",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "남규리 · 우디네 「귤 누나랑」 토크·라이브",
+        "program": "우디네",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래",
+          "그 남자 그 여자"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "우디네 공식 · 귤 누나랑 (ft.남규리)",
+          "url": "https://www.youtube.com/watch?v=ejISm8l0m0c",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [
+          {
+            "label": "우디네 공식 · 첫눈이 뭐길래 라이브 (27:39)",
+            "url": "https://www.youtube.com/watch?v=ejISm8l0m0c&t=1659s",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "우디네 공식 · 그 남자 그 여자 라이브 (30:35)",
+            "url": "https://www.youtube.com/watch?v=ejISm8l0m0c&t=1835s",
+            "publishedDate": "2026-12-11"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "우디네 공식 채널의 남규리 출연 영상입니다. 씨야 활동·재결합·귤멍·신곡 이야기를 나눴습니다.\n제작진이 제공한 구간 안내: 27:39 「첫눈이 뭐길래」 라이브, 30:35 「그 남자 그 여자」 라이브. 전체 영상은 37분이며 공개일 기준으로 기록합니다."
+      },
+      {
+        "id": "20261217-boram-six-third-booking",
+        "date": "2026-12-17",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 3차 티켓 오픈",
+        "program": "식스 더 뮤지컬",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2026",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "booking",
+          "time": "14:00",
+          "timeLabel": "3차 티켓 오픈"
+        },
+        "note": "12월 17일 오후 2시, 예스24티켓·NOL에서 2027년 1월 12~24일 공연 예매가 열립니다.\n작품 전체의 예매 오픈 일정이며 이보람은 공식 캐스팅표에 표시된 회차에만 출연합니다. 해당 기간의 이보람 출연 8회는 각각 별도 공연 일정으로 연결합니다."
+      },
+      {
+        "id": "20270112-boram-six-2000",
+        "date": "2027-01-12",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 12일 20:00 출연",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "20:00",
+          "timeLabel": "공연 시작"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270113-boram-six-2000",
+        "date": "2027-01-13",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 13일 20:00 출연",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "20:00",
+          "timeLabel": "공연 시작"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270116-boram-six-1700",
+        "date": "2027-01-16",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 16일 17:00 출연",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "17:00",
+          "timeLabel": "공연 시작"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270116-boram-six-2030",
+        "date": "2027-01-16",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 16일 20:30 출연·싱어롱",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "20:30",
+          "timeLabel": "공연 시작 · 싱어롱"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n공식 캐스팅표에 싱어롱 회차로 표시되어 있습니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270120-boram-six-2000",
+        "date": "2027-01-20",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 20일 20:00 출연",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "20:00",
+          "timeLabel": "공연 시작"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270121-boram-six-2000",
+        "date": "2027-01-21",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 21일 20:00 출연",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "20:00",
+          "timeLabel": "공연 시작"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270123-boram-six-1700",
+        "date": "2027-01-23",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 23일 17:00 출연",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "17:00",
+          "timeLabel": "공연 시작"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      },
+      {
+        "id": "20270123-boram-six-2030",
+        "date": "2027-01-23",
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "title": "이보람 · 식스 더 뮤지컬 · 1월 23일 20:30 출연·싱어롱",
+        "program": "식스 더 뮤지컬",
+        "type": "concert",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 3차 티켓 오픈·캐스팅표",
+          "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
+          "publishedDate": "2026-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "tags": [
+          "2027",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "time": "20:30",
+          "timeLabel": "공연 시작 · 싱어롱"
+        },
+        "note": "공식 3차 캐스팅표에서 이보람의 시모어 역 출연을 확인한 회차입니다. 예매는 12월 17일 14:00에 열립니다.\n공식 캐스팅표에 싱어롱 회차로 표시되어 있습니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+        "venue": "홍익대 대학로 아트센터 대극장"
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1700",
+        "sources": [
+          {
+            "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+            "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+            "publishedDate": "2026-12-01"
+          },
+          {
+            "label": "팬 기록 · 12월 11일 버스킹 현장 (촬영 회차 미확인)",
+            "url": "https://www.instagram.com/p/Dgz0uYKoOYc/",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "팬 기록 · 12월 11일 버스킹 현장 (촬영 회차 미확인)",
+            "url": "https://www.instagram.com/p/DgzqynSxbW5/",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "팬 기록 · 12월 11일 버스킹 현장 (촬영 회차 미확인)",
+            "url": "https://www.instagram.com/p/DgzqmKCRAFk/",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "팬 기록 · 12월 11일 버스킹 현장 (촬영 회차 미확인)",
+            "url": "https://www.instagram.com/p/Dgzm28vxbnl/",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "팬 기록 · 12월 11일 버스킹 현장 (촬영 회차 미확인)",
+            "url": "https://www.instagram.com/p/DgzapIHS1Pe/",
+            "publishedDate": "2026-12-11"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "source": {
+              "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+              "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+              "publishedDate": "2026-12-01"
+            },
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.\n코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+          },
+          "values": {
+            "source": {
+              "label": "귤멍 공식 · 코엑스 버스킹 17시 다시보기",
+              "url": "https://www.youtube.com/watch?v=6mstRDcrrNg",
+              "publishedDate": "2026-12-11"
+            },
+            "status": "available",
+            "eventState": "completed",
+            "tags": [
+              "2026",
+              "버스킹",
+              "공식 다시보기"
+            ],
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=6mstRDcrrNg"
+            },
+            "note": "12월 11일 코엑스 동측광장에서 진행한 남규리의 강남아트 게릴라 버스킹 1회(17:00)입니다. 귤멍 공식 채널의 종료된 회차별 다시보기를 연결했습니다.\n17시·18시·19시 공연은 각각 별도 기록으로 유지합니다. 영상 송출 시작·종료 시각은 실제 무대의 시작·종료 시각과 다를 수 있습니다.\n코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+          }
+        },
+        "noteAppend": "관련 팬 자료는 이날 버스킹 현장과 퇴근길 기록입니다. 촬영 회차가 확인되지 않아 특정 회차의 무대로 단정하지 않습니다."
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1800",
+        "sources": [
+          {
+            "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+            "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+            "publishedDate": "2026-12-01"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "source": {
+              "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+              "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+              "publishedDate": "2026-12-01"
+            },
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.\n코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+          },
+          "values": {
+            "source": {
+              "label": "귤멍 공식 · 코엑스 버스킹 18시 다시보기",
+              "url": "https://www.youtube.com/watch?v=SDfX_XQxB4Q",
+              "publishedDate": "2026-12-11"
+            },
+            "status": "available",
+            "eventState": "completed",
+            "tags": [
+              "2026",
+              "버스킹",
+              "공식 다시보기"
+            ],
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=SDfX_XQxB4Q"
+            },
+            "note": "12월 11일 코엑스 동측광장에서 진행한 남규리의 강남아트 게릴라 버스킹 2회(18:00)입니다. 귤멍 공식 채널의 종료된 회차별 다시보기를 연결했습니다.\n17시·18시·19시 공연은 각각 별도 기록으로 유지합니다. 영상 송출 시작·종료 시각은 실제 무대의 시작·종료 시각과 다를 수 있습니다.\n코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+          }
+        }
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1900",
+        "sources": [
+          {
+            "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+            "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+            "publishedDate": "2026-12-01"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "source": {
+              "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+              "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+              "publishedDate": "2026-12-01"
+            },
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "note": "남규리 공식 계정이 안내한 12월 11일 게릴라 버스킹입니다. 장소는 코엑스 동측광장이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.\n코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+          },
+          "values": {
+            "source": {
+              "label": "귤멍 공식 · 코엑스 버스킹 19시 다시보기",
+              "url": "https://www.youtube.com/watch?v=xE783IWg60Q",
+              "publishedDate": "2026-12-11"
+            },
+            "status": "available",
+            "eventState": "completed",
+            "tags": [
+              "2026",
+              "버스킹",
+              "공식 다시보기"
+            ],
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=xE783IWg60Q"
+            },
+            "note": "12월 11일 코엑스 동측광장에서 진행한 남규리의 강남아트 게릴라 버스킹 3회(19:00)입니다. 귤멍 공식 채널의 종료된 회차별 다시보기를 연결했습니다.\n17시·18시·19시 공연은 각각 별도 기록으로 유지합니다. 영상 송출 시작·종료 시각은 실제 무대의 시작·종료 시각과 다를 수 있습니다.\n코엑스 공식 행사 안내에서 동문 강남스타일 동상 옆으로 세부 위치를 확인했습니다. 포토존 운영 기간(12월 11~16일)과 남규리 공연일(12월 11일)은 다릅니다."
+          }
+        }
+      },
+      {
+        "id": "20261210-gyuri-kbs-gayo",
+        "sources": [
+          {
+            "label": "seeya_tree.weathered · 가요광장 현장 팬 사진",
+            "url": "https://www.instagram.com/p/Dgytk4VCGOj/",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "seeya_tree.weathered · 가요광장 현장 팬 사진",
+            "url": "https://www.instagram.com/p/DgypzgDCE59/",
+            "publishedDate": "2026-12-11"
+          },
+          {
+            "label": "seeya_tree.weathered · 가요광장 현장 팬 사진",
+            "url": "https://www.instagram.com/p/DgypAyuiB5D/",
+            "publishedDate": "2026-12-11"
+          }
+        ]
+      }
+    ]
   }
 ]

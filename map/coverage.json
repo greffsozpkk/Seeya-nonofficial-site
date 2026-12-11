@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 181,
+    "records": 189,
     "venues": 151,
-    "linked": 104,
-    "pending": 76,
+    "linked": 116,
+    "pending": 72,
     "unreviewed": 1
   },
   "rows": [
@@ -1503,25 +1503,28 @@
       "recordId": "20261211-gyuri-gangnam-art-coex-1700",
       "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 1회",
       "venue": "코엑스 동측광장",
-      "placeIds": [],
-      "status": "pending",
-      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+      "placeIds": [
+        "coex"
+      ],
+      "status": "linked"
     },
     {
       "recordId": "20261211-gyuri-gangnam-art-coex-1800",
       "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 2회",
       "venue": "코엑스 동측광장",
-      "placeIds": [],
-      "status": "pending",
-      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+      "placeIds": [
+        "coex"
+      ],
+      "status": "linked"
     },
     {
       "recordId": "20261211-gyuri-gangnam-art-coex-1900",
       "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 3회",
       "venue": "코엑스 동측광장",
-      "placeIds": [],
-      "status": "pending",
-      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+      "placeIds": [
+        "coex"
+      ],
+      "status": "linked"
     },
     {
       "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1700",
@@ -1559,9 +1562,10 @@
       "recordId": "20261211-gyuri-photozone-coex",
       "title": "남규리 · 강남아트 버스킹 무대 포토존 · 코엑스",
       "venue": "코엑스 동측광장",
-      "placeIds": [],
-      "status": "pending",
-      "reason": "2026-12-01 공식 출연 공지 확인. 예정 공연이며 정확한 행사 구역·무대 좌표 확인 후 지도에 연결합니다."
+      "placeIds": [
+        "coex"
+      ],
+      "status": "linked"
     },
     {
       "recordId": "20261218-gyuri-photozone-gangnam-square",
@@ -1578,6 +1582,78 @@
       "placeIds": [],
       "status": "unreviewed",
       "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20270112-boram-six-2000",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 12일 20:00 출연",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270113-boram-six-2000",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 13일 20:00 출연",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270116-boram-six-1700",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 16일 17:00 출연",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270116-boram-six-2030",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 16일 20:30 출연·싱어롱",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270120-boram-six-2000",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 20일 20:00 출연",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270121-boram-six-2000",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 21일 20:00 출연",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270123-boram-six-1700",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 23일 17:00 출연",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270123-boram-six-2030",
+      "title": "이보람 · 식스 더 뮤지컬 · 1월 23일 20:30 출연·싱어롱",
+      "venue": "홍익대 대학로 아트센터 대극장",
+      "placeIds": [
+        "hongik-daehakro"
+      ],
+      "status": "linked"
     }
   ]
 }
