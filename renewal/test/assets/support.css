@@ -1,0 +1,51 @@
+.sa-root .concert-heading{padding-block:var(--space-4);margin-bottom:var(--space-6)}
+.sa-root .concert-heading h1{font-size:var(--type-display);line-height:1.3}
+.concert-archive-nav,.concert-detail-tabs,.concert-pagination{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block:var(--space-4)}
+.concert-archive-nav a,.concert-detail-tabs a,.concert-pagination button,.concert-intro>a,.concert-back,.concert-original{display:inline-flex;align-items:center;min-height:var(--touch-min);padding:var(--space-2) var(--space-4);border:1px solid var(--line);border-radius:var(--radius-pill);color:var(--plum-deep);background:var(--surface);font-size:var(--type-body);text-decoration:none}
+.concert-archive-nav [aria-current],.concert-detail-tabs .active,.concert-pagination [aria-current],.concert-region-nav .active{background:var(--plum-deep);color:var(--on-plum)}
+.concert-intro,.concert-facts,.concert-memo,.concert-references,.concert-empty,.install-guide,.notification-guide,.pp-panel{padding:var(--space-6);border:1px solid var(--line);border-radius:var(--radius-lg);margin-block:var(--space-6);background:var(--surface)}
+.concert-intro{background:var(--surface-soft)}
+.concert-intro h2,.concert-library h2,.concert-detail h2,.install-guide h2,.notification-guide h2,.pp-panel h2{font-size:var(--type-section);line-height:1.4}
+.concert-list-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-3)}
+.concert-list-heading>span,.concert-result,.concert-selection-status,.concert-footnote,.concert-hero-count{font-size:var(--type-caption);color:var(--ink-muted)}
+.stage-controls{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:var(--space-3);margin-block:var(--space-4)}
+.stage-controls label,.rs-feed{display:flex;flex-direction:column;gap:var(--space-2);font-size:var(--type-body);min-width:0}
+.stage-controls input,.stage-controls select,.rs-feed input{width:100%;min-width:0;min-height:var(--touch-lg);border:1px solid var(--line);border-radius:var(--radius-sm);padding:var(--space-2) var(--space-3);background:var(--surface);color:var(--ink);font-size:var(--type-body)}
+.concert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-5)}
+.concert-card{display:block;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius-lg);color:var(--ink);background:var(--surface);text-decoration:none}
+.concert-ticket{padding:var(--space-5);background:var(--surface-tint);color:var(--plum-deep);min-height:14rem;display:flex;flex-direction:column}
+.concert-theme-plum{background:var(--plum-deep);color:var(--on-plum)}
+.concert-ticket-top,.concert-ticket-stub{display:flex;justify-content:space-between;gap:var(--space-2);font-size:var(--type-caption)}
+.concert-ticket-stub{border-top:1px dashed currentColor;padding-top:var(--space-3);margin-top:auto}
+.concert-ticket-name{font-family:var(--font-sans);font-weight:800;font-size:var(--type-section);line-height:1.35;margin-block:var(--space-5)}
+.concert-ticket p,.concert-card-copy small{font-size:var(--type-caption)}
+.concert-card-copy{padding:var(--space-5)}
+.concert-card-copy h3{font-size:var(--type-item);margin-block:var(--space-2)}
+.concert-card-copy p,.concert-card-copy>div{font-size:var(--type-caption);color:var(--ink-muted)}
+.concert-card-copy>div{display:flex;justify-content:space-between}
+.concert-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:var(--space-6);margin-block:var(--space-6)}
+.concert-region-nav{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block:var(--space-5)}
+.concert-region-nav a{display:flex;flex:1 0 6rem;flex-direction:column;align-items:center;padding:var(--space-3);min-height:var(--touch-lg);border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--ink);text-decoration:none}
+.concert-region-nav small{font-size:var(--type-caption)}
+.concert-session-head{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3)}
+.concert-state{font-size:var(--type-caption);padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);background:var(--surface-tint);color:var(--plum)}
+.concert-facts>div{padding-block:var(--space-3);border-bottom:1px solid var(--line)}
+.concert-facts dt{font-weight:700}.concert-facts dd{margin:var(--space-1) 0 0}
+.concert-songs ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+.concert-songs li>a,.concert-songs li>span{display:flex;justify-content:space-between;gap:var(--space-3);padding:var(--space-3);min-height:var(--touch-min);border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--ink)}
+.concert-songs li a span{color:var(--plum);font-size:var(--type-caption)}
+.concert-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4)}
+.concert-video-grid>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius-md);color:var(--ink);text-decoration:none}
+.concert-video-thumb{position:relative;aspect-ratio:16/9;background:var(--surface-soft);display:grid;place-items:center;overflow:hidden}
+.concert-video-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.concert-video-thumb b{position:relative;color:var(--on-plum);background:var(--plum-deep);border-radius:var(--radius-pill);padding:var(--space-2) var(--space-4)}
+.concert-video-copy{padding:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2)}
+.concert-video-copy small,.concert-video-copy>span{font-size:var(--type-caption);color:var(--ink-muted)}
+.concert-references a{display:block;min-height:var(--touch-min);padding-block:var(--space-2);overflow-wrap:anywhere;color:var(--plum-deep)}
+.concert-empty button{min-height:var(--touch-min);padding:var(--space-2) var(--space-4);border-radius:var(--radius-pill);border:1px solid var(--line);background:var(--surface)}
+.install-guide-heading{display:flex;align-items:center;gap:var(--space-4)}
+.install-guide details,.notification-guide details{border-top:1px solid var(--line);padding-block:var(--space-3)}
+.install-guide summary,.notification-guide summary{min-height:var(--touch-min);cursor:pointer;font-weight:700}
+.rs-feed{margin-top:var(--space-5)}
+.sa-root .pp-privacy{padding:0}.sa-root .pp-privacy .pp-settings{max-width:none}.pp-back{display:inline-flex;min-height:var(--touch-min);align-items:center;color:var(--plum-deep)}
+@media(max-width:1100px){.concert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sa-root .concert-heading h1{font-size:var(--type-title-mobile)}.concert-grid,.concert-hero,.concert-video-grid,.concert-songs ul{grid-template-columns:minmax(0,1fr)}.stage-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.stage-search{grid-column:1/-1}.concert-intro,.concert-facts,.concert-memo,.concert-references,.install-guide,.notification-guide,.pp-panel{padding:var(--space-4)}.concert-hero{gap:var(--space-4)}.concert-ticket{min-height:12rem}}

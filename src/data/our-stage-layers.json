@@ -1,0 +1,1395 @@
+{
+  "base": {
+    "image": "/images/game/our-stage/layers/base.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          52,
+          17,
+          430,
+          579
+        ],
+        "body": [
+          170,
+          657,
+          254,
+          347
+        ],
+        "chin": 362
+      },
+      "gr": {
+        "head": [
+          541,
+          16,
+          430,
+          578
+        ],
+        "body": [
+          630,
+          657,
+          262,
+          347
+        ],
+        "chin": 363
+      },
+      "yj": {
+        "head": [
+          1027,
+          17,
+          452,
+          565
+        ],
+        "body": [
+          1117,
+          657,
+          250,
+          347
+        ],
+        "chin": 362
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/base-earrings.png"
+  },
+  "first-mind": {
+    "image": "/images/game/our-stage/layers/first-mind.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          124,
+          48,
+          380,
+          378
+        ],
+        "body": [
+          202,
+          666,
+          233,
+          332
+        ],
+        "chin": 372
+      },
+      "gr": {
+        "head": [
+          1024,
+          47,
+          389,
+          573
+        ],
+        "body": [
+          1100,
+          666,
+          233,
+          332
+        ],
+        "chin": 372
+      },
+      "yj": {
+        "head": [
+          552,
+          46,
+          472,
+          514
+        ],
+        "body": [
+          650,
+          665,
+          234,
+          333
+        ],
+        "chin": 372
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/first-mind-earrings.png"
+  },
+  "lovely-sweet-heart": {
+    "image": "/images/game/our-stage/layers/lovely-sweet-heart.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          113,
+          25,
+          384,
+          526
+        ],
+        "body": [
+          182,
+          631,
+          257,
+          380
+        ],
+        "chin": 373
+      },
+      "gr": {
+        "head": [
+          581,
+          12,
+          373,
+          379
+        ],
+        "body": [
+          635,
+          629,
+          267,
+          382
+        ],
+        "chin": 373
+      },
+      "yj": {
+        "head": [
+          1024,
+          24,
+          427,
+          539
+        ],
+        "body": [
+          1098,
+          631,
+          261,
+          380
+        ],
+        "chin": 373
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/lovely-sweet-heart-earrings.png"
+  },
+  "california-dream": {
+    "image": "/images/game/our-stage/layers/california-dream-stage.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          84,
+          21,
+          412,
+          476
+        ],
+        "body": [
+          159,
+          595,
+          259,
+          416
+        ],
+        "chin": 380
+      },
+      "gr": {
+        "head": [
+          588,
+          48,
+          352,
+          363
+        ],
+        "body": [
+          638,
+          595,
+          261,
+          416
+        ],
+        "chin": 383
+      },
+      "yj": {
+        "head": [
+          1070,
+          7,
+          401,
+          539
+        ],
+        "body": [
+          1119,
+          595,
+          259,
+          416
+        ],
+        "chin": 380
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/california-dream-earrings.png"
+  },
+  "brilliant-change": {
+    "image": "/images/game/our-stage/layers/brilliant-change-v2.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          115,
+          98,
+          341,
+          459
+        ],
+        "body": [
+          176,
+          626,
+          228,
+          367
+        ],
+        "chin": 383
+      },
+      "gr": {
+        "head": [
+          570,
+          74,
+          397,
+          343
+        ],
+        "body": [
+          654,
+          626,
+          229,
+          367
+        ],
+        "chin": 383
+      },
+      "yj": {
+        "head": [
+          1055,
+          62,
+          393,
+          512
+        ],
+        "body": [
+          1129,
+          626,
+          239,
+          367
+        ],
+        "chin": 383
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/brilliant-change-earrings.png"
+  },
+  "rebloom": {
+    "image": "/images/game/our-stage/layers/rebloom.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          73,
+          11,
+          401,
+          558
+        ],
+        "body": [
+          183,
+          672,
+          227,
+          334
+        ],
+        "chin": 334
+      },
+      "gr": {
+        "head": [
+          560,
+          11,
+          400,
+          556
+        ],
+        "body": [
+          650,
+          672,
+          237,
+          334
+        ],
+        "chin": 334
+      },
+      "yj": {
+        "head": [
+          1045,
+          11,
+          419,
+          535
+        ],
+        "body": [
+          1128,
+          672,
+          228,
+          334
+        ],
+        "chin": 334
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/rebloom-earrings.png"
+  },
+  "see-you-again": {
+    "image": "/images/game/our-stage/layers/see-you-again.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          158,
+          29,
+          312,
+          387
+        ],
+        "body": [
+          205,
+          640,
+          224,
+          348
+        ],
+        "chin": 389
+      },
+      "gr": {
+        "head": [
+          594,
+          26,
+          349,
+          545
+        ],
+        "body": [
+          638,
+          640,
+          258,
+          348
+        ],
+        "chin": 389
+      },
+      "yj": {
+        "head": [
+          1027,
+          103,
+          368,
+          467
+        ],
+        "body": [
+          1088,
+          640,
+          233,
+          348
+        ],
+        "chin": 389
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/see-you-again-earrings.png"
+  },
+  "still-here": {
+    "image": "/images/game/our-stage/layers/still-here.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          1024,
+          17,
+          429,
+          565
+        ],
+        "body": [
+          1109,
+          678,
+          247,
+          332
+        ],
+        "chin": 352
+      },
+      "gr": {
+        "head": [
+          571,
+          17,
+          453,
+          567
+        ],
+        "body": [
+          641,
+          675,
+          254,
+          335
+        ],
+        "chin": 352
+      },
+      "yj": {
+        "head": [
+          84,
+          17,
+          409,
+          574
+        ],
+        "body": [
+          181,
+          678,
+          246,
+          332
+        ],
+        "chin": 352
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/still-here-earrings.png"
+  },
+  "first-again": {
+    "image": "/images/game/our-stage/layers/first-again.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          1030,
+          27,
+          397,
+          540
+        ],
+        "body": [
+          1107,
+          644,
+          250,
+          359
+        ],
+        "chin": 354
+      },
+      "gr": {
+        "head": [
+          556,
+          26,
+          411,
+          577
+        ],
+        "body": [
+          641,
+          644,
+          255,
+          359
+        ],
+        "chin": 355
+      },
+      "yj": {
+        "head": [
+          121,
+          26,
+          370,
+          540
+        ],
+        "body": [
+          202,
+          644,
+          229,
+          360
+        ],
+        "chin": 355
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/first-again-earrings.png"
+  },
+  "stage-sugarman": {
+    "image": "/images/game/our-stage/layers/stage-sugarman.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          121,
+          25,
+          357,
+          453
+        ],
+        "body": [
+          184,
+          630,
+          233,
+          355
+        ],
+        "chin": 346
+      },
+      "gr": {
+        "head": [
+          585,
+          25,
+          368,
+          519
+        ],
+        "body": [
+          643,
+          630,
+          250,
+          356
+        ],
+        "chin": 344
+      },
+      "yj": {
+        "head": [
+          1057,
+          25,
+          364,
+          519
+        ],
+        "body": [
+          1119,
+          630,
+          234,
+          356
+        ],
+        "chin": 346
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/stage-sugarman-earrings.png"
+  },
+  "stage-seasons": {
+    "image": "/images/game/our-stage/layers/stage-seasons.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          579,
+          21,
+          381,
+          533
+        ],
+        "body": [
+          649,
+          632,
+          244,
+          358
+        ],
+        "chin": 333
+      },
+      "gr": {
+        "head": [
+          140,
+          21,
+          346,
+          539
+        ],
+        "body": [
+          202,
+          633,
+          243,
+          358
+        ],
+        "chin": 333
+      },
+      "yj": {
+        "head": [
+          1042,
+          21,
+          362,
+          528
+        ],
+        "body": [
+          1109,
+          633,
+          227,
+          358
+        ],
+        "chin": 333
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/stage-seasons-earrings.png"
+  },
+  "practice": {
+    "image": "/images/game/our-stage/layers/practice-v3.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          91,
+          26,
+          390,
+          399
+        ],
+        "body": [
+          178,
+          656,
+          234,
+          349
+        ],
+        "chin": 363
+      },
+      "gr": {
+        "head": [
+          589,
+          28,
+          345,
+          535
+        ],
+        "body": [
+          650,
+          656,
+          231,
+          349
+        ],
+        "chin": 363
+      },
+      "yj": {
+        "head": [
+          1068,
+          28,
+          356,
+          526
+        ],
+        "body": [
+          1125,
+          656,
+          234,
+          349
+        ],
+        "chin": 363
+      }
+    }
+  },
+  "tour-believe": {
+    "image": "/images/game/our-stage/layers/tour-believe.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          71,
+          24,
+          408,
+          571
+        ],
+        "body": [
+          169,
+          658,
+          253,
+          347
+        ],
+        "chin": 362
+      },
+      "gr": {
+        "head": [
+          570,
+          13,
+          382,
+          580
+        ],
+        "body": [
+          631,
+          658,
+          274,
+          347
+        ],
+        "chin": 362
+      },
+      "yj": {
+        "head": [
+          1045,
+          35,
+          403,
+          550
+        ],
+        "body": [
+          1119,
+          658,
+          248,
+          347
+        ],
+        "chin": 362
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/tour-believe-earrings.png"
+  },
+  "tour-encore": {
+    "image": "/images/game/our-stage/layers/tour-encore.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          57,
+          23,
+          418,
+          572
+        ],
+        "body": [
+          172,
+          657,
+          249,
+          350
+        ],
+        "chin": 362
+      },
+      "gr": {
+        "head": [
+          551,
+          24,
+          410,
+          566
+        ],
+        "body": [
+          638,
+          657,
+          251,
+          350
+        ],
+        "chin": 362
+      },
+      "yj": {
+        "head": [
+          1040,
+          23,
+          428,
+          551
+        ],
+        "body": [
+          1117,
+          657,
+          248,
+          350
+        ],
+        "chin": 362
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/tour-encore-earrings.png"
+  },
+  "tour-varsity": {
+    "image": "/images/game/our-stage/layers/tour-varsity.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          56,
+          23,
+          419,
+          572
+        ],
+        "body": [
+          173,
+          639,
+          249,
+          369
+        ],
+        "chin": 362
+      },
+      "gr": {
+        "head": [
+          552,
+          23,
+          407,
+          568
+        ],
+        "body": [
+          637,
+          638,
+          261,
+          370
+        ],
+        "chin": 362
+      },
+      "yj": {
+        "head": [
+          1008,
+          23,
+          428,
+          552
+        ],
+        "body": [
+          1085,
+          639,
+          248,
+          369
+        ],
+        "chin": 362
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/tour-varsity-earrings.png"
+  },
+  "stage-hanbok": {
+    "image": "/images/game/our-stage/layers/california-dream-v2.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          107,
+          26,
+          346,
+          538
+        ],
+        "body": [
+          167,
+          657,
+          263,
+          344
+        ],
+        "chin": 363
+      },
+      "gr": {
+        "head": [
+          602,
+          28,
+          333,
+          529
+        ],
+        "body": [
+          628,
+          657,
+          281,
+          344
+        ],
+        "chin": 363
+      },
+      "yj": {
+        "head": [
+          1074,
+          26,
+          348,
+          524
+        ],
+        "body": [
+          1108,
+          657,
+          269,
+          344
+        ],
+        "chin": 363
+      }
+    }
+  },
+  "capsule-white": {
+    "image": "/images/game/our-stage/layers/capsule-white.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          100,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          612,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          1124,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-silver": {
+    "image": "/images/game/our-stage/layers/capsule-silver.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          100,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          612,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          1124,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-cocktail": {
+    "image": "/images/game/our-stage/layers/capsule-cocktail.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          100,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          612,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          1124,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-hotgirl": {
+    "image": "/images/game/our-stage/layers/capsule-hotgirl.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          100,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          612,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      },
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          610
+        ],
+        "body": [
+          1124,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-nightingale": {
+    "image": "/images/game/our-stage/layers/capsule-solo-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          580
+        ],
+        "body": [
+          100,
+          600,
+          350,
+          424
+        ],
+        "chin": 400
+      }
+    }
+  },
+  "capsule-kairos": {
+    "image": "/images/game/our-stage/layers/capsule-solo-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          580
+        ],
+        "body": [
+          612,
+          600,
+          350,
+          424
+        ],
+        "chin": 358
+      }
+    }
+  },
+  "capsule-gasoline": {
+    "image": "/images/game/our-stage/layers/capsule-solo-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          580
+        ],
+        "body": [
+          1124,
+          600,
+          350,
+          424
+        ],
+        "chin": 452
+      }
+    }
+  },
+  "capsule-brother": {
+    "image": "/images/game/our-stage/layers/capsule-solo-normal-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          100,
+          630,
+          350,
+          394
+        ],
+        "chin": 359
+      }
+    }
+  },
+  "capsule-good-day": {
+    "image": "/images/game/our-stage/layers/capsule-solo-rare-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          100,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-sorrow": {
+    "image": "/images/game/our-stage/layers/capsule-solo-normal-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          612,
+          630,
+          350,
+          394
+        ],
+        "chin": 359
+      }
+    }
+  },
+  "capsule-confession": {
+    "image": "/images/game/our-stage/layers/capsule-solo-rare-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "gr": {
+        "head": [
+          512,
+          0,
+          460,
+          440
+        ],
+        "body": [
+          612,
+          630,
+          350,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-mom": {
+    "image": "/images/game/our-stage/layers/capsule-solo-normal-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          1124,
+          630,
+          350,
+          394
+        ],
+        "chin": 359
+      }
+    }
+  },
+  "capsule-wind": {
+    "image": "/images/game/our-stage/layers/capsule-solo-rare-20261119.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "yj": {
+        "head": [
+          1008,
+          0,
+          528,
+          590
+        ],
+        "body": [
+          1080,
+          630,
+          360,
+          394
+        ],
+        "chin": 364
+      }
+    }
+  },
+  "capsule-49days": {
+    "image": "/images/game/our-stage/layers/capsule-drama-20261119.png",
+    "width": 1254,
+    "height": 1254,
+    "members": {
+      "gr": {
+        "head": [
+          0,
+          0,
+          627,
+          650
+        ],
+        "body": [
+          150,
+          690,
+          430,
+          550
+        ],
+        "chin": 402
+      }
+    }
+  },
+  "capsule-cruel-city": {
+    "image": "/images/game/our-stage/layers/capsule-drama-20261119.png",
+    "width": 1254,
+    "height": 1254,
+    "members": {
+      "gr": {
+        "head": [
+          627,
+          0,
+          627,
+          650
+        ],
+        "body": [
+          710,
+          690,
+          430,
+          550
+        ],
+        "chin": 402
+      }
+    }
+  },
+  "capsule-wedding": {
+    "image": "/images/game/our-stage/layers/capsule-wedding-2007.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          0,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          100,
+          610,
+          350,
+          414
+        ],
+        "chin": 363
+      },
+      "gr": {
+        "head": [
+          512,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          612,
+          610,
+          350,
+          414
+        ],
+        "chin": 363
+      },
+      "yj": {
+        "head": [
+          1024,
+          0,
+          512,
+          590
+        ],
+        "body": [
+          1124,
+          610,
+          350,
+          414
+        ],
+        "chin": 363
+      }
+    }
+  },
+  "boram-hot-girl-yellow-bow": {
+    "image": "/images/game/our-stage/layers/boram-hot-girl-yellow-bow.png",
+    "width": 1254,
+    "height": 1254,
+    "members": {
+      "br": {
+        "head": [
+          430,
+          15,
+          390,
+          472
+        ],
+        "body": [
+          449,
+          644,
+          357,
+          594
+        ],
+        "chin": 403
+      }
+    }
+  },
+  "boram-still-like-you-hat": {
+    "image": "/images/game/our-stage/layers/california-dream-stage.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          84,
+          21,
+          412,
+          476
+        ],
+        "body": [
+          159,
+          595,
+          259,
+          416
+        ],
+        "chin": 380
+      }
+    },
+    "headImage": "/images/game/our-stage/layers/california-dream-earrings.png"
+  }
+}

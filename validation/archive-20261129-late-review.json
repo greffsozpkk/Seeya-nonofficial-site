@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-29",
+  "newArchiveIds": [
+    "20261129-gyuri-gyulmung72",
+    "20261128-yeonji-happy-dk-talk"
+  ],
+  "updatedArchiveIds": [
+    "20261128-gyuri-yeonji-sharing-awards-broadcast",
+    "20261209-gyuri-solo-release",
+    "20261127-boram-six-lush-preview",
+    "20261125-boram-btn-dream-schedule"
+  ],
+  "newMapPlaces": [
+    "yeongwol-seobu-market"
+  ],
+  "newFanPosts": [
+    {
+      "id": "DgTuaEcgZ9_",
+      "account": "_jerry.j_ramficial",
+      "postedOn": "2026-11-29",
+      "label": "이보람",
+      "kind": "reel"
+    },
+    {
+      "id": "DgUI0iEuUfH",
+      "account": "ramirang_",
+      "postedOn": "2026-11-29",
+      "label": "이보람",
+      "kind": "reel"
+    }
+  ],
+  "fanProfilesChecked": 15,
+  "fanProfileFailures": 0,
+  "deferredFanPosts": [
+    {
+      "id": "DgTmbR3E5vq",
+      "reason": "SIX 관련 게시물이지만 확인한 대표 이미지에서 멤버 사진을 명확히 확인하지 못해 보류"
+    },
+    {
+      "id": "DgTy8mYSoQV",
+      "reason": "러쉬 직원 영상으로 멤버 직접 출연 확인되지 않음"
+    }
+  ],
+  "notes": [
+    "유튜브 채널·게시 시각·길이·공개 상태 확인. 귤멍 장소는 공개 장면 이미지와 기사, 관광공사 주소·좌표 대조.",
+    "나눔국민대상은 11월 28일 방송 기록에 팬 채널 편집본을 연결; 11월 29일 별도 공연 기록으로 만들지 않음.",
+    "숙소·개별 가게·별 감상 지점은 미확정, 지도 공개 제외."
+  ]
+}

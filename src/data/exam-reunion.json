@@ -1,0 +1,344 @@
+{
+  "key": "reunion",
+  "title": "씨야 모의고사",
+  "area": "재회 탐구",
+  "level": "하",
+  "period": "2026",
+  "points": 4,
+  "questions": [
+    {
+      "id": "r01",
+      "type": "choice",
+      "prompt": "2026년은 씨야의 데뷔 몇 주년일까요?",
+      "choices": [
+        "10주년",
+        "15주년",
+        "20주년",
+        "25주년"
+      ],
+      "answer": 2,
+      "explanation": "씨야는 2006년에 데뷔하여 2026년에 20주년을 맞았습니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r02",
+      "type": "choice",
+      "prompt": "씨야가 2026년에 발매한 정규 앨범의 이름은 무엇일까요?",
+      "choices": [
+        "First, Again",
+        "First Love",
+        "Again Spring",
+        "Our First Day"
+      ],
+      "answer": 0,
+      "explanation": "2026년 발매한 정규 앨범은 First, Again입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r03",
+      "type": "choice",
+      "prompt": "First, Again은 씨야의 몇 번째 정규 앨범일까요?",
+      "choices": [
+        "2집",
+        "3집",
+        "5집",
+        "4집"
+      ],
+      "answer": 3,
+      "explanation": "First, Again은 씨야의 정규 4집입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r04",
+      "type": "choice",
+      "prompt": "2026년 3월 열린 씨야 재결합 기념 팬미팅의 이름은 무엇일까요?",
+      "choices": [
+        "THE FAN",
+        "RE:BLOOM",
+        "LUX",
+        "SPARKLE"
+      ],
+      "answer": 1,
+      "explanation": "재결합 기념 팬미팅의 이름은 RE:BLOOM입니다.",
+      "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02197606645388568"
+    },
+    {
+      "id": "r05",
+      "type": "choice",
+      "prompt": "First, Again의 타이틀곡은 무엇일까요?",
+      "choices": [
+        "Promise U",
+        "Hot Girl",
+        "Stay",
+        "Blue Moon"
+      ],
+      "answer": 2,
+      "explanation": "정규 4집의 타이틀곡은 「Stay」입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r06",
+      "type": "choice",
+      "prompt": "4집 발매 당시 타이틀곡과 함께 소개된 곡은 무엇일까요?",
+      "choices": [
+        "계절은 돌고 돌아",
+        "봄처럼 그댄",
+        "안돼요",
+        "잔향"
+      ],
+      "answer": 1,
+      "explanation": "「봄처럼 그댄」은 타이틀곡 「Stay」와 함께 소개된 곡입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r07",
+      "type": "choice",
+      "prompt": "First, Again의 발매일은 언제일까요?",
+      "choices": [
+        "2026년 3월 14일",
+        "2026년 4월 14일",
+        "2026년 6월 14일",
+        "2026년 5월 14일"
+      ],
+      "answer": 3,
+      "explanation": "First, Again은 2026년 5월 14일 발매되었습니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r08",
+      "type": "choice",
+      "prompt": "2026년 씨야가 대표곡 메들리를 선보인 딩고뮤직 콘텐츠는 무엇일까요?",
+      "choices": [
+        "비긴어게인",
+        "더 시즌즈",
+        "킬링보이스",
+        "피크닉 라이브 소풍"
+      ],
+      "answer": 2,
+      "explanation": "씨야는 딩고뮤직 「킬링보이스」에서 대표곡 메들리를 선보였습니다.",
+      "source": "https://www.bntnews.co.kr/article/view/bnt202605200099"
+    },
+    {
+      "id": "r09",
+      "type": "choice",
+      "prompt": "2026년 씨야엔터테인먼트의 대표를 맡은 멤버는 누구일까요?",
+      "choices": [
+        "남규리",
+        "김연지",
+        "이보람",
+        "세 멤버가 번갈아 맡는다"
+      ],
+      "answer": 0,
+      "explanation": "남규리가 씨야엔터테인먼트의 대표를 맡았습니다.",
+      "source": "https://v.daum.net/v/20260530060353704"
+    },
+    {
+      "id": "r10",
+      "type": "choice",
+      "prompt": "2026년 이보람이 진행하는 BTN라디오 프로그램의 이름은 무엇일까요?",
+      "choices": [
+        "한밤의 꿈 이보람입니다",
+        "별이 빛나는 밤에",
+        "밤을 잊은 그대에게",
+        "볼륨을 높여요"
+      ],
+      "answer": 0,
+      "explanation": "이보람은 BTN라디오 「한밤의 꿈 이보람입니다」의 DJ로 청취자들과 만나고 있습니다.",
+      "source": "https://www.youtube.com/watch?v=cy5YGx7i39k"
+    },
+    {
+      "id": "r11",
+      "type": "choice",
+      "prompt": "다음 중 First, Again에 수록되지 않은 곡은 무엇일까요?",
+      "choices": [
+        "잔향",
+        "안돼요",
+        "끝내 꺾이지 않는 것",
+        "그래도 좋아"
+      ],
+      "answer": 3,
+      "explanation": "「그래도 좋아」는 First, Again의 수록곡이 아닙니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r12",
+      "type": "choice",
+      "prompt": "「Stay」의 다음 빈칸에 들어가는 단어는 무엇일까요?\n\nstay in the (　　　)",
+      "choices": [
+        "moonlight",
+        "twilight",
+        "sunlight",
+        "starlight"
+      ],
+      "answer": 1,
+      "explanation": "반복되는 후렴에 사용된 단어를 고르는 문제입니다.",
+      "source": "https://music.bugs.co.kr/track/6464992"
+    },
+    {
+      "id": "r13",
+      "type": "choice",
+      "prompt": "「I Believe」의 다음 빈칸에 들어가는 말은 무엇일까요?\n\n나는 나를 (　　　)",
+      "choices": [
+        "잊지 않아",
+        "탓하지 않아",
+        "놓지 않아",
+        "숨기지 않아"
+      ],
+      "answer": 2,
+      "explanation": "후렴에 실제로 사용된 표현을 고르는 문제입니다.",
+      "source": "https://music.bugs.co.kr/track/6464995"
+    },
+    {
+      "id": "r14",
+      "type": "choice",
+      "prompt": "씨야의 2026년 전국투어 콘서트 이름은 무엇일까요?",
+      "choices": [
+        "THE VOICE",
+        "THE MEMORY",
+        "THE FAN",
+        "THE FIRST"
+      ],
+      "answer": 2,
+      "explanation": "2026년 전국투어 콘서트의 이름은 THE FAN입니다.",
+      "source": "https://m.ticket.yes24.com/Notice/Detail.aspx?bid=17950&order=1"
+    },
+    {
+      "id": "r15",
+      "type": "choice",
+      "prompt": "2026년 THE FAN 전국투어의 첫 공연 도시는 어디일까요?",
+      "choices": [
+        "부산",
+        "대구",
+        "인천",
+        "서울"
+      ],
+      "answer": 3,
+      "explanation": "THE FAN 전국투어는 서울에서 시작했습니다.",
+      "source": "https://m.ticket.yes24.com/Notice/Detail.aspx?bid=17950&order=1"
+    },
+    {
+      "id": "r16",
+      "type": "choice",
+      "prompt": "THE FAN 서울 공연이 열린 장소는 어디일까요?",
+      "choices": [
+        "올림픽홀",
+        "경희대학교 평화의 전당",
+        "장충체육관",
+        "세종문화회관 대극장"
+      ],
+      "answer": 1,
+      "explanation": "서울 공연은 경희대학교 평화의 전당에서 열렸습니다.",
+      "source": "https://m.ticket.yes24.com/Notice/Detail.aspx?bid=17950&order=1"
+    },
+    {
+      "id": "r17",
+      "type": "choice",
+      "prompt": "2026년 9월 「남규리의 귤멍」 Ep.63 구독자 Q&A 영상에서 언박싱한 물건은 무엇일까요?",
+      "choices": [
+        "실버버튼",
+        "한돈 삼겹살 선물 세트",
+        "콘서트 기념 포토북",
+        "팬들이 보낸 손편지 상자"
+      ],
+      "answer": 0,
+      "explanation": "Ep.63은 채널 구독자 10만 명을 기념한 실버버튼 언박싱과 구독자 Q&A 영상입니다.",
+      "source": "https://www.youtube.com/watch?v=PQuBCS74HxM"
+    },
+    {
+      "id": "r18",
+      "type": "choice",
+      "prompt": "이보람이 2026년 5월 부산에서 개최한 단독 콘서트의 이름은 무엇일까요?",
+      "choices": [
+        "LUX",
+        "THE FAN",
+        "Still singing",
+        "SPARKLE"
+      ],
+      "answer": 3,
+      "explanation": "이보람의 2026년 5월 부산 단독 콘서트는 SPARKLE입니다.",
+      "source": "https://ticket.interpark.com/OtherSite/Ticket/Ticket_GoodsInfo.asp?Ca=01003&GroupCode=26004739"
+    },
+    {
+      "id": "r19",
+      "type": "choice",
+      "prompt": "남규리가 2026년 9월 스페셜 DJ를 맡은 라디오 프로그램은 무엇일까요?",
+      "choices": [
+        "두시탈출 컬투쇼",
+        "배성재의 텐",
+        "볼륨을 높여요",
+        "정오의 희망곡"
+      ],
+      "answer": 3,
+      "explanation": "남규리는 2026년 9월 「정오의 희망곡」 스페셜 DJ를 맡았습니다.",
+      "source": "https://www.youtube.com/watch?v=pOqhfoHhW9A"
+    },
+    {
+      "id": "r20",
+      "type": "choice",
+      "prompt": "2026년 9월 21일 우석대 대동제에서 씨야가 마지막으로 선보인 커버곡은 무엇일까요?",
+      "choices": [
+        "한 페이지가 될 수 있게",
+        "예뻤어",
+        "행복했던 날들이었다",
+        "Welcome to the Show"
+      ],
+      "answer": 0,
+      "explanation": "우석대 대동제 무대는 「사랑의 인사」, 「미친 사랑의 노래」, 「Stay」, 「봄처럼 그댄」에 이어 「한 페이지가 될 수 있게」로 마무리됐습니다.",
+      "source": "https://www.youtube.com/watch?v=EqsLBqQ0jtQ&t=1364s"
+    },
+    {
+      "id": "r21",
+      "type": "text",
+      "prompt": "2026년 3월 30일 공개된 씨야의 재결합 선공개곡 제목을 적어주세요.",
+      "answer": "그럼에도, 우린",
+      "aliases": [
+        "그럼에도 우린"
+      ],
+      "explanation": "재결합 선공개곡은 「그럼에도, 우린」입니다.",
+      "source": "https://www.youtube.com/watch?v=dmsw-tEenZ0"
+    },
+    {
+      "id": "r22",
+      "type": "text",
+      "prompt": "4집 수록곡 제목 「계절은 ____」의 빈칸을 채워주세요.",
+      "answer": "돌고 돌아",
+      "aliases": [
+        "계절은 돌고 돌아"
+      ],
+      "explanation": "곡의 전체 제목은 「계절은 돌고 돌아」입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r23",
+      "type": "text",
+      "prompt": "4집 마지막 트랙 「그럼에도, 우린 Inst. (____)」의 괄호 안 영문을 적어주세요.",
+      "answer": "To My Fan",
+      "aliases": [],
+      "explanation": "마지막 트랙은 「그럼에도, 우린 Inst. (To My Fan)」입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r24",
+      "type": "text",
+      "prompt": "4집 수록곡 제목 「끝내 ○○○ 않는 것」의 빈칸을 채워주세요.",
+      "answer": "꺾이지",
+      "aliases": [
+        "끝내 꺾이지 않는 것"
+      ],
+      "explanation": "곡의 전체 제목은 「끝내 꺾이지 않는 것」입니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    },
+    {
+      "id": "r25",
+      "type": "text",
+      "prompt": "First, Again에서 세 멤버 모두 작사·작곡에 참여했으며 Live Ver.로 수록된 곡의 제목을 적어주세요.",
+      "answer": "우리",
+      "aliases": [
+        "우리 Live Ver.",
+        "우리 (Live Ver.)"
+      ],
+      "explanation": "「우리 (Live Ver.)」에는 남규리·김연지·이보람이 모두 작사·작곡에 참여했습니다.",
+      "source": "https://music.bugs.co.kr/album/4147431"
+    }
+  ]
+}

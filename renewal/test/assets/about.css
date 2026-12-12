@@ -1,0 +1,135 @@
+@font-face{font-family:'Passport Dodum';src:url('/renewal/test/assets/GowunDodum-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Passport Batang';src:url('/renewal/test/assets/GowunBatang-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Passport Pen';src:url('/renewal/test/assets/NanumPenScript-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Concert Jua';src:url('/renewal/test/assets/Jua-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Concert Yeon Sung';src:url('/renewal/test/assets/YeonSung-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Concert Gaegu';src:url('/renewal/test/assets/Gaegu-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Concert Gaegu';src:url('/renewal/test/assets/Gaegu-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+/* Creator letter: original stationery design, scoped to this page. */
+
+#seeya-makers-letter{color-scheme:light;--letter-paper:var(--surface);--letter-ink:var(--plum);--letter-muted:var(--ink-muted);--letter-rose:var(--ink-muted);--letter-line:rgba(185,139,154,.19);color:var(--letter-ink);font-family:'Gowun Dodum',sans-serif}
+#seeya-makers-letter *{box-sizing:border-box}
+#seeya-makers-letter .letter-page{padding:35px 36px 28px;container-type:inline-size}
+#seeya-makers-letter .letter-page-heading{text-align:center;margin-bottom:30px}
+#seeya-makers-letter .letter-page-heading>span{font:10px Arial,sans-serif;letter-spacing:2.5px;color:var(--letter-rose)}
+#seeya-makers-letter .letter-paper{position:relative;background:var(--letter-paper);border:1px solid var(--line);padding:38px 48px 20px;box-shadow:0 9px 26px rgba(89,61,67,.07),3px 4px 0 -1px var(--surface-soft),3px 4px 0 0 var(--line)}
+#seeya-makers-letter .letter-paper::before{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(134,99,73,.09) .5px,transparent .5px);background-size:5px 5px;opacity:.28}
+#seeya-makers-letter .letter-tape{position:absolute;top:-10px;left:calc(50% - 39px);width:78px;height:24px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,var(--line) 2px 5px);transform:rotate(-4deg);border-left:2px dotted var(--surface);border-right:2px dotted var(--surface)}
+#seeya-makers-letter .letter-paper-header{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:25px}
+#seeya-makers-letter .letter-date{display:flex;flex-direction:column;gap:9px;font-size:11px;color:var(--letter-muted)}
+#seeya-makers-letter .letter-date>span{font:9px Arial,sans-serif;letter-spacing:1.6px}
+#seeya-makers-letter .letter-postmark{width:65px;height:65px;flex-shrink:0;border:1px solid var(--ink-muted);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;transform:rotate(12deg);font:8px Arial,sans-serif;letter-spacing:1.2px;color:var(--ink-muted);outline:1px solid var(--line-strong);outline-offset:3px}
+#seeya-makers-letter .letter-postmark svg{width:15px;height:15px;stroke-width:1.2}
+#seeya-makers-letter h2{font:400 29px/1.5 'Nanum Pen Script',cursive;margin:0 0 22px;letter-spacing:-.3px;color:var(--plum);word-break:keep-all;overflow-wrap:anywhere}
+#seeya-makers-letter .letter-writing{font:400 15px/32px 'Gowun Batang',Georgia,serif;letter-spacing:-.25px;word-break:keep-all;overflow-wrap:anywhere;background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--letter-line) 31px 32px);background-position:0 -2px}
+#seeya-makers-letter .letter-writing p{margin:0 0 32px;padding:0}
+#seeya-makers-letter .letter-writing p:last-child{margin-bottom:0}
+#seeya-makers-letter .letter-signature{position:relative;text-align:right;margin:31px 0 28px;padding-right:4px}
+#seeya-makers-letter .letter-signature>span{font-size:11px;color:var(--letter-muted)}
+#seeya-makers-letter .letter-signature>div{font:400 26px/1.5 'Nanum Pen Script',cursive;margin-top:6px;color:var(--plum)}
+#seeya-makers-letter .letter-signature svg{display:inline-block;width:17px;height:17px;margin-top:3px;color:var(--ink-muted);stroke-width:1.2;transform:rotate(-12deg)}
+#seeya-makers-letter .letter-paper-bottom{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);padding-top:13px;font:9px Arial,sans-serif;letter-spacing:2px;color:var(--ink-muted)}
+#seeya-makers-letter .letter-contact{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:28px;font-size:11px;color:var(--letter-muted)}
+#seeya-makers-letter .letter-contact a{display:flex;align-items:center;gap:9px;min-height:44px;color:var(--plum);font-size:12px;text-decoration:none;border-bottom:1px solid var(--line-strong)}
+#seeya-makers-letter .letter-contact svg{width:15px;height:15px}
+@container(max-width:450px){
+ #seeya-makers-letter .letter-paper{padding:29px 23px 18px}
+ #seeya-makers-letter .letter-paper-header{margin-bottom:22px}
+ #seeya-makers-letter .letter-postmark{width:53px;height:53px;gap:3px;font-size:7px}
+ #seeya-makers-letter h2{font-size:27px}
+ #seeya-makers-letter .letter-writing{font-size:15px}
+ #seeya-makers-letter .letter-signature>div{font-size:24px}
+}
+#seeya-makers-letter{background:var(--surface-soft);min-height:85vh;padding:24px 0}
+#seeya-makers-letter .letter-page{max-width:808px;margin:0 auto}
+#seeya-makers-letter .letter-contact>span{line-height:1.8}
+#seeya-makers-letter .letter-return{text-align:center;margin-top:16px}
+#seeya-makers-letter .letter-return a{display:inline-flex;align-items:center;min-height:44px;font-size:12px;color:var(--plum);text-decoration:underline;text-underline-offset:4px}
+#seeya-makers-letter a:focus-visible,.creator-letter-link:focus-visible{outline:2px solid var(--plum);outline-offset:4px}
+.creator-letter-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;margin-top:18px;padding:10px 20px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--plum);font-size:13px;line-height:1.6}
+.creator-letter-link:hover{background:var(--surface-soft)}
+.creator-letter-link svg{width:18px;height:18px;flex:none}
+@media(max-width:480px){#seeya-makers-letter{padding:12px 0}#seeya-makers-letter .letter-page{padding:27px 18px 22px}}
+
+.home-about-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}.home-about-links .creator-letter-link{margin-top:0;min-width:154px;text-decoration:none;white-space:nowrap}
+@media(max-width:480px){.home-about-links{gap:8px}.home-about-links .creator-letter-link{min-width:0;padding:10px 13px;gap:7px;font-size:12px}}
+
+.notification-page{max-width:1040px;margin:0 auto;padding:36px 20px 64px;color:var(--ink)}.notification-page h1{font-size:clamp(28px,5vw,40px);line-height:1.35;margin:28px 0 16px}.notification-lead{font-size:17px;line-height:1.8;color:var(--plum)}.notification-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0}.notification-panel{padding:28px;border:1px solid var(--line);background:var(--surface);border-radius:20px;min-width:0}.notification-panel h2{font-size:21px;margin:0 0 18px}.notification-panel p,.notification-panel li{line-height:1.8}.notification-page button,.notification-page select{font:inherit;border:1px solid var(--line-strong);border-radius:10px;min-height:46px;padding:10px 15px;background:var(--surface);color:var(--plum);cursor:pointer}.notification-page button:disabled,.notification-page select:disabled{opacity:.5;cursor:default}.notification-page button:focus-visible,.notification-page select:focus-visible{outline:3px solid var(--ink-muted);outline-offset:3px}.notification-page .notification-primary{width:100%;background:var(--plum);color:white;font-weight:700;margin:16px 0}.notification-time{display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700}.notification-time select{width:140px}.notification-help{font-size:13px;color:var(--plum)}.notification-status{padding:12px;background:var(--surface-soft);border-radius:10px;min-height:48px}.notification-status.error{color:var(--plum)}.notification-actions{display:flex;gap:10px;flex-wrap:wrap}.notification-actions button{font-size:14px}.notification-toggle{display:flex;align-items:center;gap:10px;margin-top:18px}.notification-toggle input{width:20px;height:20px;accent-color:var(--plum)}.notification-sample{background:var(--surface-soft);border:1px solid var(--line);border-radius:16px;padding:20px}.notification-sample>div{display:flex;align-items:center;gap:10px;font-size:12px;margin-bottom:18px}.notification-sample img{border-radius:9px}.notification-sample>strong{font-size:17px}.notification-sample>p{white-space:pre-line;margin-bottom:0;font-size:15px}.notification-page a{color:var(--plum);text-underline-offset:4px}.notification-guide ol{padding-left:22px}.notification-guide li{padding:0 0 12px 6px}.notification-guide details{border-top:1px solid var(--line);padding:18px 0}.notification-guide summary{cursor:pointer;font-weight:700}.notification-note{padding:14px;background:var(--surface-soft);border-radius:10px;line-height:1.8}.notification-page [hidden]{display:none!important}@media(max-width:700px){.notification-page{padding:22px 16px 40px}.notification-grid{grid-template-columns:1fr;gap:18px}.notification-panel{padding:22px 18px}.notification-page .about-subnav{display:flex;flex-wrap:wrap;gap:8px}.notification-page .about-subnav a{flex:1;text-align:center;white-space:nowrap;font-size:13px}}
+
+.notification-types{border:0;padding:0;margin:22px 0 12px;min-width:0}.notification-types legend{font-weight:700;font-size:16px;margin-bottom:12px}.notification-types legend span{font-weight:400;font-size:12px;color:var(--plum);margin-left:8px}.notification-types label{display:flex;align-items:center;gap:12px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer}.notification-types input{width:20px;height:20px;flex:0 0 20px;accent-color:var(--plum)}.notification-types small{display:block;font-size:12px;color:var(--plum);margin-top:4px}.notification-types:disabled{opacity:.65}
+
+.sa-root .concert-heading{padding-block:var(--space-4);margin-bottom:var(--space-6)}
+.sa-root .concert-heading h1{font-size:var(--type-display);line-height:1.3}
+.concert-archive-nav,.concert-detail-tabs,.concert-pagination{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block:var(--space-4)}
+.concert-archive-nav a,.concert-detail-tabs a,.concert-pagination button,.concert-intro>a,.concert-back,.concert-original{display:inline-flex;align-items:center;min-height:var(--touch-min);padding:var(--space-2) var(--space-4);border:1px solid var(--line);border-radius:var(--radius-pill);color:var(--plum-deep);background:var(--surface);font-size:var(--type-body);text-decoration:none}
+.concert-archive-nav [aria-current],.concert-detail-tabs .active,.concert-pagination [aria-current],.concert-region-nav .active{background:var(--plum-deep);color:var(--on-plum)}
+.concert-intro,.concert-facts,.concert-memo,.concert-references,.concert-empty,.install-guide,.notification-guide,.pp-panel{padding:var(--space-6);border:1px solid var(--line);border-radius:var(--radius-lg);margin-block:var(--space-6);background:var(--surface)}
+.concert-intro{background:var(--surface-soft)}
+.concert-intro h2,.concert-library h2,.concert-detail h2,.install-guide h2,.notification-guide h2,.pp-panel h2{font-size:var(--type-section);line-height:1.4}
+.concert-list-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-3)}
+.concert-list-heading>span,.concert-result,.concert-selection-status,.concert-footnote,.concert-hero-count{font-size:var(--type-caption);color:var(--ink-muted)}
+.stage-controls{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:var(--space-3);margin-block:var(--space-4)}
+.stage-controls label,.rs-feed{display:flex;flex-direction:column;gap:var(--space-2);font-size:var(--type-body);min-width:0}
+.stage-controls input,.stage-controls select,.rs-feed input{width:100%;min-width:0;min-height:var(--touch-lg);border:1px solid var(--line);border-radius:var(--radius-sm);padding:var(--space-2) var(--space-3);background:var(--surface);color:var(--ink);font-size:var(--type-body)}
+.concert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-5)}
+.concert-card{display:block;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius-lg);color:var(--ink);background:var(--surface);text-decoration:none}
+.concert-ticket{padding:var(--space-5);background:var(--surface-tint);color:var(--plum-deep);min-height:14rem;display:flex;flex-direction:column}
+.concert-theme-plum{background:var(--plum-deep);color:var(--on-plum)}
+.concert-ticket-top,.concert-ticket-stub{display:flex;justify-content:space-between;gap:var(--space-2);font-size:var(--type-caption)}
+.concert-ticket-stub{border-top:1px dashed currentColor;padding-top:var(--space-3);margin-top:auto}
+.concert-ticket-name{font-family:var(--font-sans);font-weight:800;font-size:var(--type-section);line-height:1.35;margin-block:var(--space-5)}
+.concert-ticket p,.concert-card-copy small{font-size:var(--type-caption)}
+.concert-card-copy{padding:var(--space-5)}
+.concert-card-copy h3{font-size:var(--type-item);margin-block:var(--space-2)}
+.concert-card-copy p,.concert-card-copy>div{font-size:var(--type-caption);color:var(--ink-muted)}
+.concert-card-copy>div{display:flex;justify-content:space-between}
+.concert-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:var(--space-6);margin-block:var(--space-6)}
+.concert-region-nav{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block:var(--space-5)}
+.concert-region-nav a{display:flex;flex:1 0 6rem;flex-direction:column;align-items:center;padding:var(--space-3);min-height:var(--touch-lg);border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--ink);text-decoration:none}
+.concert-region-nav small{font-size:var(--type-caption)}
+.concert-session-head{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3)}
+.concert-state{font-size:var(--type-caption);padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);background:var(--surface-tint);color:var(--plum)}
+.concert-facts>div{padding-block:var(--space-3);border-bottom:1px solid var(--line)}
+.concert-facts dt{font-weight:700}.concert-facts dd{margin:var(--space-1) 0 0}
+.concert-songs ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+.concert-songs li>a,.concert-songs li>span{display:flex;justify-content:space-between;gap:var(--space-3);padding:var(--space-3);min-height:var(--touch-min);border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--ink)}
+.concert-songs li a span{color:var(--plum);font-size:var(--type-caption)}
+.concert-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4)}
+.concert-video-grid>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius-md);color:var(--ink);text-decoration:none}
+.concert-video-thumb{position:relative;aspect-ratio:16/9;background:var(--surface-soft);display:grid;place-items:center;overflow:hidden}
+.concert-video-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.concert-video-thumb b{position:relative;color:var(--on-plum);background:var(--plum-deep);border-radius:var(--radius-pill);padding:var(--space-2) var(--space-4)}
+.concert-video-copy{padding:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2)}
+.concert-video-copy small,.concert-video-copy>span{font-size:var(--type-caption);color:var(--ink-muted)}
+.concert-references a{display:block;min-height:var(--touch-min);padding-block:var(--space-2);overflow-wrap:anywhere;color:var(--plum-deep)}
+.concert-empty button{min-height:var(--touch-min);padding:var(--space-2) var(--space-4);border-radius:var(--radius-pill);border:1px solid var(--line);background:var(--surface)}
+.install-guide-heading{display:flex;align-items:center;gap:var(--space-4)}
+.install-guide details,.notification-guide details{border-top:1px solid var(--line);padding-block:var(--space-3)}
+.install-guide summary,.notification-guide summary{min-height:var(--touch-min);cursor:pointer;font-weight:700}
+.rs-feed{margin-top:var(--space-5)}
+.sa-root .pp-privacy{padding:0}.sa-root .pp-privacy .pp-settings{max-width:none}.pp-back{display:inline-flex;min-height:var(--touch-min);align-items:center;color:var(--plum-deep)}
+@media(max-width:1100px){.concert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sa-root .concert-heading h1{font-size:var(--type-title-mobile)}.concert-grid,.concert-hero,.concert-video-grid,.concert-songs ul{grid-template-columns:minmax(0,1fr)}.stage-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.stage-search{grid-column:1/-1}.concert-intro,.concert-facts,.concert-memo,.concert-references,.install-guide,.notification-guide,.pp-panel{padding:var(--space-4)}.concert-hero{gap:var(--space-4)}.concert-ticket{min-height:12rem}}
+
+/* Existing stationery, with local fonts and responsive renewal spacing. */
+.sa-root #seeya-makers-letter{min-height:0;padding:var(--space-6) 0;background:transparent;font-family:'Passport Dodum',var(--font-sans);--letter-paper:var(--surface-soft);--letter-ink:var(--ink);--letter-muted:var(--ink-muted);--letter-rose:var(--plum);--letter-line:var(--line);}
+.sa-root #seeya-makers-letter .letter-paper{max-width:808px;margin-inline:auto;padding:var(--space-8);}
+.sa-root #seeya-makers-letter h2{font:400 2rem/1.5 'Passport Pen',cursive;color:var(--plum-deep);margin:0 0 var(--space-6);}
+.sa-root #seeya-makers-letter .letter-writing{--writing-line:2.4em;font:400 1.125rem/var(--writing-line) 'Passport Dodum',var(--font-sans);background-image:repeating-linear-gradient(to bottom,transparent 0 calc(var(--writing-line) - 1px),var(--letter-line) calc(var(--writing-line) - 1px) var(--writing-line));background-position:0 -.15em;}
+.sa-root #seeya-makers-letter .letter-writing p{margin:0 0 var(--writing-line);}
+.sa-root #seeya-makers-letter .letter-writing p:last-child{margin:0;}
+.sa-root #seeya-makers-letter .letter-signature>div{font-family:'Passport Pen',cursive;font-size:1.875rem;}
+.sa-about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4);margin-block:var(--space-4);}
+.sa-about-actions>.sa-link{display:inline-flex;align-items:center;min-height:var(--touch-min);padding-block:var(--space-2);}
+.sa-feed-group+.sa-feed-group{margin-top:var(--space-6);padding-top:var(--space-4);border-top:1px solid var(--line);}
+.sa-about-notifications.notification-page{padding:0;max-width:none;font-family:var(--font-sans);font-size:var(--type-body);}
+.sa-about-notifications .notification-panel{padding:var(--space-6);}
+.sa-about-notifications .notification-panel>button+ p{margin-block:var(--space-4);}
+.sa-about-notifications #pushLink{display:inline-flex;align-items:center;min-height:var(--touch-min);margin-top:var(--space-4);}
+.sa-about-notifications .notification-panel h2{font-size:var(--type-section-sm);}
+.sa-about-notifications .notification-help,.sa-about-notifications .notification-types small{font-size:var(--type-caption);}
+.sa-about-notifications .notification-time{flex-wrap:wrap;}
+.sa-about-notifications input{accent-color:var(--plum);}
+.sa-about-content>.install-guide{margin:0;}
+.sa-about-connect>p{line-height:1.8;}
+.sa-about-connect button{margin-block:var(--space-3);}
+@media(max-width:600px){.sa-root #seeya-makers-letter .letter-paper{padding:var(--space-5);}.sa-root #seeya-makers-letter .letter-writing{font-size:1.0625rem;}.sa-about-notifications .notification-grid{grid-template-columns:minmax(0,1fr);}.sa-about-notifications .notification-panel{padding:var(--space-4);}.sa-about-actions{align-items:flex-start;flex-direction:column;gap:var(--space-3);}}

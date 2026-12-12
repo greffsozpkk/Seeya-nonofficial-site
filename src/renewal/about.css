@@ -1,0 +1,23 @@
+/* Existing stationery, with local fonts and responsive renewal spacing. */
+.sa-root #seeya-makers-letter{min-height:0;padding:var(--space-6) 0;background:transparent;font-family:'Passport Dodum',var(--font-sans);--letter-paper:var(--surface-soft);--letter-ink:var(--ink);--letter-muted:var(--ink-muted);--letter-rose:var(--plum);--letter-line:var(--line);}
+.sa-root #seeya-makers-letter .letter-paper{max-width:808px;margin-inline:auto;padding:var(--space-8);}
+.sa-root #seeya-makers-letter h2{font:400 2rem/1.5 'Passport Pen',cursive;color:var(--plum-deep);margin:0 0 var(--space-6);}
+.sa-root #seeya-makers-letter .letter-writing{--writing-line:2.4em;font:400 1.125rem/var(--writing-line) 'Passport Dodum',var(--font-sans);background-image:repeating-linear-gradient(to bottom,transparent 0 calc(var(--writing-line) - 1px),var(--letter-line) calc(var(--writing-line) - 1px) var(--writing-line));background-position:0 -.15em;}
+.sa-root #seeya-makers-letter .letter-writing p{margin:0 0 var(--writing-line);}
+.sa-root #seeya-makers-letter .letter-writing p:last-child{margin:0;}
+.sa-root #seeya-makers-letter .letter-signature>div{font-family:'Passport Pen',cursive;font-size:1.875rem;}
+.sa-about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4);margin-block:var(--space-4);}
+.sa-about-actions>.sa-link{display:inline-flex;align-items:center;min-height:var(--touch-min);padding-block:var(--space-2);}
+.sa-feed-group+.sa-feed-group{margin-top:var(--space-6);padding-top:var(--space-4);border-top:1px solid var(--line);}
+.sa-about-notifications.notification-page{padding:0;max-width:none;font-family:var(--font-sans);font-size:var(--type-body);}
+.sa-about-notifications .notification-panel{padding:var(--space-6);}
+.sa-about-notifications .notification-panel>button+ p{margin-block:var(--space-4);}
+.sa-about-notifications #pushLink{display:inline-flex;align-items:center;min-height:var(--touch-min);margin-top:var(--space-4);}
+.sa-about-notifications .notification-panel h2{font-size:var(--type-section-sm);}
+.sa-about-notifications .notification-help,.sa-about-notifications .notification-types small{font-size:var(--type-caption);}
+.sa-about-notifications .notification-time{flex-wrap:wrap;}
+.sa-about-notifications input{accent-color:var(--plum);}
+.sa-about-content>.install-guide{margin:0;}
+.sa-about-connect>p{line-height:1.8;}
+.sa-about-connect button{margin-block:var(--space-3);}
+@media(max-width:600px){.sa-root #seeya-makers-letter .letter-paper{padding:var(--space-5);}.sa-root #seeya-makers-letter .letter-writing{font-size:1.0625rem;}.sa-about-notifications .notification-grid{grid-template-columns:minmax(0,1fr);}.sa-about-notifications .notification-panel{padding:var(--space-4);}.sa-about-actions{align-items:flex-start;flex-direction:column;gap:var(--space-3);}}

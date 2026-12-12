@@ -1,0 +1,107 @@
+{
+  "first-mind": {
+    "image": "/images/game/our-stage/ticket-first-mind.png",
+    "colors": [
+      "#ead7e2",
+      "#81536d"
+    ],
+    "line": "낯선 구두 소리가 멈춘 자리, 공간을 채우는 여인의 향기.",
+    "band": "처음 만난 세 목소리"
+  },
+  "lovely-sweet-heart": {
+    "image": "/images/game/our-stage/ticket-lovely-sweet-heart.png",
+    "colors": [
+      "#f3d7de",
+      "#9c5269"
+    ],
+    "line": "수줍게 건넨 사랑의 인사, 영원을 꿈꾸던 가장 눈부신 날들.",
+    "band": "다정한 인사의 계절"
+  },
+  "california-dream": {
+    "image": "/images/game/our-stage/ticket-california-dream.png",
+    "colors": [
+      "#dce9df",
+      "#4e7467"
+    ],
+    "line": "한여름 밤처럼 뜨겁게 빛나, 오래도록 노래로 남은 꿈.",
+    "band": "오래도록 노래로 남은 꿈"
+  },
+  "brilliant-change": {
+    "image": "/images/game/our-stage/ticket-brilliant-change.png",
+    "colors": [
+      "#dce3f1",
+      "#4b658c"
+    ],
+    "line": "가장 화려하게 빛나던 무대 위, 차마 전하지 못한 진심을 삼키다.",
+    "band": "가장 눈부신 변화"
+  },
+  "rebloom": {
+    "image": "/images/game/our-stage/ticket-rebloom.png",
+    "colors": [
+      "#e7dcf1",
+      "#795d93"
+    ],
+    "line": "시린 겨울을 견뎌낸 뿌리처럼, 상처 위에 다시 꽃피운 세 목소리.",
+    "band": "다시 피어난 노래"
+  },
+  "see-you-again": {
+    "image": "/images/game/our-stage/ticket-see-you-again.png",
+    "colors": [
+      "#f1e2cf",
+      "#906c43"
+    ],
+    "line": "이루지 못한 Always, 기약 없는 Again을 기다리며.",
+    "band": "다시 만날 약속"
+  },
+  "still-here": {
+    "image": "/images/game/our-stage/ticket-still-here.png",
+    "colors": [
+      "#dce8ef",
+      "#4c7186"
+    ],
+    "line": "모두가 끝이라 말하던 시간을 건너, 기적처럼 다시 마주한 우리.",
+    "band": "긴 시간을 건너, 다시"
+  },
+  "first-again": {
+    "image": "/images/game/our-stage/ticket-first-again.png",
+    "colors": [
+      "#e5dcf0",
+      "#785493"
+    ],
+    "line": "기적 위에서 다시 시작하는, 모두가 꿈꾸던 Always를 향해.",
+    "band": "다시, 처음처럼"
+  },
+  "solo-br": {
+    "member": "br",
+    "style": "capsule-brother",
+    "colors": [
+      "#f6e2ec",
+      "#a55179"
+    ],
+    "line": "한 곡씩 쌓아 온 마음, 이보람의 목소리로 만나는 무대.",
+    "band": "이보람 · 나의 목소리",
+    "image": "/images/game/our-stage/ticket-solo-br-v1.png"
+  },
+  "solo-gr": {
+    "member": "gr",
+    "style": "capsule-sorrow",
+    "colors": [
+      "#fae9d9",
+      "#a56b43"
+    ],
+    "line": "오래 간직한 이야기, 남규리의 목소리로 건네는 인사.",
+    "band": "남규리 · 나의 목소리",
+    "image": "/images/game/our-stage/ticket-solo-gr-v1.png"
+  },
+  "solo-yj": {
+    "member": "yj",
+    "style": "capsule-wind",
+    "colors": [
+      "#e4e4f7",
+      "#6662a3"
+    ],
+    "line": "마음을 채우는 울림, 김연지의 목소리로 이어지는 밤.",
+    "band": "김연지 · 나의 목소리",
+    "image": "/images/game/our-stage/ticket-solo-yj-v1.png"
+  }
+}

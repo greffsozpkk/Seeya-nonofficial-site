@@ -1,0 +1,52 @@
+@import url('/assets/renewal/tokens.css');
+/* Renewal-only screen adaptations. Original bundles and print styles stay intact. */
+@media screen {
+ body[data-renewal-embedded]:not([data-renewal-entry]) {margin:0;padding:0;background:var(--rp-surface,white);}
+ body[data-renewal-embedded]>aside,
+ body[data-renewal-embedded]>.mobile,
+ body[data-renewal-embedded]>.site-seo-nav,
+ body[data-renewal-embedded]>.mobile-tabs {display:none!important;}
+ body[data-renewal-embedded] #app {margin:0;min-width:0;}
+ body[data-renewal-embedded]:not([data-renewal-entry]) #app>.page {padding:28px 24px 48px;}
+ body[data-renewal-embedded]:not([data-renewal-entry]).rp-large-type:not(.rp-exporting) [data-rp-text] {
+  font-size:var(--rp-readable-size)!important;
+  line-height:1.6;
+ }
+ body[data-renewal-embedded]:not([data-renewal-entry]) .lyric-game-page {padding:24px 20px 40px;}
+ body[data-renewal-embedded]:not([data-renewal-entry]) [data-rp-game-compact] {margin:0 0 20px;text-align:left;}
+ body[data-renewal-embedded]:not([data-renewal-entry]) [data-rp-game-compact] h1 {
+  font-family:var(--font-sans);font-size:24px;line-height:1.4;letter-spacing:-.025em;margin:0 0 8px;
+ }
+ body[data-renewal-embedded]:not([data-renewal-entry]) [data-rp-game-compact] :is(.eye,.exam-kicker,.clinic-seti,.wc-eyebrow,.mc-breadcrumb) {display:none;}
+ .rp-game-help {font:14px/1.7 var(--font-sans);}
+ .rp-game-help summary {cursor:pointer;width:fit-content;min-height:36px;display:list-item;align-content:center;}
+ .rp-game-help p {margin:8px 0;}
+ body[data-renewal-embedded]:not([data-renewal-entry]) .lyric-game-page>.game-back {margin-bottom:12px;}
+ body[data-renewal-embedded]:not([data-renewal-entry]) .mc-concert-art {max-height:160px;object-fit:contain;}
+ body[data-renewal-embedded] dialog[data-rp-save][open] {
+  display:flex;flex-direction:column;gap:12px;box-sizing:border-box;
+  width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);
+  padding:18px;overflow:hidden;
+ }
+ body[data-renewal-embedded] dialog[data-rp-save]>h2 {flex:none;margin:0;font-size:22px;line-height:1.4;}
+ body[data-renewal-embedded] dialog[data-rp-save]>.rp-save-scroll {
+  display:block;flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;
+ }
+ body[data-renewal-embedded] dialog[data-rp-save] .clinic-image-preview {display:block;}
+ body[data-renewal-embedded] dialog[data-rp-save] img {display:block;width:100%;height:auto;max-height:none;object-fit:contain;}
+ body[data-renewal-embedded] dialog[data-rp-save] p {margin:12px 0 0;}
+ body[data-renewal-embedded] dialog[data-rp-save]>.rp-save-actions {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;flex:none;
+  border-top:1px solid var(--line);padding-top:12px;
+ }
+ body[data-renewal-embedded] .rp-save-actions :is(a,button) {
+  min-height:48px;margin:0;padding:10px 12px;box-sizing:border-box;white-space:normal;word-break:keep-all;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+ }
+ @media(max-width:700px){
+  body[data-renewal-embedded]:not([data-renewal-entry]) #app>.page {padding:20px 12px 32px;}
+  body[data-renewal-embedded]:not([data-renewal-entry]) .lyric-game-page {padding:20px 12px 32px;}
+  body[data-renewal-embedded]:not([data-renewal-entry]) [data-rp-game-compact] {margin-bottom:12px;}
+  body[data-renewal-embedded]:not([data-renewal-entry]) .lyric-question {padding:22px 16px;}
+ }
+}
