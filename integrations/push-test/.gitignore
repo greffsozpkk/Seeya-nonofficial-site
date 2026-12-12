@@ -1,6 +1,0 @@
-node_modules/
-.runtime/
-.wrangler/
-.cloud-assets/
-.dev.vars
-cloud/.dev.vars

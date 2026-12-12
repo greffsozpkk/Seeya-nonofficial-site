@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://seeya-fanpage.com/sitemap.xml
