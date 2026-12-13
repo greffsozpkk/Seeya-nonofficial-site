@@ -1,0 +1,51 @@
+{
+  "mode": "firebase",
+  "eventId": "seeya-first-watch-test",
+  "playlistVersion": "official-stages-v1",
+  "title": "씨야 영상 단관",
+  "description": "예약된 시간에 영상을 함께 보고 채팅에 참여할 수 있습니다.",
+  "durationMinutes": 180,
+  "firebase": {
+    "apiKey": "AIzaSyBED2wrdAp2NrLRBI77AqEvXHgMjBsdPDs",
+    "authDomain": "seeya-on-air.firebaseapp.com",
+    "databaseURL": "https://seeya-on-air-default-rtdb.firebaseio.com",
+    "projectId": "seeya-on-air",
+    "storageBucket": "seeya-on-air.firebasestorage.app",
+    "messagingSenderId": "116496160742",
+    "appId": "1:116496160742:web:41092f348e30d7305da827"
+  },
+  "playlist": [
+    {
+      "videoId": "uYp15-zFr4M",
+      "title": "사랑의 인사",
+      "artist": "씨야",
+      "program": "슈가맨3 · 2020.02.21",
+      "channel": "JTBC Entertainment",
+      "duration": 336
+    },
+    {
+      "videoId": "I6yE2PFlSaU",
+      "title": "여인의 향기",
+      "artist": "씨야",
+      "program": "SBS 인기가요 · 2006.03.19",
+      "channel": "여돌음방모음",
+      "duration": 214
+    },
+    {
+      "videoId": "tIiNpSJoQ6k",
+      "title": "결혼할까요",
+      "artist": "씨야",
+      "program": "2007 바다축제 개막 축하쇼",
+      "channel": "BAAMBC LIVE | 뱀비씨 라이브",
+      "duration": 229
+    },
+    {
+      "videoId": "0nFA9QPlnjg",
+      "title": "슬픈 발걸음",
+      "artist": "씨야",
+      "program": "쇼! 음악중심 · 2008.01.05",
+      "channel": "MBCkpop",
+      "duration": 197
+    }
+  ]
+}

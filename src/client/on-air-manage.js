@@ -1,0 +1,191 @@
+import {loginAdmin,logoutAdmin,openManager,verifyAdminEmail,enrollAdmin} from './on-air-firebase.js';
+const C=window.SeeyaOnAir,$=id=>document.getElementById(id),demo=document.body.dataset.screen==='on-air-test'&&new URLSearchParams(location.search).get('demo')==='1';
+let config,event=null,manager=null,offset=0,busy=false,closed=false,blocks={},messages=[],reports={},candidate=null,player=null,inspectGeneration=0,authGeneration=0,lastSlot='',timer;
+const now=()=>Date.now()+offset;
+const text=(id,v)=>$(id).textContent=v;
+const errorText=e=>{
+ const code=e?.code||'';
+ if(['auth/invalid-credential','auth/user-not-found','auth/invalid-email','auth/wrong-password','auth/user-disabled'].includes(code))return '이메일과 비밀번호를 확인하세요.';
+ if(['auth/invalid-verification-code','auth/code-expired','auth/invalid-totp-code','auth/invalid-code'].includes(code))return '인증 앱에서 최신 6자리 코드를 확인하세요.';
+ if(code==='auth/operation-not-allowed'||code==='auth/configuration-not-found')return 'Firebase에서 이메일 로그인과 인증 앱 사용 설정을 확인하세요.';
+ if(code==='auth/too-many-requests')return '요청이 많습니다. 잠시 후 다시 시도하세요.';
+ if(code==='auth/network-request-failed')return '네트워크 연결을 확인하세요.';
+ if(code.startsWith('auth/'))return '인증을 완료하지 못했습니다. 처음부터 다시 로그인하세요.';
+ if(code==='PERMISSION_DENIED'||/permission.denied/i.test(e?.message||''))return '관리자 권한과 최신 보안 규칙을 확인해 주세요.';
+ return e?.message||'작업을 완료하지 못했습니다.';
+};
+const list=()=>event?.playlist||config.playlist.map((v,i)=>({...v,id:'initial-'+i}));
+const phase=()=>C.position(event,list(),now());
+const kstInput=t=>new Date(t+9*3600000).toISOString().slice(0,16);
+function receive(value){try{event=C.validEvent(C.playableEvent(value,config.playlist));text('omClearResult','');if(!['omTitle','omDescription'].includes(document.activeElement?.id)){ $('omTitle').value=event?.title&&event.title!=='다시 만난 우리의 목소리'?event.title:config.title;$('omDescription').value=event?.description??config.description; }if(!['omStarts','omMinutes'].includes(document.activeElement?.id)&&event){$('omStarts').value=kstInput(event.startsAt);$('omMinutes').value=Math.round((event.endsAt-event.startsAt)/60000);}render();}catch(e){text('omStatus',errorText(e));}}
+function button(label,action,disabled=false){const b=document.createElement('button');b.type='button';b.className='oa-secondary';b.textContent=label;b.disabled=disabled;b.onclick=action;return b;}
+let presence={},counts={},clearing=false;
+function showUsage(){
+ const {people,tabs,total,estimatedKB}=C.chatUsage(presence,counts);
+ text('omPeople',people+'명 · '+tabs+'개 연결');
+ text('omTotal',total.toLocaleString('ko-KR')+'건');
+ text('omTransfer',estimatedKB>=1000?(estimatedKB/1000).toFixed(2)+' MB':estimatedKB+' KB');
+ const ended=phase().phase==='ended';
+ if(counts===null){
+  text('omTotal','집계 대기');text('omTransfer','—');
+  text('omClearInfo','통계와 일괄 삭제를 사용하려면 Firebase 규칙을 확인해 주세요.');
+  $('omClear').disabled=true;return;
+ }
+ $('omClear').disabled=clearing||!ended;
+ text('omClearInfo',ended?'다음 예약 전에 채팅과 신고 기록을 정리할 수 있습니다.':'방송 종료 후에만 이 채널의 기록을 삭제할 수 있습니다.');
+}
+const usageCallbacks={
+ presence:v=>{presence=v;showUsage();},
+ counts:v=>{counts=v;showUsage();}
+};
+$('omClear').onclick=()=>{
+ if(!manager?.authorized||clearing||phase().phase!=='ended')return;
+ const end=event.endsAt,revision=event.revision;
+ confirmAction('채팅 기록 일괄 삭제', (demo?'로컬 체험 기록만 삭제합니다. ':'')+'이 채널에 남아 있는 이전 방송을 포함한 모든 메시지, 신고, 전송 제한 기록과 채팅 집계를 삭제합니다. 편성 및 차단 목록은 유지됩니다. 삭제 후 복구할 수 없습니다.',async()=>{
+  if(!manager?.authorized||clearing||event?.endsAt!==end||event?.revision!==revision||phase().phase!=='ended'){
+   text('omClearResult','편성이 변경되었습니다. 다시 확인하세요.');return;
+  }
+  clearing=true;showUsage();
+  try{await manager.clearChat(end);text('omClearResult','채팅 기록을 삭제했습니다.');}
+  catch(e){text('omClearResult',errorText(e));}
+  finally{clearing=false;showUsage();}
+ });
+};
+function render(){
+ showUsage();
+ const p=phase(),videos=list();text('omCount','('+videos.length+'/100)');text('omPhase',{live:'방송 중',before:'방송 대기',ended:'방송 종료',unscheduled:'예약 없음'}[p.phase]);
+ text('omScheduleInfo',event?new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',dateStyle:'medium',timeStyle:'short'}).format(event.startsAt)+' ~ '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',timeStyle:'short'}).format(event.endsAt):'예약을 저장하거나 지금 방송을 시작하세요.');
+ $('omStart').disabled=p.phase==='live';$('omStop').disabled=!['live','before'].includes(p.phase);$('omPlayNew').disabled=!candidate||p.phase!=='live';
+ const queue=$('omQueue');queue.replaceChildren();videos.forEach((v,i)=>{const li=document.createElement('li'),body=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('p'),actions=document.createElement('div');
+ title.textContent=(i+1)+'. '+v.title;meta.textContent=[v.channel,C.clock(v.duration),p.phase==='live'&&p.index===i?'현재 재생 중':''].filter(Boolean).join(' · ');body.append(title,meta);actions.className='om-actions';
+ actions.append(button('↑',()=>edit({type:'move',id:v.id,direction:-1}),i===0),button('↓',()=>edit({type:'move',id:v.id,direction:1}),i===videos.length-1),button('지금 재생',()=>confirmAction('지금 재생',v.title+' 영상으로 모든 시청자를 전환합니다.',()=>edit({type:'play',id:v.id})),p.phase!=='live'),button('목록에서 빼기',()=>edit({type:'remove',id:v.id}),videos.length===1||p.phase==='live'&&p.index===i));
+ actions.children[0].setAttribute('aria-label',v.title+' 위로 이동');actions.children[1].setAttribute('aria-label',v.title+' 아래로 이동');li.classList.toggle('om-current',p.phase==='live'&&p.index===i);li.append(body,actions);queue.append(li);});lastSlot=p.slotKey||p.phase;
+}
+async function edit(command){if(busy||!manager?.authorized)return false;busy=true;const expected=Number(event?.revision)||0;text('omStatus','저장 중…');try{await manager.edit(command,expected,now());text('omStatus',demo?'로컬 체험 화면에 반영했습니다.':'변경 사항을 저장했습니다. 시청 화면에 실시간으로 반영됩니다.');return true;}catch(e){text('omStatus',errorText(e));return false;}finally{busy=false;}}
+function confirmAction(title,message,action){text('omConfirmTitle',title);text('omConfirmText',message);const dialog=$('omConfirm');dialog.returnValue='cancel';dialog.onclose=()=>{if(dialog.returnValue==='ok')action();};dialog.showModal();}
+function renderModeration(){
+ text('omChatClosed',closed?'채팅 열기':'채팅 잠그기');
+ const box=$('omMessages');box.replaceChildren();for(const m of messages){const row=document.createElement('div'),p=document.createElement('p'),a=document.createElement('div');row.className='om-message';p.textContent=m.nickname+': '+m.text;a.className='om-actions';a.append(button('삭제',()=>confirmAction('메시지 삭제','이 메시지를 삭제합니다.',()=>moderate(()=>manager.remove(m.id)))),button(blocks[m.uid]?'차단 해제':'차단',()=>moderate(()=>manager.block(m.uid,!blocks[m.uid]))));row.append(p,a);box.append(row);}
+ const blocked=$('omBlocks');blocked.replaceChildren();for(const [uid,enabled] of Object.entries(blocks)){if(!enabled)continue;const row=document.createElement('p');row.textContent=(messages.find(m=>m.uid===uid)?.nickname||uid)+' ';row.append(button('차단 해제',()=>moderate(()=>manager.block(uid,false))));blocked.append(row);}if(!blocked.children.length)blocked.textContent='차단된 계정 없음';
+ const reportBox=$('omReports');reportBox.replaceChildren();for(const group of Object.values(reports))for(const r of Object.values(group)){const row=document.createElement('p');row.textContent=r.nickname+' · '+({spam:'도배·광고',abuse:'욕설·괴롭힘',privacy:'개인정보 노출',other:'기타'}[r.reason]||r.reason)+' · '+r.text;reportBox.append(row);}if(!reportBox.children.length)reportBox.textContent='신고 없음';
+}
+async function moderate(action){try{await action();text('omStatus','채팅 관리 변경 사항을 저장했습니다.');}catch(e){text('omStatus',errorText(e));}}
+let pending=null,authBusy=false;
+function clearChallenge(){
+ pending=null;
+ $('omOtp').value='';$('omPassword').value='';$('omKey').textContent='';
+ $('omManual').open=false;$('omQr').width=0;$('omFactor').replaceChildren();
+}
+function gate(stage,identity=''){
+ clearChallenge();
+ $('omGate').hidden=false;$('omWorkspace').hidden=true;
+ $('omIdentity').hidden=!identity;text('omIdentity',identity);
+ $('omCredentials').hidden=stage!=='login';$('omBack').hidden=stage==='login';
+ $('omAccess').hidden=stage!=='access';$('omVerify').hidden=stage!=='verify';
+ $('omSetup').hidden=stage!=='enroll';$('omChallenge').hidden=!['enroll','otp'].includes(stage);
+ $('omFactorLabel').hidden=true;
+ text('omStep',stage==='login'?'1 / 2 · 계정 확인':stage==='otp'?'2 / 2 · 본인 확인':'계정 설정');
+ text('omHeading',({login:'관리자 로그인',access:'권한 확인',verify:'이메일 인증',enroll:'인증 앱 등록',otp:'2단계 인증'})[stage]);
+ text('omSubmitOtp',stage==='enroll'?'인증 앱 등록':'로그인');
+}
+function showCode(challenge){
+ pending=challenge;
+ if(challenge.key){
+  text('omKey',challenge.key);
+  try{
+   const QR=window.qrcodegen.QrCode,qr=QR.encodeText(challenge.uri,QR.Ecc.MEDIUM);
+   const canvas=$('omQr'),scale=5;
+   canvas.width=canvas.height=(qr.size+8)*scale;
+   const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+   ctx.fillStyle='#000';
+   for(let y=0;y<qr.size;y++)for(let x=0;x<qr.size;x++)if(qr.getModule(x,y))ctx.fillRect((x+4)*scale,(y+4)*scale,scale,scale);
+  }catch{$('omManual').open=true;text('omStatus','설정 키를 인증 앱에 직접 입력하세요.');}
+ }else{
+  challenge.labels.forEach((label,i)=>$('omFactor').add(new Option(label,String(i))));
+  $('omFactorLabel').hidden=challenge.labels.length<2;
+ }
+ $('omOtp').focus();
+}
+async function authenticate(task){
+ if(authBusy||demo)return;
+ authBusy=true;const buttons=$('omGate').querySelectorAll('button');
+ buttons.forEach(b=>b.disabled=true);text('omStatus','확인 중…');
+ try{await task();}catch(e){
+  if(!$('omChallenge').hidden&&!pending)gate('login');
+  text('omStatus',errorText(e));
+ }finally{authBusy=false;buttons.forEach(b=>b.disabled=false);}
+}
+async function authorize(){
+ const generation=++authGeneration;manager?.close();manager=null;$('omWorkspace').hidden=true;
+ const next=await openManager(config,{
+  ...usageCallbacks,
+  event:receive,offset:v=>offset=v,closed:v=>{closed=v;renderModeration();},
+  blocks:v=>{blocks=v;renderModeration();},messages:v=>{messages=v;renderModeration();},
+  reports:v=>{reports=v;renderModeration();},error:e=>text('omStatus',errorText(e)),
+  revoked:()=>{authGeneration++;manager?.close();manager=null;gate('login');text('omStatus','관리자 권한이 해제되었습니다.');}
+ });
+ if(generation!==authGeneration){next.close?.();return;}
+ if(!next.authorized){
+  gate(next.stage,next.email);$('omUid').value=next.uid||'';
+  if(next.stage==='enroll'){
+   text('omStatus','인증 앱을 처음 한 번 등록하세요.');
+   showCode(await enrollAdmin(config));
+  }else text('omStatus',({access:'이 계정에는 관리자 권한이 없습니다.',verify:'등록 전에 이메일 인증이 필요합니다.',login:'이메일과 비밀번호로 다시 로그인하세요.'})[next.stage]);
+  return;
+ }
+ clearChallenge();manager=next;$('omGate').hidden=true;$('omWorkspace').hidden=false;
+ text('omAccount',next.email);text('omStatus','관리자 권한을 확인했습니다.');render();
+}
+let ytPromise;
+function youtubeApi(){if(window.YT?.Player)return Promise.resolve(window.YT);if(ytPromise)return ytPromise;ytPromise=new Promise((resolve,reject)=>{const script=document.createElement('script'),old=window.onYouTubeIframeAPIReady;const end=ok=>{clearTimeout(timeout);window.onYouTubeIframeAPIReady=old;if(ok)resolve(window.YT);else{ytPromise=null;reject(Error('YouTube 플레이어를 불러오지 못했습니다.'));}};window.onYouTubeIframeAPIReady=()=>{old?.();end(true);};script.src='https://www.youtube.com/iframe_api';script.onerror=()=>end(false);const timeout=setTimeout(()=>end(false),20000);document.head.append(script);});return ytPromise;}
+async function inspect(){
+ const id=C.youtubeId($('omUrl').value);if(!id){text('omVideoStatus','YouTube 영상 링크를 입력해 주세요.');return;}
+ const generation=++inspectGeneration;candidate=null;$('omCandidate').hidden=true;$('omPreview').hidden=false;player?.destroy();player=null;const mount=document.createElement('div');$('omPlayer').replaceChildren(mount);text('omVideoStatus','영상 제목과 재생 길이를 확인하고 있습니다.');
+ try{const YT=await youtubeApi();if(generation!==inspectGeneration)return;let checks=0,interval;
+  const read=()=>{if(generation!==inspectGeneration){clearInterval(interval);return;}const data=player?.getVideoData?.()||{},duration=player?.getDuration?.();
+   if(data.isLive){clearInterval(interval);text('omVideoStatus','현재 라이브 영상은 지원하지 않습니다. 길이가 정해진 영상을 선택해 주세요.');return;}
+   if(data.title&&duration>0&&duration<=43200){clearInterval(interval);player.pauseVideo();candidate={id:crypto.randomUUID(),videoId:id,title:data.title.slice(0,200),channel:(data.author||'YouTube').slice(0,100),duration:Math.ceil(duration)};$('omVideoTitle').value=candidate.title;text('omVideoMeta',candidate.channel+' · '+C.clock(candidate.duration));$('omCandidate').hidden=false;text('omVideoStatus','영상 확인 완료');render();}
+   else if(++checks>=40){clearInterval(interval);text('omVideoStatus','영상 정보를 확인하지 못했습니다. 미리보기의 재생 버튼을 누른 뒤 영상 확인을 다시 시도해 주세요.');}
+  };
+  player=new YT.Player(mount,{videoId:id,width:'100%',height:'100%',playerVars:{playsinline:1,controls:1,origin:location.origin,rel:0},events:{onReady(){if(generation!==inspectGeneration)return;player.mute();player.playVideo();interval=setInterval(read,500);read();},onError(){clearInterval(interval);if(generation!==inspectGeneration)return;candidate=null;$('omCandidate').hidden=true;text('omVideoStatus','이 영상은 삽입 재생할 수 없습니다. 다른 링크를 선택해 주세요.');}}});
+ }catch(e){text('omVideoStatus',errorText(e));}
+}
+function append(play){if(!candidate)return;const item={...candidate,title:$('omVideoTitle').value.trim()};if(!item.title){text('omVideoStatus','영상 제목을 입력해 주세요.');return;}const action=async()=>{if(await edit({type:play?'append-play':'append',item})){candidate=null;$('omCandidate').hidden=true;text('omVideoStatus','재생 목록에 추가했습니다. 아래 목록에서 순서를 바꾸거나 지금 재생할 수 있습니다.');}};if(play)confirmAction('추가하고 지금 재생',item.title+' 영상으로 모든 시청자를 전환합니다.',action);else action();}
+$('omCredentials').onsubmit=e=>{
+ e.preventDefault();
+ authenticate(async()=>{
+  const password=$('omPassword').value;$('omPassword').value='';
+  const email=$('omEmail').value.trim();
+  const challenge=await loginAdmin(config,email,password);
+  if(challenge){gate('otp',email);text('omStatus','인증 앱에서 코드를 확인하세요.');showCode(challenge);}
+  else await authorize();
+ });
+};
+$('omChallenge').onsubmit=e=>{
+ e.preventDefault();
+ authenticate(async()=>{
+  const code=$('omOtp').value;$('omOtp').value='';
+  const challenge=pending;
+  await challenge.confirm(code,$('omFactor').selectedIndex);
+  if(challenge.key){gate('login');text('omStatus','인증 앱을 등록했습니다. 다시 로그인하고 새 코드를 입력하세요.');$('omPassword').focus();}
+  else {gate('login');await authorize();}
+ });
+};
+$('omBack').onclick=()=>authenticate(async()=>{gate('login');await logoutAdmin(config);text('omStatus','');});
+$('omSend').onclick=()=>authenticate(async()=>{await verifyAdminEmail(config,true);text('omStatus','인증 메일을 보냈습니다. 받은편지함을 확인하세요.');});
+$('omVerified').onclick=()=>authenticate(async()=>{await verifyAdminEmail(config,false);await authorize();});
+$('omRecheck').onclick=()=>authenticate(authorize);
+$('omLogout').onclick=async()=>{manager?.close();manager=null;await logoutAdmin(config);location.reload();};
+$('omDetails').onsubmit=e=>{e.preventDefault();edit({type:'metadata',title:$('omTitle').value,description:$('omDescription').value});};
+$('omReservation').onsubmit=e=>{e.preventDefault();confirmAction('예약 저장','현재 편성을 새 예약으로 변경합니다.',()=>edit({type:'schedule',startsAt:Date.parse($('omStarts').value+':00+09:00'),minutes:Number($('omMinutes').value)}));};
+$('omStart').onclick=()=>confirmAction('방송 시작','현재 목록의 첫 영상부터 방송을 시작합니다.',()=>edit({type:'start',minutes:Number($('omMinutes').value)}));
+$('omStop').onclick=()=>confirmAction('방송 종료','모든 시청자의 방송과 채팅을 종료합니다.',()=>edit({type:'stop'}));
+$('omVideo').onsubmit=e=>{e.preventDefault();inspect();};$('omUrl').oninput=()=>{inspectGeneration++;candidate=null;$('omCandidate').hidden=true;player?.destroy();player=null;$('omPreview').hidden=true;};$('omAppend').onclick=()=>append(false);$('omPlayNew').onclick=()=>append(true);
+$('omChatClosed').onclick=()=>moderate(()=>manager.setClosed(!closed));
+async function init(){try{config=await (await fetch('../config.json',{cache:'no-store'})).json();C.validate(config);$('omStarts').value=kstInput(Date.now()+600000);
+ if(demo){const {previewStore}=await import('./on-air-preview.js');$('omDemo').hidden=false;$('omGate').hidden=true;$('omWorkspace').hidden=false;$('omModeration').hidden=true;$('omLogout').hidden=true;$('omViewer').href='../?demo=1';manager=previewStore(config,{event:receive,...usageCallbacks},true);text('omAccount','로컬 편성 체험');text('omStatus','실제 방송에는 반영되지 않습니다.');}else {gate('login');$('omLogin').disabled=false;text('omStatus','');}
+ timer=setInterval(()=>{if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
+ }catch(e){text('omStatus',errorText(e));}}
+window.addEventListener('pagehide',()=>{authGeneration++;inspectGeneration++;clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
+init();

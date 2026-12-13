@@ -1,0 +1,28 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),C=require('../src/shared/on-air'),config=require('../src/data/on-air-test.json');
+C.validate(config);assert.throws(()=>C.validate({playlist:[{videoId:'bad',duration:1}]}));
+const list=[{videoId:'abcdefghijk',title:'A',duration:10},{videoId:'12345678901',title:'B',duration:20}],event={startsAt:100000,endsAt:170000};
+assert.equal(C.position(null,list,0).phase,'unscheduled');assert.equal(C.position(event,list,99999).phase,'before');assert.equal(C.position(event,list,100000).index,0);assert.equal(C.position(event,list,110000).index,1);assert.equal(C.position(event,list,130000).cycle,1);assert.equal(C.position(event,list,169999).next,null);assert.equal(C.position(event,list,170000).phase,'ended');
+assert.deepEqual(C.upcoming(event,list,105000,5).map(r=>r.startsAt),[100000,110000,130000,140000,160000]);assert.equal(C.upcoming(event,list,170000).length,0);
+for(let n=0;n<70000;n+=137){const p=C.position(event,list,100000+n);assert(p.offset>=0&&p.offset<list[p.index].duration);assert(p.slotStart<=100000+n&&p.slotEnd>100000+n);}
+assert.equal(C.messageError('봄','좋아요'), '');assert(C.messageError('','hi'));assert(C.messageError('봄','a'.repeat(201)));assert.equal(C.clock(3601),'1:00:01');
+assert(!C.inWindow(null,0));
+assert(!C.inWindow(event,event.startsAt-600001));
+assert(C.inWindow(event,event.startsAt-600000));
+assert(C.inWindow(event,event.endsAt+299999));
+assert(!C.inWindow(event,event.endsAt+300000));
+assert.deepEqual(C.chatUsage({a:{t1:true,t2:true},b:{t3:true}},{a:98,b:16}),{people:2,tabs:3,total:114,estimatedKB:3420});
+const saved=C.playableEvent({playlist:[{id:'initial-1',videoId:'L0plLJw2v-I',duration:216}]},config.playlist);
+assert.equal(saved.playlist[0].id,'initial-1');assert.equal(saved.playlist[0].videoId,'I6yE2PFlSaU');assert.equal(saved.playlist[0].duration,214);
+const html=fs.readFileSync('on-air/test/index.html','utf8');assert(html.includes('noindex,nofollow'));assert(html.includes('oaReportDialog'));assert(html.includes('/assets/renewal/tokens.css'));assert(!html.includes('src="/assets/renewal/client.js"'));
+assert(['demo','firebase'].includes(config.mode));
+if(!config.firebase?.databaseURL)assert.equal(config.mode,'demo','Keep local mode until the database URL is supplied');
+if(config.mode==='firebase')for(const key of ['apiKey','authDomain','projectId','appId','databaseURL'])assert(config.firebase[key],'Missing Firebase setting: '+key);
+assert.deepEqual(JSON.parse(fs.readFileSync('on-air/test/config.json','utf8')),config,'Built configuration must match source');
+for(const p of ['src/renewal/navigation.js','src/pages/home.js','index.html','sitemap.xml'])assert(!fs.readFileSync(p,'utf8').includes('/on-air/test/'),p+' must not expose the test page');
+const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);
+for(const p of ['./on-air.css','./on-air-core.js','./on-air-test.js','./on-air-firebase.js','./config.json'])assert(fs.existsSync('on-air/test/'+p));
+const code=fs.readFileSync('src/client/on-air-test.js','utf8');for(const [,id] of code.matchAll(/\$\('([^']+)'\)/g))assert(ids.includes(id),'Missing control '+id);
+const rules=JSON.parse(fs.readFileSync('integrations/on-air/database.rules.json','utf8')).rules;assert.equal(rules['.write'],false);assert.equal(rules['.read'],false);assert(!rules.onAir.admins.$uid['.write']);
+const message=rules.onAir.rooms.$roomId.messages.$message;assert(message['.write'].includes('senders'));assert(message['.write'].includes('>= 3000'));assert(message['.write'].includes('endsAt'));assert(rules.onAir.rooms.$roomId.reports['.read'].includes('admins'));
+console.log('PASS ON AIR: time boundaries, late join, loops, final slot, no invented durations, input bounds, isolated route, unique controls and deny-by-default rule structure. Firebase integration still requires emulator/project verification.');

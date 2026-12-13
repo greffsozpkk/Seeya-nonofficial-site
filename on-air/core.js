@@ -34,6 +34,19 @@
   if(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(text))return '사용할 수 없는 문자가 있어요.';
   return '';
  }
+ function youtubeId(input){
+  try{const u=new URL(input.trim());if(!['https:','http:'].includes(u.protocol))return null;const host=u.hostname.toLowerCase().replace(/^www\./,'');let id;
+   if(host==='youtu.be')id=u.pathname.split('/')[1];
+   else if(['youtube.com','m.youtube.com','music.youtube.com'].includes(host))id=u.pathname==='/watch'?u.searchParams.get('v'):/^\/(shorts|embed|live)\//.test(u.pathname)?u.pathname.split('/')[2]:null;
+   return VIDEO.test(id||'')?id:null;
+  }catch{return null;}
+ }
+ // Older saved schedules may include the KBS clip which returns YouTube error 150.
+ function playableEvent(e,defaults){
+  const replacement=defaults.find(v=>v.videoId==='I6yE2PFlSaU');
+  if(!replacement||!Array.isArray(e?.playlist))return e;
+  return {...e,playlist:e.playlist.map(v=>v.videoId==='L0plLJw2v-I'?{...v,...replacement,id:v.id}:v)};
+ }
  function validEvent(e){
   if(!e)return null;
   if(typeof e.title!=='string'||!e.title.trim()||e.title.length>100||!Number.isFinite(e.startsAt)||!Number.isFinite(e.endsAt)||e.endsAt<=e.startsAt||e.endsAt-e.startsAt>21600000)throw Error('방송 제목과 예약 시간을 확인해 주세요.');
@@ -43,5 +56,46 @@
   }
   return e;
  }
- return {validate,position,upcoming,clock,messageError,validEvent};
+ function editEvent(current,command,time,config){
+  current=playableEvent(current,config.playlist);
+  const fallback=config.playlist.map((v,i)=>({...v,id:'initial-'+i}));
+  const e=JSON.parse(JSON.stringify(current||{title:config.title,description:config.description,startsAt:time+600000,endsAt:time+11400000,playlistVersion:config.playlistVersion}));
+  e.playlist=e.playlist||fallback;
+  const p=position(e,e.playlist,time);
+  if(p.phase==='live')e.playback={itemId:e.playlist[p.index].id,startedAt:p.slotStart};
+  else e.playback=e.playback||{itemId:e.playlist[0].id,startedAt:e.startsAt};
+  const find=id=>{const i=e.playlist.findIndex(v=>v.id===id);if(i<0)throw Error('목록이 변경되었습니다. 다시 선택해 주세요.');return i;};
+  switch(command.type){
+   case 'metadata':e.title=command.title.trim();e.description=command.description.trim();break;
+   case 'append':case 'append-play':
+    if(e.playlist.length>=100)throw Error('최대 100편까지 추가할 수 있습니다.');
+    if(e.playlist.some(v=>v.id===command.item.id))throw Error('이미 추가된 항목입니다.');
+    e.playlist.push(command.item);
+    if(command.type==='append')break;
+    command={...command,id:command.item.id};
+   case 'play':
+    if(p.phase!=='live')throw Error('방송 시작 후 지금 재생을 사용할 수 있습니다.');
+    find(command.id);e.playback={itemId:command.id,startedAt:time};break;
+   case 'move':{const i=find(command.id),to=i+command.direction;if(![-1,1].includes(command.direction)||to<0||to>=e.playlist.length)throw Error('이동할 수 없는 위치입니다.');[e.playlist[i],e.playlist[to]]=[e.playlist[to],e.playlist[i]];break;}
+   case 'remove':{const i=find(command.id);if(e.playlist.length===1)throw Error('영상은 최소 1편이 필요합니다.');if(p.phase==='live'&&i===p.index)throw Error('다른 영상을 재생한 뒤 현재 영상을 삭제해 주세요.');e.playlist.splice(i,1);break;}
+   case 'start':case 'schedule':{
+    const start=command.type==='start'?time:command.startsAt,minutes=Number(command.minutes);
+    if(!Number.isFinite(start)||!Number.isInteger(minutes)||minutes<1||minutes>360||command.type==='schedule'&&start<=time)throw Error('미래 시작 시간과 1~360분의 진행 시간을 입력해 주세요.');
+    e.startsAt=start;e.endsAt=start+minutes*60000;e.playback={itemId:e.playlist[0].id,startedAt:start};break;
+   }
+   case 'stop':e.startsAt=Math.min(e.startsAt,time-1);e.endsAt=time;break;
+   default:throw Error('지원하지 않는 편성 작업입니다.');
+  }
+  if(p.phase!=='live'&& !['start','schedule','play','append-play'].includes(command.type))e.playback={itemId:e.playlist[0].id,startedAt:e.startsAt};
+  e.revision=(Number(current?.revision)||0)+1;e.playlistVersion='dynamic-v1';return validEvent(e);
+ }
+ function inWindow(event,time){
+  return !!event && time>=event.startsAt-600000 && time<event.endsAt+300000;
+ }
+ function chatUsage(presence,counts){
+  const viewers=Object.values(presence||{}).filter(v=>v&&Object.keys(v).length);
+  const total=Object.values(counts||{}).reduce((n,v)=>n+v,0);
+  return {people:viewers.length,tabs:viewers.reduce((n,v)=>n+Object.keys(v).length,0),total,estimatedKB:total*30};
+ }
+ return {playableEvent,inWindow,chatUsage,sendInterval:3000,validate,position,upcoming,clock,messageError,youtubeId,validEvent,editEvent};
 });

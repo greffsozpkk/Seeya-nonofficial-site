@@ -1,0 +1,47 @@
+'use strict';
+module.exports=()=>`<section class="oa oa-manager" id="oaManager">
+ <header class="oa-heading"><div><p class="sa-eyebrow">SEEYA ON AIR</p><h1>방송 관리</h1><p class="oa-lede">예약 · 재생 목록 · 채팅 관리</p></div><a id="omViewer" class="oa-secondary" href="../" target="_blank" rel="noopener">시청 화면 열기 ↗</a></header>
+ <p id="omDemo" class="oa-demo" hidden>로컬 체험입니다. 편성 변경은 이 브라우저의 체험 화면에만 적용되며 실제 Firebase 방송에는 반영되지 않습니다.</p>
+ <section class="om-card" id="omGate">
+  <p class="oa-kicker" id="omStep">1 / 2 · 계정 확인</p>
+  <h2 id="omHeading">관리자 로그인</h2>
+  <p id="omIdentity" hidden></p>
+  <form id="omCredentials" method="post">
+   <label>이메일<input id="omEmail" type="email" autocomplete="username" autocapitalize="none" required></label>
+   <label>비밀번호<input id="omPassword" type="password" autocomplete="current-password" required></label>
+   <button class="oa-primary" id="omLogin" disabled>다음</button>
+   <p class="oa-muted">다음 단계에서 Google OTP 앱의 6자리 코드를 입력합니다.</p>
+  </form>
+  <div id="omAccess" hidden><p>관리자로 등록된 계정만 이용할 수 있습니다.</p><label>내 계정 UID <input id="omUid" readonly></label><button class="oa-secondary" id="omRecheck">권한 다시 확인</button></div>
+  <div id="omVerify" hidden><p>이메일로 받은 링크를 열어 인증한 뒤, 아래에서 완료 여부를 확인하세요.</p><div class="om-actions"><button id="omSend" class="oa-primary">인증 메일 받기</button><button id="omVerified" class="oa-secondary">인증 완료 확인</button></div></div>
+  <div id="omSetup" hidden><p>Google OTP 앱에서 + 버튼을 누르고 ‘QR 코드 스캔’을 선택하세요.</p>
+   <canvas id="omQr" aria-label="인증 앱 등록용 QR 코드"></canvas>
+   <details id="omManual"><summary>설정 키 직접 입력</summary><code id="omKey"></code></details>
+   <p class="oa-muted">QR 코드와 설정 키는 본인만 볼 수 있도록 보관하세요.</p>
+  </div>
+  <form id="omChallenge" method="post" hidden>
+   <label id="omFactorLabel" hidden>인증 앱 선택<select id="omFactor"></select></label>
+   <label>Google OTP 코드<input id="omOtp" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="000000" maxlength="6" pattern="[0-9]{6}" required></label>
+   <button id="omSubmitOtp" class="oa-primary">로그인</button>
+  </form>
+  <button class="oa-secondary" id="omBack" hidden>로그인으로 돌아가기</button>
+ </section>
+ <p id="omStatus" class="om-status" role="status">로그인 상태를 확인하고 있습니다.</p>
+ <div id="omWorkspace" hidden>
+ <div class="om-session"><strong id="omAccount"></strong><button id="omLogout" class="oa-secondary">로그아웃</button></div>
+ <section class="om-card om-usage" aria-labelledby="omUsageTitle">
+  <div class="om-section-heading"><h2 id="omUsageTitle">채팅 사용량</h2><button type="button" class="oa-secondary" id="omClear" disabled>채팅 기록 일괄 삭제</button></div>
+  <dl><div><dt>현재 접속</dt><dd id="omPeople">—</dd></div><div><dt>이번 방송 누적</dt><dd id="omTotal">—</dd></div><div><dt>30명 기준 예상 전송량</dt><dd id="omTransfer">—</dd></div></dl>
+  <p class="oa-muted">접속 인원은 계정 기준입니다. 채팅 1건을 1KB씩 30명에게 보낸다고 가정한 추정치로, 재접속과 편성·접속 정보 등은 제외합니다.</p>
+  <p class="oa-muted" id="omClearInfo">방송 종료 후에만 이 채널의 기록을 삭제할 수 있습니다.</p>
+  <p id="omClearResult" role="status"></p>
+ </section>
+ <div class="om-grid">
+ <section class="om-card"><h2>방송 설정</h2><form id="omDetails"><label>방송 제목<input id="omTitle" maxlength="100" required></label><label>설명<textarea id="omDescription" rows="2" maxlength="400"></textarea></label><button class="oa-secondary">제목·설명 저장</button></form><hr><form id="omReservation"><label>시작 시간 (한국 시간)<input id="omStarts" type="datetime-local" required></label><label>진행 시간 (분)<input id="omMinutes" type="number" min="1" max="360" value="180" required></label><div class="om-actions"><button class="oa-secondary">예약 저장</button><button id="omStart" type="button" class="oa-primary">지금 방송 시작</button><button id="omStop" type="button" class="oa-secondary">방송 종료</button></div></form><p id="omScheduleInfo" class="oa-muted"></p></section>
+ <section class="om-card"><h2>YouTube 영상 추가</h2><form id="omVideo"><label>YouTube 링크<input id="omUrl" type="url" placeholder="https://www.youtube.com/watch?v=…" required></label><button class="oa-secondary" id="omInspect">영상 확인</button></form><p class="oa-muted">영상을 확인하면 제목과 길이를 불러옵니다. 라이브 방송·삽입 제한 영상은 추가할 수 없습니다.</p><div class="om-preview" id="omPreview" hidden><div id="omPlayer"></div></div><div id="omCandidate" hidden><label>영상 제목<input id="omVideoTitle" maxlength="200"></label><p id="omVideoMeta"></p><div class="om-actions"><button id="omAppend" class="oa-primary">대기 목록에 추가</button><button id="omPlayNew" class="oa-secondary">지금 재생</button></div><p class="oa-muted">지금 재생은 모든 시청자의 영상을 전환합니다.</p></div><p id="omVideoStatus" role="status"></p></section>
+ </div>
+ <section class="om-card"><div class="om-section-heading"><h2>재생 목록 <span id="omCount"></span></h2><span id="omPhase"></span></div><p class="oa-muted">위·아래 버튼으로 순서를 변경합니다. 순서를 바꾸거나 영상을 추가해도 현재 영상은 이어서 재생됩니다. 마지막 영상 다음에는 첫 영상으로 돌아갑니다.</p><ol id="omQueue" class="om-queue"></ol></section>
+ <section class="om-card" id="omModeration"><div class="om-section-heading"><h2>채팅 관리</h2><button id="omChatClosed" class="oa-secondary">채팅 잠그기</button></div><p class="oa-muted">삭제·차단은 실제 채팅에 적용됩니다.</p><div id="omMessages"></div><h3>차단된 계정</h3><div id="omBlocks"></div><h3>신고 접수</h3><div id="omReports"></div></section>
+ </div>
+ <dialog id="omConfirm" class="oa-dialog"><form method="dialog"><h2 id="omConfirmTitle">작업 확인</h2><p id="omConfirmText"></p><div class="om-actions"><button value="cancel" class="oa-secondary">취소</button><button value="ok" class="oa-primary">확인</button></div></form></dialog>
+ </section>`;
