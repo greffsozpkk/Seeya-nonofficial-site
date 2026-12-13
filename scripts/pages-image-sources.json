@@ -1,0 +1,264 @@
+{
+  "archived": [
+    "layers/practice-v2.png",
+    "pixel-activity-achievements-v2.png",
+    "pixel-album-achievements-v2.png",
+    "pixel-album-badges.png",
+    "pixel-badges.png",
+    "pixel-california-dream.png",
+    "pixel-gyul-star.png",
+    "pixel-stories.png",
+    "seeya-base.png",
+    "seeya-first-mind.png",
+    "stories/chapter-again.png",
+    "stories/chapter-brilliant.png",
+    "stories/chapter-california.png",
+    "stories/chapter-first-again.png",
+    "stories/chapter-lovely.png",
+    "stories/chapter-still.png",
+    "stories/event-bcm.png",
+    "stories/event-copyright.png",
+    "stories/event-digital.png",
+    "stories/event-kairos.png",
+    "stories/event-netiquette.png",
+    "stories/event-ost.png",
+    "stories/event-rebloom-fanmeeting.png",
+    "stories/event-rookie.png",
+    "stories/event-seoul.png",
+    "stories/event-the-fan-tour.png"
+  ],
+  "verified": {
+    "gasoline-badge.png": [
+      "a14a6c3e20c766321e72edda07316acc772ed0048ebc40d1177438216b43f3ec",
+      "2bb82f672db519045ba0296802f58577885c38f0bbefe53bc07dd1b2a06ebf49"
+    ],
+    "layers/base-earrings.png": [
+      "16decf3902511536230b24c3bb00f543f2e55407c011320093e20e7d7d657bb2",
+      "a4fcbe3cfc2d50caeb1d1e732ff3d5c75faedc265d2d697ada29031e002d7dc6"
+    ],
+    "layers/base.png": [
+      "06e47828c3b7c606b49cc8063184578c311cd5a1cfe24dfe6ec8375c135d4273",
+      "7be2fcf6476748edfde024a38aa26d1619168c9cd6c4f393114f1b61065b8757"
+    ],
+    "layers/brilliant-change-earrings.png": [
+      "c9e6ccb11c53efe80db092167b4789df652faf5a9b9a5e662250faec9078788a",
+      "dd035ce12fa6129c6b7f29ab18348483906a095ea80b532695c6d6397371d332"
+    ],
+    "layers/brilliant-change-v2.png": [
+      "47f4c2fd47b6b8af8d6cf90a5bbdf1130cf362c9929006a969bc25969ac4dd58",
+      "4aa15db688494d2e68c866baf91ade472569b603fdd30b2919c43b2382fd7e8d"
+    ],
+    "layers/california-dream-earrings.png": [
+      "8661500b83f3af93d45d031305026b4dc386c6de65493a102e88947ac405f5b9",
+      "433db2ff6bffe10cdd576f1ade77937ececd70f0874eb82cee7d08baa9764f5d"
+    ],
+    "layers/california-dream-stage.png": [
+      "e87d16ba344c6d54ba8c742fef722cda53eea7dae495f4a26afcb7c807c3d3b6",
+      "027f87d3741f7be70d6ab70f2e82092ff2a2e2e9f6efb5d73f770af3eb79da00"
+    ],
+    "layers/first-again-earrings.png": [
+      "9f07765e968e76d0dd4bafea9d366322e045bd5ab6d43954a977b87da790e5ce",
+      "52c346595f697f9c65c18731130ad380c670f6135b3732c987a9e290565e1ac9"
+    ],
+    "layers/first-again.png": [
+      "5a6177bd2d74a0ac0894e69ebe32009c7e98addbae6e5e68090fc0fc79771a6d",
+      "69d8626de5b1bf7305fe0a03e23cc128d1fa5ad8d0b23ea1738a7309317da228"
+    ],
+    "layers/first-mind-earrings.png": [
+      "66e06a0c865bda2876f5f2bbbae407d269fd447a68ce7e310a50e03d0008a23a",
+      "dbd5fb8e91e5c89ded610c0b07f522378e9f710312e78b8d9d30485e57d990b2"
+    ],
+    "layers/first-mind.png": [
+      "fb2a128435d54ded962e653995b7abfbfd06898b29374499cc0475d6ebaf7733",
+      "066f7ecb022e369ccdd9d878776c07e3bddaf7a0ad83780987a51a23f7e6b2e8"
+    ],
+    "layers/lovely-sweet-heart-earrings.png": [
+      "2b7edc82013121e92b5d7f6d7a9fb076c10d67c9063dcfe2f575167a14a688c4",
+      "d7d4b7e507a2a1160b518d5c97a45c202e53f71b71a99c16d4f9486d4ea4cc69"
+    ],
+    "layers/lovely-sweet-heart.png": [
+      "afe2a07c19a1b670dd148320de522be57935e3f037365025def676670b1afb76",
+      "a962b18313fc6d1e4690fda8b10ed16bd9704913f6ec44e4af6cef621c1854d7"
+    ],
+    "layers/practice-v3.png": [
+      "724c9ff7c4b6bcf9c64dbf8b18ae58020d4a6e7811c3f17d446a86ebf5429572",
+      "e1a49dcb092241628676f617251236d070a2f402cbd556edc28d5f11749f82ab"
+    ],
+    "layers/rebloom-earrings.png": [
+      "33ebaafa9049a01870ed14085b643fa4d9ed1af92a5854ef8c1879d8e06c3508",
+      "8f9f121c7f39be9a4cba484113cb67618ef8c1630fd10583c5464bdf979d5564"
+    ],
+    "layers/rebloom.png": [
+      "acd1df63429201bd4234d032b0540a519c6c9cd0bd87b7ad807150371dca4f05",
+      "a2d99b9d3aa64ec5a04d70628f4d793ec19d240c1a55922f89c872bf2064f69a"
+    ],
+    "layers/see-you-again-earrings.png": [
+      "b3667a84eac1071fd074fdd108f1b8a34ff0524183a6618a4c691846742d2170",
+      "41e436fea00f475e0a54bee44b30bcdc3bb2d93110b05434e3ecf4d3096e3000"
+    ],
+    "layers/see-you-again.png": [
+      "23ec787bfe5fc3c28510733dab6cbb2fc0c376c524fe8a1e7a3b69d249a1c68b",
+      "d0caf3c34ebb0f2b75e7e8aad854c1271e2b89e1f377bb711eda93a35f1dd674"
+    ],
+    "layers/stage-seasons-earrings.png": [
+      "df8463a47c58131abee1f12dacddbfd179c7679b0d351e3a07dfcd3ee134a93b",
+      "a4880c8a293d80404b283b38b6cd6490520e96d91cce35d189fea8a4ab87c7a1"
+    ],
+    "layers/stage-seasons.png": [
+      "45f314e2046ddb3fb3eab33bb7a90f512ba20a356cb0fa6b491c443c474f74b1",
+      "2d0d10d867f724362fad3843196f68e98705104ada73cfaaf6314395e25417d3"
+    ],
+    "layers/stage-sugarman-earrings.png": [
+      "f935b685ec3f5fd706f4ad64e5da685a5b12ef268cba2d9033f76b58715bcd7e",
+      "19dd060f768ff5fb512cd83918f6d3160cd936377a93453266154cbdea07e95f"
+    ],
+    "layers/stage-sugarman.png": [
+      "6ef882a575403349167940f89bede0779b3a285291f142191664ef28fbfbd660",
+      "6bf75282375354867c79751e1708d60249bcbc5dbbe155d0144b6ea561e3ae12"
+    ],
+    "layers/still-here-earrings.png": [
+      "6b771d3c2c4d90522f934027b10bc653d5f426ab36c582b9fb984371a04a80e6",
+      "018fbe78e934342dbdc7e4ca959acb94688fdbfe26a8e21a9a5004966204f06f"
+    ],
+    "layers/still-here.png": [
+      "fc4c6f61a317f62b849b27d08b965f7b49796bf15baeb3edff5bfdc254cd9688",
+      "eb654dfe61eaf7dc4d420429e9d7ff69c7929f232e2f281763543af7317cf3d2"
+    ],
+    "layers/tour-believe-earrings.png": [
+      "a83011488673bc7a8b4a9f6a45a4cbabb3a7441d869a5760301efa320d48474b",
+      "c0cd00c60950ad9817337ab0eab883bba2e5d14dbce30319450124faa665f7d4"
+    ],
+    "layers/tour-believe.png": [
+      "5b8abaf1e65bb9e5ab15488c31a9c4bd60805be8c37b2a15da7b60bcd3be2c8c",
+      "437baecdfdf7ab0592bcaa752277df4a811876754c834af70b668515e0e4be16"
+    ],
+    "layers/tour-encore-earrings.png": [
+      "406f3dc628da6a386699c500a02f5ebb42cb884073358a16a4f53ff575dabb3e",
+      "98fac647c4e778fa6b1f8dcfb80bc5a15cbdfa91145a1409e18882e866267e60"
+    ],
+    "layers/tour-encore.png": [
+      "37c3b42aa9be57fc73b62878cd8775b146bec7e270d1a60d11f71e600852be8e",
+      "09c059a7c7c4fc6309341e08bc3fd1bcc9682b29ce7752f7aaf6b0df9d8bdcb3"
+    ],
+    "layers/tour-varsity-earrings.png": [
+      "25b385f2dcf6170b05647fbe650902c65d4f660ca0116cb96cc41eb6a83e13d6",
+      "0733f0159ece4791562a74e7e463d6d576f99886f54d7fb6f1190e424848256a"
+    ],
+    "layers/tour-varsity.png": [
+      "188e0838bf29f2670ac8e41cf53a834758663531d9b0f7e063494ce098d485d4",
+      "f1ed73df521c52a186c5f5cbdfaeecdbedbd2f441f71cdd876a33e5f96de4fcd"
+    ],
+    "nightingale-badge.png": [
+      "55990a313b3d32175aebc34db8470a8f3220fe396d8aa60bd8026a52c4285fb5",
+      "9617e448a927bb1719ff39d5265b7cd4381ead81ff6e381b9ef4bfb44b43d0bf"
+    ],
+    "pixel-activity-logo-base.png": [
+      "fdbbdc944a673299bd78130c03fe06f21760584d07a1406185f8f473d6005616",
+      "bdbf2c83b506fdeb19c4fb8ec17a2e0bc0ee1c57c503893b44e96668804302ed"
+    ],
+    "pixel-album-keepsakes-v3.png": [
+      "0518da2b78b5101372063e22843d9ceabdc2e769278d7ecb6248ea38c7286c18",
+      "3a024a3d6188098ce736ec9d41e344eda38e676a788f1128c8c40f27328a4b0c"
+    ],
+    "pixel-album-logo-base.png": [
+      "a7204415c2173317bddcb1b779dd03dce08154e4e479c63399da07dfd27ee2d9",
+      "29bce6649a701673ad7ee1370f746dd18de89bbc210d56f213d811aaeecde95c"
+    ],
+    "pixel-fan-keepsakes-v3.png": [
+      "a01c133c5a4b7149a916147e341b4f9efe85681824368fb69964235c26d630d7",
+      "3a0dcc6ef1758775c72b6f86b2e122dfa274a6a2a945ca94c2aa91fce542f2b9"
+    ],
+    "pixel-gyul-star-v2.png": [
+      "53cb3018f98991969b6274e6260516268b9f8ca95e412415b33bcc566e17393a",
+      "3b3b6abb2e9e9290c0ff3f8cbae2bb9698a411fae342c1cc82edaa6566dc5b2f"
+    ],
+    "pixel-rehearsal-room.png": [
+      "3b7f246735bb156fb2e80932840c73eb1d118e9c34fbc3936b8ddffb578d7602",
+      "787aafd10443eeba3b3f004ba2254eb394e8268f27747381656ed56474f9870f"
+    ],
+    "pixel-stories-period.png": [
+      "98abcdc12899e68debe2685f7bb2c4e83815cbe9aa4e5bcbe4288d051b51f015",
+      "efaa4284bca5bf1f56748d18cedc69bd588ab197b5197a89ebba196180c816b9"
+    ],
+    "stories/chapter-again-period.png": [
+      "fb6be13eb1274169e4d1e5c2a350889bf51bc847ac4eaef425380fa2a3da3ef9",
+      "465f232adf04e9858111f896a67419ab3dbb45580295e35f448758125d79588b"
+    ],
+    "stories/chapter-brilliant-period.png": [
+      "642563b5048f7513bbdfcad1f53afca77357fe1f2f5273ee71469f34b4d8b4eb",
+      "dc97c32955a18bc01a93c4ecd4f21ca50a598267d613ec1faace1aa29d2db598"
+    ],
+    "stories/chapter-california-period.png": [
+      "e71462d0c499fcd037a32c6fddf492057782c549e3e1caf601d767d5a1aaaacc",
+      "2e678b71c80e8d6ef32d38991ba76f5ff49ed2481d809a49e670a098b09d4841"
+    ],
+    "stories/chapter-first-again-period.png": [
+      "8013340e1e73d298225b4921c918b9651a0e2e63d3c0a4ee2cf57b941e2a5b8a",
+      "977ec2d6db6e964d3113575c06fd927709ff9d8e9ca03b57281bb98293e13bc1"
+    ],
+    "stories/chapter-lovely-period.png": [
+      "d840b69902a3255ab87ea346c1892ad9256d20d15f1dc7333a8633089caf5db7",
+      "500cdc358eb980e6d30aaa5af09647695428fd8cfe2751e2e075ba6c5c29ba82"
+    ],
+    "stories/chapter-rebloom.png": [
+      "1da1a2cfb776a79a0bfcf7cf64c5fc5ff9bad3e8224be1a6a45e9780e6a2cf88",
+      "bf7dbbb3ff5962540cdd1b0bbe1cdf774d163bc3fd4767a8fba21fda147c609a"
+    ],
+    "stories/chapter-still-period.png": [
+      "9a41dc95d50cd95d79587be6483b8eb328b372d112f2c7801c66fd4c0cfb7122",
+      "c8c748ff25516d5c8174ff1f497ce9605869c7bb21c985fe42958205b194f85c"
+    ],
+    "stories/event-bcm-period.png": [
+      "ed779d3d62c79e39713a47480f442e114dd27a888f3a0846817a19d617ddde38",
+      "eae6ba84b401abaeaae4bfd4225ac2a8e6c92fa420be25b7520ab7b131448a98"
+    ],
+    "stories/event-copyright-period.png": [
+      "e8511bbe0fa5b5b917722625e0c7897aca57b5d4ab492c8ce22d102db16cb95e",
+      "690731e18e7255eb24c514886aedc8557c0562693bdaf841094707bbdf48d313"
+    ],
+    "stories/event-digital-period.png": [
+      "20dcbd11c9bb14676119c543f2aee310855f47181651f957856e55499ddd400e",
+      "0f4770a83fc2a09ca5e4717b844971c2f73cfd4325b402dd443aa2cddfcba16e"
+    ],
+    "stories/event-gyulmung.png": [
+      "29c4db920b1cf20dcd372913395ce9f08d6659d5a647ea1c91e3d4d5614ad9dd",
+      "93b6a8adcc883a42a79617986724e3b9f5c250935d48479d383da6f15908f3ee"
+    ],
+    "stories/event-kairos-period.png": [
+      "1fef6e022f8a8f370e705e62a38c46374ed18278cca8d819124636f7b062bfbf",
+      "476b25d6afb86f3557b608d4eceb987b742c2ad17396d98fd5680246439357cf"
+    ],
+    "stories/event-netiquette-period.png": [
+      "662e2f43dd8d17996139f0dc971aa6a3c911d5e64200779d7765945f7b78583c",
+      "f0ee45b8ddd538346c141f65344bd34661e081c698314a8b2327085c094bd681"
+    ],
+    "stories/event-ost-period.png": [
+      "c394a525b62ed4913b0808556e64a84e2d2d595f72a462dff0b8c58953bf51f0",
+      "ef97c65ac3806fd02e041d7be6f3eb365e3c3d6b04cf01a940be13c328859a14"
+    ],
+    "stories/event-rookie-period.png": [
+      "97e9b5c86ec7d32e2bf5ba9a6c40ae5eb30eba42760713bf4d2afcf77536ae29",
+      "2d278668ced490b69f1113932761c7219ebd361d15791b9c7947a00bb73dc28f"
+    ],
+    "stories/event-seoul-period.png": [
+      "93dacfaf2113d23b8bdb1b28b1071595826e0b3f2ed4bcbf1865489532bec1fd",
+      "8ac848451190f5926317544152dcb485e3b7273dead7f9f83e47c9baff872345"
+    ],
+    "stories/event-wsg.png": [
+      "9337fd3d7ce066895c53829d35c41e7aa60a1d8a607cf82de7c64c725a89336b",
+      "408a699fe07c0fc5114bdb2a3f1e1d4cfb12322fa611cec7b02581a7df85db99"
+    ],
+    "stories/event-yeonji-return.png": [
+      "b8ca51f2664feb19f86316140f23892a560e2924a68808abe1dee02e2b89fd96",
+      "701bd45317b0485879cb663d34dc351dbea7430dd19a2f3d130dc0210d5e3269"
+    ],
+    "stories/gasoline-story.png": [
+      "3512c4be289f96f64e8e02cbda6acf9dd059e0d1e25b2f43668e8fee5a9ea6a1",
+      "6bf04a344f83ce0e6c2e9c5eaf142a4e4dadbc67a41cd3005271be983cd0f08a"
+    ],
+    "stories/nightingale-story.png": [
+      "3e148ade200bf0f0f678c4e3a1ac413f50893c9c1a7e637910e7d968bc5659b0",
+      "95ef1f879132be3ef3759a8df35959ce7d81792e711d3a090b3a9918b9ae1a8a"
+    ]
+  }
+}

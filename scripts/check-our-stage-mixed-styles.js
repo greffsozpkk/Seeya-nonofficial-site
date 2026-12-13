@@ -17,9 +17,14 @@ assert(boards.size>40);assert(decks.size>40);
 // Existing head-only saves still load without rerolling.
 const old=C.fresh(random);old.board=Array.from({length:12},(_,i)=>[i,i,i,i]).flat();assert(C.valid(old));assert(C.tiles.slice(0,12).every(t=>t.part==='hair'));
 const s=T.create('album:lovely-sweet-heart',now);G.start(s,'pairs',now,random);s.leisure.play.active.deck=G.cardPool(s).filter(c=>c.part==='hair').slice(0,8).flatMap(c=>[c.id,c.id]);assert.deepEqual(M.loadSave(JSON.stringify(s)).leisure.play.active.deck,s.leisure.play.active.deck);
-assert.equal(new Set(C.tiles.map(t=>t.style)).size,32);
+// Validate every current style, including newly added styles.
+assert.deepEqual(new Set(C.tiles.map(t=>t.style)),new Set(Object.keys(layers)));
+const excluded=new Set(JSON.parse(fs.readFileSync('_config.yml','utf8')).exclude);
 const all=T.create('all-content',now);assert(M.valid(all));assert(G.cardPool(all).some(c=>c.style==='capsule-49days'&&c.part==='clothes'));assert(!G.cardPool(all).some(c=>c.style==='capsule-49days'&&c.member!=='gr'));
-for(const t of C.tiles){assert(layers[t.style].members[t.member]);const html=render(t);assert(html.includes('data-part="'+t.part+'"'));assert(html.includes('clip-path='));}
+for(const t of C.tiles){assert(layers[t.style].members[t.member]);const html=render(t);
+ const image=html.match(/<image [^>]*href="\/([^"]+)"/)?.[1];
+ assert(image&&fs.existsSync(image)&&!excluded.has(image),'Missing deployed image for '+t.style+' '+t.part);
+ assert(html.includes('data-part="'+t.part+'"'));assert(html.includes('clip-path='));}
 const prize=M.capsules.byId('stage-reunion');assert.equal(prize.rarity,'rare');assert.equal(prize.kind,'stage');
 const ready=T.create('album:lovely-sweet-heart',now),choices=M.capsules.pool.filter(i=>i.rarity==='rare');let rolls=[.8,(choices.indexOf(prize)+.5)/choices.length];assert.equal(M.pullCapsule(ready,now,()=>rolls.shift()).item,prize.id);assert(M.applySkin(ready,prize.id));assert.equal(M.loadSave(JSON.stringify(ready)).leisure.skins.stage,prize.id);assert(M.clearSkin(ready,'stage'));assert.equal(ready.leisure.skins.stage,null);
 for(const name of ['auditorium-stage','card-back-night','card-back-fan'])assert(fs.existsSync('images/game/our-stage/'+name+'.svg'));

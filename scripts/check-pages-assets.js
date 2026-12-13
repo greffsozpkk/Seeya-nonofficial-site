@@ -23,6 +23,22 @@ assert.deepEqual(run(result.config).config,result.config,'Repeated builds must n
 fixture['index.html']=`<script src="/${ancient}"></script>`;
 const rollback=run(result.config);assert(rollback.kept.includes(ancient),'Rollback must restore an excluded active asset');
 assert(!rollback.config.exclude.includes(ancient));assert(rollback.excluded.includes(older),'Only two prior distinct builds retained');
+// A source image must come back if a published route needs it, its
+// replacement disappears, or either image has changed since pixel verification.
+const {imageExclusions}=require('./prepare-pages-assets');
+const prefix='images/game/our-stage/',png=prefix+'head.png',webp=prefix+'head.webp',legacy=prefix+'legacy.png';
+const hash=v=>require('node:crypto').createHash('sha256').update(v).digest('hex');
+const sources={archived:['legacy.png'],verified:{'head.png':[hash('source'),hash('derived')]}};
+const demoImages={[png]:'source',[webp]:'derived',[legacy]:'old','index.html':'<img src="/'+webp+'">'};
+const omitted=()=>imageExclusions(Object.keys(demoImages),p=>demoImages[p],p=>demoImages[p],sources);
+assert.deepEqual(omitted(),[png,legacy]);
+demoImages['index.html']='<img src="/'+png+'"><img src="/'+legacy+'">';
+assert.deepEqual(omitted(),[]);
+demoImages['index.html']='';demoImages[webp]='different';
+assert.deepEqual(omitted(),[legacy]);
+delete demoImages[webp];assert.deepEqual(omitted(),[legacy]);
+demoImages[webp]='derived';demoImages[png]='newer';
+assert.deepEqual(omitted(),[legacy]);
 const scratch=fs.mkdtempSync(path.join(os.tmpdir(),'seeya-asset-inventory-'));
 try{
  const write=(p,s)=>{fs.mkdirSync(path.dirname(path.join(scratch,p)),{recursive:true});fs.writeFileSync(path.join(scratch,p),s);};
