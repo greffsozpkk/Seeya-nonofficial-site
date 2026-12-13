@@ -38,6 +38,13 @@
   ],
   "남규리": [
     {
+      "title": "남규리, 신곡 알리며 토끼 모자 사진 공개 - 제주교통복지신문",
+      "source": "제주교통복지신문",
+      "pubDate": "2026-12-13T14:15:18+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEZUY4Q1N3bVVMcmswZkhyYWJndWRGa1luMjJYZEl0bmR2ei05Q3NvVnVrd0JZZEplNHFLRTZYc3doZ0ZFNmVSbVB6cUVlVF9FZ0FEWFVzaGYycnJoZHQ2UQ?oc=5",
+      "description": "남규리, 신곡 알리며 토끼 모자 사진 공개 제주교통복지신문"
+    },
+    {
       "title": "남규리, 정범균보다 누나인 죄…'공개재판' 피고석 앉는다(개그콘서트) - SPOTV NEWS",
       "source": "SPOTV NEWS",
       "pubDate": "2026-12-13T06:57:54+00:00",
@@ -64,13 +71,6 @@
       "pubDate": "2026-12-13T02:37:31+00:00",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DT1BoeXNmb01uRkVUdWZFNm9qekJEdE1pZGNKOEx1XzBnRU5Xc3BVUFRha1RSaXRVb1U1WFhUNml4T0JtakhOWmpBVnpPUQ?oc=5",
       "description": "정범균보다 누나인 죄?!…남규리, '개그콘서트' 법정 선다 전자신문"
-    },
-    {
-      "title": "KBS2 '개그콘서트' 13일 방송…남규리 '공개재판' 출석·키라스 '전부 노래자랑' 출연 - 스페셜타임스",
-      "source": "스페셜타임스",
-      "pubDate": "2026-12-12T23:48:22+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnT3FJUDlYT2w5TmE5VlNvV1lPdEtYS3V5N2sybmp3MW5BQXRQM2tyb2ljVGoyVnRZN3Z0UVNVU0NTX0ZqU2FfaXl0Vmo1bFNxUkpOcXhCenhhWm5YXzhyYlZuNzFuam1ReS1qZWhYNGxkRzA?oc=5",
-      "description": "KBS2 '개그콘서트' 13일 방송…남규리 '공개재판' 출석·키라스 '전부 노래자랑' 출연 스페셜타임스"
     }
   ],
   "김연지": [
@@ -147,17 +147,17 @@
       "description": "씨야 이보람, ‘골때녀’ 4강 질주 이끈 축구 센스 톱스타뉴스"
     }
   ],
-  "updatedAt": "2026-12-13T13:58:19.901756+00:00",
-  "lastCheckedAt": "2026-12-13T13:58:19.901756+00:00",
+  "updatedAt": "2026-12-13T14:22:28.044476+00:00",
+  "lastCheckedAt": "2026-12-13T14:22:28.044476+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-13T13:58:19.901756+00:00",
-    "남규리": "2026-12-13T13:58:19.901756+00:00",
-    "김연지": "2026-12-13T13:58:19.901756+00:00",
-    "이보람": "2026-12-13T13:58:19.901756+00:00"
+    "씨야": "2026-12-13T14:22:28.044476+00:00",
+    "남규리": "2026-12-13T14:22:28.044476+00:00",
+    "김연지": "2026-12-13T14:22:28.044476+00:00",
+    "이보람": "2026-12-13T14:22:28.044476+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-13T07:36:03.516378+00:00",
-    "남규리": "2026-12-13T07:36:03.516378+00:00",
+    "남규리": "2026-12-13T14:22:28.044476+00:00",
     "이보람": "2026-12-10T15:37:44.152906+00:00",
     "김연지": "2026-12-10T22:52:42.893531+00:00"
   },
@@ -172,9 +172,9 @@
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 95,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 98,
+      "changed": true,
+      "status": "changed"
     },
     "김연지": {
       "queries": 4,
