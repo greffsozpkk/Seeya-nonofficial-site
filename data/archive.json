@@ -3292,9 +3292,63 @@
         "label": "kyunphg · [4K 직캠] 수원 2026 씨야 20주년 콘서트 : THE FAN - 여인의 향기(남규리,김연지,이보람)",
         "url": "https://www.youtube.com/watch?v=cDpvCTmN6bk",
         "publishedDate": "2026-11-23"
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=yDYBDVENAYk",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=z3i94iUcHew",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=2PZncqWI0lU",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=EjUHTBuY1bA",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=Z1E2z6Apdpc",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=7QlQDS7U6zM",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=qisl0lS1gTU",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=ALQuPp8nFSk",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=qsxkabgx6aU",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-13T13:44:14.688781+00:00",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "calendar": {
@@ -8245,11 +8299,47 @@
         "label": "온음 · [씨야20주년 대구] acoustic 이보람 _ 빛의 반대편에서",
         "url": "https://www.youtube.com/watch?v=pIQZ23Xmrj0",
         "publishedDate": "2026-11-07"
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=ft3_vloQ7N4",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=bgXCxavQ6O0",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=Bz4GEzBmznw",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=kA13pWuqrlE",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=D2Ytvw67QK4",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=Di7lmeTyvU8",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
       }
     ],
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-13T13:44:14.688781+00:00"
   },
   {
     "id": "v492-nam-news",
@@ -66196,7 +66286,7 @@
     "id": "20261210-gyuri-kbs-gayo",
     "date": "2026-12-10",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-13T13:44:14.688781+00:00",
     "title": "남규리 · 폴킴의 가요광장 · 가광 초대석, 너를 만나",
     "program": "폴킴의 가요광장",
     "type": "radio",
@@ -66314,6 +66404,12 @@
         "label": "seeya_tree.weathered · 가요광장 현장 팬 사진",
         "url": "https://www.instagram.com/p/DgypAyuiB5D/",
         "publishedDate": "2026-12-11"
+      },
+      {
+        "label": "뉼카이브",
+        "url": "https://www.youtube.com/watch?v=gSZIHeSLliI",
+        "publishedDate": "2026-12-12",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -67633,7 +67729,7 @@
     "id": "20261213-gyuri-kbs-gagconcert",
     "date": "2026-12-13",
     "addedAt": "2026-12-13",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-13T13:44:14.688781+00:00",
     "title": "남규리 · 개그콘서트 1202회 「공개재판」",
     "program": "KBS2 · 개그콘서트",
     "type": "variety",
@@ -67658,6 +67754,12 @@
         "label": "남규리 인스타그램 · 개그콘서트 출연 소식",
         "url": "https://www.instagram.com/p/Dg3wZpiEzRr/",
         "publishedDate": "2026-12-13"
+      },
+      {
+        "label": "개그콘서트",
+        "url": "https://www.youtube.com/watch?v=tO_dEXwnVIs",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
