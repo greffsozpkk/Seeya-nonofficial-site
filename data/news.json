@@ -147,13 +147,13 @@
       "description": "씨야 이보람, ‘골때녀’ 4강 질주 이끈 축구 센스 톱스타뉴스"
     }
   ],
-  "updatedAt": "2026-12-13T11:53:06.054670+00:00",
-  "lastCheckedAt": "2026-12-13T11:53:06.054670+00:00",
+  "updatedAt": "2026-12-13T12:06:29.351086+00:00",
+  "lastCheckedAt": "2026-12-13T12:06:29.351086+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-13T11:53:06.054670+00:00",
-    "남규리": "2026-12-13T11:53:06.054670+00:00",
-    "김연지": "2026-12-13T11:53:06.054670+00:00",
-    "이보람": "2026-12-13T11:53:06.054670+00:00"
+    "씨야": "2026-12-13T12:06:29.351086+00:00",
+    "남규리": "2026-12-13T12:06:29.351086+00:00",
+    "김연지": "2026-12-13T12:06:29.351086+00:00",
+    "이보람": "2026-12-13T12:06:29.351086+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-13T07:36:03.516378+00:00",
@@ -165,28 +165,28 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 68,
+      "accepted": 67,
       "changed": false,
       "status": "unchanged"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 97,
+      "accepted": 95,
       "changed": false,
       "status": "unchanged"
     },
     "김연지": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 11,
+      "accepted": 10,
       "changed": false,
       "status": "unchanged"
     },
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 30,
+      "accepted": 29,
       "changed": false,
       "status": "unchanged"
     }
