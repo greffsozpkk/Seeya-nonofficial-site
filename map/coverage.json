@@ -2,9 +2,9 @@
   "summary": {
     "records": 189,
     "venues": 151,
-    "linked": 116,
+    "linked": 117,
     "pending": 72,
-    "unreviewed": 1
+    "unreviewed": 0
   },
   "rows": [
     {
@@ -1579,9 +1579,10 @@
       "recordId": "20261208-gyuri-kbo-golden-glove",
       "title": "남규리 · 2026 KBO 골든글러브 시상자 참석",
       "venue": "서울 롯데호텔 월드 크리스탈 볼룸",
-      "placeIds": [],
-      "status": "unreviewed",
-      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+      "placeIds": [
+        "lotte-hotel-world"
+      ],
+      "status": "linked"
     },
     {
       "recordId": "20270112-boram-six-2000",

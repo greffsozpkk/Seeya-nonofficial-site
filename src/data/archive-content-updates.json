@@ -17473,5 +17473,553 @@
         ]
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-13-gyulmung-74-and-broadcasts",
+    "checkedAt": "2026-12-13",
+    "additions": [
+      {
+        "id": "20261212-gyuri-first-snow-choi-yoojung",
+        "date": "2026-12-12",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 최유정과 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 최유정 챌린지",
+          "url": "https://www.youtube.com/watch?v=_Wm_NXw_VJ8",
+          "publishedDate": "2026-12-12"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 최유정 챌린지",
+            "url": "https://www.instagram.com/p/Dg1SbwPMXPY/",
+            "publishedDate": "2026-12-12"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 최유정의 「첫눈이 뭐길래」 챌린지입니다. 같은 날 공개된 유튜브 쇼츠와 인스타그램 릴스를 함께 모았습니다."
+      },
+      {
+        "id": "20261212-gyuri-first-snow-kei",
+        "date": "2026-12-12",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 케이와 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 케이 챌린지",
+          "url": "https://www.youtube.com/watch?v=G-V-MmCjNqE",
+          "publishedDate": "2026-12-12"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 케이 챌린지",
+            "url": "https://www.instagram.com/p/Dg17paQMqPS/",
+            "publishedDate": "2026-12-12"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 케이의 「첫눈이 뭐길래」 챌린지입니다. 같은 날 공개된 유튜브 쇼츠와 인스타그램 릴스를 함께 모았습니다."
+      },
+      {
+        "id": "20261213-gyuri-first-snow-burger-brother",
+        "date": "2026-12-13",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 버거형과 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 버거형 챌린지",
+          "url": "https://www.youtube.com/watch?v=vQC1Kx0vxoE",
+          "publishedDate": "2026-12-13"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 버거형 챌린지",
+            "url": "https://www.instagram.com/p/Dg33QxSMGYW/",
+            "publishedDate": "2026-12-13"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 버거형의 「첫눈이 뭐길래」 챌린지입니다. 같은 날 공개된 유튜브 쇼츠와 인스타그램 릴스를 함께 모았습니다."
+      },
+      {
+        "id": "20261213-gyuri-first-snow-yoon-park",
+        "date": "2026-12-13",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 윤박과 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 윤박 챌린지",
+          "url": "https://www.youtube.com/watch?v=EQcsyw6jTKk",
+          "publishedDate": "2026-12-13"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 윤박 챌린지",
+            "url": "https://www.instagram.com/p/Dg4geKmMdJi/",
+            "publishedDate": "2026-12-13"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 윤박의 「첫눈이 뭐길래」 챌린지입니다. 같은 날 공개된 유튜브 쇼츠와 인스타그램 릴스를 함께 모았습니다."
+      },
+      {
+        "id": "20261212-gyuri-aurora-challenge",
+        "date": "2026-12-12",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 먼데이 키즈와 함께한 「오로라」 챌린지",
+        "program": "스튜디오 드리밍",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "오로라"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스튜디오 드리밍 · 먼데이 키즈, 남규리 - 오로라",
+          "url": "https://www.youtube.com/watch?v=mYpb5L6zblk",
+          "publishedDate": "2026-12-12"
+        },
+        "additionalSources": [
+          {
+            "label": "스튜디오 드리밍 · 오로라 챌린지",
+            "url": "https://www.instagram.com/p/Dg1ZXdTBNPH/",
+            "publishedDate": "2026-12-12"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "먼데이 키즈와 곽범의 곡 「오로라」를 남규리와 먼데이 키즈가 함께 부른 30초 챌린지입니다."
+      },
+      {
+        "id": "20261212-boram-six-d3",
+        "date": "2026-12-12",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "이보람 · 식스 더 뮤지컬 개막 D-3 · 제인 시모어",
+        "program": "식스 더 뮤지컬",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 시모어 이보람",
+          "url": "https://www.instagram.com/p/Dg1FXuNB1rF/",
+          "publishedDate": "2026-12-12"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "12월 15일 개막을 사흘 앞두고 공개한 이보람의 제인 시모어 소개 영상입니다. 이보람의 첫 공연은 12월 16일 오후 8시입니다."
+      },
+      {
+        "id": "20261213-gyuri-kbs-gagconcert",
+        "date": "2026-12-13",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 개그콘서트 1202회 「공개재판」",
+        "program": "KBS2 · 개그콘서트",
+        "type": "variety",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "개그콘서트 공식 · 남규리 공개재판 출연 안내",
+          "url": "https://www.instagram.com/p/Dg4StsLoxoC/",
+          "publishedDate": "2026-12-13"
+        },
+        "additionalSources": [
+          {
+            "label": "개그콘서트 공식 · 1202회 예고",
+            "url": "https://www.instagram.com/p/Dg1t5gcBXKn/",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "남규리 인스타그램 · 개그콘서트 출연 소식",
+            "url": "https://www.instagram.com/p/Dg3wZpiEzRr/",
+            "publishedDate": "2026-12-13"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "broadcast",
+        "eventState": "scheduled",
+        "tags": [
+          "2026",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "broadcast",
+          "time": "22:35",
+          "timeLabel": "KBS2 본방송 시작 · 코너 시각 미정"
+        },
+        "note": "남규리가 KBS2 「개그콘서트」의 공개재판 코너에 출연합니다. 오후 10시 35분은 프로그램 시작 시각이며 코너 시작 시각은 따로 공지되지 않았습니다.",
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/Dg4StsLoxoC/"
+        }
+      },
+      {
+        "id": "20261215-gyuri-mbc-noon",
+        "date": "2026-12-15",
+        "addedAt": "2026-12-13",
+        "updatedAt": "2026-12-13",
+        "title": "남규리 · 정오의 희망곡 · 보이는 라디오",
+        "program": "MBC FM4U · 정오의 희망곡",
+        "type": "radio",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "정오의 희망곡 공식 · 12월 14~20일 게스트",
+          "url": "https://www.instagram.com/p/Dg4R_qdkiWk/",
+          "publishedDate": "2026-12-13"
+        },
+        "additionalSources": [
+          {
+            "label": "MBC · 정오의 희망곡 프로그램 안내",
+            "url": "https://m.imbc.com/program/radio/1001919100000100000"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "broadcast",
+        "eventState": "scheduled",
+        "tags": [
+          "2026",
+          "예정"
+        ],
+        "calendar": {
+          "enabled": true,
+          "type": "broadcast",
+          "time": "12:00",
+          "endTime": "14:00",
+          "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
+        },
+        "note": "스페셜 DJ 김윤주가 진행하는 화요일 보이는 라디오에 남규리가 출연합니다. 낮 12시는 프로그램 시작 시각이며 남규리의 개별 출연 시각은 별도 공지되지 않았습니다.",
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/Dg4R_qdkiWk/"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261211-gyuri-first-snow-ralral",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=BwARc9bBhEg",
+          "expected": {
+            "title": "남규리 · 랄랄와 함께한 「첫눈이 뭐길래」 챌린지"
+          },
+          "values": {
+            "title": "남규리 · 랄랄과 함께한 「첫눈이 뭐길래」 챌린지"
+          }
+        }
+      },
+      {
+        "id": "20261211-gyuri-first-snow-lee-jinsung",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=IIHqBDcd8UA",
+          "expected": {
+            "title": "남규리 · 이진성와 함께한 「첫눈이 뭐길래」 챌린지"
+          },
+          "values": {
+            "title": "남규리 · 이진성과 함께한 「첫눈이 뭐길래」 챌린지"
+          }
+        }
+      },
+      {
+        "id": "20261213-gyuri-gyulmung-schedule",
+        "sources": [
+          {
+            "label": "bnt뉴스 · 귤멍 74회와 강남역 버스킹 안내",
+            "url": "https://img.bntnews.co.kr/article/view/bnt202612130065",
+            "publishedDate": "2026-12-13"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
+          "expected": {
+            "title": "남규리 · 귤멍 새 영상 공개 예정",
+            "source": {
+              "label": "남규리의 귤멍 공식 유튜브",
+              "url": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+            },
+            "songs": [],
+            "status": "documented",
+            "eventState": "scheduled",
+            "dateBasis": "broadcast",
+            "tags": [
+              "2026",
+              "예정",
+              "정기 공개"
+            ],
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "10:00",
+              "timeLabel": "매주 일요일 · 정기 공개"
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
+              "notice": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+            },
+            "note": "매주 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 주세요."
+          },
+          "values": {
+            "title": "남규리 · 귤멍 EP.74 첫눈이 뭐길래 챌린지 대잔치",
+            "source": {
+              "label": "남규리의 귤멍 · EP.74 첫눈이 뭐길래 챌린지 대잔치",
+              "url": "https://www.youtube.com/watch?v=kU7HZHZ0AWg",
+              "publishedDate": "2026-12-13"
+            },
+            "songs": [
+              "첫눈이 뭐길래"
+            ],
+            "status": "available",
+            "eventState": "completed",
+            "dateBasis": "video-published",
+            "tags": [
+              "2026",
+              "귤멍",
+              "챌린지"
+            ],
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "12:00",
+              "timeLabel": "영상 공개 시각",
+              "sequence": 1
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=kU7HZHZ0AWg"
+            },
+            "note": "황가람·조권·랄랄·이진성·최유정·케이와 나눈 이야기와 「첫눈이 뭐길래」 챌린지 촬영 뒷이야기를 담은 34분 48초 영상입니다. 이번 회차는 12월 13일 낮 12시에 공개됐습니다."
+          }
+        }
+      },
+      {
+        "id": "20261211-gyuri-woody-ne",
+        "sources": [
+          {
+            "label": "우디네 · 남규리 × 우디 「사랑의 인사」 미공개 라이브",
+            "url": "https://www.youtube.com/watch?v=9qg7l67H_g4",
+            "publishedDate": "2026-12-13"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=ejISm8l0m0c",
+          "expected": {
+            "songs": [
+              "첫눈이 뭐길래",
+              "그 남자 그 여자"
+            ]
+          },
+          "values": {
+            "songs": [
+              "첫눈이 뭐길래",
+              "그 남자 그 여자",
+              "사랑의 인사"
+            ]
+          }
+        },
+        "noteAppend": "12월 13일에는 남규리와 우디가 함께 부른 「사랑의 인사」 미공개 라이브가 41초 영상으로 공개됐습니다."
+      },
+      {
+        "id": "20261123-boram-immortal-sumi-recording",
+        "sources": [
+          {
+            "label": "KBS 레전드 케이팝 · 소프라노 조수미 특집 1부 예고",
+            "url": "https://www.youtube.com/watch?v=BXsIxDCc4zQ",
+            "publishedDate": "2026-12-12"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://kbsticket.kbs.co.kr/requestnew/list.do?m_seq=114",
+          "expected": {
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "eventState": "scheduled",
+            "note": "이보람이 「식스 더 뮤지컬」의 손승연·효정·김지우·최현선·유주혜와 함께 조수미 데뷔 40주년 특집 녹화에 참여할 예정입니다.\n11월 23일 KBS 신관 공개홀에서 녹화합니다. KBS 방청 공지는 1부 오후 2시 30분, 2부 오후 7시로 나뉘며, 식스 팀의 참여 부와 방송일은 추후 안내를 확인해 주세요."
+          },
+          "values": {
+            "tags": [
+              "2026",
+              "녹화",
+              "식스 더 뮤지컬"
+            ],
+            "eventState": "completed",
+            "note": "11월 23일 KBS 신관 공개홀에서 진행한 조수미 데뷔 40주년 특집 녹화 일정입니다. 이보람은 손승연·효정·김지우·최현선·유주혜와 함께 식스 팀으로 출연이 공지됐습니다.\n12월 12일 공개된 영상은 특집 1부 예고편입니다. 식스 팀 무대의 본방송 날짜는 별도 확인이 필요합니다."
+          }
+        }
+      },
+      {
+        "id": "20261207-gyuri-kbs-radioshow",
+        "sources": [
+          {
+            "label": "gyuljam0426 · 12월 7일 라디오 현장",
+            "url": "https://www.instagram.com/p/Dg0J9P1HwCm/",
+            "publishedDate": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1700",
+        "sources": [
+          {
+            "label": "seeya_tree.weathered · 코엑스 버스킹 현장 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg4Gs4FGkb7/",
+            "publishedDate": "2026-12-13"
+          },
+          {
+            "label": "seeya_tree.weathered · 코엑스 버스킹 현장 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg38VOwCMY4/",
+            "publishedDate": "2026-12-13"
+          },
+          {
+            "label": "seeya_tree.weathered · 코엑스 버스킹 현장 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg368FwiHvT/",
+            "publishedDate": "2026-12-13"
+          },
+          {
+            "label": "gyuljam0426 · December Dream 직캠 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg0WIYohoty/",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "cup_soohans · 1회 공연 후 이동",
+            "url": "https://www.instagram.com/p/Dg2GQ6-xsIL/",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "cup_soohans · 버스킹 무대 모음 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg1z5jExBc3/",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "seeyaho_gyul · 코엑스 버스킹 현장 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg2Vu5oEhxr/",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "seeyaho_gyul · 코엑스 버스킹 현장 (회차 미확인)",
+            "url": "https://www.instagram.com/p/Dg2QaWuEhVx/",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "supershinstudio · 「결혼할까요」 무반주 직캠 (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=VJ2mNVR6c4I",
+            "publishedDate": "2026-12-12"
+          }
+        ]
+      }
+    ]
   }
 ]

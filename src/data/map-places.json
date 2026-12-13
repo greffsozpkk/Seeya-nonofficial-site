@@ -4700,6 +4700,32 @@
       "recordId": "20261206-gyuri-gyulmung-schedule",
       "checkedAt": "2026-12-06",
       "locationPrecision": "area"
+    },
+    {
+      "id": "lotte-hotel-world",
+      "name": "롯데호텔 월드 · 크리스탈 볼룸",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 송파구",
+      "address": "서울특별시 송파구 올림픽로 240",
+      "coordinates": [
+        37.512328917795,
+        127.097616581111
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://app.lottehotel.com/world-hotel/ko/about/location",
+      "coordinateSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=98784",
+      "venueSource": "https://app.lottehotel.com/world-hotel/ko/wedding-convention/convention/crystal-ballroom",
+      "archiveOnly": true,
+      "recordId": "20261208-gyuri-kbo-golden-glove",
+      "story": "2026년 12월 8일 남규리가 KBO 골든글러브 시상식에 참석해 2루수 부문을 시상했습니다.",
+      "note": "지도는 잠실 롯데호텔 월드 건물을 가리킵니다. 행사장 출입은 개별 행사 안내를 확인해 주세요.",
+      "checkedAt": "2026-12-13"
     }
   ],
   "researchQueue": [
@@ -6346,7 +6372,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-13",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -7095,6 +7121,11 @@
       {
         "placeId": "yeongwol-cheongnyeongpo",
         "recordId": "20261206-gyuri-gyulmung-schedule",
+        "status": "existing"
+      },
+      {
+        "placeId": "lotte-hotel-world",
+        "recordId": "20261208-gyuri-kbo-golden-glove",
         "status": "existing"
       }
     ]
