@@ -64734,7 +64734,7 @@
       "귤멍",
       "챌린지"
     ],
-    "note": "황가람·조권·랄랄·이진성·최유정·케이와 나눈 이야기와 「첫눈이 뭐길래」 챌린지 촬영 뒷이야기를 담은 34분 48초 영상입니다. 이번 회차는 12월 13일 낮 12시에 공개됐습니다.",
+    "note": "황가람·조권·랄랄·이진성·최유정·케이와 나눈 이야기와 「첫눈이 뭐길래」 챌린지 촬영 뒷이야기를 담은 34분 48초 영상입니다. 이번 회차는 12월 13일 낮 12시에 공개됐습니다.\n29분 26초부터 케이가 예전 롯데월드 행사에서 남규리와 대기실을 함께 썼던 이야기를 들려줍니다. 2015년 4월 24일 나이트파티에 남규리와 러블리즈가 함께 출연한 기록이 있습니다.",
     "eventState": "completed",
     "recurringSchedule": "gyuri-gyulmung",
     "calendar": {
@@ -67722,6 +67722,59 @@
     "note": "스페셜 DJ 김윤주가 진행하는 화요일 보이는 라디오에 남규리가 출연합니다. 낮 12시는 프로그램 시작 시각이며 남규리의 개별 출연 시각은 별도 공지되지 않았습니다.",
     "homeActions": {
       "notice": "https://www.instagram.com/p/Dg4R_qdkiWk/"
+    }
+  },
+  {
+    "id": "20150424-gyuri-lotte-world-night-party",
+    "date": "2015-04-24",
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "title": "남규리 · 롯데월드 나이트파티 「올나잇 게임즈 파티」",
+    "program": "올나잇 게임즈 파티",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "mang2goon · 남규리 롯데월드 나이트파티 직캠",
+      "url": "https://www.youtube.com/watch?v=f1_MxT8f42w",
+      "publishedDate": "2015-04-29"
+    },
+    "additionalSources": [
+      {
+        "label": "스포츠월드 · 롯데월드 어드벤처 행사 일정과 출연진",
+        "url": "https://www.sportsworldi.com/newsView/20150414004862",
+        "publishedDate": "2015-04-14"
+      },
+      {
+        "label": "인벤 · 주관사 콩두컴퍼니의 나이트파티 안내",
+        "url": "https://www.inven.co.kr/webzine/news/?news=130351",
+        "publishedDate": "2015-04-09"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "completed",
+    "tags": [
+      "2015",
+      "롯데월드",
+      "철권7",
+      "나이트파티"
+    ],
+    "venue": "롯데월드 어드벤처",
+    "calendar": {
+      "enabled": true,
+      "type": "event",
+      "time": "22:30",
+      "timeLabel": "행사 전체 시작 · 남규리 출연 시각 미확인"
+    },
+    "note": "2015년 4월 24일 밤 서울 잠실 롯데월드 어드벤처에서 열린 행사에 남규리가 철권 7 모델로 참석했습니다. 행사에는 일반 관객과의 이벤트 매치와 포토타임, 러블리즈의 축하공연이 편성됐습니다.\n행사는 밤 10시 30분부터 이튿날 오전 5시까지 진행됐습니다. 남규리의 개별 출연 시각은 확인되지 않았습니다.\n귤멍 EP.74에서 러블리즈 케이는 10여 년 전 롯데월드 행사에서 남규리와 같은 대기실을 썼던 일을 떠올렸습니다. 영상에서는 정확한 행사 날짜를 언급하지 않았습니다.",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=f1_MxT8f42w"
     }
   }
 ]

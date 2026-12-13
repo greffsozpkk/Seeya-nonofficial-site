@@ -4726,6 +4726,47 @@
       "story": "2026년 12월 8일 남규리가 KBO 골든글러브 시상식에 참석해 2루수 부문을 시상했습니다.",
       "note": "지도는 잠실 롯데호텔 월드 건물을 가리킵니다. 행사장 출입은 개별 행사 안내를 확인해 주세요.",
       "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "lotte-world-adventure",
+      "name": "롯데월드 어드벤처",
+      "city": "서울",
+      "region": "서울",
+      "locality": "서울특별시 송파구 잠실",
+      "address": "서울특별시 송파구 올림픽로 240",
+      "coordinates": [
+        37.5112974856134,
+        127.097883607669
+      ],
+      "category": "문화공간",
+      "members": [
+        "남규리"
+      ],
+      "group": "멤버",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "date": "2015-04-24",
+      "dateBasis": "행사일",
+      "recordId": "20150424-gyuri-lotte-world-night-party",
+      "story": "귤멍 EP.74에서 러블리즈 케이는 10여 년 전 롯데월드 행사에서 남규리와 같은 대기실을 썼던 일을 떠올렸습니다.\n2015년 4월 24일 이곳에서 열린 「올나잇 게임즈 파티」에는 남규리가 철권 7 모델로, 러블리즈가 축하공연 가수로 참여했습니다.",
+      "note": "지도는 과거 행사장인 롯데월드 어드벤처를 가리킵니다. 케이는 영상에서 행사 날짜를 따로 밝히지 않았습니다.",
+      "source": {
+        "label": "귤멍 EP.74 · 케이가 기억하는 롯데월드 대기실 (29:26)",
+        "url": "https://www.youtube.com/watch?v=kU7HZHZ0AWg&t=1766s",
+        "publishedDate": "2026-12-13"
+      },
+      "evidence": [
+        {
+          "label": "스포츠월드 · 롯데월드 어드벤처 행사 일정과 출연진",
+          "url": "https://www.sportsworldi.com/newsView/20150414004862",
+          "publishedDate": "2015-04-14"
+        }
+      ],
+      "addressSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=111276",
+      "coordinateSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=111276"
     }
   ],
   "researchQueue": [
@@ -7126,6 +7167,11 @@
       {
         "placeId": "lotte-hotel-world",
         "recordId": "20261208-gyuri-kbo-golden-glove",
+        "status": "existing"
+      },
+      {
+        "placeId": "lotte-world-adventure",
+        "recordId": "20150424-gyuri-lotte-world-night-party",
         "status": "existing"
       }
     ]
