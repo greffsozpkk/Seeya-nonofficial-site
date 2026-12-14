@@ -2,11 +2,23 @@ const bytes=new TextEncoder();
 const alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
 const sixHours=6*60*60*1000;
 
-export function settings(raw){
+// The original ADMIN_OTP binding also contained hashes. Never fall back to them:
+// a missing or invalid recovery binding must not reactivate retired codes.
+export function recoverySettings(raw){
  try{
-  const a=JSON.parse(raw);
-  if(/^[a-f0-9]{32}$/.test(a.id)&&/^[A-Z2-7]{32}$/.test(a.secret)&&Array.isArray(a.backups)&&
-    a.backups.length===5&&a.backups.every(b=>/^[a-f0-9]{64}$/.test(b)))return a;
+  const r=JSON.parse(raw);
+  if(/^[a-f0-9]{32}$/.test(r.id)&&Array.isArray(r.backups)&&r.backups.length===5&&
+    new Set(r.backups).size===5&&r.backups.every(b=>/^[a-f0-9]{64}$/.test(b)))return r;
+ }catch{}
+ return null;
+}
+export function settings(raw,recovery){
+ try{
+  const {id,secret}=JSON.parse(raw);
+  if(/^[a-f0-9]{32}$/.test(id)&&/^[A-Z2-7]{32}$/.test(secret)){
+   const kit=recoverySettings(recovery);
+   return {id,secret,backups:kit?.backups||[],recoveryId:kit?.id};
+  }
  }catch{}
  return null;
 }
@@ -45,7 +57,7 @@ export async function proofFor(config,p,now){
   const code=p.recovery.replace(/[\s-]/g,'').toLowerCase();
   if(/^[0-9a-f]{32}$/.test(code)){
    const i=config.backups.indexOf(await digest(code));
-   if(i>=0)proof.backup=i;
+   if(i>=0)proof.backup=config.recoveryId+'-'+i;
   }
  }
  if(proof.step!==undefined||proof.backup!==undefined){
@@ -69,7 +81,7 @@ export function verify(state,proof,now){
  }
  state.locked=state.failures=0;
  if(proof.step!==undefined)state.last=proof.step;
- if(proof.backup!==undefined)state.used.push(proof.backup);
+ if(proof.backup!==undefined)state.used=state.used.slice(-49).concat(proof.backup);
  const session={hash:proof.hash,until:now+sixHours};
  state.sessions=state.sessions.slice(-4).concat(session);
  return session;

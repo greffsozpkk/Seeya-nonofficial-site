@@ -17,7 +17,7 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  const mac=createHmac('sha1','12345678901234567890').update(counter).digest();
  const otp=String((mac.readUInt32BE(mac[19]&15)&0x7fffffff)%1000000).padStart(6,'0');
  const mf=new Miniflare(convertV4MiniflareOptions({workers:[{name:"room",modules:true,script,compatibilityDate:'2026-10-01',
-  bindings:{ADMIN_OTP:JSON.stringify(config)},durableObjects:{CHAT_ROOM:{className:'ChatRoom',useSQLite:true}}}]}));
+  bindings:{ADMIN_OTP:JSON.stringify({...config,backups:[]}),ADMIN_RECOVERY:JSON.stringify({id:config.id,backups:config.backups})},durableObjects:{CHAT_ROOM:{className:'ChatRoom',useSQLite:true}}}]}));
  t.after(()=>mf.dispose());
  const request=(path,site=origin)=>mf.dispatchFetch(base+path,{headers:{Origin:site,...(path==='/schedule'?{}:{Upgrade:'websocket'})}});
  assert.equal((await request('/schedule','https://other.example')).status,403);
@@ -95,4 +95,22 @@ test('RFC 6238 six digits, timed lockout and absolute session lifetime',async()=
  assert.equal(s.until,22200000);
  assert.equal(verify(state,{resume:'xyz'},s.until-1).until,s.until);
  assert.equal(verify(state,{resume:'xyz'},s.until).error,4007);
+});
+
+test('independent recovery rotation keeps OTP and replay state, never falls back to old codes',()=>{
+ const old={id:'a'.repeat(32),secret:'A'.repeat(32),backups:[1,2,3,4,5].map(i=>String(i).repeat(64))};
+ const raw=JSON.stringify(old);
+ const next={id:'b'.repeat(32),backups:[5,6,7,8,9].map(i=>String(i).repeat(64))};
+ const cfg=settings(raw,JSON.stringify(next));
+ assert.equal(cfg.secret,old.secret);
+ assert.equal(cfg.id,old.id);
+ assert.deepEqual(cfg.backups,next.backups);
+ assert.deepEqual(settings(raw).backups,[]);
+ assert.deepEqual(settings(raw,'invalid').backups,[]);
+ const state=initialAuth(old.id);
+ state.used=[0,old.id+'-0'];state.last=100;
+ const proof={backup:cfg.recoveryId+'-0',hash:'temporary'};
+ assert.ok(verify(state,proof,0).until);
+ assert.equal(verify(state,proof,0).error,4006);
+ assert.equal(verify(state,{step:100,hash:'x'},0).error,4006);
 });

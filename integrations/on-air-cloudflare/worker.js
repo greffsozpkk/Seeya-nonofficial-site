@@ -32,7 +32,7 @@ export class ChatRoom extends DurableObject {
   this.sql.exec('CREATE TABLE IF NOT EXISTS chat (slot INTEGER PRIMARY KEY, seq INTEGER, data TEXT)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS flags (id TEXT PRIMARY KEY, data TEXT)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS admin_auth (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
-  this.config=settings(env.ADMIN_OTP);
+  this.config=settings(env.ADMIN_OTP,env.ADMIN_RECOVERY);
   const previous=JSON.parse(this.rows('SELECT data FROM admin_auth WHERE id=1')[0]?.data||'null');
   this.auth=previous&&previous.id===this.config?.id?previous:initialAuth(this.config?.id);
   this.state=JSON.parse(this.rows('SELECT data FROM room WHERE id=1')[0]?.data||'{"event":null}');

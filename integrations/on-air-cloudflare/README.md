@@ -38,12 +38,18 @@ npm run dev
 
 Workers Free 사용 여부와 계정의 다른 Worker 사용량을 먼저 확인한다. 기존 알림 Worker와 이름, 저장소, 배포 설정을 분리했다. 배포 환경에 LOCAL_DEMO를 설정하지 않는다. 운영 사이트의 Origin만 허용한다.
 
+### 복구 코드만 교체
+
+이 폴더에서 Windows PC로 `node enroll.mjs --check-recovery`를 실행하면 실제 클립보드와 서버를 건드리지 않고 복사 버튼을 점검한다. `node enroll.mjs --replace-recovery`는 ADMIN_RECOVERY만 교체한다. 기존 OTP, 로그인 세션, 인증 실패 횟수 및 OTP 재사용 방지 기록은 유지된다. 이전 복구 코드 5개는 즉시 만료된다.
+
+새 창에서 ‘5개 모두 복사’를 누르면 한 줄에 한 개씩 복사된다. 한 개만 필요하면 해당 줄의 ‘복사’를 누른다. 비밀번호 관리자에 붙여넣고 확인한 뒤 창을 닫는다. 클립보드 기록을 사용 중이라면 복사한 항목도 정리한다. 창을 닫은 뒤에는 복구 코드 원문을 다시 볼 수 없다.
+
 ### 관리자 등록 및 교체
 
 Windows PC에서 Wrangler 로그인, Node.js 및 tkinter를 포함한 Python이 필요하다. 현재 폴더에서 실행한다.
 
 1. `node enroll.mjs --check`로 일회성 창을 점검한다. 실제 서버 설정은 변경되지 않는다.
-2. 최초 등록이나 재발급할 때만 `node enroll.mjs --replace-admin`을 실행한다. 이 명령은 Cloudflare의 ADMIN_OTP를 교체하므로 기존 등록과 복구 코드, 세션이 무효화된다. 최초 도입 시에는 새 Worker도 배포한다. 공개 페이지에 QR을 올리지 않는다.
+2. 최초 등록이나 재발급할 때만 `node enroll.mjs --replace-admin`을 실행한다. 이 명령은 Cloudflare의 ADMIN_OTP와 ADMIN_RECOVERY를 함께 교체하므로 기존 등록과 복구 코드, 세션이 무효화된다. 최초 도입 시에는 새 Worker도 배포한다. 공개 페이지에 QR을 올리지 않는다.
 3. Google OTP에서 QR을 스캔하고 5개의 일회용 복구 코드를 비밀번호 관리자 등 별도 안전한 곳에 보관한다. [방송 관리](https://seeya-fanpage.com/on-air/manage/)에서 로그인한 후 창을 닫는다. 다시 표시하려면 재발급이 필요하다.
 4. 평소에는 앱의 6자리만 입력한다. 휴대폰을 잃어버렸다면 복구 코드로 접속하고 운영 PC에서 키를 교체한다.
 
