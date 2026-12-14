@@ -25,7 +25,7 @@
       "title": "'씨야' 남규리, ‘개그콘서트’서 정범균과 나이 신경전 - 비즈엔터",
       "source": "비즈엔터",
       "pubDate": "2026-12-12T23:32:45+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zR1kySzFSYjhfVDJ0WW10aW9PcXJSZEtXdDJQdGZQaUsxc1ZxWTJ5dXdqblY1c2RSdHpUam9NMHhUVFI5NEYwZlFkeXpPT0dXY1lsVDd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pNW1xOHNldGFxamFqd2prQVRDQ2dZTlREcnpfbWxIZzBGTFhQa01LQnFDa252TzBiSWVheWZ3ZG03R3ZibnJ5cjJ0UEQxc3dKczRVN1JudmJ0TUt3NVNTV01LRTRMRXVSamFOaVRCRkg?oc=5",
       "description": "'씨야' 남규리, ‘개그콘서트’서 정범균과 나이 신경전 비즈엔터"
     },
     {
@@ -147,16 +147,16 @@
       "description": "이보람, 11월 2일 '당신을 위하여' 발매 내외뉴스통신"
     }
   ],
-  "updatedAt": "2026-12-14T15:09:13.777889+00:00",
-  "lastCheckedAt": "2026-12-14T15:09:13.777889+00:00",
+  "updatedAt": "2026-12-14T15:29:05.675923+00:00",
+  "lastCheckedAt": "2026-12-14T15:29:05.675923+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-14T15:09:13.777889+00:00",
-    "남규리": "2026-12-14T15:09:13.777889+00:00",
-    "김연지": "2026-12-14T15:09:13.777889+00:00",
-    "이보람": "2026-12-14T15:09:13.777889+00:00"
+    "씨야": "2026-12-14T15:29:05.675923+00:00",
+    "남규리": "2026-12-14T15:29:05.675923+00:00",
+    "김연지": "2026-12-14T15:29:05.675923+00:00",
+    "이보람": "2026-12-14T15:29:05.675923+00:00"
   },
   "categoryContentUpdatedAt": {
-    "씨야": "2026-12-14T15:09:13.777889+00:00",
+    "씨야": "2026-12-14T15:29:05.675923+00:00",
     "남규리": "2026-12-14T03:49:55.135659+00:00",
     "이보람": "2026-12-14T03:49:55.135659+00:00",
     "김연지": "2026-12-10T22:52:42.893531+00:00"
@@ -164,29 +164,29 @@
   "categoryStatus": {
     "씨야": {
       "queries": 3,
-      "succeeded": 2,
-      "accepted": 52,
+      "succeeded": 3,
+      "accepted": 70,
       "changed": true,
-      "status": "partial"
+      "status": "changed"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 105,
+      "accepted": 114,
       "changed": false,
       "status": "unchanged"
     },
     "김연지": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 9,
+      "accepted": 10,
       "changed": false,
       "status": "unchanged"
     },
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 28,
+      "accepted": 29,
       "changed": false,
       "status": "unchanged"
     }
