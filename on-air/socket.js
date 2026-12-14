@@ -1,0 +1,203 @@
+// Single socket per page. The player uses only the schedule, never the chat connection.
+const $=id=>document.getElementById(id);
+let clientId;
+function endpoint(config){
+ const local=['localhost','127.0.0.1'].includes(location.hostname);
+ const url=new URL(config.worker);
+ if(!(local&&url.origin==='http://127.0.0.1:8794')&&url.protocol!=='https:')throw Error('단관 서버 주소를 확인하세요.');
+ return url.origin;
+}
+function identity(){
+ if(!clientId){
+  const key='seeya-oa-device-v1';
+  try{clientId=localStorage.getItem(key);}catch{}
+  if(!/^[a-f0-9-]{36}$/.test(clientId)){
+   clientId=crypto.randomUUID();
+   try{localStorage.setItem(key,clientId);}catch{}
+  }
+ }
+ return clientId;
+}
+export async function loadEvent(config,offset){
+ const start=Date.now();
+ const r=await fetch(endpoint(config)+'/schedule',{cache:'no-store',signal:AbortSignal.timeout(8000)});
+ if(!r.ok)throw Error('예약 조회 실패');
+ const data=await r.json();
+ offset?.(data.now-(start+Date.now())/2);
+ return data.event;
+}
+function socket(config,admin,hello,packet,disconnect){
+ const ws=new WebSocket(endpoint(config).replace(/^http/,'ws')+(admin?'/manage':'/socket'));
+ let req=0,ping,waiting=false;
+ const pending=new Map();
+ const timer=setTimeout(()=>ws.close(4000),10000);
+ ws.onopen=()=>{
+  ws.send(JSON.stringify({type:'hello',...hello}));
+  ping=setInterval(()=>{
+   if(waiting)return ws.close(4000);
+   if(ws.readyState===1){waiting=true;ws.send('ping');}
+  },25000);
+ };
+ ws.onmessage=e=>{
+  waiting=false;
+  if(e.data==='pong')return;
+  const p=JSON.parse(e.data);
+  if(p.type==='welcome')clearTimeout(timer);
+  if(p.type==='ack'||p.type==='error'){
+   const entry=pending.get(p.req);
+   if(!entry)return;
+   clearTimeout(entry.timeout);pending.delete(p.req);
+   if(p.type==='error')entry.reject(Object.assign(Error(p.message),{feedback:p.message}));
+   else entry.resolve(p);
+  }else packet(p);
+ };
+ ws.onclose=e=>{
+  clearTimeout(timer);clearInterval(ping);
+  for(const entry of pending.values()){clearTimeout(entry.timeout);entry.reject(Error('연결이 종료되었습니다.'));}
+  pending.clear();disconnect(e.code);
+ };
+ return {
+  close(){ws.close(1000);},
+  call(type,data={}){
+   return new Promise((resolve,reject)=>{
+    if(ws.readyState!==1)throw Error('서버 연결을 확인하세요.');
+    const id=++req;
+    ws.send(JSON.stringify({type,req:id,...data}));
+    const timeout=setTimeout(()=>{pending.delete(id);reject(Error('전송 결과를 확인하지 못했습니다.'));},8000);
+    pending.set(id,{resolve,reject,timeout});
+   });
+  }
+ };
+}
+
+let watch,chat,session,room,backoff=0,retry,blocked=false;
+function notice(text){
+ const box=$('oaNotice');
+ box.hidden=!text;box.textContent=text?'공지 · '+text:'';
+}
+function syncChat(){
+ if(!chat?.active()||!room)return;
+ chat.state({connected:true,muted:room.muted,closed:room.closed,uid:room.uid});
+ chat.messages(room.messages);
+ chat.count(room.count||0);
+ notice(room.notice);
+}
+function changeMessages(state,p){
+ if(p.type==='chat')state.messages=[...state.messages.filter(m=>m.id!==p.evicted),p.message].slice(-100);
+ else if(p.type==='delete')state.messages=state.messages.filter(m=>m.id!==p.id);
+ else return false;
+ return true;
+}
+function receive(p){
+ if(p.type==='full'||p.type==='outside'){
+  blocked=true;
+  if(p.type==='outside')watch?.event(p.event);
+  else $('oaSendError').textContent='접속 한도에 도달했습니다. 영상은 계속 볼 수 있습니다.';
+  return;
+ }
+ if(p.type==='welcome'){backoff=0;room=p;}
+ if(p.type==='welcome'||p.type==='schedule'){
+  watch?.offset(p.now-Date.now());watch?.event(p.event);
+  if(p.type==='welcome')syncChat();
+  return;
+ }
+ if(!room)return;
+ if(changeMessages(room,p)){if(chat?.active())chat.messages(room.messages);return;}
+ if(p.type==='online'){room.count=p.count;if(chat?.active())chat.count(p.count);return;}
+ if(p.type==='notice'){room.notice=p.text;if(chat?.active())notice(p.text);return;}
+ if(p.type==='lock')room.closed=p.closed;
+ if(p.type==='block')room.muted=p.enabled;
+ syncChat();
+}
+function ensure(config){
+ lastConfig=config;
+ if(session||retry||blocked||(!watch&&!chat))return;
+ const instance=socket(config,false,{client:identity()},p=>{
+  if(session===instance)receive(p);
+ },()=>{
+  if(session!==instance)return;
+  session=null;room=null;
+  chat?.error();
+  if(!chat&&watch)watch.offline?.();
+  if(blocked){watch?.error();return;}
+  const delay=Math.min(30000,1000*2**backoff++)+Math.random()*350;
+  retry=setTimeout(()=>{retry=null;ensure(config);},delay);
+ });
+ session=instance;
+}
+function retryOnFocus(){
+ if(document.hidden||!retry)return;
+ clearTimeout(retry);retry=null;ensure(lastConfig);
+}
+let lastConfig;
+window.addEventListener('online',retryOnFocus);
+document.addEventListener('visibilitychange',retryOnFocus);
+function release(){
+ if(watch||chat)return;
+ clearTimeout(retry);retry=null;backoff=0;blocked=false;
+ session?.close();session=room=null;
+}
+export function watchEvent(config,callbacks){
+ watch=callbacks;blocked=false;ensure(config);
+ return ()=>{if(watch===callbacks)watch=null;release();};
+}
+export function connectChat(config,callbacks){
+ chat=callbacks;callbacks.interval(3000);ensure(config);syncChat();
+ const call=(type,data)=>session.call(type,{start:callbacks.start,...data});
+ return {
+  get ready(){return !!room&&chat===callbacks;},
+  close(){if(chat===callbacks){chat=null;notice('');}release();},
+  async join(nickname){return (await call('join',{nickname})).nickname;},
+  send:(nickname,text)=>call('chat',{nickname,text}),
+  report:(id,reason)=>call('report',{id,reason})
+ };
+}
+
+export function setupGate(config,current){
+ const local=endpoint(config)==='http://127.0.0.1:8794';
+ $('omStep').textContent='Cloudflare · 방송 관리';
+ $('omEmail').disabled=true;$('omEmail').parentElement.hidden=true;
+ const input=$('omPassword');
+ input.disabled=local;input.parentElement.hidden=local;input.parentElement.firstChild.textContent='관리자 토큰';
+ $('omCredentials').querySelector('p').textContent=local?'이 컴퓨터의 테스트 방송만 관리합니다.':'관리자 토큰은 저장되지 않습니다. 연결이 종료되면 다시 입력해 주세요.';
+ $('omLogin').textContent=local?'로컬 관리자 열기':'로그인';
+ $('omPin').onsubmit=async e=>{
+  e.preventDefault();
+  try{await current().notice($('omNotice').value);$('omStatus').textContent='공지를 변경했습니다.';}
+  catch(err){$('omStatus').textContent=err.message;}
+ };
+}
+export async function logoutAdmin(){}
+export function openManager(config,cb,token){
+ return new Promise((resolve,reject)=>{
+  let state,active=true;
+  const conn=socket(config,true,{token},p=>{
+   if(!active)return;
+   if(p.type==='welcome'){
+    state=p;
+    cb.offset(p.now-Date.now());cb.event(p.event);cb.messages(p.messages);cb.closed(p.closed);
+    cb.blocks(p.blocks);cb.reports([p.reports]);cb.counts({room:p.total});
+    $('omNotice').value=p.notice;
+    resolve({
+     authorized:true,email:'Cloudflare · 방송 관리자',
+     close(){active=false;conn.close();},
+     edit:(command,revision)=>conn.call('edit',{command,revision}),
+     remove:id=>conn.call('delete',{id}),block:(uid,enabled)=>conn.call('block',{uid,enabled}),
+     clearChat:end=>conn.call('clear',{end}),setClosed:closed=>conn.call('lock',{closed}),
+     notice:text=>conn.call('notice',{text})
+    });
+   }else if(p.type==='full')reject(Error('관리 연결 한도에 도달했습니다.'));
+   else if(p.type==='schedule'){cb.offset(p.now-Date.now());cb.event(p.event);}
+   else if(p.type==='online')cb.online(p.count,p.tabs);
+   else if(p.type==='lock')cb.closed(p.closed);
+   else if(p.type==='block'){state.blocks[p.uid]=p.enabled;cb.blocks(state.blocks);}
+   else if(p.type==='report'){state.reports[p.id]=p.report;cb.reports([state.reports]);}
+   else if(p.type==='notice')$('omNotice').value=p.text;
+   else if(changeMessages(state,p)){cb.messages(state.messages);if(p.total)cb.counts({room:p.total});}
+  },code=>{
+   if(!active)return;
+   if(state)cb.revoked();
+   else reject(Error(code===4001?'관리자 토큰을 확인해 주세요.':'관리 서버에 연결하지 못했습니다.'));
+  });
+ });
+}

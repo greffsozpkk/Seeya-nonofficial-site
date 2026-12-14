@@ -1,0 +1,249 @@
+import { DurableObject } from 'cloudflare:workers';
+import Core from '../../src/shared/on-air.js';
+import defaults from '../../src/data/on-air-test.json';
+
+const RESERVED = new Set(['남규리','김연지','이보람','씨야','seeya','관리자','운영자','admin','제작자']);
+const BLOCKED = ['불법토토','대리입금문의','무료슬롯'];
+const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const week = 7*86400000;
+const send = (ws,obj) => { try { ws.send(JSON.stringify(obj)); } catch { /* already closed */ } };
+const reject = (code,message,retryAfter) => { throw Object.assign(new Error(message),{code,retryAfter}); };
+const isLocal = (url,env) => env.LOCAL_DEMO==='1' && ['127.0.0.1','localhost'].includes(url.hostname);
+const open = ws => ws.readyState===1;
+
+export default {
+ async fetch(request,env){
+  const url=new URL(request.url),origin=request.headers.get('Origin');
+  const allowed=isLocal(url,env) ? /^http:\/\/(?:localhost|127\.0\.0\.1):\d+$/.test(origin) : origin==='https://seeya-fanpage.com';
+  if(!allowed) return new Response('Forbidden',{status:403});
+  if(request.method!=='GET'||!['/schedule','/socket','/manage'].includes(url.pathname))return new Response(null,{status:404});
+  if(url.pathname!=='/schedule' && request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:426});
+  const room=env.CHAT_ROOM.get(env.CHAT_ROOM.idFromName('seeya-on-air'));
+  return room.fetch(request);
+ }
+};
+
+export class ChatRoom extends DurableObject {
+ constructor(ctx,env){
+  super(ctx,env);
+  this.sql=ctx.storage.sql;
+  this.sql.exec('CREATE TABLE IF NOT EXISTS room (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
+  this.sql.exec('CREATE TABLE IF NOT EXISTS chat (slot INTEGER PRIMARY KEY, seq INTEGER, data TEXT)');
+  this.sql.exec('CREATE TABLE IF NOT EXISTS flags (id TEXT PRIMARY KEY, data TEXT)');
+  this.state=JSON.parse(this.rows('SELECT data FROM room WHERE id=1')[0]?.data||'{"event":null}');
+  const history=this.rows('SELECT seq,data FROM chat ORDER BY seq');
+  this.total=history.at(-1)?.seq||0;
+  this.messages=history.map(r=>r.data?JSON.parse(r.data):null);
+  this.reports=Object.fromEntries(this.rows('SELECT * FROM flags').map(r=>[r.id,JSON.parse(r.data)]));
+  this.blocks=new Set(this.state.blocks||[]);
+  this.clients=new Map();this.deadlines=new Map();
+  for(const ws of ctx.getWebSockets()){
+   const c=ws.deserializeAttachment();
+   if(c?.ready)this.clients.set(ws,c);
+   else ws.close(4000,'reconnect');
+  }
+  ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping','pong'));
+ }
+ rows(q,...args){return this.sql.exec(q,...args).toArray();}
+ save(){
+  this.state.blocks=[...this.blocks];
+  this.sql.exec('INSERT OR REPLACE INTO room VALUES(1,?)',JSON.stringify(this.state));
+ }
+ get event(){return this.state.event;}
+ get live(){return this.event && Date.now()>=this.event.startsAt && Date.now()<this.event.endsAt;}
+ get visible(){return this.messages.filter(Boolean);}
+ get viewers(){return [...this.clients.values()].filter(c=>c.role==='viewer');}
+ broadcast(packet,admins=false){
+  for(const [ws,c] of this.clients) if(c.ready&&(!admins||c.role==='admin'))send(ws,packet);
+ }
+ presence(){
+  const viewers=this.viewers.filter(c=>c.ready);
+  this.broadcast({type:'online',count:new Set(viewers.map(c=>c.uid)).size,tabs:viewers.length});
+ }
+ snapshot(ws,c){
+  const admin=c.role==='admin';
+  send(ws,{type:'welcome',event:this.event,now:Date.now(),uid:c.uid,muted:this.blocks.has(c.uid),
+   closed:!!this.state.closed,notice:this.state.notice||'',messages:admin||this.live?this.visible:[],
+   ...(admin?{blocks:Object.fromEntries([...this.blocks].map(id=>[id,true])),reports:this.reports,total:this.total}:{})});
+ }
+ fetch(request){
+  const url=new URL(request.url);
+  if(url.pathname==='/schedule')return Response.json({event:this.event,now:Date.now()},{headers:{
+   'Cache-Control':'no-store','Access-Control-Allow-Origin':request.headers.get('Origin'),'Vary':'Origin'
+  }});
+  const admin=url.pathname==='/manage';
+  const [client,ws]=Object.values(new WebSocketPair());
+  this.ctx.acceptWebSocket(ws);
+  const full=admin?this.clients.size-this.viewers.length>=5:this.viewers.length>=300;
+  if(full||(!admin&&!Core.inWindow(this.event,Date.now()))){
+   send(ws,{type:full?'full':'outside',event:this.event,now:Date.now()});
+   ws.close(full?4003:4004,'unavailable');
+  }else{
+   const c={role:admin?'admin':'viewer',local:isLocal(url,this.env),ready:false};
+   ws.serializeAttachment(c); this.clients.set(ws,c);
+   this.deadlines.set(ws,setTimeout(()=>{if(!c.ready)ws.close(4001,'timeout');},8000));
+  }
+  return new Response(null,{status:101,webSocket:client});
+ }
+ async hello(ws,c,p){
+  if(c.role==='admin'){
+   const key=this.env.ADMIN_TOKEN, bytes=new TextEncoder();
+   const a=bytes.encode(key||''), b=bytes.encode(p.token||'');
+   if(!c.local&&(!key||key.length<32||a.length!==b.length||!crypto.subtle.timingSafeEqual(a,b))){
+    ws.close(4001,'unauthorized');return;
+   }
+   c.uid='admin';
+  }else{
+   if(typeof p.client!=='string'||!/^[a-f0-9-]{36}$/.test(p.client))return ws.close(4001,'invalid');
+   const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(p.client));
+   if(!open(ws)||!this.clients.has(ws))return;
+   c.uid=Array.from(new Uint8Array(hash).slice(0,16),x=>x.toString(16).padStart(2,'0')).join('');
+  }
+  clearTimeout(this.deadlines.get(ws));this.deadlines.delete(ws);
+  c.ready=true;ws.serializeAttachment(c);
+  this.snapshot(ws,c);this.presence();
+ }
+ name(c,raw){
+  const base=raw.trim().normalize('NFC'),key=normalize(base);
+  if(!key||Array.from(base).length>12||/[\p{Cc}\p{Cf}]/u.test(base)||RESERVED.has(key))
+   reject('nickname','다른 닉네임을 입력해 주세요. 멤버명과 운영자 이름은 사용할 수 없습니다.');
+  const taken=new Set(this.viewers.filter(v=>v!==c&&v.nickname).map(v=>normalize(v.nickname)));
+  let n=base,i=1;
+  while(taken.has(normalize(n))){const suffix=String(++i);n=Array.from(base).slice(0,12-suffix.length).join('')+suffix;}
+  return n;
+ }
+ chat(ws,c,p){
+  const now=Date.now();
+  if(!this.live||p.start!==this.event.startsAt||this.state.closed||this.blocks.has(c.uid))
+   reject('closed','현재 채팅에 참여할 수 없습니다.');
+  if(p.type==='report'){
+   const m=this.visible.find(v=>v.id===p.id),id=c.uid+'-'+p.id;
+   if(!m||this.reports[id]||Object.keys(this.reports).length>=300||!['spam','abuse','privacy','other'].includes(p.reason)||now-c.reportAt<3000)
+    reject('report','신고할 수 없습니다.');
+   const r={...m,reason:p.reason};
+   this.sql.exec('INSERT INTO flags VALUES(?,?)',id,JSON.stringify(r));
+   this.reports[id]=r;c.reportAt=now;ws.serializeAttachment(c);
+   this.broadcast({type:'report',id,report:r},true);return;
+  }
+  const nickname=this.name(c,p.nickname);
+  if(p.type==='join'){c.nickname=nickname;ws.serializeAttachment(c);return nickname;}
+  if(p.type!=='chat'||typeof p.text!=='string')reject('invalid','메시지를 확인해 주세요.');
+  const text=p.text.replace(/\r\n?/g,'\n').trim(),error=Core.messageError(nickname,text);
+  if(error||text.split('\n').length>3)reject('invalid',error||'메시지는 세 줄까지 입력해 주세요.');
+  if(BLOCKED.some(w=>normalize(text).includes(w)))reject('blocked_word','사용할 수 없는 문구가 있습니다.');
+  // Keep the limiter across reconnects and tabs while the previous messages are in the ring.
+  const recent=this.visible.filter(m=>m.uid===c.uid&&now-m.at<30000);
+  const wait=Math.max(0,(c.last||0)+3000-now,(recent.at(-1)?.at||0)+3000-now);
+  if(wait)reject('rate_limited','3초 후에 다시 보내 주세요.',Math.ceil(wait/1000));
+  if(recent.some(m=>m.text===text))reject('duplicate','같은 메시지는 30초 후에 보내 주세요.');
+  if(this.total>=20000)reject('limit','이번 방송의 채팅 한도에 도달했습니다.');
+  const m={id:crypto.randomUUID(),uid:c.uid,nickname,text,at:now};
+  // One bounded row per message. Persist before acknowledging, including across hibernation.
+  const seq=this.total+1;
+  this.sql.exec('INSERT INTO chat VALUES(?,?,?) ON CONFLICT(slot) DO UPDATE SET seq=excluded.seq,data=excluded.data',seq%100,seq,JSON.stringify(m));
+  const evicted=this.messages.length===100?this.messages[0]?.id:null;
+  this.total=seq;this.messages.push(m);this.messages=this.messages.slice(-100);
+  c.nickname=nickname;c.last=now;ws.serializeAttachment(c);
+  this.broadcast({type:'chat',message:m,total:this.total,evicted});return nickname;
+ }
+ resetChat(resetSettings){
+  this.sql.exec('DELETE FROM chat');this.sql.exec('DELETE FROM flags');
+  this.total=0;this.messages=[];this.reports={};
+  if(resetSettings){
+   this.blocks.clear();this.state.closed=false;this.state.notice='';
+   for(const [ws,c] of this.clients){delete c.last;delete c.reportAt;ws.serializeAttachment(c);}
+  }
+ }
+ sync(){
+  for(const [ws,c] of this.clients)if(c.ready){
+   this.snapshot(ws,c);
+   if(c.role==='viewer'&&!Core.inWindow(this.event,Date.now()))ws.close(4004,'outside');
+  }
+  this.presence();
+ }
+ async alarm(){
+  const now=Date.now(),end=this.event?.endsAt;
+  if(!end)return;
+  if(now>=end+week){
+   this.resetChat(true);this.save();this.sync();return;
+  }
+  if(now>=end+300000){
+   for(const [ws,c] of this.clients)if(c.role==='viewer')ws.close(4004,'ended');
+   await this.ctx.storage.setAlarm(end+week);
+  }else await this.ctx.storage.setAlarm(end+300000);
+ }
+ async manage(p){
+  switch(p.type){
+   case 'edit':{
+    if(p.revision!==(this.event?.revision||0))reject('revision','다른 관리자가 먼저 변경했습니다. 다시 확인하세요.');
+    let next;
+    try{next=Core.editEvent(this.event,p.command,Date.now(),defaults);}
+    catch(e){reject('edit',e.message);}
+    if(next.endsAt>Date.now()+366*86400000)reject('invalid','1년 이내에 예약해 주세요.');
+    const reset=['start','schedule'].includes(p.command.type),previousEnd=this.event?.endsAt;
+    this.ctx.storage.transactionSync(()=>{
+     if(reset)this.resetChat(true);
+     this.state.event=next;this.save();
+    });
+    if(previousEnd!==next.endsAt){
+     await this.ctx.storage.setAlarm(next.endsAt+300000);
+    }
+    if(reset||!Core.inWindow(next,Date.now()))this.sync();
+    else this.broadcast({type:'schedule',event:next,now:Date.now()});
+    break;
+   }
+   case 'clear':
+    if(!this.event||p.end!==this.event.endsAt||Date.now()<p.end)reject('live','방송이 끝난 뒤 삭제할 수 있습니다.');
+    this.resetChat(false);this.sync();break;
+   case 'lock':
+    this.state.closed=!!p.closed;this.save();this.broadcast({type:'lock',closed:this.state.closed});break;
+   case 'notice':{
+    const text=p.text.trim();
+    if(Array.from(text).length>200)reject('invalid','공지는 200자 이내로 작성하세요.');
+    this.state.notice=text;this.save();this.broadcast({type:'notice',text});break;
+   }
+   case 'delete':{
+    const idx=this.messages.findIndex(m=>m?.id===p.id);
+    if(idx<0)reject('gone','이미 사라진 메시지입니다.');
+    this.sql.exec("UPDATE chat SET data=NULL WHERE json_extract(data,'$.id')=?",p.id);
+    this.messages[idx]=null;
+    this.broadcast({type:'delete',id:p.id});break;
+   }
+   case 'block':
+    if(p.enabled && this.visible.some(m=>m.uid===p.uid))this.blocks.add(p.uid);
+    else if(!p.enabled)this.blocks.delete(p.uid);
+    else reject('gone','참여자를 찾을 수 없습니다.');
+    this.save();
+    for(const [ws,c] of this.clients)if(c.uid===p.uid||c.role==='admin')send(ws,{type:'block',uid:p.uid,enabled:!!p.enabled});
+    break;
+   default: reject('invalid','지원하지 않는 작업입니다.');
+  }
+ }
+ async webSocketMessage(ws,raw){
+  const c=this.clients.get(ws);
+  if(!c||typeof raw!=='string'||raw.length>4096)return ws.close(4002,'invalid');
+  let p;
+  try{
+   p=JSON.parse(raw);
+   if(!c.ready){
+    if(c.pending||p.type!=='hello')return ws.close(4001,'unauthorized');
+    c.pending=true;
+    return await this.hello(ws,c,p);
+   }
+   if(!Number.isSafeInteger(p.req))return ws.close(4002,'invalid');
+   let nickname;
+   if(c.role==='admin')await this.manage(p);
+   else nickname=this.chat(ws,c,p);
+   send(ws,{type:'ack',req:p.req,nickname});
+  }catch(e){
+   send(ws,{type:'error',req:p?.req,code:e.code||'invalid',message:e.code?e.message:'요청을 처리할 수 없습니다.',retryAfter:e.retryAfter});
+  }
+ }
+ webSocketClose(ws){
+  clearTimeout(this.deadlines.get(ws));this.deadlines.delete(ws);
+  const c=this.clients.get(ws);this.clients.delete(ws);
+  try{ws.close(1000);}catch{}
+  if(c?.ready&&c.role==='viewer')this.presence();
+ }
+ webSocketError(ws){this.webSocketClose(ws);}
+}

@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8794 --var LOCAL_DEMO:1",
+    "check": "wrangler deploy --dry-run",
+    "test": "node --test test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.168.0"
+  }
+}

@@ -1,4 +1,5 @@
-import {loginAdmin,logoutAdmin,openManager,verifyAdminEmail,enrollAdmin} from './on-air-firebase.js';
+import * as transport from './on-air-firebase.js';
+const {loginAdmin,logoutAdmin,openManager,verifyAdminEmail,enrollAdmin}=transport;
 const C=window.SeeyaOnAir,$=id=>document.getElementById(id),demo=document.body.dataset.screen==='on-air-test'&&new URLSearchParams(location.search).get('demo')==='1';
 let config,event=null,manager=null,offset=0,busy=false,closed=false,blocks={},messages=[],reports={},candidate=null,player=null,inspectGeneration=0,authGeneration=0,lastSlot='',timer;
 const now=()=>Date.now()+offset;
@@ -17,14 +18,15 @@ const errorText=e=>{
 const list=()=>event?.playlist||config.playlist.map((v,i)=>({...v,id:'initial-'+i}));
 const phase=()=>C.position(event,list(),now());
 const kstInput=t=>new Date(t+9*3600000).toISOString().slice(0,16);
-function receive(value){try{event=C.validEvent(C.playableEvent(value,config.playlist));text('omClearResult','');if(!['omTitle','omDescription'].includes(document.activeElement?.id)){ $('omTitle').value=event?.title&&event.title!=='다시 만난 우리의 목소리'?event.title:config.title;$('omDescription').value=event?.description??config.description; }if(!['omStarts','omMinutes'].includes(document.activeElement?.id)&&event){$('omStarts').value=kstInput(event.startsAt);$('omMinutes').value=Math.round((event.endsAt-event.startsAt)/60000);}render();}catch(e){text('omStatus',errorText(e));}}
+function receive(value){try{event=C.validEvent(C.playableEvent(value,config.playlist));text('omClearResult','');if(!['omTitle','omDescription'].includes(document.activeElement?.id)){ $('omTitle').value=event?.title&&event.title!=='다시 만난 우리의 목소리'?event.title:config.title;$('omDescription').value=event?.description??config.description; }render();}catch(e){text('omStatus',errorText(e));}}
 function button(label,action,disabled=false){const b=document.createElement('button');b.type='button';b.className='oa-secondary';b.textContent=label;b.disabled=disabled;b.onclick=action;return b;}
-let presence={},counts={},clearing=false;
+let presence={},counts={},clearing=false,online=null;
 function showUsage(){
- const {people,tabs,total,estimatedKB}=C.chatUsage(presence,counts);
+ const {total,estimatedKB}=C.chatUsage(presence,counts);
+ const {people,tabs}=online||C.chatUsage(presence,{});
  text('omPeople',people+'명 · '+tabs+'개 연결');
  text('omTotal',total.toLocaleString('ko-KR')+'건');
- text('omTransfer',estimatedKB>=1000?(estimatedKB/1000).toFixed(2)+' MB':estimatedKB+' KB');
+ text('omTransfer',config?.worker?'20,000건':estimatedKB>=1000?(estimatedKB/1000).toFixed(2)+' MB':estimatedKB+' KB');
  const ended=phase().phase==='ended';
  if(counts===null){
   text('omTotal','집계 대기');text('omTransfer','—');
@@ -51,7 +53,18 @@ $('omClear').onclick=()=>{
   finally{clearing=false;showUsage();}
  });
 };
+// Completed slots describe actual runtime, not the duration of the next show.
+let reservationKey=null;
+function syncReservation(){
+ const next=!event||now()>=event.endsAt;
+ const key=next?'new':event.startsAt+'-'+event.endsAt;
+ if(key===reservationKey)return;
+ reservationKey=key;
+ $('omStarts').value=kstInput(next?now()+600000:event.startsAt);
+ $('omMinutes').value=next?(config.durationMinutes||180):Math.max(1,Math.round((event.endsAt-event.startsAt)/60000));
+}
 function render(){
+ syncReservation();
  showUsage();
  const p=phase(),videos=list();text('omCount','('+videos.length+'/100)');text('omPhase',{live:'방송 중',before:'방송 대기',ended:'방송 종료',unscheduled:'예약 없음'}[p.phase]);
  text('omScheduleInfo',event?new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',dateStyle:'medium',timeStyle:'short'}).format(event.startsAt)+' ~ '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',timeStyle:'short'}).format(event.endsAt):'예약을 저장하거나 지금 방송을 시작하세요.');
@@ -115,15 +128,16 @@ async function authenticate(task){
   text('omStatus',errorText(e));
  }finally{authBusy=false;buttons.forEach(b=>b.disabled=false);}
 }
-async function authorize(){
+async function authorize(token){
  const generation=++authGeneration;manager?.close();manager=null;$('omWorkspace').hidden=true;
  const next=await openManager(config,{
   ...usageCallbacks,
+  online:(people,tabs)=>{online={people,tabs};showUsage();},
   event:receive,offset:v=>offset=v,closed:v=>{closed=v;renderModeration();},
   blocks:v=>{blocks=v;renderModeration();},messages:v=>{messages=v;renderModeration();},
   reports:v=>{reports=v;renderModeration();},error:e=>text('omStatus',errorText(e)),
-  revoked:()=>{authGeneration++;manager?.close();manager=null;gate('login');text('omStatus','관리자 권한이 해제되었습니다.');}
- });
+  revoked:()=>{authGeneration++;manager?.close();manager=null;gate('login');if(config.worker)transport.setupGate(config,()=>manager);text('omStatus','연결이 종료되었습니다. 다시 로그인하세요.');}
+ },token);
  if(generation!==authGeneration){next.close?.();return;}
  if(!next.authorized){
   gate(next.stage,next.email);$('omUid').value=next.uid||'';
@@ -155,6 +169,7 @@ $('omCredentials').onsubmit=e=>{
  e.preventDefault();
  authenticate(async()=>{
   const password=$('omPassword').value;$('omPassword').value='';
+  if(config.worker)return authorize(password);
   const email=$('omEmail').value.trim();
   const challenge=await loginAdmin(config,email,password);
   if(challenge){gate('otp',email);text('omStatus','인증 앱에서 코드를 확인하세요.');showCode(challenge);}
@@ -178,12 +193,20 @@ $('omRecheck').onclick=()=>authenticate(authorize);
 $('omLogout').onclick=async()=>{manager?.close();manager=null;await logoutAdmin(config);location.reload();};
 $('omDetails').onsubmit=e=>{e.preventDefault();edit({type:'metadata',title:$('omTitle').value,description:$('omDescription').value});};
 $('omReservation').onsubmit=e=>{e.preventDefault();confirmAction('예약 저장','현재 편성을 새 예약으로 변경합니다.',()=>edit({type:'schedule',startsAt:Date.parse($('omStarts').value+':00+09:00'),minutes:Number($('omMinutes').value)}));};
-$('omStart').onclick=()=>confirmAction('방송 시작','현재 목록의 첫 영상부터 방송을 시작합니다.',()=>edit({type:'start',minutes:Number($('omMinutes').value)}));
+$('omStart').onclick=()=>{
+ const input=$('omMinutes'),minutes=input.valueAsNumber;
+ if(!Number.isInteger(minutes)||minutes<1||minutes>360){
+  text('omStatus','진행 시간을 1~360분 사이의 정수로 입력해 주세요.');
+  input.focus();input.reportValidity();return;
+ }
+ confirmAction('방송 시작','현재 목록의 첫 영상부터 '+minutes+'분 동안 방송합니다.',()=>edit({type:'start',minutes}));
+};
 $('omStop').onclick=()=>confirmAction('방송 종료','모든 시청자의 방송과 채팅을 종료합니다.',()=>edit({type:'stop'}));
 $('omVideo').onsubmit=e=>{e.preventDefault();inspect();};$('omUrl').oninput=()=>{inspectGeneration++;candidate=null;$('omCandidate').hidden=true;player?.destroy();player=null;$('omPreview').hidden=true;};$('omAppend').onclick=()=>append(false);$('omPlayNew').onclick=()=>append(true);
 $('omChatClosed').onclick=()=>moderate(()=>manager.setClosed(!closed));
-async function init(){try{config=await (await fetch('../config.json',{cache:'no-store'})).json();C.validate(config);$('omStarts').value=kstInput(Date.now()+600000);
- if(demo){const {previewStore}=await import('./on-air-preview.js');$('omDemo').hidden=false;$('omGate').hidden=true;$('omWorkspace').hidden=false;$('omModeration').hidden=true;$('omLogout').hidden=true;$('omViewer').href='../?demo=1';manager=previewStore(config,{event:receive,...usageCallbacks},true);text('omAccount','로컬 편성 체험');text('omStatus','실제 방송에는 반영되지 않습니다.');}else {gate('login');$('omLogin').disabled=false;text('omStatus','');}
+async function init(){try{config=await (await fetch('../config.json',{cache:'no-store'})).json();C.validate(config);
+ if(demo){const {previewStore}=await import('./on-air-preview.js');$('omDemo').hidden=false;$('omGate').hidden=true;$('omWorkspace').hidden=false;$('omModeration').hidden=true;$('omLogout').hidden=true;$('omViewer').href='../?demo=1';manager=previewStore(config,{event:receive,...usageCallbacks},true);text('omAccount','로컬 편성 체험');text('omStatus','실제 방송에는 반영되지 않습니다.');}else {gate('login');$('omLogin').disabled=false;text('omStatus','');
+  if(config.worker)transport.setupGate(config,()=>manager);}
  timer=setInterval(()=>{if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
  }catch(e){text('omStatus',errorText(e));}}
 window.addEventListener('pagehide',()=>{authGeneration++;inspectGeneration++;clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});
