@@ -8335,11 +8335,17 @@
         "url": "https://www.youtube.com/watch?v=Di7lmeTyvU8",
         "publishedDate": "2026-12-13",
         "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=MFV_Xe2NlFQ",
+        "publishedDate": "2026-12-13",
+        "autoDiscovery": true
       }
     ],
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "updatedAt": "2026-12-13T13:44:14.688781+00:00"
+    "updatedAt": "2026-12-14T14:42:12.363545+00:00"
   },
   {
     "id": "v492-nam-news",
@@ -28251,7 +28257,7 @@
     "id": "20210406-gyuri-onoff",
     "date": "2021-04-06",
     "addedAt": "2026-09-18",
-    "updatedAt": "2026-11-06T07:09:08.026889+00:00",
+    "updatedAt": "2026-12-14T14:42:12.363545+00:00",
     "title": "남규리 · 온앤오프 · 일상과 복싱",
     "program": "tvN 온앤오프",
     "type": "variety",
@@ -28270,6 +28276,12 @@
       {
         "label": "tvN Joy",
         "url": "https://www.youtube.com/watch?v=l5O4JfddmA8",
+        "publishedDate": "2021-04-09",
+        "autoDiscovery": true
+      },
+      {
+        "label": "tvN Joy",
+        "url": "https://www.youtube.com/watch?v=WhKiCMBI0Mk",
         "publishedDate": "2021-04-09",
         "autoDiscovery": true
       }
@@ -66286,7 +66298,7 @@
     "id": "20261210-gyuri-kbs-gayo",
     "date": "2026-12-10",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-13T13:44:14.688781+00:00",
+    "updatedAt": "2026-12-14T14:42:12.363545+00:00",
     "title": "남규리 · 폴킴의 가요광장 · 가광 초대석, 너를 만나",
     "program": "폴킴의 가요광장",
     "type": "radio",
@@ -66409,6 +66421,12 @@
         "label": "뉼카이브",
         "url": "https://www.youtube.com/watch?v=gSZIHeSLliI",
         "publishedDate": "2026-12-12",
+        "autoDiscovery": true
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=df54U_fCni0",
+        "publishedDate": "2026-12-14",
         "autoDiscovery": true
       }
     ],
@@ -67729,7 +67747,7 @@
     "id": "20261213-gyuri-kbs-gagconcert",
     "date": "2026-12-13",
     "addedAt": "2026-12-13",
-    "updatedAt": "2026-12-13T13:44:14.688781+00:00",
+    "updatedAt": "2026-12-14T14:42:12.363545+00:00",
     "title": "남규리 · 개그콘서트 1202회 「공개재판」",
     "program": "KBS2 · 개그콘서트",
     "type": "variety",
@@ -67759,6 +67777,12 @@
         "label": "개그콘서트",
         "url": "https://www.youtube.com/watch?v=tO_dEXwnVIs",
         "publishedDate": "2026-12-13",
+        "autoDiscovery": true
+      },
+      {
+        "label": "개그콘서트",
+        "url": "https://www.youtube.com/watch?v=xuVQBRIZjPo",
+        "publishedDate": "2026-12-14",
         "autoDiscovery": true
       }
     ],
