@@ -147,13 +147,13 @@
       "description": "이보람, 11월 2일 '당신을 위하여' 발매 내외뉴스통신"
     }
   ],
-  "updatedAt": "2026-12-14T14:48:28.334542+00:00",
-  "lastCheckedAt": "2026-12-14T14:48:28.334542+00:00",
+  "updatedAt": "2026-12-14T14:53:56.426020+00:00",
+  "lastCheckedAt": "2026-12-14T14:53:56.426020+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-14T14:48:28.334542+00:00",
-    "남규리": "2026-12-14T14:48:28.334542+00:00",
-    "김연지": "2026-12-14T14:48:28.334542+00:00",
-    "이보람": "2026-12-14T14:48:28.334542+00:00"
+    "씨야": "2026-12-14T14:53:56.426020+00:00",
+    "남규리": "2026-12-14T14:53:56.426020+00:00",
+    "김연지": "2026-12-14T14:53:56.426020+00:00",
+    "이보람": "2026-12-14T14:53:56.426020+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-14T03:49:55.135659+00:00",
@@ -164,15 +164,15 @@
   "categoryStatus": {
     "씨야": {
       "queries": 3,
-      "succeeded": 3,
-      "accepted": 68,
+      "succeeded": 2,
+      "accepted": 56,
       "changed": false,
-      "status": "unchanged"
+      "status": "partial"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 113,
+      "accepted": 103,
       "changed": false,
       "status": "unchanged"
     },
@@ -185,10 +185,10 @@
     },
     "이보람": {
       "queries": 4,
-      "succeeded": 4,
-      "accepted": 27,
+      "succeeded": 3,
+      "accepted": 16,
       "changed": false,
-      "status": "unchanged"
+      "status": "partial"
     }
   }
 }
