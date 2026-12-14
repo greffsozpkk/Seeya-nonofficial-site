@@ -66,4 +66,6 @@ manifest.renewalRelease={version:1,pages:publicFiles,runtime:pages.filter(p=>p.t
 write('build-manifest.json',JSON.stringify(manifest,null,2)+'\n');
 let sitemap=read('sitemap.xml');for(const p of publicFiles){const url='https://seeya-fanpage.com/'+p.replace(/index\.html$/,'');if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>',`  <url><loc>${url}</loc></url>\n</urlset>`);}write('sitemap.xml',sitemap);
 console.log(`Published renewal: ${publicFiles.length} pages, ${assets.size} assets, 6 original game runtimes; public storage and data retained.`);
+// Metadata must be present in the GitHub Pages response, even for non-JS crawlers.
+require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'share/build.js')],{stdio:'inherit'});
 require('./prepare-pages-assets').prepare();
