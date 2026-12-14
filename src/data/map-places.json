@@ -4767,6 +4767,44 @@
       ],
       "addressSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=111276",
       "coordinateSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=111276"
+    },
+    {
+      "id": "82mind-seomyeon",
+      "name": "급한마음탕수육 서면직영점",
+      "members": [
+        "김연지"
+      ],
+      "city": "부산",
+      "region": "부산",
+      "category": "식당",
+      "date": "2026-12-13",
+      "dateBasis": "방문일",
+      "address": "부산광역시 부산진구 가야대로784번길 51 1층",
+      "coordinates": [
+        35.155143,
+        129.0573056
+      ],
+      "source": {
+        "label": "급한마음탕수육 · 김연지 방문 사진",
+        "url": "https://www.instagram.com/p/Dg6XEBno7a2/",
+        "publishedDate": "2026-12-14"
+      },
+      "coordinateSource": "https://m.place.naver.com/restaurant/2065969512/home",
+      "addressSource": "https://m.place.naver.com/restaurant/2065969512/home",
+      "checkedAt": "2026-12-15",
+      "story": "김연지가 12월 13일 방문한 부산 서면의 식당입니다. 매장 계정에 방문 사진과 함께 김연지 앞에서 노래를 부르는 짧은 영상이 올라왔습니다.",
+      "relations": [
+        "방문 사진"
+      ],
+      "evidence": [
+        {
+          "label": "급한마음탕수육 · 씨야 메인보컬 앞에서 노래 부르기",
+          "url": "https://www.instagram.com/reel/Dg7VSq2xVhw/",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "note": "매장이 밝힌 방문일은 12월 13일이며 사진과 영상은 14일에 공개됐습니다.",
+      "recordId": "20261213-yeonji-seomyeon-82mind"
     }
   ],
   "researchQueue": [
@@ -6413,7 +6451,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-15",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -7172,6 +7210,11 @@
       {
         "placeId": "lotte-world-adventure",
         "recordId": "20150424-gyuri-lotte-world-night-party",
+        "status": "existing"
+      },
+      {
+        "placeId": "82mind-seomyeon",
+        "recordId": "20261213-yeonji-seomyeon-82mind",
         "status": "existing"
       }
     ]

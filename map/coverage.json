@@ -1,8 +1,8 @@
 {
   "summary": {
-    "records": 190,
-    "venues": 152,
-    "linked": 118,
+    "records": 191,
+    "venues": 153,
+    "linked": 119,
     "pending": 72,
     "unreviewed": 0
   },
@@ -1662,6 +1662,15 @@
       "venue": "롯데월드 어드벤처",
       "placeIds": [
         "lotte-world-adventure"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20261213-yeonji-seomyeon-82mind",
+      "title": "김연지 · 부산 서면 급한마음탕수육 방문 사진과 영상",
+      "venue": "급한마음탕수육 서면직영점",
+      "placeIds": [
+        "82mind-seomyeon"
       ],
       "status": "linked"
     }

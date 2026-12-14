@@ -144,7 +144,8 @@
     "양평군청 앞 남한강 테라스": "yangpyeong-namhangang-terrace",
     "코엑스 동측광장": "coex",
     "서울 롯데호텔 월드 크리스탈 볼룸": "lotte-hotel-world",
-    "롯데월드 어드벤처": "lotte-world-adventure"
+    "롯데월드 어드벤처": "lotte-world-adventure",
+    "급한마음탕수육 서면직영점": "82mind-seomyeon"
   },
   "records": {
     "20260829-the-fan-seoul": [
@@ -369,6 +370,9 @@
     ],
     "20261213-gyuri-gyulmung-schedule": [
       "lotte-world-adventure"
+    ],
+    "20261213-yeonji-seomyeon-82mind": [
+      "82mind-seomyeon"
     ]
   }
 }

@@ -65367,7 +65367,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1700",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-15",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 1회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65487,6 +65487,31 @@
         "label": "supershinstudio · 「결혼할까요」 무반주 직캠 (회차 미확인)",
         "url": "https://www.youtube.com/watch?v=VJ2mNVR6c4I",
         "publishedDate": "2026-12-12"
+      },
+      {
+        "label": "박정훈세상이야기 · 코엑스 17시 버스킹",
+        "url": "https://www.youtube.com/watch?v=JCH3loUW6PM",
+        "publishedDate": "2026-12-11"
+      },
+      {
+        "label": "supershinstudio · 17시 「사랑의 인사」",
+        "url": "https://www.youtube.com/watch?v=81tCl8zA7YQ",
+        "publishedDate": "2026-12-12"
+      },
+      {
+        "label": "강남구 공식 · 11일과 18일 버스킹 일정 안내",
+        "url": "https://www.youtube.com/watch?v=oST-RebGc6s",
+        "publishedDate": "2026-12-04"
+      },
+      {
+        "label": "seeya_tree.weathered · 코엑스 버스킹 사진 (회차 미확인)",
+        "url": "https://www.instagram.com/p/Dg7SuB-GkgK/",
+        "publishedDate": "2026-12-14"
+      },
+      {
+        "label": "seeyaho_gyul · 코엑스 버스킹 영상 (회차 미확인)",
+        "url": "https://www.instagram.com/reel/Dg1hQ8OS_CQ/",
+        "publishedDate": "2026-12-12"
       }
     ],
     "status": "available",
@@ -65514,7 +65539,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1800",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-15",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 2회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65564,6 +65589,11 @@
         "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
         "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
         "publishedDate": "2026-12-01"
+      },
+      {
+        "label": "박정훈세상이야기 · 코엑스 18시 버스킹",
+        "url": "https://www.youtube.com/watch?v=4H68jaY2FvY",
+        "publishedDate": "2026-12-11"
       }
     ],
     "status": "available",
@@ -66298,7 +66328,7 @@
     "id": "20261210-gyuri-kbs-gayo",
     "date": "2026-12-10",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-14T14:42:12.363545+00:00",
+    "updatedAt": "2026-12-15",
     "title": "남규리 · 폴킴의 가요광장 · 가광 초대석, 너를 만나",
     "program": "폴킴의 가요광장",
     "type": "radio",
@@ -66428,6 +66458,11 @@
         "url": "https://www.youtube.com/watch?v=df54U_fCni0",
         "publishedDate": "2026-12-14",
         "autoDiscovery": true
+      },
+      {
+        "label": "cup_soohans · 남규리 가요광장 출근길",
+        "url": "https://www.instagram.com/reel/Dg67TrORrmp/",
+        "publishedDate": "2026-12-14"
       }
     ],
     "status": "available",
@@ -67747,7 +67782,7 @@
     "id": "20261213-gyuri-kbs-gagconcert",
     "date": "2026-12-13",
     "addedAt": "2026-12-13",
-    "updatedAt": "2026-12-14T14:42:12.363545+00:00",
+    "updatedAt": "2026-12-15",
     "title": "남규리 · 개그콘서트 1202회 「공개재판」",
     "program": "KBS2 · 개그콘서트",
     "type": "variety",
@@ -67758,9 +67793,9 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "개그콘서트 공식 · 남규리 공개재판 출연 안내",
-      "url": "https://www.instagram.com/p/Dg4StsLoxoC/",
-      "publishedDate": "2026-12-13"
+      "label": "개그콘서트 공식 · 공개재판 43 무삭제 풀버전",
+      "url": "https://www.youtube.com/watch?v=xuVQBRIZjPo",
+      "publishedDate": "2026-12-14"
     },
     "additionalSources": [
       {
@@ -67774,35 +67809,32 @@
         "publishedDate": "2026-12-13"
       },
       {
-        "label": "개그콘서트",
+        "label": "개그콘서트 공식 · 1202회 공개재판 선공개",
         "url": "https://www.youtube.com/watch?v=tO_dEXwnVIs",
-        "publishedDate": "2026-12-13",
-        "autoDiscovery": true
+        "publishedDate": "2026-12-13"
       },
       {
-        "label": "개그콘서트",
-        "url": "https://www.youtube.com/watch?v=xuVQBRIZjPo",
-        "publishedDate": "2026-12-14",
-        "autoDiscovery": true
+        "label": "개그콘서트 공식 · 남규리 공개재판 출연 안내",
+        "url": "https://www.instagram.com/p/Dg4StsLoxoC/",
+        "publishedDate": "2026-12-13"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "tags": [
-      "2026",
-      "예정"
+      "2026"
     ],
     "calendar": {
       "enabled": true,
       "type": "broadcast",
       "time": "22:35",
-      "timeLabel": "KBS2 본방송 시작 · 코너 시각 미정"
+      "timeLabel": "KBS2 본방송 시작"
     },
-    "note": "남규리가 KBS2 「개그콘서트」의 공개재판 코너에 출연합니다. 오후 10시 35분은 프로그램 시작 시각이며 코너 시작 시각은 따로 공지되지 않았습니다.",
+    "note": "남규리가 KBS2 「개그콘서트」 1202회 ‘공개재판’에 피고로 출연했습니다. 13일 선공개 영상과 14일 공개된 무삭제 풀버전을 함께 볼 수 있습니다.",
     "homeActions": {
-      "notice": "https://www.instagram.com/p/Dg4StsLoxoC/"
+      "watch": "https://www.youtube.com/watch?v=xuVQBRIZjPo"
     }
   },
   {
@@ -67902,5 +67934,119 @@
     "homeActions": {
       "watch": "https://www.youtube.com/watch?v=f1_MxT8f42w"
     }
+  },
+  {
+    "id": "20261214-gyuri-first-snow-song-haye",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "title": "남규리 · 송하예와 함께한 「첫눈이 뭐길래」 챌린지",
+    "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 유튜브 · 송하예 챌린지",
+      "url": "https://www.youtube.com/watch?v=Jc5RO-ZYlxc",
+      "publishedDate": "2026-12-14"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 공식 인스타그램 · 송하예 챌린지",
+        "url": "https://www.instagram.com/reel/Dg7FUG_MrZe/",
+        "publishedDate": "2026-12-14"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리와 송하예가 함께한 「첫눈이 뭐길래」 챌린지입니다. 유튜브 쇼츠와 인스타그램 릴스를 함께 모았습니다."
+  },
+  {
+    "id": "20261214-gyuri-weekly-sangam",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "title": "남규리 · 위클리상암 연예 초대석",
+    "program": "다음 연예 × 스포티비뉴스 · 위클리상암",
+    "type": "interview",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "다음 연예 · 위클리상암 12월 14일 초대석 안내",
+      "url": "https://issue.daum.net/entertain/weekly-sangam"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "16:30",
+      "timeLabel": "라이브 방송 시작"
+    },
+    "note": "다음 연예와 스포티비뉴스가 함께하는 「위클리상암」의 12월 14일 초대 손님은 남규리입니다. 오후 4시 30분은 프로그램 시작 시각입니다."
+  },
+  {
+    "id": "20261213-yeonji-seomyeon-82mind",
+    "date": "2026-12-13",
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "title": "김연지 · 부산 서면 급한마음탕수육 방문 사진과 영상",
+    "program": "",
+    "type": "etc",
+    "members": [
+      "김연지"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "급한마음탕수육 · 김연지 방문 사진",
+      "url": "https://www.instagram.com/p/Dg6XEBno7a2/",
+      "publishedDate": "2026-12-14"
+    },
+    "additionalSources": [
+      {
+        "label": "급한마음탕수육 · 씨야 메인보컬 앞에서 노래 부르기",
+        "url": "https://www.instagram.com/reel/Dg7VSq2xVhw/",
+        "publishedDate": "2026-12-14"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "방문 사진"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "김연지가 12월 13일 부산 급한마음탕수육 서면직영점을 찾았습니다. 매장 측은 다음 날 방문 사진과 김연지 앞에서 노래를 부르는 영상을 공개했습니다.",
+    "venue": "급한마음탕수육 서면직영점"
   }
 ]
