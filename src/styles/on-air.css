@@ -149,3 +149,7 @@ html.oa-theater,html.oa-theater body{overflow:hidden;overscroll-behavior:none}
  .oa-theater .oa-chat>header{padding:8px 12px}
  .oa-theater .oa-join,.oa-theater .oa-compose{padding:7px 10px}
 }
+
+#omGate #omPassword[data-mode=otp]{font-size:1.35rem;letter-spacing:.3em;font-variant-numeric:tabular-nums}
+#omGate #omPassword::placeholder{font-size:1rem;letter-spacing:normal}
+#omGate #omRecovery{justify-self:start;font-size:.92rem}

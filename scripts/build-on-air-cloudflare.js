@@ -23,10 +23,11 @@ for(const admin of [false,true]){
    .replace(/ *<p id="omDemo"[^>]*>.*?<\/p>/,'')
    .replace('1 / 2 · 계정 확인','방송 관리')
    .replace('<label>이메일<input id="omEmail"','<label hidden>이메일<input disabled id="omEmail"')
-   .replace('<label>비밀번호<input id="omPassword"','<label>관리자 토큰<input id="omPassword"')
-   .replace('autocomplete="current-password"','autocomplete="off"')
-   .replace('다음 단계에서 Google OTP 앱의 6자리 코드를 입력합니다.','관리자 토큰을 입력하세요.')
-   .replace('id="omLogin" disabled>다음','id="omLogin" disabled>로그인');
+   .replace('<label>비밀번호<input id="omPassword"','<label>Google OTP 인증번호<input id="omPassword" inputmode="numeric" maxlength="6" pattern="[0-9]{6}"')
+   .replace('autocomplete="current-password"','autocomplete="one-time-code"')
+   .replace('다음 단계에서 Google OTP 앱의 6자리 코드를 입력합니다.','Google OTP 앱에 표시된 6자리를 입력하세요.')
+   .replace('id="omLogin" disabled>다음','id="omLogin" disabled>로그인')
+   .replace('</form>','<button type="button" class="oa-secondary" id="omRecovery">복구 코드 사용</button></form>');
  }
  if(admin)content=content.replace('30명 기준 예상 전송량','방송당 채팅 한도')
   .replace(/접속 인원은 계정 기준입니다\..*?제외합니다\./,'같은 브라우저의 여러 탭은 한 명으로 집계합니다. 새 방송을 시작하거나 예약하면 이전 채팅을 지웁니다.')

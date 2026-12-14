@@ -32,7 +32,7 @@ function socket(config,admin,hello,packet,disconnect){
  const pending=new Map();
  const timer=setTimeout(()=>ws.close(4000),10000);
  ws.onopen=()=>{
-  ws.send(JSON.stringify({type:'hello',...hello}));
+  ws.send(JSON.stringify({type:'hello',...hello}));hello=null;
   ping=setInterval(()=>{
    if(waiting)return ws.close(4000);
    if(ws.readyState===1){waiting=true;ws.send('ping');}
@@ -153,13 +153,34 @@ export function connectChat(config,callbacks){
  };
 }
 
+const adminKey='seeya-oa-admin-session-v1';
+export function savedSession(){
+ try{return sessionStorage.getItem(adminKey);}catch{return null;}
+}
+function remember(ticket){
+ try{if(ticket)sessionStorage.setItem(adminKey,ticket);else sessionStorage.removeItem(adminKey);}catch{}
+}
 export function setupGate(config,current){
  const local=endpoint(config)==='http://127.0.0.1:8794';
  $('omStep').textContent='Cloudflare · 방송 관리';
  $('omEmail').disabled=true;$('omEmail').parentElement.hidden=true;
  const input=$('omPassword');
- input.disabled=local;input.parentElement.hidden=local;input.parentElement.firstChild.textContent='관리자 토큰';
- $('omCredentials').querySelector('p').textContent=local?'이 컴퓨터의 테스트 방송만 관리합니다.':'관리자 토큰은 저장되지 않습니다. 연결이 종료되면 다시 입력해 주세요.';
+ const toggle=$('omRecovery'),help=$('omCredentials').querySelector('p');
+ input.disabled=local;input.parentElement.hidden=local;
+ if(local)help.textContent='이 컴퓨터의 테스트 방송만 관리합니다.';
+ else{
+  function mode(backup){
+   input.value='';input.type='password';input.dataset.mode=backup?'recovery':'otp';
+   input.parentElement.firstChild.textContent=backup?'일회용 복구 코드':'Google OTP 인증번호';
+   input.autocomplete='one-time-code';input.inputMode=backup?'text':'numeric';input.maxLength=backup?48:6;
+   if(backup)input.removeAttribute('pattern');else input.pattern='[0-9]{6}';
+   input.placeholder=backup?'등록할 때 받은 코드 한 개':'6자리';
+   toggle.textContent=backup?'Google OTP 사용':'복구 코드 사용';
+   help.textContent=backup?'각 복구 코드는 한 번만 사용할 수 있습니다.':'이 탭에서 최대 6시간 로그인됩니다. 5회 연속 오류 시 10분간 로그인이 제한됩니다.';
+   toggle.onclick=()=>{mode(!backup);$('omStatus').textContent='';input.focus();};
+  }
+  mode(false);
+ }
  $('omLogin').textContent=local?'로컬 관리자 열기':'로그인';
  $('omPin').onsubmit=async e=>{
   e.preventDefault();
@@ -167,20 +188,27 @@ export function setupGate(config,current){
   catch(err){$('omStatus').textContent=err.message;}
  };
 }
-export async function logoutAdmin(){}
-export function openManager(config,cb,token){
+export async function logoutAdmin(){remember(null);}
+export function openManager(config,cb,code){
  return new Promise((resolve,reject)=>{
-  let state,active=true;
-  const conn=socket(config,true,{token},p=>{
+  let state,active=true,expiry;
+  const credentials=code===undefined?{session:savedSession()}:{[$('omPassword').dataset.mode||'otp']:code};
+  const conn=socket(config,true,credentials,p=>{
    if(!active)return;
    if(p.type==='welcome'){
+    if(p.ticket){remember(p.ticket);delete p.ticket;}
+    if(p.until){
+     clearTimeout(expiry);
+     expiry=setTimeout(()=>{remember(null);conn.close();},Math.max(0,p.until-p.now));
+    }
     state=p;
     cb.offset(p.now-Date.now());cb.event(p.event);cb.messages(p.messages);cb.closed(p.closed);
     cb.blocks(p.blocks);cb.reports([p.reports]);cb.counts({room:p.total});
     $('omNotice').value=p.notice;
     resolve({
      authorized:true,email:'Cloudflare · 방송 관리자',
-     close(){active=false;conn.close();},
+     close(){active=false;clearTimeout(expiry);conn.close();},
+     async logout(){remember(null);await conn.call('logout').catch(()=>{});},
      edit:(command,revision)=>conn.call('edit',{command,revision}),
      remove:id=>conn.call('delete',{id}),block:(uid,enabled)=>conn.call('block',{uid,enabled}),
      clearChat:end=>conn.call('clear',{end}),setClosed:closed=>conn.call('lock',{closed}),
@@ -196,8 +224,16 @@ export function openManager(config,cb,token){
    else if(changeMessages(state,p)){cb.messages(state.messages);if(p.total)cb.counts({room:p.total});}
   },code=>{
    if(!active)return;
+   clearTimeout(expiry);
+   if(code===4007)remember(null);
    if(state)cb.revoked();
-   else reject(Error(code===4001?'관리자 토큰을 확인해 주세요.':'관리 서버에 연결하지 못했습니다.'));
+   else reject(Error(({
+    4001:'입력한 코드를 확인해 주세요.',
+    4005:'5회 연속 인증에 실패했습니다. 10분 후 다시 시도하세요.',
+    4006:'이미 사용한 코드입니다. 새 코드를 입력해 주세요.',
+    4007:'로그인이 만료되었습니다. 다시 로그인하세요.',
+    4008:'서버에 관리자 인증 설정이 필요합니다.'
+   })[code]||'관리 서버에 연결하지 못했습니다.'));
   });
  });
 }

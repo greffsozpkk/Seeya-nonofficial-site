@@ -150,4 +150,8 @@ html.oa-theater,html.oa-theater body{overflow:hidden;overscroll-behavior:none}
  .oa-theater .oa-join,.oa-theater .oa-compose{padding:7px 10px}
 }
 
+#omGate #omPassword[data-mode=otp]{font-size:1.35rem;letter-spacing:.3em;font-variant-numeric:tabular-nums}
+#omGate #omPassword::placeholder{font-size:1rem;letter-spacing:normal}
+#omGate #omRecovery{justify-self:start;font-size:.92rem}
+
 #oaNotice{padding:10px 14px;background:#fff0f4;color:#72284c;border-radius:10px;overflow-wrap:anywhere} #omPin{margin:1rem 0} #omGate [hidden]{display:none!important}

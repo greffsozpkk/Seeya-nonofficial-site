@@ -1,4 +1,4 @@
-import * as transport from './socket.js?v=0a39732da557';
+import * as transport from './socket.js?v=bd82c3a5aa5c';
 const {loginAdmin,logoutAdmin,openManager,verifyAdminEmail,enrollAdmin}=transport;
 const C=window.SeeyaOnAir,$=id=>document.getElementById(id),demo=document.body.dataset.screen==='on-air-test'&&new URLSearchParams(location.search).get('demo')==='1';
 let config,event=null,manager=null,offset=0,busy=false,closed=false,blocks={},messages=[],reports={},candidate=null,player=null,inspectGeneration=0,authGeneration=0,lastSlot='',timer;
@@ -136,7 +136,7 @@ async function authorize(token){
   event:receive,offset:v=>offset=v,closed:v=>{closed=v;renderModeration();},
   blocks:v=>{blocks=v;renderModeration();},messages:v=>{messages=v;renderModeration();},
   reports:v=>{reports=v;renderModeration();},error:e=>text('omStatus',errorText(e)),
-  revoked:()=>{authGeneration++;manager?.close();manager=null;gate('login');if(config.worker)transport.setupGate(config,()=>manager);text('omStatus','연결이 종료되었습니다. 다시 로그인하세요.');}
+  revoked:()=>{authGeneration++;manager?.close();manager=null;gate('login');if(config.worker)transport.setupGate(config,()=>manager);text('omStatus',config.worker&&transport.savedSession()?'연결이 끊겼습니다. 새로고침하면 다시 연결합니다.':'연결이 종료되었습니다. 다시 로그인하세요.');}
  },token);
  if(generation!==authGeneration){next.close?.();return;}
  if(!next.authorized){
@@ -190,7 +190,7 @@ $('omBack').onclick=()=>authenticate(async()=>{gate('login');await logoutAdmin(c
 $('omSend').onclick=()=>authenticate(async()=>{await verifyAdminEmail(config,true);text('omStatus','인증 메일을 보냈습니다. 받은편지함을 확인하세요.');});
 $('omVerified').onclick=()=>authenticate(async()=>{await verifyAdminEmail(config,false);await authorize();});
 $('omRecheck').onclick=()=>authenticate(authorize);
-$('omLogout').onclick=async()=>{manager?.close();manager=null;await logoutAdmin(config);location.reload();};
+$('omLogout').onclick=async()=>{await manager?.logout?.();manager?.close();manager=null;await logoutAdmin(config);location.reload();};
 $('omDetails').onsubmit=e=>{e.preventDefault();edit({type:'metadata',title:$('omTitle').value,description:$('omDescription').value});};
 $('omReservation').onsubmit=e=>{e.preventDefault();confirmAction('예약 저장','현재 편성을 새 예약으로 변경합니다.',()=>edit({type:'schedule',startsAt:Date.parse($('omStarts').value+':00+09:00'),minutes:Number($('omMinutes').value)}));};
 $('omStart').onclick=()=>{
@@ -206,7 +206,10 @@ $('omVideo').onsubmit=e=>{e.preventDefault();inspect();};$('omUrl').oninput=()=>
 $('omChatClosed').onclick=()=>moderate(()=>manager.setClosed(!closed));
 async function init(){try{config=await (await fetch('../config.json',{cache:'no-store'})).json();C.validate(config);
  if(demo){const {previewStore}=await import('./on-air-preview.js');$('omDemo').hidden=false;$('omGate').hidden=true;$('omWorkspace').hidden=false;$('omModeration').hidden=true;$('omLogout').hidden=true;$('omViewer').href='../?demo=1';manager=previewStore(config,{event:receive,...usageCallbacks},true);text('omAccount','로컬 편성 체험');text('omStatus','실제 방송에는 반영되지 않습니다.');}else {gate('login');$('omLogin').disabled=false;text('omStatus','');
-  if(config.worker)transport.setupGate(config,()=>manager);}
+  if(config.worker){
+   transport.setupGate(config,()=>manager);
+   if(!config.preview&&transport.savedSession())await authenticate(authorize);
+  }}
  timer=setInterval(()=>{if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
  }catch(e){text('omStatus',errorText(e));}}
 window.addEventListener('pagehide',()=>{authGeneration++;inspectGeneration++;clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});

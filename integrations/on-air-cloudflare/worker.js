@@ -1,4 +1,5 @@
 import { DurableObject } from 'cloudflare:workers';
+import {settings,initialAuth,proofFor,verify} from './auth.js';
 import Core from '../../src/shared/on-air.js';
 import defaults from '../../src/data/on-air-test.json';
 
@@ -30,6 +31,10 @@ export class ChatRoom extends DurableObject {
   this.sql.exec('CREATE TABLE IF NOT EXISTS room (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS chat (slot INTEGER PRIMARY KEY, seq INTEGER, data TEXT)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS flags (id TEXT PRIMARY KEY, data TEXT)');
+  this.sql.exec('CREATE TABLE IF NOT EXISTS admin_auth (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
+  this.config=settings(env.ADMIN_OTP);
+  const previous=JSON.parse(this.rows('SELECT data FROM admin_auth WHERE id=1')[0]?.data||'null');
+  this.auth=previous&&previous.id===this.config?.id?previous:initialAuth(this.config?.id);
   this.state=JSON.parse(this.rows('SELECT data FROM room WHERE id=1')[0]?.data||'{"event":null}');
   const history=this.rows('SELECT seq,data FROM chat ORDER BY seq');
   this.total=history.at(-1)?.seq||0;
@@ -42,6 +47,7 @@ export class ChatRoom extends DurableObject {
    if(c?.ready)this.clients.set(ws,c);
    else ws.close(4000,'reconnect');
   }
+  this.prune();
   ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping','pong'));
  }
  rows(q,...args){return this.sql.exec(q,...args).toArray();}
@@ -49,28 +55,41 @@ export class ChatRoom extends DurableObject {
   this.state.blocks=[...this.blocks];
   this.sql.exec('INSERT OR REPLACE INTO room VALUES(1,?)',JSON.stringify(this.state));
  }
+ saveAuth(){
+  this.sql.exec('INSERT OR REPLACE INTO admin_auth VALUES (1,?)',JSON.stringify(this.auth));
+ }
+ prune(){
+  const now=Date.now();
+  for(const [ws,c] of this.clients){
+   if(!c.ready||c.role!=='admin'||(c.local&&this.env.LOCAL_DEMO==='1'))continue;
+   if(this.config&&c.epoch===this.config.id&&this.auth.sessions.some(s=>s.hash===c.hash&&s.until>now))continue;
+   this.clients.delete(ws);ws.close(4007,'expired');
+  }
+ }
  get event(){return this.state.event;}
  get live(){return this.event && Date.now()>=this.event.startsAt && Date.now()<this.event.endsAt;}
  get visible(){return this.messages.filter(Boolean);}
  get viewers(){return [...this.clients.values()].filter(c=>c.role==='viewer');}
  broadcast(packet,admins=false){
+  this.prune();
   for(const [ws,c] of this.clients) if(c.ready&&(!admins||c.role==='admin'))send(ws,packet);
  }
  presence(){
   const viewers=this.viewers.filter(c=>c.ready);
   this.broadcast({type:'online',count:new Set(viewers.map(c=>c.uid)).size,tabs:viewers.length});
  }
- snapshot(ws,c){
+ snapshot(ws,c,ticket){
   const admin=c.role==='admin';
   send(ws,{type:'welcome',event:this.event,now:Date.now(),uid:c.uid,muted:this.blocks.has(c.uid),
    closed:!!this.state.closed,notice:this.state.notice||'',messages:admin||this.live?this.visible:[],
-   ...(admin?{blocks:Object.fromEntries([...this.blocks].map(id=>[id,true])),reports:this.reports,total:this.total}:{})});
+   ...(admin?{ticket,until:c.until,blocks:Object.fromEntries([...this.blocks].map(id=>[id,true])),reports:this.reports,total:this.total}:{})});
  }
  fetch(request){
   const url=new URL(request.url);
   if(url.pathname==='/schedule')return Response.json({event:this.event,now:Date.now()},{headers:{
    'Cache-Control':'no-store','Access-Control-Allow-Origin':request.headers.get('Origin'),'Vary':'Origin'
   }});
+  this.prune();
   const admin=url.pathname==='/manage';
   const [client,ws]=Object.values(new WebSocketPair());
   this.ctx.acceptWebSocket(ws);
@@ -86,11 +105,19 @@ export class ChatRoom extends DurableObject {
   return new Response(null,{status:101,webSocket:client});
  }
  async hello(ws,c,p){
+  let ticket;
   if(c.role==='admin'){
-   const key=this.env.ADMIN_TOKEN, bytes=new TextEncoder();
-   const a=bytes.encode(key||''), b=bytes.encode(p.token||'');
-   if(!c.local&&(!key||key.length<32||a.length!==b.length||!crypto.subtle.timingSafeEqual(a,b))){
-    ws.close(4001,'unauthorized');return;
+   if(!c.local){
+    if(!this.config)return ws.close(4008,'unavailable');
+    if(this.auth.locked>Date.now()&&typeof p.session!=='string')return ws.close(4005,'locked');
+    const proof=await proofFor(this.config,p,Date.now());
+    if(!open(ws)||!this.clients.has(ws))return;
+    const session=verify(this.auth,proof,Date.now());
+    if(!('resume' in proof)&&session.error!==4006)this.saveAuth();
+    if(session.error)return ws.close(session.error,'denied');
+    c.epoch=this.config.id;c.hash=session.hash;c.until=session.until;
+    ticket=proof.ticket;
+    this.prune();
    }
    c.uid='admin';
   }else{
@@ -101,7 +128,7 @@ export class ChatRoom extends DurableObject {
   }
   clearTimeout(this.deadlines.get(ws));this.deadlines.delete(ws);
   c.ready=true;ws.serializeAttachment(c);
-  this.snapshot(ws,c);this.presence();
+  this.snapshot(ws,c,ticket);this.presence();
  }
  name(c,raw){
   const base=raw.trim().normalize('NFC'),key=normalize(base);
@@ -155,6 +182,7 @@ export class ChatRoom extends DurableObject {
   }
  }
  sync(){
+  this.prune();
   for(const [ws,c] of this.clients)if(c.ready){
    this.snapshot(ws,c);
    if(c.role==='viewer'&&!Core.inWindow(this.event,Date.now()))ws.close(4004,'outside');
@@ -220,6 +248,8 @@ export class ChatRoom extends DurableObject {
   }
  }
  async webSocketMessage(ws,raw){
+  this.prune();
+  if(!this.clients.has(ws))return;
   const c=this.clients.get(ws);
   if(!c||typeof raw!=='string'||raw.length>4096)return ws.close(4002,'invalid');
   let p;
@@ -232,6 +262,11 @@ export class ChatRoom extends DurableObject {
    }
    if(!Number.isSafeInteger(p.req))return ws.close(4002,'invalid');
    let nickname;
+   if(c.role==='admin'&&p.type==='logout'){
+    this.auth.sessions=this.auth.sessions.filter(s=>s.hash!==c.hash);
+    if(!c.local)this.saveAuth();
+    send(ws,{type:'ack',req:p.req});this.prune();return;
+   }
    if(c.role==='admin')await this.manage(p);
    else nickname=this.chat(ws,c,p);
    send(ws,{type:'ack',req:p.req,nickname});

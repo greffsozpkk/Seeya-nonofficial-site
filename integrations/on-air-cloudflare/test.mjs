@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-import {randomUUID} from 'node:crypto';
+import {totp,verify,initialAuth,settings} from './auth.js';
+import {randomUUID,createHash,createHmac} from 'node:crypto';
 const require=createRequire(import.meta.url);
 const wrangler=require.resolve('wrangler/package.json',{paths:['.','../push-test']});
 const {Miniflare,convertV4MiniflareOptions}=createRequire(wrangler)('miniflare');
@@ -9,9 +10,14 @@ const {buildSync}=createRequire(wrangler)('esbuild');
 const script=buildSync({entryPoints:['worker.js'],platform:'neutral',bundle:true,format:'esm',external:['cloudflare:workers'],write:false}).outputFiles[0].text;
 const origin='https://seeya-fanpage.com',base='https://unit.test';
 test('room permissions, schedule, moderation, data retention and reconnect',async t=>{
- const token=randomUUID();
+ const secret='GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ';
+ const backups=Array.from({length:5},()=>randomUUID().replaceAll('-',''));
+ const config={secret,id:randomUUID().replaceAll('-',''),backups:backups.map(x=>createHash('sha256').update(x).digest('hex'))};
+ const counter=Buffer.alloc(8);counter.writeBigUInt64BE(BigInt(Math.floor(Date.now()/30000)));
+ const mac=createHmac('sha1','12345678901234567890').update(counter).digest();
+ const otp=String((mac.readUInt32BE(mac[19]&15)&0x7fffffff)%1000000).padStart(6,'0');
  const mf=new Miniflare(convertV4MiniflareOptions({workers:[{name:"room",modules:true,script,compatibilityDate:'2026-10-01',
-  bindings:{ADMIN_TOKEN:token},durableObjects:{CHAT_ROOM:{className:'ChatRoom',useSQLite:true}}}]}));
+  bindings:{ADMIN_OTP:JSON.stringify(config)},durableObjects:{CHAT_ROOM:{className:'ChatRoom',useSQLite:true}}}]}));
  t.after(()=>mf.dispose());
  const request=(path,site=origin)=>mf.dispatchFetch(base+path,{headers:{Origin:site,...(path==='/schedule'?{}:{Upgrade:'websocket'})}});
  assert.equal((await request('/schedule','https://other.example')).status,403);
@@ -40,11 +46,23 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  }
  const closed=await socket('/socket');await closed.next('outside');
  const wrong=await socket('/manage',{token:randomUUID()});assert.equal((await wrong.next('closed')).code,4001);
- const m=await socket('/manage',{token});await m.next('welcome');
+ const login=await socket('/manage',{otp});
+ const {ticket,until,now}=await login.next('welcome');
+ assert.equal(until-now<=21600000,true);assert.equal(ticket.length,64);
+ login.ws.close();
+ const denied=async (input,code)=>assert.equal((await (await socket('/manage',input)).next('closed')).code,code);
+ await denied({otp},4006);
+ const recovery=backups[0],backup=await socket('/manage',{recovery});
+ const old=(await backup.next('welcome')).ticket;
+ assert.equal((await backup.call('logout')).type,'ack');
+ await denied({recovery},4006);await denied({session:old},4007);
+ const m=await socket('/manage',{session:ticket});assert.equal((await m.next('welcome')).until,until);
+ for(let i=0;i<5;i++)await denied({recovery:'bad'},i===4?4005:4001);
+ await denied({recovery:backups[1]},4005);
  assert.equal((await m.call('edit',{revision:0,command:{type:'start',minutes:120}})).type,'ack');
  const start=(await m.next('welcome')).event.startsAt;
  const client=randomUUID(),a=await socket('/socket',{client}),b=await socket('/socket',{client:randomUUID()});
- const me=await a.next('welcome');assert.equal(me.blocks,undefined);await b.next('welcome');
+ const me=await a.next('welcome');assert.equal(me.blocks,undefined);assert.equal(me.ticket,undefined);assert.equal(me.until,undefined);await b.next('welcome');
  a.ws.send('ping');await a.next('pong');
  const say=(text,nickname='봄날')=>a.call('chat',{start,text,nickname});
  assert.equal((await a.call('edit',{command:{type:'stop'}})).type,'error');
@@ -64,4 +82,17 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  assert.equal((await m.call('clear',{end})).type,'ack');
  const empty=await m.next('welcome');assert.equal(empty.total,0);assert.deepEqual(empty.reports,{});
  for(const s of [a,b,again,m])s.ws.close();
+});
+
+test('RFC 6238 six digits, timed lockout and absolute session lifetime',async()=>{
+ assert.equal(settings('bad'),null);
+ assert.equal(await totp('GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ',1),'287082');
+ const state=initialAuth('test');
+ for(let i=0;i<5;i++)verify(state,{},0);
+ const proof={step:5,hash:'xyz'};
+ assert.equal(verify(state,proof,599999).error,4005);
+ const s=verify(state,proof,600000);
+ assert.equal(s.until,22200000);
+ assert.equal(verify(state,{resume:'xyz'},s.until-1).until,s.until);
+ assert.equal(verify(state,{resume:'xyz'},s.until).error,4007);
 });

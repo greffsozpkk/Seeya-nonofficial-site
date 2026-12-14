@@ -1,4 +1,4 @@
-import * as transport from './socket.js?v=0a39732da557';
+import * as transport from './socket.js?v=bd82c3a5aa5c';
 const {loadEvent,watchEvent}=transport;
 const localTest=document.body.dataset.screen==='on-air-test';
 const Core=window.SeeyaOnAir,$=id=>document.getElementById(id),root=$('onAir');
