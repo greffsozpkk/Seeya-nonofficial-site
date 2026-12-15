@@ -131,50 +131,64 @@
       "pubDate": "2026-12-15T00:06:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfR2VEd0lBRHJGNHVQY1h3S0JEMkhoVW9xN0ZvTjZNdzFSSW5oTFlablhibXpmbkhlVmpEdldkdWNMYzZOZmZ0RDZrd3BoR0I2Um1oVEpQOUd3QkxPQ1NCUm94dGRRZw?oc=5",
       "description": "손승연·이보람·효정 등 12인 출격…‘식스 더 뮤지컬’ 오늘(15일) 개막 싱글리스트"
+    },
+    {
+      "title": "이보람, ‘식스 더 뮤지컬’ 시모어로 무대 복귀 예고…연습실 인증 - 톱스타뉴스",
+      "source": "톱스타뉴스",
+      "pubDate": "2026-11-13T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnaHRmUnloM3VULWNkbm16b2NpTUpiRC1UU2tnTzZMeDJLNjJZb0dmdWNaN2lpT3lhX2RDNFhDY25BN2JaaW5vTkRDaFI4QlFTakl4TGEyeWp3cE45TzhUd2p2a19RX1dwY0VKOTVxT2tPUQ?oc=5",
+      "description": "이보람, ‘식스 더 뮤지컬’ 시모어로 무대 복귀 예고…연습실 인증 톱스타뉴스"
+    },
+    {
+      "title": "이보람, 11월 2일 '당신을 위하여' 발매 - 내외뉴스통신",
+      "source": "내외뉴스통신",
+      "pubDate": "2026-11-02T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wM1BWVGdrSDlpb3VldlN6QzJ2VzljTzlLelVFaU9DLWV4WGVjWUxrdk8tQmRpelF2Q0JvNnJUUjVEekZrWVg5d2FvNnN5dFkwY2RMVnRnUUJTcXBKaEdvdmpZd0xvUVdFcGEw0gFvQVVfeXFMUDlKMDRPQTBtZWxDVmNKUW1MTnJLRlk4WmFCR0tZSFQzOUxFYmNfSEhfU2dySlc2TF96eHAwd2VWdlRwNm5CQUttV004ZHFFY1p0QTBZRS1IX0xLNmVKSW1yQklGaDMtTF82Wl9jN0VN?oc=5",
+      "description": "이보람, 11월 2일 '당신을 위하여' 발매 내외뉴스통신"
     }
   ],
-  "updatedAt": "2026-12-15T13:50:51.596078+00:00",
-  "lastCheckedAt": "2026-12-15T13:50:51.596078+00:00",
+  "updatedAt": "2026-12-15T14:10:44.348843+00:00",
+  "lastCheckedAt": "2026-12-15T14:10:44.348843+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-15T13:50:51.596078+00:00",
-    "남규리": "2026-12-15T13:50:51.596078+00:00",
-    "김연지": "2026-12-15T13:50:51.596078+00:00",
-    "이보람": "2026-12-15T13:50:51.596078+00:00"
+    "씨야": "2026-12-15T14:10:44.348843+00:00",
+    "남규리": "2026-12-15T14:10:44.348843+00:00",
+    "김연지": "2026-12-15T14:10:44.348843+00:00",
+    "이보람": "2026-12-15T14:10:44.348843+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-14T15:51:19.557828+00:00",
     "남규리": "2026-12-14T03:49:55.135659+00:00",
-    "이보람": "2026-12-15T01:56:51.885711+00:00",
+    "이보람": "2026-12-15T14:10:44.348843+00:00",
     "김연지": "2026-12-10T22:52:42.893531+00:00"
   },
   "categoryStatus": {
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 76,
+      "accepted": 78,
       "changed": false,
       "status": "unchanged"
     },
     "남규리": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 116,
+      "accepted": 114,
       "changed": false,
       "status": "unchanged"
     },
     "김연지": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 10,
+      "accepted": 9,
       "changed": false,
       "status": "unchanged"
     },
     "이보람": {
       "queries": 4,
       "succeeded": 4,
-      "accepted": 39,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 35,
+      "changed": true,
+      "status": "changed"
     }
   }
 }
