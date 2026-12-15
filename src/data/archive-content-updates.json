@@ -18311,5 +18311,408 @@
         }
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-15-mbc-sangam-six-opening",
+    "checkedAt": "2026-12-15",
+    "additions": [
+      {
+        "id": "20261215-gyuri-first-snow-slay",
+        "date": "2026-12-15",
+        "addedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "title": "남규리 · 슬레이(SLAY)와 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 슬레이 챌린지",
+          "url": "https://www.youtube.com/watch?v=lFQs1eJ6le4",
+          "publishedDate": "2026-12-15"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 슬레이 챌린지",
+            "url": "https://www.instagram.com/reel/Dg9qEyhsUlC/",
+            "publishedDate": "2026-12-15"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 슬레이(SLAY)가 함께한 「첫눈이 뭐길래」 챌린지입니다. 같은 날 공개된 쇼츠와 릴스를 모았습니다."
+      },
+      {
+        "id": "20261215-boram-six-opening-sale",
+        "date": "2026-12-15",
+        "addedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "title": "이보람 · 식스 더 뮤지컬 개막 기념 타임세일",
+        "program": "식스 더 뮤지컬",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 개막 기념 타임세일",
+          "url": "https://www.instagram.com/p/Dg8v5WMzwPa/",
+          "publishedDate": "2026-12-15"
+        },
+        "additionalSources": [
+          {
+            "label": "NOL티켓 · 식스 더 뮤지컬 예매",
+            "url": "https://nol.yanolja.com/ticket/products/26016751"
+          },
+          {
+            "label": "YES24 · 식스 더 뮤지컬 예매",
+            "url": "https://ticket.yes24.com/perf/60484"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "tags": [
+          "2026"
+        ],
+        "note": "12월 15일 오전 10시부터 18일 오후 11시 59분까지 예매할 수 있습니다. 12월 15일~1월 10일 공연이 대상이며 전석 35% 할인, 1인 4매까지입니다. 다른 할인과 중복 적용되지 않습니다. 이보람 출연 회차는 캐스팅표를 확인해 주세요.",
+        "endDate": "2026-12-18",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "booking",
+          "time": "10:00",
+          "endTime": "23:59",
+          "boundariesOnly": true,
+          "timeLabel": "할인 예매 시작·마감"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/Dg8v5WMzwPa/"
+        }
+      },
+      {
+        "id": "20261215-boram-six-review-event",
+        "date": "2026-12-15",
+        "addedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "title": "이보람 · 식스 더 뮤지컬 관람 후기 이벤트",
+        "program": "식스 더 뮤지컬",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 인스타그램 관람 후기 이벤트",
+          "url": "https://www.instagram.com/p/Dg852fmT7SN/",
+          "publishedDate": "2026-12-15"
+        },
+        "additionalSources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · YES24 관람 후기 이벤트",
+            "url": "https://www.instagram.com/p/Dg85l08TZzq/",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "YES24 · 식스 더 뮤지컬 예매",
+            "url": "https://ticket.yes24.com/perf/60484"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "tags": [
+          "2026"
+        ],
+        "note": "12월 15일부터 1월 17일까지 「식스 더 뮤지컬」 관람 후기를 남기면 추첨을 통해 전 캐스트 친필 사인 프로그램북을 증정합니다. 인스타그램은 지정 해시태그를 포함한 후기와 공식 게시물에 참여 완료 댓글을 남기는 방식입니다. YES24는 예매 페이지에 후기를 작성합니다.\nYES24는 1월 19일에 5명, 인스타그램은 1월 20일에 3명을 발표합니다.",
+        "endDate": "2027-01-17",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "performance",
+          "boundariesOnly": true,
+          "timeLabel": "후기 접수 시작·마감 · 마감 시각 미공지"
+        },
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/Dg852fmT7SN/"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261215-gyuri-mbc-noon",
+        "sources": [
+          {
+            "label": "MBC ALLIVE · 남규리 「첫눈이 뭐길래」 라이브",
+            "url": "https://www.youtube.com/watch?v=iT97jSOCMxM",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 · 김윤주와 남규리의 정희 라이브 하이라이트 (36분 4초)",
+            "url": "https://www.youtube.com/watch?v=xNY3GJM-BeU",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "정오의 희망곡 공식 · 김윤주와 남규리의 방송 사진",
+            "url": "https://www.instagram.com/p/Dg9VvPTkvYo/",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 김윤주와 남규리의 첫인상",
+            "url": "https://www.youtube.com/watch?v=NMPSI1zpxZY",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 스페셜 DJ 도전기",
+            "url": "https://www.youtube.com/watch?v=fi7YgX3YM3A",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 김윤주가 본 남규리",
+            "url": "https://www.youtube.com/watch?v=BXsOtsqwKJ8",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 동갑내기 두 사람",
+            "url": "https://www.youtube.com/watch?v=C7IVnXW-m8U",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 두 대표님의 정산 이야기",
+            "url": "https://www.youtube.com/watch?v=qAuNQx_YbZM",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 남규리와 권정열의 인연",
+            "url": "https://www.youtube.com/watch?v=FBB5HklkLG4",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 신용재에게 건 전화",
+            "url": "https://www.youtube.com/watch?v=xnsbo1DC8a4",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "MBC 라디오 쇼츠 · 깻잎 논쟁과 연애 상담",
+            "url": "https://www.youtube.com/watch?v=oak_rL6vops",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "정오의 희망곡 공식 · 12월 14~20일 게스트",
+            "url": "https://www.instagram.com/p/Dg4R_qdkiWk/",
+            "publishedDate": "2026-12-13"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/Dg4R_qdkiWk/",
+          "expected": {
+            "title": "남규리 · 정오의 희망곡 · 보이는 라디오",
+            "source": {
+              "label": "정오의 희망곡 공식 · 12월 14~20일 게스트",
+              "url": "https://www.instagram.com/p/Dg4R_qdkiWk/",
+              "publishedDate": "2026-12-13"
+            },
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "songs": [],
+            "homeActions": {
+              "notice": "https://www.instagram.com/p/Dg4R_qdkiWk/"
+            },
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "12:00",
+              "endTime": "14:00",
+              "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
+            },
+            "note": "스페셜 DJ 김윤주가 진행하는 화요일 보이는 라디오에 남규리가 출연합니다. 낮 12시는 프로그램 시작 시각이며 남규리의 개별 출연 시각은 별도 공지되지 않았습니다."
+          },
+          "values": {
+            "title": "남규리 · 정오의 희망곡 「라이브 온 에어」",
+            "source": {
+              "label": "MBC 라디오 · 남규리 출연분 전체 다시보기 (1시간 10초)",
+              "url": "https://www.youtube.com/watch?v=S3HAEGyX0Jo",
+              "publishedDate": "2026-12-15"
+            },
+            "status": "available",
+            "eventState": "completed",
+            "tags": [
+              "2026",
+              "보이는 라디오"
+            ],
+            "songs": [
+              "첫눈이 뭐길래"
+            ],
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=S3HAEGyX0Jo"
+            },
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "12:00",
+              "endTime": "14:00",
+              "timeLabel": "정오의 희망곡 전체 방송 시간 · 남규리는 13시대 출연"
+            },
+            "note": "스페셜 DJ 김윤주가 진행한 MBC FM4U 「정오의 희망곡」에서 남규리가 신곡 「첫눈이 뭐길래」를 라이브로 불렀습니다. 정오부터 2시까지 방송된 프로그램 중 1시대 남규리 출연분을 다시 볼 수 있습니다. 하이라이트 영상에서는 23분 17초부터 라이브가 시작됩니다."
+          }
+        }
+      },
+      {
+        "id": "20261214-gyuri-weekly-sangam",
+        "sources": [
+          {
+            "label": "스포티비뉴스 · 남규리가 말하는 ‘밥보다 술’의 의미 (28분 10초)",
+            "url": "https://www.youtube.com/watch?v=Cy_JFtedmQg",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "다음 연예 · 위클리상암 12월 14일 초대석 안내",
+            "url": "https://issue.daum.net/entertain/weekly-sangam"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://issue.daum.net/entertain/weekly-sangam",
+          "expected": {
+            "source": {
+              "label": "다음 연예 · 위클리상암 12월 14일 초대석 안내",
+              "url": "https://issue.daum.net/entertain/weekly-sangam"
+            },
+            "status": "documented"
+          },
+          "values": {
+            "source": {
+              "label": "스포티비뉴스 · 씨야 재결합 뒷이야기 (24분 52초)",
+              "url": "https://www.youtube.com/watch?v=e1vREttKhAo",
+              "publishedDate": "2026-12-15"
+            },
+            "status": "available",
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=e1vREttKhAo"
+            }
+          }
+        },
+        "noteAppend": "12월 15일 공개된 초대석 영상 두 편에서 씨야의 재결합 과정과 남규리의 솔로 활동, 귤멍 이야기를 들을 수 있습니다."
+      },
+      {
+        "id": "20261214-gyuri-first-snow-song-haye",
+        "sources": [
+          {
+            "label": "송하예 인스타그램 · 남규리와 함께한 사진",
+            "url": "https://www.instagram.com/p/Dg7TIgsH-5O/",
+            "publishedDate": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "20261213-yeonji-seomyeon-82mind",
+        "sources": [
+          {
+            "label": "급한마음탕수육 · 김연지가 산타에게 바라는 것",
+            "url": "https://www.instagram.com/reel/Dg9qrjWxtLZ/",
+            "publishedDate": "2026-12-15"
+          }
+        ],
+        "noteAppend": "15일에는 크리스마스에 산타에게 바라는 것을 묻는 후속 영상이 공개됐습니다."
+      },
+      {
+        "id": "20261211-gyuri-gangnam-art-coex-1700",
+        "sources": [
+          {
+            "label": "supershinstudio · 「첫눈이 뭐길래」 직캠 ① (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=y6IjCM5hBlg",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "supershinstudio · 「첫눈이 뭐길래」 직캠 ② (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=rw_Yg6c7LKo",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "supershinstudio · 「첫눈이 뭐길래」 직캠 ③ (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=t3xLhoi_kBY",
+            "publishedDate": "2026-12-12"
+          },
+          {
+            "label": "짹짹이 · 「첫눈이 뭐길래」 직캠 ① (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=ImHizTZuFbo",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "짹짹이 · 「첫눈이 뭐길래」 직캠 ② (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=JZhJErO5Cx4",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "짹짹이 · 「첫눈이 뭐길래」 직캠 ③ (회차 미확인)",
+            "url": "https://www.youtube.com/watch?v=Y4ozQ8hzarE",
+            "publishedDate": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "id": "20261215-boram-six-season",
+        "sources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · MD 목록과 판매 시간",
+            "url": "https://www.instagram.com/p/Dg9jKp7E4d2/",
+            "publishedDate": "2026-12-15"
+          },
+          {
+            "label": "식스 더 뮤지컬 공식 · 해외 출연진의 한국 공연 개막 축하 영상",
+            "url": "https://www.instagram.com/reel/Dg9qEzYhZsH/",
+            "publishedDate": "2026-12-15"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=yc-qBUdIMqI",
+          "expected": {
+            "title": "이보람 · 식스 더 뮤지컬 · 시모어 역 출연 예정",
+            "tags": [
+              "뮤지컬",
+              "식스",
+              "시모어",
+              "예정"
+            ],
+            "eventState": "scheduled"
+          },
+          "values": {
+            "title": "이보람 · 식스 더 뮤지컬 한국 공연 개막 · 시모어 역",
+            "tags": [
+              "뮤지컬",
+              "식스",
+              "시모어"
+            ],
+            "eventState": "completed"
+          }
+        },
+        "noteAppend": "한국 공연은 12월 15일 개막했습니다. 이보람의 첫 출연은 12월 16일 오후 8시입니다."
+      }
+    ],
+    "separateOccurrences": [
+      "20261215-boram-six-opening-sale",
+      "20261215-boram-six-review-event"
+    ]
   }
 ]
