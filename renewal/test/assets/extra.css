@@ -23,6 +23,7 @@
 .sa-fan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-5)}
 .fan-photo-card{border:1px solid var(--line);border-radius:var(--radius-md);padding:var(--space-4);min-width:0;overflow:hidden;background:var(--surface)}
 .fan-photo-card h3{font-size:var(--type-item);margin:0}.fan-photo-date,.fan-photo-credit{font-size:var(--type-caption);color:var(--ink-muted)}
+.sa-embed-failed .fan-photo-embed{display:none}
 .fan-photo-embed{min-height:380px;overflow:hidden;border-radius:var(--radius-sm);background:var(--surface-soft)}
 .fan-photo-embed blockquote{margin:0;padding:var(--space-5)}.fan-photo-embed iframe,.fan-photo-embed .instagram-media{min-width:0!important;max-width:100%!important;width:100%!important}
 .fan-photo-credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-3);margin-top:var(--space-4)}.fan-photo-credit a{color:var(--plum)}.fan-photo-credit span{display:block}

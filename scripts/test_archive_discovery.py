@@ -24,7 +24,7 @@ def record(url='https://youtube.com/watch?v=abcdefghijk&t=4'):
 
 class DiscoveryTests(unittest.TestCase):
     def test_boram_homonym_ost_is_excluded(self):
-        for title in ['이보람 욕망의 덫 OST 발매', '이보람 가지 마 이렇게 가지 마']:
+        for title in ['이보람 본능적인 그대 OST', '이보람 사랑한다는 말로도 채울 수 없던 우리', '이보람 욕망의 덫 OST 발매', '이보람 가지 마 이렇게 가지 마']:
             self.assertIsNone(d.classify(video(title=title)))
         self.assertIsNotNone(d.classify(video(title='씨야 이보람 빛의 반대편에서')))
 

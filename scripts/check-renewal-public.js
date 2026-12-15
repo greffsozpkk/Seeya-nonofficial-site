@@ -15,6 +15,7 @@ for(const file of [...release.pages,...release.runtime]){
   assert.equal((html.match(/<dl class="sa-home-days"/g)||[]).length,1,file+' shared day counters');
   assert(html.includes('sa-topbar sa-topbar--with-days'),file+' counter header layout');
   assert(!/<meta name="robots" content="noindex/.test(html),file+' incorrectly hidden from search');
+  assert(!/<h2[^>]*(sa-nav-group|sa-sidebar-title|menu-title)/.test(html),file+' navigation pollutes headings');
   assert(html.includes('rel="canonical"'),file+' missing canonical');
   assert.equal((html.match(/class="sa-preview-footer sa-site-footer"/g)||[]).length,file==='index.html'?1:0,file+' footer visibility');
  }else assert(!html.includes('googletagmanager')&&!html.includes('/assets/analytics.js'),file+' duplicate analytics');
@@ -41,5 +42,27 @@ assert(worker.includes('cache.match(asset)'),'Query-versioned offline assets mus
 assert(read('assets/renewal/play-client.js').includes('u.search=location.search;u.hash=location.hash'),'Shared results must reach game runtime');
 assert(read('assets/renewal/letters-client.js').includes('fa11e77e-'),'Public letter IDs must be preserved');
 assert(read('home/test/index.html').includes('noindex,nofollow'),'Preview must remain private from search indexing');
+const archive=JSON.parse(read('archive/index.html').match(/id="renewal-page-data"[^>]*>([\s\S]*?)<\/script>/)[1]);
+const model=require('../src/renewal/model');
+for(const row of archive.details){
+ const key=model.archiveType(row.type);
+ assert(key!=='all'&&Object.hasOwn(model.types,key),'Unfilterable archive type: '+row.type+' on '+row.id);
+}
+for(const type of ['video','etc']){
+ const matches=archive.rows.filter(r=>r.type===type||(type==='etc'&&r.type==='other'));
+ assert.equal(model.archiveFilter(archive.rows,{type}).total,matches.length);
+ assert(matches.every(r=>model.recordRows([r]).includes('>'+model.types[type]+'</span>')));
+}
+const featured=[...read('index.html').matchAll(/<p class="sa-eyebrow">([^<]+)<\/p><h3>([^<]+)<\/h3><p class="sa-meta">(\d{4}\.\d\d\.\d\d)<\/p>/g)];
+assert.equal(featured.length,3);
+for(const [,name,title,date] of featured){
+ assert(read('music/index.html').includes('>'+name+' · '+date+'</p><h3>'+title+'</h3>'),name+' music mismatch');
+ const member=read('members/index.html').split('>'+name+'</h2>')[1]?.split('</article>')[0]||'';
+ assert(member.includes('<dd>'+title+'<small>'+date+'</small>'),name+' profile mismatch');
+}
+assert(!read('members/index.html').includes('사랑한다는 말로도 채울 수 없던 우리'));
+const fans=read('gallery/fans/index.html');
+assert.equal((fans.match(/class="fan-photo-credit"/g)||[]).length,6);
+assert(fans.includes('원본 게시물 보기'));
 require('./check-deployment');
 console.log(`PASS public renewal: ${release.pages.length} pages, ${release.runtime.length} original game runtimes, local links/assets, home-only footer, public data, share URLs and offline diary.`);

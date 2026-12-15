@@ -6,6 +6,9 @@ from news_filter import relevant_news, POLICY
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = [
+    ('이보람', '이보람, ‘본능적인 그대’ OST 발매', '', False),
+    ('씨야', '이보람 사랑한다는 말로도 채울 수 없던 우리 발매', '', False),
+    ('이보람', '이보람 (씨야) 빛의 반대편에서 발매', '', True),
     ('이보람', '이보람 욕망의 덫 OST 발매', '', False),
     ('이보람', '이보람, 가지 마 이렇게 가지 마 공개', '', False),
     ('씨야', '씨야 이보람 욕망의 덫 OST 발매', '', False),

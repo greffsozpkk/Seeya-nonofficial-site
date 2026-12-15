@@ -173,7 +173,7 @@ body[data-screen="diary"] .pp-pagination {padding-top:var(--space-4);}
 }
 
 /* Home feature and community cards share the available width without an empty slot. */
-.sa-sidebar-title {margin:0;padding:var(--space-3) var(--space-2);font-size:var(--type-item);color:var(--ink);flex-shrink:0;}
+.sa-sidebar-title {font-weight:700;margin:0;padding:var(--space-3) var(--space-2);font-size:var(--type-item);color:var(--ink);flex-shrink:0;}
 .sa-home-magazine {grid-template-columns:100px minmax(0,1fr);background:var(--surface-soft);gap:var(--space-6);}
 .sa-home-magazine h3 {font-size:var(--type-section-sm);}
 .sa-home-guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5);}

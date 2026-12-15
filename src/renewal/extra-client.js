@@ -6,6 +6,14 @@ let page=1,member='',sort='newest';
 function pager(total,size){const count=Math.max(1,Math.ceil(total/size));page=Math.max(1,Math.min(page,count));$('extra-count').textContent=`${total.toLocaleString('ko-KR')}개 · ${page} / ${count} 페이지`;$('extra-pages').innerHTML=pagination(page,count);return (page-1)*size;}
 let characters=screen==='gallery'&&new URL(location.href).searchParams.get('tab')==='characters';
 let galleryRows=[];
+function fanEmbedFailed(){
+ $('fan-embed-notice').hidden=false;
+ $('extra-results').classList.add('sa-embed-failed');
+}
+function renderFanEmbeds(){
+ if(!window.instgrm?.Embeds?.process)return;
+ try{window.instgrm.Embeds.process();}catch{fanEmbedFailed();}
+}
 function draw(){
  if(screen==='news'){
   const all=member?data.groups[member]:Object.values(data.groups).flat(),seen=new Set(),rows=all.filter(r=>{const k=r.link||r.title;if(seen.has(k))return false;seen.add(k);return true;}).sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate));
@@ -16,14 +24,18 @@ function draw(){
   const start=pager(galleryRows.length,8);$('extra-results').innerHTML=galleryRows.slice(start,start+8).map((p,i)=>`<article class="sa-photo-card"><button class="sa-photo-button" data-photo="${start+i}"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></button><h3>${esc(p.title)}</h3><p class="sa-meta">${esc(p.date||p.member||'씨야')}</p></article>`).join('')||UI.empty('등록된 사진이 없어요','다른 목록을 살펴보세요.','사진 목록 보기');
  }
  if(screen==='fans'){
-  const {cards}=require('../shared/fan-gallery'),rows=data.posts.filter(p=>!member||p.label===member||p.label.includes(member));const start=pager(rows.length,6);$('extra-results').innerHTML=rows.length?cards(rows.slice(start,start+6)):UI.empty();window.instgrm?.Embeds?.process();
+  const {cards,PAGE_SIZE}=require('../shared/fan-gallery'),rows=data.posts.filter(p=>!member||p.label===member||p.label.includes(member));const start=pager(rows.length,PAGE_SIZE);
+  $('extra-results').innerHTML=rows.length?cards(rows.slice(start,start+PAGE_SIZE)):UI.empty();
+  renderFanEmbeds();
  }
  UI.ready('extra-results');
 }
 if(['news','gallery','fans'].includes(screen)){
  if(characters){document.querySelector('.sa-gallery-feature').hidden=true;document.querySelectorAll('.sa-music-tabs a').forEach((a,i)=>{a.removeAttribute('aria-current');if(i===1)a.setAttribute('aria-current','page');});}
  const query=new URL(location.href).searchParams;sort=query.get('sort')==='oldest'?'oldest':'newest';if($('gallery-sort'))$('gallery-sort').value=sort;member=query.get('member')||'';if(!['','씨야','남규리','김연지','이보람'].includes(member))member='';page=Math.max(1,Math.floor(Number(query.get('page')))||1);
- function selected(){document.querySelectorAll('[data-extra-member]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.extraMember===member)));}selected();UI.watch('extra-results',{reset:()=>{member='';page=1;sort='newest';selected();draw();url();},cards:screen!=='news'});UI.loading('extra-results');requestAnimationFrame(()=>{try{draw();}catch{UI.error('extra-results');}});
+ function selected(){document.querySelectorAll('[data-extra-member]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.extraMember===member)));}selected();UI.watch('extra-results',{reset:()=>{member='';page=1;sort='newest';selected();draw();url();},cards:screen!=='news'});
+ if(screen==='fans')draw();
+ else{UI.loading('extra-results');requestAnimationFrame(()=>{try{draw();}catch{UI.error('extra-results');}});}
  function url(){const u=new URL(location.href);u.searchParams.set('page',page);if(member)u.searchParams.set('member',member);else u.searchParams.delete('member');u.searchParams.set('sort',sort);history.replaceState(history.state,'',u);}
  $('extra-pages').onclick=e=>{const b=e.target.closest('[data-page]');if(!b||b.disabled)return;page=Number(b.dataset.page);draw();url();$('extra-count').scrollIntoView({block:'center'});};
  document.querySelectorAll('[data-extra-member]').forEach(b=>b.onclick=()=>{member=b.dataset.extraMember;page=1;selected();draw();url();});
@@ -41,7 +53,7 @@ if(screen==='gallery'){
  addEventListener('popstate',()=>{const key=new URLSearchParams(location.search).get('photo');if(key!==null)openPhoto(key);else dialog.close();});
  requestAnimationFrame(()=>{const key=new URLSearchParams(location.search).get('photo');if(key!==null)openPhoto(key);});
 }
-if(screen==='fans'){const script=document.createElement('script');script.src='https://www.instagram.com/embed.js';script.async=true;script.onload=()=>window.instgrm?.Embeds?.process();document.head.append(script);}
+if(screen==='fans'){const script=document.createElement('script');script.src='https://www.instagram.com/embed.js';script.async=true;script.onerror=fanEmbedFailed;script.onload=()=>window.instgrm?.Embeds?.process?renderFanEmbeds():fanEmbedFailed();document.head.append(script);}
 const tabs=[...document.querySelectorAll('[data-panel]')];
 function panel(id){const selected=tabs.find(b=>b.dataset.panel===id)||tabs[0];if(!selected)return;tabs.forEach(b=>{b.setAttribute('aria-selected',String(b===selected));b.tabIndex=b===selected?0:-1;});document.querySelectorAll('[data-panel-body]').forEach(p=>p.hidden=p.id!==selected.dataset.panel);}
 panel(new URLSearchParams(location.search).get('tab')||document.querySelector('[data-default-about-panel]')?.dataset.defaultAboutPanel);

@@ -19,8 +19,15 @@
  window.RenewalUI={empty,skeleton,watch,loading,ready,error,busy,query,toast};
  // A failed page bundle has a visible recovery path, even when its handlers never mount.
  const listId={archive:'archive-results',calendar:'calendar-agenda',news:'extra-results',gallery:'extra-results',fans:'extra-results',radio:'radioList',map:'mapList',diary:'passportApp'}[document.body.dataset.screen];
- if(listId){watch(listId,{cards:['gallery','fans'].includes(document.body.dataset.screen)});const node=document.getElementById(listId);if(node)loading(listId);}
- addEventListener('error',e=>{if(listId&&(e.target?.tagName==='SCRIPT'||e.filename?.includes('/renewal/test/assets/')))error(listId);},true);
+ if(listId){watch(listId,{cards:['gallery','fans'].includes(document.body.dataset.screen)});const node=document.getElementById(listId);if(node&&document.body.dataset.screen!=='fans')loading(listId);}
+ // Only a failed first-party page controller can replace a loading list.
+ addEventListener('error',e=>{
+  if(!listId||!registry.get(listId)?.node.hasAttribute('aria-busy'))return;
+  const src=e.target?.tagName==='SCRIPT'?e.target.src:e.filename;
+  if(!src)return;
+  const url=new URL(src,location.href);
+  if(url.origin===location.origin&&/^\/(?:assets\/renewal|renewal\/test\/assets)\/[\w-]+-client\.js$/.test(url.pathname))error(listId);
+ },true);
  document.addEventListener('click',e=>{const a=e.target.closest('a[aria-disabled="true"]');if(a)e.preventDefault();},true);
  // Tab bar routes replace the current tab; normal list/detail links retain browser history.
  document.querySelectorAll('.sa-tabbar a').forEach(a=>a.addEventListener('click',e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();location.replace(a.href);}));

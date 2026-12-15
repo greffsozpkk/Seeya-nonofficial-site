@@ -29,5 +29,6 @@ invalid();node('mcSpecialFields').emit('change');assert.equal(node('mcSpecialErr
 invalid();node('mcSpecialFields').emit('click',click({video:'example-video'}));assert.equal(node('mcSpecialError').textContent,'');
 node('mcSpecialError').textContent='test';node('root').emit('click',click({special:'cancel'}));assert.equal(node('mcSpecialError').textContent,'');
 const members=fs.readFileSync('renewal/test/members/index.html','utf8');
-assert(!members.includes('최근 솔로'));assert(members.includes('사랑한다는 말로도 채울 수 없던 우리'));assert(members.includes('2026.11.16'));
+assert(!members.includes('최근 솔로'));
+assert(!members.includes('사랑한다는 말로도 채울 수 없던 우리'));
 console.log(`Final fixes passed: ${archive.rows.length} archive rows, ${archive.details.length} details, ${schedule.events.length} calendar events, corrected member introduction, VCR errors and recovery.`);

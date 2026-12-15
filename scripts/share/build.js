@@ -2,7 +2,7 @@
 // The published HTML (not the browser) owns every social tag.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 process.chdir(path.resolve(__dirname,'../..'));
-const {types,calendar,esc,json}=require('../../src/renewal/model');
+const {typeLabel,calendar,esc,json}=require('../../src/renewal/model');
 const {links}=require('../../src/renewal/public-release');
 const {today:todayPage}=require('../../src/renewal/extra-pages');
 const root='https://seeya-fanpage.com';
@@ -16,7 +16,7 @@ const today=calendar.koreaDate(),stamp=today.replaceAll('-',''),date=today.slice
 const rows=require('../../data/archive.json').filter(r=>!r.hidden&&r.status!=='hidden');
 const visible=rows.filter(r=>/^\d{4}-\d\d-\d\d$/.test(r.date)&&r.date<=today&&!['scheduled','upcoming'].includes(r.status)&&!['scheduled','upcoming'].includes(r.eventState));
 const {memories,exact,mood,song}=require('../../src/renewal/today-selection')(visible,today);
-const first=memories[0],kind=r=>types[r.type]||'기록';
+const first=memories[0],kind=r=>typeLabel(r.type);
 const recordPath=r=>'/archive/record/'+r.id+'/';
 const chars='images/common/seeya-pixel-characters.png';
 const cachePath='og/build.json',cache=fs.existsSync(cachePath)?JSON.parse(read(cachePath)):{};
@@ -83,6 +83,12 @@ function page(file){
  let desc=clean(main.match(/<p class="sa-lede"[^>]*>([\s\S]*?)<\/p>/)?.[1]||'')||description;
  let title=h+' | '+(/^\/game\/[^/]+\/$/.test(url)?'SEEYA PLAY':'씨야 아카이브'),image,alt;
  if(url==='/'){
+  // Only published home cards have corresponding static preview endpoints.
+  html=html.replace(/href="\/archive\/\?record=([^"&]+)"/g,(_,id)=>{
+   const record=rows.find(r=>r.id===decodeURIComponent(id));
+   if(!record)throw Error('Missing home record '+id);
+   return 'href="'+recordPath(record)+'"';
+  });
   desc=description;title='씨야 SeeYa 팬 아카이브 | SEEYA ARCHIVE';
   const summary='기록 '+visible.length.toLocaleString('ko-KR')+'개 · 일정 · 라디오 · 팬 놀이터';
   image=add({kind:'home',out:'og/home.jpg',desc:summary,image:chars});
