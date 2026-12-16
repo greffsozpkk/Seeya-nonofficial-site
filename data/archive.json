@@ -171,7 +171,7 @@
     "id": "20261209-gyuri-solo-release",
     "date": "2026-12-09",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-16T11:52:06.034573+00:00",
     "title": "남규리 · 「첫눈이 뭐길래」 음원·뮤직비디오 공개",
     "program": "남규리 · 첫눈이 뭐길래",
     "type": "album",
@@ -314,6 +314,12 @@
         "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
         "url": "https://www.instagram.com/p/DgwXMysku17/",
         "publishedDate": "2026-12-10"
+      },
+      {
+        "label": "젤리젤리",
+        "url": "https://www.youtube.com/watch?v=0enjr71ev6Y",
+        "publishedDate": "2026-12-16",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -64385,11 +64391,18 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-16T11:52:06.034573+00:00",
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "BTN라디오",
+        "url": "https://www.youtube.com/watch?v=zHp0_MuYUOE",
+        "publishedDate": "2026-12-15",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "tags": [
