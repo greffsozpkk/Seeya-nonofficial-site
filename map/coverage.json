@@ -1,8 +1,8 @@
 {
   "summary": {
-    "records": 191,
-    "venues": 153,
-    "linked": 119,
+    "records": 192,
+    "venues": 154,
+    "linked": 120,
     "pending": 72,
     "unreviewed": 0
   },
@@ -1150,7 +1150,7 @@
     },
     {
       "recordId": "20261216-boram-six-2000",
-      "title": "이보람 · 식스 더 뮤지컬 · 12월 16일 20:00 출연",
+      "title": "이보람 · 식스 더 뮤지컬 「시모어」 첫 공연",
       "venue": "홍익대 대학로 아트센터 대극장",
       "placeIds": [
         "hongik-daehakro"
@@ -1671,6 +1671,15 @@
       "venue": "급한마음탕수육 서면직영점",
       "placeIds": [
         "82mind-seomyeon"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20261217-gyuri-unkind-home",
+      "title": "남규리 · 소이와 함께한 한남동 언카인드홈",
+      "venue": "언카인드홈",
+      "placeIds": [
+        "unkind-home-hannam"
       ],
       "status": "linked"
     }

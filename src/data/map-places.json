@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-17",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   "places": [
     {
@@ -4810,6 +4810,44 @@
       ],
       "note": "방문일은 12월 13일입니다. 매장에서는 14일에 사진과 영상을, 15일에 산타에게 바라는 것을 묻는 후속 영상을 공개했습니다.",
       "recordId": "20261213-yeonji-seomyeon-82mind"
+    },
+    {
+      "id": "unkind-home-hannam",
+      "name": "언카인드홈",
+      "members": [
+        "남규리"
+      ],
+      "city": "서울",
+      "region": "서울",
+      "category": "카페",
+      "date": "2026-12-17",
+      "dateBasis": "게시물 공개일",
+      "address": "서울특별시 용산구 독서당로 39 101동 104-2호",
+      "coordinates": [
+        37.5316983,
+        127.0071597
+      ],
+      "source": {
+        "label": "남규리 인스타그램 · 소이와의 만남과 강남 버스킹 안내",
+        "url": "https://www.instagram.com/p/DhCZbkxE8AX/",
+        "publishedDate": "2026-12-17"
+      },
+      "coordinateSource": "https://m.place.naver.com/restaurant/1713267407/home",
+      "addressSource": "https://m.place.naver.com/restaurant/1713267407/home",
+      "checkedAt": "2026-12-17",
+      "story": "남규리가 소이와 함께한 사진을 올리며 한남동 브런치 카페 언카인드홈을 장소로 표시했습니다.",
+      "relations": [
+        "방문 사진"
+      ],
+      "evidence": [
+        {
+          "label": "데패뉴 · 한남동 브런치 카페 언카인드홈",
+          "url": "https://www.dafanew.com/Food_drink/?bmode=view&idx=175211045",
+          "publishedDate": "2026-10-21"
+        }
+      ],
+      "note": "남규리 게시물의 위치 태그와 매장 주소를 대조했습니다. 표시된 날짜는 방문 사진을 공개한 날입니다.",
+      "recordId": "20261217-gyuri-unkind-home"
     }
   ],
   "researchQueue": [
@@ -6456,7 +6494,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-17",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -7220,6 +7258,11 @@
       {
         "placeId": "82mind-seomyeon",
         "recordId": "20261213-yeonji-seomyeon-82mind",
+        "status": "existing"
+      },
+      {
+        "placeId": "unkind-home-hannam",
+        "recordId": "20261217-gyuri-unkind-home",
         "status": "existing"
       }
     ]

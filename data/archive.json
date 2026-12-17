@@ -314,12 +314,6 @@
         "label": "seeyaho_gyul · 첫눈이 뭐길래 촬영 현장 팬 사진·영상",
         "url": "https://www.instagram.com/p/DgwXMysku17/",
         "publishedDate": "2026-12-10"
-      },
-      {
-        "label": "젤리젤리",
-        "url": "https://www.youtube.com/watch?v=0enjr71ev6Y",
-        "publishedDate": "2026-12-16",
-        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -795,7 +789,7 @@
     "id": "20261218-boram-moifin-live",
     "date": "2026-12-18",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-17",
     "title": "DK·이보람 · 여수 모이핀 라이브",
     "program": "MOIFIN LIVE",
     "type": "event",
@@ -818,6 +812,11 @@
       {
         "label": "모이핀 공식 · 공연·티켓 후속 안내 계정",
         "url": "https://www.instagram.com/cafe_moifin/"
+      },
+      {
+        "label": "모이핀 공식 · 공연 전날 현장 판매·입장 안내",
+        "url": "https://www.instagram.com/reel/DhCDCuNSwSz/",
+        "publishedDate": "2026-12-17"
       }
     ],
     "status": "documented",
@@ -828,7 +827,7 @@
       "예정",
       "MOIFIN LIVE"
     ],
-    "note": "12월 18일(금) 오후 6시 30분, DK와 이보람의 MOIFIN LIVE가 열립니다. 12월 3일 공식 후속 안내의 장소는 모이핀 스카이 특별무대(야외)이며, 이전 오션점 1층 전시관 안내를 정정합니다.\n입장 17:00 시작·18:00 마감, 공연은 약 90분으로 안내됐습니다.\n티켓은 당일 12:00~17:00 모이핀 기프트샵에서 현장 판매합니다. 1매 50,000원·1인 최대 2매, 전석 지정좌석이며 구매 시 잔여 좌석을 선택합니다.\n기프트샵 앞 주차는 불가하므로 오션점 주차 후 계단으로 기프트샵에 이동하고, 티켓 구매 후 안내 배너를 따라 특별무대로 이동합니다. 방한용품을 준비하고 입장 팔찌는 공연 종료까지 착용해 주세요. 우천 시 장소 변경·매진 여부는 공식 계정에서 안내합니다.",
+    "note": "12월 18일(금) 오후 6시 30분, DK와 이보람의 MOIFIN LIVE가 열립니다. 12월 3일 공식 후속 안내의 장소는 모이핀 스카이 특별무대(야외)이며, 이전 오션점 1층 전시관 안내를 정정합니다.\n입장 17:00 시작·18:00 마감, 공연은 약 90분으로 안내됐습니다.\n티켓은 당일 12:00~17:00 모이핀 기프트샵에서 현장 판매합니다. 1매 50,000원·1인 최대 2매, 전석 지정좌석이며 구매 시 잔여 좌석을 선택합니다.\n기프트샵 앞 주차는 불가하므로 오션점 주차 후 계단으로 기프트샵에 이동하고, 티켓 구매 후 안내 배너를 따라 특별무대로 이동합니다. 방한용품을 준비하고 입장 팔찌는 공연 종료까지 착용해 주세요. 우천 시 장소 변경·매진 여부는 공식 계정에서 안내합니다.\n12월 17일 주최 측은 모이핀 스카이 야외공연장과 진행자 MC배를 안내했습니다. 현장 판매는 정오부터 오후 5시까지, 입장은 오후 5시, 공연은 오후 6시 30분입니다.",
     "eventState": "changed",
     "calendar": {
       "enabled": true,
@@ -846,7 +845,7 @@
     "id": "20261215-boram-six-season",
     "date": "2026-12-15",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "title": "이보람 · 식스 더 뮤지컬 한국 공연 개막 · 시모어 역",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -970,6 +969,11 @@
       {
         "label": "식스 더 뮤지컬 공식 · 해외 출연진의 한국 공연 개막 축하 영상",
         "url": "https://www.instagram.com/reel/Dg9qEzYhZsH/",
+        "publishedDate": "2026-12-15"
+      },
+      {
+        "label": "장보람 인스타그램 · 이보람과 함께한 개막 준비 사진",
+        "url": "https://www.instagram.com/p/Dg-NXSqo0_Q/",
         "publishedDate": "2026-12-15"
       }
     ],
@@ -55676,7 +55680,7 @@
     "date": "2026-12-16",
     "addedAt": "2026-10-05",
     "updatedAt": "2026-12-17T06:21:31.483618+00:00",
-    "title": "이보람 · 식스 더 뮤지컬 · 12월 16일 20:00 출연",
+    "title": "이보람 · 식스 더 뮤지컬 「시모어」 첫 공연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -55686,9 +55690,9 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "씨야 갤러리 · 식스 1차 캐스팅표",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
-      "publishedDate": "2026-09-30"
+      "label": "이보람 인스타그램 · 시모어 첫 공연 소감",
+      "url": "https://www.instagram.com/p/DhCoSiCE4Vr/",
+      "publishedDate": "2026-12-17"
     },
     "additionalSources": [
       {
@@ -55717,21 +55721,70 @@
       },
       {
         "label": "땅콩크림샌드",
-        "url": "https://www.youtube.com/watch?v=FIFGHzK9yqI",
+        "url": "https://www.youtube.com/watch?v=YkH3JQDUXeE",
         "publishedDate": "2026-12-17",
         "autoDiscovery": true
       },
       {
-        "label": "땅콩크림샌드",
-        "url": "https://www.youtube.com/watch?v=YkH3JQDUXeE",
-        "publishedDate": "2026-12-17",
-        "autoDiscovery": true
+        "label": "제리제이 · 커튼콜 하이라이트",
+        "url": "https://www.youtube.com/watch?v=bop3BE1vBTM",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "땅콩크림샌드 · 시모어 커튼콜",
+        "url": "https://www.youtube.com/watch?v=-SYhtUQpOdc",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "땅콩크림샌드 · 시모어 커튼콜 다른 장면",
+        "url": "https://www.youtube.com/watch?v=Y0QDFDZKYRo",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @_jerry.j_ramficial",
+        "url": "https://www.instagram.com/reel/DhDC4Yoga4S/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @_jerry.j_ramficial",
+        "url": "https://www.instagram.com/reel/DhBtDeTygff/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @nam_hee0928",
+        "url": "https://www.instagram.com/reel/DhDMo_yT7Hd/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @nam_hee0928",
+        "url": "https://www.instagram.com/reel/DhCt2yKTpTq/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @nam_hee0928",
+        "url": "https://www.instagram.com/reel/DhCoK8SSZ5B/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @nam_hee0928",
+        "url": "https://www.instagram.com/reel/DhCOMs_TbVQ/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @nam_hee0928",
+        "url": "https://www.instagram.com/reel/DhAtRnLTFBf/",
+        "publishedDate": "2026-12-16"
+      },
+      {
+        "label": "씨야 갤러리 · 식스 1차 캐스팅표",
+        "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
+        "publishedDate": "2026-09-30"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "venue": "홍익대 대학로 아트센터 대극장",
     "tags": [
       "2026",
@@ -55739,18 +55792,21 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "12월 16일 오후 8시 홍익대 대학로 아트센터 대극장에서 이보람이 제인 시모어로 첫 무대에 올랐습니다. 한국 공연 개막일은 15일입니다. 이보람이 다음 날 남긴 첫 공연 소감과 이날의 커튼콜 영상을 모았습니다.",
     "calendar": {
       "time": "20:00",
       "timeLabel": "공연 시작",
       "sequence": 0
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=Wh8SAUjCH6Y"
     }
   },
   {
     "id": "20261217-boram-six-2000",
     "date": "2026-12-17",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-17",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 17일 20:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -55761,15 +55817,21 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "씨야 갤러리 · 식스 1차 캐스팅표",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
-      "publishedDate": "2026-09-30"
+      "label": "미지의세계 · 식스 12월 17일 20시 커튼콜",
+      "url": "https://www.youtube.com/watch?v=0jpF_LPBRsY",
+      "publishedDate": "2026-12-17"
     },
-    "additionalSources": [],
-    "status": "documented",
+    "additionalSources": [
+      {
+        "label": "씨야 갤러리 · 식스 1차 캐스팅표",
+        "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
+        "publishedDate": "2026-09-30"
+      }
+    ],
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "venue": "홍익대 대학로 아트센터 대극장",
     "tags": [
       "2026",
@@ -55777,11 +55839,14 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "12월 17일 오후 8시 공연에서 이보람이 제인 시모어로 출연했습니다. 손승연·김지우·이보람·최현선·김려원·유주혜가 함께한 커튼콜 「The MegaSix」 영상입니다.",
     "calendar": {
       "time": "20:00",
       "timeLabel": "공연 시작",
       "sequence": 0
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=0jpF_LPBRsY"
     }
   },
   {
@@ -64440,28 +64505,25 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-16T11:52:06.034573+00:00",
+    "updatedAt": "2026-12-17",
     "songs": [],
     "album": "",
     "thumbnail": "",
     "additionalSources": [
       {
-        "label": "BTN라디오",
-        "url": "https://www.youtube.com/watch?v=zHp0_MuYUOE",
-        "publishedDate": "2026-12-15",
-        "autoDiscovery": true
+        "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+        "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "tags": [
-      "2026",
-      "예정"
+      "2026"
     ],
-    "eventState": "scheduled",
+    "eventState": "completed",
     "id": "20261216-boram-btn-dream-schedule",
     "date": "2026-12-16",
-    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 16일 방송 예정",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 34회 with DK(디셈버)",
     "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
     "type": "radio",
     "members": [
@@ -64469,16 +64531,20 @@
     ],
     "dateBasis": "broadcast",
     "source": {
-      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
-      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      "label": "BTN라디오 · 한밤의 꿈 34회 전체 다시보기",
+      "url": "https://www.youtube.com/watch?v=zHp0_MuYUOE",
+      "publishedDate": "2026-12-16"
     },
-    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "note": "12월 16일 밤 9시부터 11시까지 방송된 BTN라디오 「한밤의 꿈 이보람입니다」 34회입니다. DK(디셈버)가 함께했습니다.",
     "calendar": {
       "enabled": true,
       "type": "broadcast",
       "time": "21:00",
       "endTime": "23:00",
-      "timeLabel": "BTN라디오 정규 편성"
+      "timeLabel": "보이는 라디오"
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=zHp0_MuYUOE"
     }
   },
   {
@@ -64612,7 +64678,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-17",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -64631,6 +64697,15 @@
         "label": "숲세권 라이브 공식 · 은목서 티켓 오픈 D-DAY",
         "url": "https://www.instagram.com/p/DgwLpkQpSm9/",
         "publishedDate": "2026-12-10"
+      },
+      {
+        "label": "숲세권 라이브·김연지 · 팬미팅 사전 설문 공지",
+        "url": "https://www.instagram.com/p/DhAcy8TOpz2/",
+        "publishedDate": "2026-12-16"
+      },
+      {
+        "label": "네이버폼 · 김연지 팬미팅 사전 설문",
+        "url": "https://form.naver.com/response/2RnQndfLzxU"
       }
     ],
     "status": "documented",
@@ -64655,7 +64730,7 @@
       "publishedDate": "2026-12-03"
     },
     "venue": "숲세권 라이브 카인드스퀘어점",
-    "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 10일(목) 오후 8시 멜론티켓에서 시작합니다. 12월 3일 재공지로 예매 시작일이 변경됐으며, 팬미팅 날짜와 시작 시각은 동일합니다.\n멜론티켓 공식 안내에서 12월 23일 20:00, 종로구 사직로 8 지하 1층, 100석 지정석·100분 공연을 재확인했습니다. 예매 오픈은 12월 10일 20:00입니다.",
+    "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 10일(목) 오후 8시 멜론티켓에서 시작합니다. 12월 3일 재공지로 예매 시작일이 변경됐으며, 팬미팅 날짜와 시작 시각은 동일합니다.\n멜론티켓 공식 안내에서 12월 23일 20:00, 종로구 사직로 8 지하 1층, 100석 지정석·100분 공연을 재확인했습니다. 예매 오픈은 12월 10일 20:00입니다.\n주최 측과 김연지가 「연지의 작은 정원」 사전 설문을 안내했습니다. 참여 기한은 12월 18일 오후 11시 30분까지입니다.",
     "calendar": {
       "enabled": true,
       "type": "performance",
@@ -65332,7 +65407,7 @@
     "id": "20261205-gyuri-yangpyeong-ypmas",
     "date": "2026-12-05",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-07T08:45:32.925484+00:00",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 양평 YP-MAS 청소년대축제 특별공연",
     "program": "2026 양평 청소년대축제 · YP-MAS CONCERT",
     "type": "event",
@@ -65414,6 +65489,11 @@
         "label": "seeyaho_gyul · 양평 공연 첫눈이 뭐길래 팬 영상",
         "url": "https://www.instagram.com/reel/Dgow9V4zvTB/",
         "publishedDate": "2026-12-07"
+      },
+      {
+        "label": "팬 촬영 · @seeyaho_gyul",
+        "url": "https://www.instagram.com/p/Dg_-LhsktHQ/",
+        "publishedDate": "2026-12-16"
       }
     ],
     "status": "documented",
@@ -65438,7 +65518,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1700",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 1회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65613,6 +65693,11 @@
         "label": "짹짹이 · 「첫눈이 뭐길래」 직캠 ③ (회차 미확인)",
         "url": "https://www.youtube.com/watch?v=Y4ozQ8hzarE",
         "publishedDate": "2026-12-15"
+      },
+      {
+        "label": "팬 촬영 · @seeyaho_gyul",
+        "url": "https://www.instagram.com/p/Dg__kwPEre0/",
+        "publishedDate": "2026-12-16"
       }
     ],
     "status": "available",
@@ -65799,7 +65884,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1700",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 1회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65840,6 +65925,11 @@
       {
         "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
         "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+      },
+      {
+        "label": "남규리 인스타그램 · 소이와의 만남과 강남 버스킹 안내",
+        "url": "https://www.instagram.com/p/DhCZbkxE8AX/",
+        "publishedDate": "2026-12-17"
       }
     ],
     "status": "documented",
@@ -65863,7 +65953,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1800",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 2회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65904,6 +65994,11 @@
       {
         "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
         "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+      },
+      {
+        "label": "남규리 인스타그램 · 소이와의 만남과 강남 버스킹 안내",
+        "url": "https://www.instagram.com/p/DhCZbkxE8AX/",
+        "publishedDate": "2026-12-17"
       }
     ],
     "status": "documented",
@@ -65927,7 +66022,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 3회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -65968,6 +66063,11 @@
       {
         "label": "강남구 관광 공식 · 공연 회차와 포토존 운영 기간",
         "url": "https://visitgangnam.net/events/gangnam-art-seoul-art-show-2026"
+      },
+      {
+        "label": "남규리 인스타그램 · 소이와의 만남과 강남 버스킹 안내",
+        "url": "https://www.instagram.com/p/DhCZbkxE8AX/",
+        "publishedDate": "2026-12-17"
       }
     ],
     "status": "documented",
@@ -66197,7 +66297,7 @@
     "id": "20261218-boram-moifin-ticket-sales",
     "date": "2026-12-18",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-17",
     "title": "DK·이보람 · 모이핀 라이브 티켓 현장 판매",
     "program": "MOIFIN LIVE",
     "type": "official",
@@ -66212,7 +66312,13 @@
       "url": "https://www.instagram.com/p/DgeqMsYkhwd/",
       "publishedDate": "2026-12-03"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "모이핀 공식 · 공연 전날 현장 판매·입장 안내",
+        "url": "https://www.instagram.com/reel/DhCDCuNSwSz/",
+        "publishedDate": "2026-12-17"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -66703,7 +66809,7 @@
     "id": "20261207-gyuri-kbs-radioshow",
     "date": "2026-12-07",
     "addedAt": "2026-12-06",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 박명수의 라디오쇼 · 박명수의 휘낭시에",
     "program": "박명수의 라디오쇼",
     "type": "radio",
@@ -66775,6 +66881,16 @@
         "label": "gyuljam0426 · 12월 7일 라디오 현장",
         "url": "https://www.instagram.com/p/Dg0J9P1HwCm/",
         "publishedDate": "2026-12-12"
+      },
+      {
+        "label": "팬 촬영 · @gyuljam0426",
+        "url": "https://www.instagram.com/p/DhBzhfjE0rf/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "팬 촬영 · @gyuljam0426",
+        "url": "https://www.instagram.com/p/DhBSoDVkxfu/",
+        "publishedDate": "2026-12-17"
       }
     ],
     "status": "available",
@@ -67319,7 +67435,7 @@
     "id": "20261217-boram-six-third-booking",
     "date": "2026-12-17",
     "addedAt": "2026-12-11",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-17",
     "title": "이보람 · 식스 더 뮤지컬 3차 티켓 오픈",
     "program": "식스 더 뮤지컬",
     "type": "official",
@@ -67334,11 +67450,22 @@
       "url": "https://www.instagram.com/p/Dgy7bewk2kf/",
       "publishedDate": "2026-12-11"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "식스 더 뮤지컬 공식 · 3차 예매 당일 안내",
+        "url": "https://www.instagram.com/p/DhCBfwJTkOd/",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · 3차 예매 예고",
+        "url": "https://www.instagram.com/reel/DhARKLihWm2/",
+        "publishedDate": "2026-12-16"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "tags": [
       "2026",
       "예정"
@@ -67349,7 +67476,7 @@
       "time": "14:00",
       "timeLabel": "3차 티켓 오픈"
     },
-    "note": "12월 17일 오후 2시, 예스24티켓·NOL에서 2027년 1월 12~24일 공연 예매가 열립니다.\n작품 전체의 예매 오픈 일정이며 이보람은 공식 캐스팅표에 표시된 회차에만 출연합니다. 해당 기간의 이보람 출연 8회는 각각 별도 공연 일정으로 연결합니다."
+    "note": "12월 17일 오후 2시 예스24티켓·NOL에서 2027년 1월 12~24일 공연의 예매를 시작했습니다. 이보람 출연 회차는 1월 12·13·16·20·21·23일 총 8회입니다."
   },
   {
     "id": "20270112-boram-six-2000",
@@ -67883,7 +68010,7 @@
     "id": "20261213-gyuri-kbs-gagconcert",
     "date": "2026-12-13",
     "addedAt": "2026-12-13",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "title": "남규리 · 개그콘서트 1202회 「공개재판」",
     "program": "KBS2 · 개그콘서트",
     "type": "variety",
@@ -67918,6 +68045,11 @@
         "label": "개그콘서트 공식 · 남규리 공개재판 출연 안내",
         "url": "https://www.instagram.com/p/Dg4StsLoxoC/",
         "publishedDate": "2026-12-13"
+      },
+      {
+        "label": "젤리젤리 · 공개재판 출연 인터뷰",
+        "url": "https://www.youtube.com/watch?v=0enjr71ev6Y",
+        "publishedDate": "2026-12-16"
       }
     ],
     "status": "available",
@@ -68195,7 +68327,7 @@
     "id": "20261213-yeonji-seomyeon-82mind",
     "date": "2026-12-13",
     "addedAt": "2026-12-15",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "title": "김연지 · 부산 서면 급한마음탕수육 방문 사진과 영상",
     "program": "",
     "type": "etc",
@@ -68219,6 +68351,16 @@
       {
         "label": "급한마음탕수육 · 김연지가 산타에게 바라는 것",
         "url": "https://www.instagram.com/reel/Dg9qrjWxtLZ/",
+        "publishedDate": "2026-12-15"
+      },
+      {
+        "label": "급한마음 탕수육 · 김연지님과 노래부르기",
+        "url": "https://www.youtube.com/watch?v=aGccp2jBcpI",
+        "publishedDate": "2026-12-15"
+      },
+      {
+        "label": "급한마음 탕수육 · 김연지님과 크리스마스 선물",
+        "url": "https://www.youtube.com/watch?v=QeUdN9tURjA",
         "publishedDate": "2026-12-15"
       }
     ],
@@ -68374,5 +68516,336 @@
     "homeActions": {
       "notice": "https://www.instagram.com/p/Dg852fmT7SN/"
     }
+  },
+  {
+    "id": "20261216-gyuri-first-snow-ko-youngbae",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "남규리 · 소란 고영배와 함께한 「첫눈이 뭐길래」 챌린지",
+    "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 유튜브 · 소란 고영배 챌린지",
+      "url": "https://www.youtube.com/watch?v=bUM-7LaCmeo",
+      "publishedDate": "2026-12-16"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 공식 인스타그램 · 소란 고영배 챌린지",
+        "url": "https://www.instagram.com/reel/DhAO3aIs8gC/",
+        "publishedDate": "2026-12-16"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리가 소란 고영배와 함께한 「첫눈이 뭐길래」 챌린지입니다. 유튜브 쇼츠와 인스타그램 릴스를 함께 볼 수 있습니다."
+  },
+  {
+    "id": "20261217-gyuri-first-snow-jang-jane",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "남규리 · 장재인과 함께한 「첫눈이 뭐길래」 챌린지",
+    "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 유튜브 · 장재인 챌린지",
+      "url": "https://www.youtube.com/watch?v=lHD0WZnzWBI",
+      "publishedDate": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 공식 인스타그램 · 장재인 챌린지",
+        "url": "https://www.instagram.com/reel/DhCKbJyMN-L/",
+        "publishedDate": "2026-12-17"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리가 장재인과 함께한 「첫눈이 뭐길래」 챌린지입니다. 유튜브 쇼츠와 인스타그램 릴스를 함께 볼 수 있습니다."
+  },
+  {
+    "id": "20261217-gyuri-first-snow-gag-concert",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "남규리 · 박준형·박성호와 함께한 「첫눈이 뭐길래」 챌린지",
+    "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 유튜브 · 박준형·박성호 챌린지",
+      "url": "https://www.youtube.com/watch?v=By8h_hQ8Rhk",
+      "publishedDate": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 공식 인스타그램 · 박준형·박성호 챌린지",
+        "url": "https://www.instagram.com/reel/DhCzo_vsR6a/",
+        "publishedDate": "2026-12-17"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리가 박준형·박성호와 함께한 「첫눈이 뭐길래」 챌린지입니다. 유튜브 쇼츠와 인스타그램 릴스를 함께 볼 수 있습니다."
+  },
+  {
+    "id": "20261216-gyuri-shin-yongjae-challenge",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "남규리 · 신용재와 함께한 「안녕의 안녕」 챌린지",
+    "program": "신용재 · 안녕의 안녕 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "안녕의 안녕"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "신용재 공식 유튜브 · 남규리와 함께한 챌린지",
+      "url": "https://www.youtube.com/watch?v=wDtM9l3okHM",
+      "publishedDate": "2026-12-16"
+    },
+    "additionalSources": [
+      {
+        "label": "신용재 공식 인스타그램 · 남규리 편",
+        "url": "https://www.instagram.com/reel/DhAO50aS8ZO/",
+        "publishedDate": "2026-12-16"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리가 신용재의 「안녕의 안녕」 챌린지에 참여했습니다."
+  },
+  {
+    "id": "20261217-seeya-ent-open",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "씨야 · 우당탕탕 씨야엔터테인먼트 OPEN!",
+    "program": "(주)씨야엔터",
+    "type": "official",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SEEYA Official · 우당탕탕 씨야엔터테인먼트 OPEN!",
+      "url": "https://www.youtube.com/watch?v=Sqfu6BzSj-k",
+      "publishedDate": "2026-12-17"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "전국 투어 「THE FAN」에서 상영한 씨야엔터 VCR을 공개했습니다. 영상 설명에서 2027 시즌그리팅 제작 소식과 다음 주 예약 페이지 오픈 계획도 함께 알렸습니다.",
+    "publishedDate": "2026-12-17"
+  },
+  {
+    "id": "20261217-boram-curtain-call-six",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "이보람 · 이창호의 커튼콜 「식스 더 뮤지컬」 편",
+    "program": "이창호의 커튼콜",
+    "type": "video",
+    "members": [
+      "이보람"
+    ],
+    "songs": [
+      "Heart of Stone"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "이창호의 커튼콜 · 식스 더 뮤지컬 편 전체 영상",
+      "url": "https://www.youtube.com/watch?v=GuKsyXoX-wE",
+      "publishedDate": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "label": "이보람 · Heart of Stone 라이브 전체 영상",
+        "url": "https://www.youtube.com/watch?v=5N8ci6Rh03g",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "이보람 · Heart of Stone 쇼츠",
+        "url": "https://www.youtube.com/watch?v=VBS0DvKFAr8",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · 출연 안내",
+        "url": "https://www.instagram.com/p/DhCDh3uzf0c/",
+        "publishedDate": "2026-12-17"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "19:00",
+      "timeLabel": "유튜브 공개"
+    },
+    "note": "손승연·배수정·이보람이 함께 출연했습니다. 7분 33초부터 이보람이 맡은 제인 시모어 이야기가 이어집니다. 「Heart of Stone」 라이브 전체 영상도 별도로 공개됐습니다.",
+    "publishedDate": "2026-12-17",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=GuKsyXoX-wE"
+    }
+  },
+  {
+    "id": "20261216-yeonji-fanmeeting-survey",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "김연지 · 팬미팅 「연지의 작은 정원」 사전 설문",
+    "program": "숲세권 라이브",
+    "type": "official",
+    "members": [
+      "김연지"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "숲세권 라이브·김연지 · 팬미팅 사전 설문 공지",
+      "url": "https://www.instagram.com/p/DhAcy8TOpz2/",
+      "publishedDate": "2026-12-16"
+    },
+    "additionalSources": [
+      {
+        "label": "네이버폼 · 김연지 팬미팅 사전 설문",
+        "url": "https://form.naver.com/response/2RnQndfLzxU"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "17:42",
+      "endTime": "23:30",
+      "boundariesOnly": true,
+      "timeLabel": "설문 시작·마감"
+    },
+    "note": "12월 23일 김연지 팬미팅 참석자를 위한 사전 설문입니다. 12월 16일 17시 42분부터 18일 23시 30분까지 네이버폼에서 참여할 수 있습니다. 답변은 팬미팅 프로그램에 활용됩니다.",
+    "endDate": "2026-12-18",
+    "homeActions": {
+      "notice": "https://form.naver.com/response/2RnQndfLzxU"
+    }
+  },
+  {
+    "id": "20261217-gyuri-unkind-home",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "남규리 · 소이와 함께한 한남동 언카인드홈",
+    "program": "",
+    "type": "etc",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 인스타그램 · 소이와의 만남과 강남 버스킹 안내",
+      "url": "https://www.instagram.com/p/DhCZbkxE8AX/",
+      "publishedDate": "2026-12-17"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리가 소이와 함께한 사진을 올리며 한남동 브런치 카페 언카인드홈을 장소로 표시했습니다. 12월 17일은 게시일이며 방문일은 따로 밝히지 않았습니다. 같은 글에서 다음 날 강남역 11번 출구 버스킹 세 회차를 안내했습니다.",
+    "venue": "언카인드홈"
   }
 ]
