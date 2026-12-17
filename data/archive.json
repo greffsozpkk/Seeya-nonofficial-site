@@ -29318,6 +29318,18 @@
         "url": "https://www.youtube.com/watch?v=b_Fch4LB8_0",
         "publishedDate": "2021-02-24",
         "autoDiscovery": true
+      },
+      {
+        "label": "tvN Joy",
+        "url": "https://www.youtube.com/watch?v=rim8xbl_wbA",
+        "publishedDate": "2020-11-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "tvN Joy",
+        "url": "https://www.youtube.com/watch?v=GyYFKI7c_hU",
+        "publishedDate": "2020-11-24",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -29328,7 +29340,7 @@
     "note": "",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "updatedAt": "2026-11-06T07:09:08.026889+00:00"
+    "updatedAt": "2026-12-17T06:21:31.483618+00:00"
   },
   {
     "id": "v4145-t-btii-76E0",
@@ -55663,7 +55675,7 @@
     "id": "20261216-boram-six-2000",
     "date": "2026-12-16",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-17T06:21:31.483618+00:00",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 16일 20:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -55678,7 +55690,44 @@
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
       "publishedDate": "2026-09-30"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "雲端儲藏室",
+        "url": "https://www.youtube.com/watch?v=76563Zuz8xw",
+        "publishedDate": "2026-12-16",
+        "autoDiscovery": true
+      },
+      {
+        "label": "keunni큰니",
+        "url": "https://www.youtube.com/watch?v=Xr4oVBMUqgA",
+        "publishedDate": "2026-12-16",
+        "autoDiscovery": true
+      },
+      {
+        "label": "雲端儲藏室",
+        "url": "https://www.youtube.com/watch?v=MMXbUlXfQh0",
+        "publishedDate": "2026-12-16",
+        "autoDiscovery": true
+      },
+      {
+        "label": "제리제이 Jerry.j",
+        "url": "https://www.youtube.com/watch?v=Wh8SAUjCH6Y",
+        "publishedDate": "2026-12-17",
+        "autoDiscovery": true
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=FIFGHzK9yqI",
+        "publishedDate": "2026-12-17",
+        "autoDiscovery": true
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=YkH3JQDUXeE",
+        "publishedDate": "2026-12-17",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
