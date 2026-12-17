@@ -75,6 +75,12 @@ for(const html of [theme,example]){
  assert(html.includes('/assets/theme/theme.js?v=')&&html.includes('/assets/theme/theme.css?v='));
 }
 assert(theme.includes('href="/theme/example/"')&&theme.includes('id="tp-howto"'));
+assert(theme.includes('href="#tp-packs"')&&theme.includes('id="tp-packs"'));
+for(const style of ['Light','Dark']){
+ const apk='SEEYA-'+style+'-v1.apk';
+ assert(theme.includes('href="/downloads/'+apk+'" download="'+apk+'"')&&theme.includes('SEEYA '+style),apk+' download and instructions');
+ assert(fs.statSync(path.join(root,'downloads',apk)).size>0,apk+' missing');
+}
 assert.equal(new Set([...theme.matchAll(/href="(\/images\/theme\/wallpapers\/[^"]+\.png)"/g)].map(m=>m[1])).size,16);
 assert.equal(new Set([...example.matchAll(/src="(\/images\/theme\/example\/[^"]+\.webp)"/g)].map(m=>m[1])).size,11);
 require('./check-deployment');
