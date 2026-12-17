@@ -63,7 +63,9 @@
     "game/our-stage/index.html",
     "sitemap.xml",
     "manifest.webmanifest",
-    "sw.js"
+    "sw.js",
+    "theme/example/index.html",
+    "theme/index.html"
   ],
   "assets": [
     "assets/apple-touch-icon.62889f813363.png",
@@ -114,6 +116,8 @@
     "assets/live.b86297f6fccd.js",
     "assets/our-stage.df078334fb67.css",
     "assets/our-stage.d0cb2bdfede4.js",
+    "assets/theme/theme.css",
+    "assets/theme/theme.js",
     "assets/renewal/tokens.css",
     "assets/renewal/components.css",
     "assets/renewal/layout.css",
@@ -254,6 +258,8 @@
       "game/our-stage/index.html",
       "game/worldcup/index.html",
       "radio/index.html",
+      "theme/example/index.html",
+      "theme/index.html",
       "today/index.html"
     ],
     "runtime": [

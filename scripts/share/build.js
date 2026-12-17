@@ -82,7 +82,11 @@ function page(file){
  const description=clean(html.match(/<meta name="description" content="([^"]*)"/)?.[1]||'씨야 아카이브');
  let desc=clean(main.match(/<p class="sa-lede"[^>]*>([\s\S]*?)<\/p>/)?.[1]||'')||description;
  let title=h+' | '+(/^\/game\/[^/]+\/$/.test(url)?'SEEYA PLAY':'씨야 아카이브'),image,alt;
- if(url==='/'){
+ const theme=require('../../src/renewal/theme/meta.json')[file];
+ if(theme){
+  title=theme.shareTitle;desc=theme.description;alt=theme.alt;
+  image=root+'/og/theme.jpg?v='+hash(fs.readFileSync('og/theme.jpg'));
+ }else if(url==='/'){
   // Only published home cards have corresponding static preview endpoints.
   html=html.replace(/href="\/archive\/\?record=([^"&]+)"/g,(_,id)=>{
    const record=rows.find(r=>r.id===decodeURIComponent(id));

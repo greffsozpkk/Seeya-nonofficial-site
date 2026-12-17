@@ -37,7 +37,13 @@ function check(file,r){
  }
  const img=new URL(props['og:image']);
  assert.equal(img.origin,site);assert(img.pathname.startsWith('/og/'));
- assert(!seen.has(img.pathname),img.pathname);seen.add(img.pathname);
+ if(file==='theme/index.html'||file==='theme/example/index.html'){
+  assert.equal(img.pathname,'/og/theme.jpg');
+  assert(head.includes('name="twitter:image" content="'+props['og:image']+'"'));
+ }else{
+  assert.notEqual(img.pathname,'/og/theme.jpg');
+  assert(!seen.has(img.pathname),img.pathname);seen.add(img.pathname);
+ }
  const b=fs.readFileSync(img.pathname.slice(1));
  assert.deepEqual(size(b),[1200,630]);assert(b.length<=320*1024);
 }

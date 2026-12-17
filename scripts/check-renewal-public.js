@@ -64,5 +64,18 @@ assert(!read('members/index.html').includes('사랑한다는 말로도 채울 �
 const fans=read('gallery/fans/index.html');
 assert.equal((fans.match(/class="fan-photo-credit"/g)||[]).length,6);
 assert(fans.includes('원본 게시물 보기'));
+const theme=read('theme/index.html'),example=read('theme/example/index.html');
+for(const file of release.pages){
+ const nav=read(file);
+ assert.equal((nav.match(/data-nav-key="theme"/g)||[]).length,2,file+' theme in sidebar and menu');
+ assert(nav.includes('"key":"theme","label":"폰 테마","path":"/theme/"'),file+' theme navigation data');
+}
+for(const html of [theme,example]){
+ assert(html.includes('href="/downloads/seeya-archive-phone-theme-v1.zip" download="씨야아카이브_폰테마_v1.zip" data-theme-event="theme_download"'));
+ assert(html.includes('/assets/theme/theme.js?v=')&&html.includes('/assets/theme/theme.css?v='));
+}
+assert(theme.includes('href="/theme/example/"')&&theme.includes('id="tp-howto"'));
+assert.equal(new Set([...theme.matchAll(/href="(\/images\/theme\/wallpapers\/[^"]+\.png)"/g)].map(m=>m[1])).size,16);
+assert.equal(new Set([...example.matchAll(/src="(\/images\/theme\/example\/[^"]+\.webp)"/g)].map(m=>m[1])).size,11);
 require('./check-deployment');
 console.log(`PASS public renewal: ${release.pages.length} pages, ${release.runtime.length} original game runtimes, local links/assets, home-only footer, public data, share URLs and offline diary.`);

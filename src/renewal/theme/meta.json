@@ -1,0 +1,16 @@
+{
+  "theme/index.html": {
+    "title": "폰 테마 | 씨야 아카이브",
+    "description": "씨야 아카이브의 연핑크와 FAN LETTERS 밤하늘을 담은 비공식 팬메이드 폰 테마. 배경화면 16장, 아이콘 45종과 갤럭시·아이폰 적용 방법.",
+    "shareTitle": "씨야 아카이브 폰 테마 | SEEYA ARCHIVE",
+    "alt": "씨야 아카이브 폰 테마 · 배경화면 16장 · 아이콘 45종 · 갤럭시·아이폰",
+    "color": "#f7dce7"
+  },
+  "theme/example/index.html": {
+    "title": "폰 테마 적용 예시 | 씨야 아카이브",
+    "description": "씨야 아카이브 폰 테마를 실제로 깔고 쓰면 어떻게 보이는지 갤럭시·아이폰 화면으로 보여 주는 적용 예시.",
+    "shareTitle": "폰 테마 적용 예시 | SEEYA ARCHIVE",
+    "alt": "씨야 아카이브 폰 테마 적용 예시 · 갤럭시·아이폰",
+    "color": "#f7dce7"
+  }
+}

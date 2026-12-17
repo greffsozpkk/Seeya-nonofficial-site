@@ -17,7 +17,7 @@ const groups = [
   ] },
   { title: '함께 즐기기', items: [
     ['play', 'SEEYA PLAY', '/renewal/test/play/'], ['diary', '다이어리', '/renewal/test/diary/'],
-    ['letters', 'FAN LETTERS', '/renewal/test/fan-letters/']
+    ['letters', 'FAN LETTERS', '/renewal/test/fan-letters/'], ['theme', '폰 테마', '/renewal/test/theme/']
   ] },
   { title: '이용 안내', items: [
     ['guide', '가이드', '/renewal/test/guide/'], ['about', '사이트 소개', '/renewal/test/about/']
@@ -26,6 +26,6 @@ const groups = [
 
 const items = groups.flatMap(group => group.items);
 // Until each page is implemented, links stay inside this common-shell preview.
-const completed = ['home', 'archive', 'calendar', 'members', 'history', 'music', 'radio', 'news', 'today', 'gallery', 'fans', 'map', 'diary', 'guide', 'about', 'play', 'stages', 'fanchant', 'live', 'magazine', 'letters'];
+const completed = ['home', 'archive', 'calendar', 'members', 'history', 'music', 'radio', 'news', 'today', 'gallery', 'fans', 'map', 'diary', 'guide', 'about', 'play', 'stages', 'fanchant', 'live', 'magazine', 'letters', 'theme'];
 const previewHref = key => completed.includes(key) ? (items.find(item => item.key === key)?.path || ({stages:'/renewal/test/music/stages/',fanchant:'/renewal/test/music/fanchant/',live:'/renewal/test/music/live/'}[key]) || `/renewal/test/${key}/`) : `/renewal/test/?screen=${encodeURIComponent(key)}`;
 module.exports = { groups, items, previewHref, completed };

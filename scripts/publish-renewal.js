@@ -26,12 +26,18 @@ for(const name of assets){
 }
 const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex').slice(0,12);
 const versions=html=>html.replace(/\/assets\/renewal\/[\w.-]+\.(?:css|js)(?:\?v=[\w]+)?/g,url=>{const p=url.split('?')[0];return p+'?v='+hash(p.slice(1));});
-function metadata(old,title,url){
+const themePages=require('../src/renewal/theme/meta.json');
+function metadata(old,title,url,theme){
  const head=old.match(/<head[^>]*>([\s\S]*?)<\/head>/i)?.[1]||'';
- const tags=[...head.matchAll(/<meta\b[^>]*>|<link\b[^>]*>|<script\b[^>]*>[\s\S]*?<\/script>/gi)].map(m=>m[0]).filter(t=>
+ let tags=[...head.matchAll(/<meta\b[^>]*>|<link\b[^>]*>|<script\b[^>]*>[\s\S]*?<\/script>/gi)].map(m=>m[0]).filter(t=>
   /^<meta/i.test(t)?!/(?:charset|name="(?:viewport|robots|googlebot)")/i.test(t):
   /^<link/i.test(t)?/rel="(?:canonical|manifest|icon|shortcut icon|apple-touch-icon|apple-touch-icon-precomposed)"/.test(t):
   /application\/ld\+json|googletagmanager|\/assets\/analytics\.js/.test(t));
+ if(theme){
+  // These routes have no legacy HTML. Only reuse common app links and analytics.
+  tags=tags.filter(t=>/^<link/i.test(t)?!t.includes('rel="canonical"'):/googletagmanager|\/assets\/analytics\.js/.test(t));
+  tags.push(`<meta name="theme-color" content="${theme.color}"><meta name="description" content="${theme.description}"><link rel="canonical" href="https://seeya-fanpage.com${url}">`);
+ }
  if(!tags.some(t=>t.includes('rel="canonical"')))tags.push(`<link rel="canonical" href="https://seeya-fanpage.com${url}"><meta name="description" content="${title}">`);
  tags.push('<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">');
  return tags.join('\n');
@@ -39,8 +45,9 @@ function metadata(old,title,url){
 for(const page of pages){
  let html=versions(links(page.html));const runtime=page.to.includes('/runtime/'),url='/'+page.to.replace(/index\.html$/,'');
  if(!runtime){
-  const old=original.get(page.to),title=old.match(/<title>(.*?)<\/title>/)?.[1]||html.match(/<title>(.*?)<\/title>/)?.[1]||'씨야 아카이브';
-  html=html.replace(/<meta name="robots"[^>]*>/g,'').replace(/<title>.*?<\/title>/,`<title>${title}</title>`).replace('</head>',metadata(old,title,url)+'</head>');
+  const theme=themePages[page.to];
+  const old=original.get(theme?'about/index.html':page.to),title=theme?.title||old.match(/<title>(.*?)<\/title>/)?.[1]||html.match(/<title>(.*?)<\/title>/)?.[1]||'씨야 아카이브';
+  html=html.replace(/<meta name="robots"[^>]*>/g,'').replace(/<title>.*?<\/title>/,`<title>${title}</title>`).replace('</head>',metadata(old,title,url,theme)+'</head>');
   const scripts=[...old.matchAll(/<script\b[^>]*src="\/assets\/(?:pwa|offline)\.[^"]+"[^>]*><\/script>/g)].map(m=>m[0]).join('\n');
   html=html.replace('</body>',scripts+'</body>');
  }
@@ -60,7 +67,7 @@ const digest=crypto.createHash('sha256').update(diary).update(worker).update([..
 write('diary/sw.js',worker.replace('__PASSPORT_CACHE__',JSON.stringify('seeya-diary-shell-'+digest)).replace('__PASSPORT_FILES__',JSON.stringify([...cacheFiles])));
 const publicFiles=pages.filter(p=>!p.to.includes('/runtime/')).map(p=>p.to);
 manifest.files=[...new Set([...manifest.files,...publicFiles])];
-manifest.assets=[...new Set([...manifest.assets,...[...assets].map(n=>'assets/renewal/'+n)])];
+manifest.assets=[...new Set([...manifest.assets,'assets/theme/theme.css','assets/theme/theme.js',...[...assets].map(n=>'assets/renewal/'+n)])];
 manifest.auxiliary=[...new Set([...manifest.auxiliary,...pages.filter(p=>p.to.includes('/runtime/')).map(p=>p.to)])];
 manifest.renewalRelease={version:1,pages:publicFiles,runtime:pages.filter(p=>p.to.includes('/runtime/')).map(p=>p.to)};
 write('build-manifest.json',JSON.stringify(manifest,null,2)+'\n');
