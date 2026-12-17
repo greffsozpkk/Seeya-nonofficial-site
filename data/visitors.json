@@ -2,14 +2,10 @@
   "schemaVersion": 2,
   "metric": "totalUsers",
   "timeZone": "Asia/Seoul",
-  "date": "2026-12-17",
-  "users": 56,
-  "updatedAt": "2026-12-17T23:58:18.718213+09:00",
+  "date": "2026-12-18",
+  "users": 0,
+  "updatedAt": "2026-12-18T01:32:51.017860+09:00",
   "history": [
-    {
-      "date": "2026-12-10",
-      "users": 37
-    },
     {
       "date": "2026-12-11",
       "users": 34
@@ -36,7 +32,11 @@
     },
     {
       "date": "2026-12-17",
-      "users": 56
+      "users": 57
+    },
+    {
+      "date": "2026-12-18",
+      "users": 0
     }
   ],
   "limited": false
