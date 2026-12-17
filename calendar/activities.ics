@@ -5248,8 +5248,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2020-06&event=activity-202006
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-v491-onoff2020@seeya-fanpage.com
-DTSTAMP:20261106T070908Z
-LAST-MODIFIED:20261106T070908Z
+DTSTAMP:20261217T062131Z
+LAST-MODIFIED:20261217T062131Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20201121
 DTEND;VALUE=DATE:20201122
@@ -5260,8 +5260,9 @@ CATEGORIES:broadcast
 LOCATION:
 DESCRIPTION:남규리\n시간 미정\ntvN Joy: https://www.youtube.com/watc
  h?v=opBqF2_3PdQ\ntvN Joy: https://www.youtube.com/watch?v=NOAiyat0ygM\ntvN
-  D ENT: https://www.youtube.com/watch?v=b_Fch4LB8_0\nhttps://seeya-fanpage
- .com/archive/?record=v491-onoff2020
+  D ENT: https://www.youtube.com/watch?v=b_Fch4LB8_0\ntvN Joy: https://www.
+ youtube.com/watch?v=rim8xbl_wbA\ntvN Joy: https://www.youtube.com/watch?v=
+ GyYFKI7c_hU\nhttps://seeya-fanpage.com/archive/?record=v491-onoff2020
 URL:https://seeya-fanpage.com/calendar/?month=2020-11&event=activity-v491-o
  noff2020
 END:VEVENT
@@ -13197,8 +13198,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261216-boram-six-2000@seeya-fanpage.com
-DTSTAMP:20261004T150000Z
-LAST-MODIFIED:20261004T150000Z
+DTSTAMP:20261217T062131Z
+LAST-MODIFIED:20261217T062131Z
 SEQUENCE:0
 DTSTART:20261216T110000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 12월 16일 20:00 출연
@@ -13211,8 +13212,13 @@ DESCRIPTION:이보람\n20:00 · 공연 시작\n이보람이 시모어 역
  연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경
  될 수 있으므로 예매 전 최신 안내를 확인해 주세요.\n씨
  야 갤러리 · 식스 1차 캐스팅표: https://gall.dcinside.com/mini/
- board/view/?id=seeya&no=9135\nhttps://seeya-fanpage.com/archive/?record=20
- 261216-boram-six-2000
+ board/view/?id=seeya&no=9135\n雲端儲藏室: https://www.youtube.com/wat
+ ch?v=76563Zuz8xw\nkeunni큰니: https://www.youtube.com/watch?v=Xr4oVBMUqg
+ A\n雲端儲藏室: https://www.youtube.com/watch?v=MMXbUlXfQh0\n제리제
+ 이 Jerry.j: https://www.youtube.com/watch?v=Wh8SAUjCH6Y\n땅콩크림샌
+ 드: https://www.youtube.com/watch?v=FIFGHzK9yqI\n땅콩크림샌드: http
+ s://www.youtube.com/watch?v=YkH3JQDUXeE\nhttps://seeya-fanpage.com/archive
+ /?record=20261216-boram-six-2000
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  16-boram-six-2000
 END:VEVENT
