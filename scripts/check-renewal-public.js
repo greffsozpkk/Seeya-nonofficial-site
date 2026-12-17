@@ -71,15 +71,19 @@ for(const file of release.pages){
  assert(nav.includes('"key":"theme","label":"폰 테마","path":"/theme/"'),file+' theme navigation data');
 }
 for(const html of [theme,example]){
- assert(html.includes('href="/downloads/seeya-archive-phone-theme-v1.zip" download="씨야아카이브_폰테마_v1.zip" data-theme-event="theme_download"'));
+ assert(!html.includes('-v1.zip')&&!html.includes('-v1.apk')&&!html.includes('적용방법.txt'));
  assert(html.includes('/assets/theme/theme.js?v=')&&html.includes('/assets/theme/theme.css?v='));
 }
 assert(theme.includes('href="/theme/example/"')&&theme.includes('id="tp-howto"'));
-assert(theme.includes('href="#tp-packs"')&&theme.includes('id="tp-packs"'));
-for(const style of ['Light','Dark']){
- const apk='SEEYA-'+style+'-v1.apk';
- assert(theme.includes('href="/downloads/'+apk+'" download="'+apk+'"')&&theme.includes('SEEYA '+style),apk+' download and instructions');
- assert(fs.statSync(path.join(root,'downloads',apk)).size>0,apk+' missing');
+assert(example.includes('href="/theme/#tp-packs"')&&theme.includes('id="tp-packs"'));
+assert.equal((theme.match(/data-theme-event="theme_download"/g)||[]).length,4);
+for(const device of ['galaxy','iphone']){
+ assert(theme.includes('href="#tp-'+device+'-guide"')&&theme.includes('id="tp-'+device+'-guide"'));
+ for(const style of ['Light','Dark']){
+  const file=device==='galaxy'?'SEEYA-'+style+'-v5.apk':'SEEYA-iPhone-'+style+'-v5.zip';
+  assert(theme.includes('href="/downloads/'+file+'" download="'+file+'" data-theme-event="theme_download" data-theme-item="'+device+'-'+style.toLowerCase()+'"'),file);
+  assert(fs.statSync(path.join(root,'downloads',file)).size>0,file+' missing');
+ }
 }
 assert.equal(new Set([...theme.matchAll(/href="(\/images\/theme\/wallpapers\/[^"]+\.png)"/g)].map(m=>m[1])).size,16);
 assert.equal(new Set([...example.matchAll(/src="(\/images\/theme\/example\/[^"]+\.webp)"/g)].map(m=>m[1])).size,11);

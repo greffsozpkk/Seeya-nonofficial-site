@@ -1,13 +1,18 @@
 /* 폰 테마 페이지(/theme/) 전용 스타일. 색·간격·글꼴은 tokens.css 변수만 써요. */
 .tp { display: flex; flex-direction: column; gap: var(--space-10, 40px); margin-top: var(--space-6, 24px); }
 .tp-hero { display: grid; gap: var(--space-6, 24px); align-items: center; padding: var(--space-5, 20px); }
-@media (min-width: 900px) { .tp-hero { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); padding: var(--space-8, 32px); } }
+@media (min-width: 900px) { .tp-hero { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); padding: var(--space-8, 32px); } }
 .tp-hero-art img { display: block; width: 100%; height: auto; }
 .tp-hero-body { display: flex; flex-direction: column; gap: var(--space-4, 16px); }
-.tp-facts { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2, 8px); }
-.tp-facts li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3, 12px); padding: var(--space-3, 12px) var(--space-4, 16px); border-radius: var(--radius-md, 14px); background: var(--surface, #fff); border: 1px solid var(--line, #eedde5); font-size: var(--type-body, .875rem); }
-.tp-facts b { color: var(--ink, #2a2025); font-weight: 700; }
-.tp-facts span { color: var(--ink-muted, #6f6168); text-align: right; }
+.tp-hero-body .sa-h2--sm, .tp-guide .sa-h2--sm { margin: 0; }
+.tp-hero, .tp-guide, #tp-inuse { scroll-margin-top: calc(var(--header-height, 64px) + var(--space-4, 16px)); }
+@media (max-width: 899px) { .tp-hero-body { grid-row: 1; } }
+.tp-platform { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2, 8px); }
+.tp-platform-heading { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; }
+.tp-platform-heading a { font-size: .8125rem; color: var(--plum-deep, #4e2238); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; padding: 6px 0; }
+.tp-platform .sa-btn { display: flex; flex-direction: column; height: auto; min-width: 0; padding: 10px 4px; gap: 3px; line-height: 1.35; }
+.tp-platform .sa-btn span { display: inline-flex; align-items: center; gap: 5px; }
+.tp-platform .sa-btn small { font-weight: 500; font-size: .75rem; }
 .tp-actions { display: flex; flex-wrap: wrap; gap: var(--space-2, 8px); }
 .tp-actions .sa-btn { flex: 1 1 auto; }
 .tp-meta { margin: 0; font-size: var(--type-caption, .75rem); line-height: 1.6; color: var(--ink-muted, #6f6168); }

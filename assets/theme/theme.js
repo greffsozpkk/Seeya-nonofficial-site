@@ -5,7 +5,7 @@
   document.addEventListener('click', (event) => {
     const link = event.target.closest ? event.target.closest('[data-theme-event]') : null;
     if (!link || typeof window.gtag !== 'function') return;
-    const params = { theme_version: 'v1', file_name: (link.getAttribute('href') || '').split('/').pop() };
+    const params = { theme_version: 'v5', file_name: (link.getAttribute('href') || '').split('/').pop() };
     if (link.dataset.themeItem) params.item = link.dataset.themeItem;
     window.gtag('event', link.dataset.themeEvent, params);
   });
