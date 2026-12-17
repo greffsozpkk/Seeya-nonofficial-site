@@ -31,7 +31,7 @@
     {
       "title": "씨야 데뷔 때 네 살이던 채령, 20년 뒤 남규리와 흑백 드레스로 골든글러브에 떴다 - 매일경제",
       "source": "매일경제",
-      "pubDate": "2026-12-08T22:13:07+00:00",
+      "pubDate": "2026-12-09T08:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTazFDZ05mTzR4dXBnaktSOU92VUZzUGk5Qk9jRjd0X2xWSzlOWmZwQzJxUUVMcFFXUE54MTNvdGdOQnpvZHZ5NWQyaU9kVmUzY1UzWlFoUQ?oc=5",
       "description": "씨야 데뷔 때 네 살이던 채령, 20년 뒤 남규리와 흑백 드레스로 골든글러브에 떴다 매일경제"
     }
@@ -147,16 +147,16 @@
       "description": "이보람, 11월 2일 '당신을 위하여' 발매 내외뉴스통신"
     }
   ],
-  "updatedAt": "2026-12-17T16:50:36.964372+00:00",
-  "lastCheckedAt": "2026-12-17T16:50:36.964372+00:00",
+  "updatedAt": "2026-12-17T17:01:13.808898+00:00",
+  "lastCheckedAt": "2026-12-17T17:01:13.808898+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-17T16:50:36.964372+00:00",
-    "남규리": "2026-12-17T16:50:36.964372+00:00",
-    "김연지": "2026-12-17T16:50:36.964372+00:00",
-    "이보람": "2026-12-17T16:50:36.964372+00:00"
+    "씨야": "2026-12-17T17:01:13.808898+00:00",
+    "남규리": "2026-12-17T17:01:13.808898+00:00",
+    "김연지": "2026-12-17T17:01:13.808898+00:00",
+    "이보람": "2026-12-17T17:01:13.808898+00:00"
   },
   "categoryContentUpdatedAt": {
-    "씨야": "2026-12-17T06:29:26.963688+00:00",
+    "씨야": "2026-12-17T17:01:13.808898+00:00",
     "남규리": "2026-12-17T13:13:26.668037+00:00",
     "이보람": "2026-12-15T14:10:44.348843+00:00",
     "김연지": "2026-12-10T22:52:42.893531+00:00"
@@ -164,31 +164,31 @@
   "categoryStatus": {
     "씨야": {
       "queries": 3,
-      "succeeded": 3,
-      "accepted": 78,
-      "changed": false,
-      "status": "unchanged"
+      "succeeded": 0,
+      "accepted": 27,
+      "changed": true,
+      "status": "error"
     },
     "남규리": {
       "queries": 3,
-      "succeeded": 3,
-      "accepted": 107,
+      "succeeded": 1,
+      "accepted": 43,
       "changed": false,
-      "status": "unchanged"
+      "status": "partial"
     },
     "김연지": {
       "queries": 4,
-      "succeeded": 4,
-      "accepted": 14,
+      "succeeded": 3,
+      "accepted": 8,
       "changed": false,
-      "status": "unchanged"
+      "status": "partial"
     },
     "이보람": {
       "queries": 4,
-      "succeeded": 4,
-      "accepted": 32,
+      "succeeded": 3,
+      "accepted": 26,
       "changed": false,
-      "status": "unchanged"
+      "status": "partial"
     }
   }
 }
