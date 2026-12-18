@@ -5446,9 +5446,15 @@
         "label": "톱스타뉴스 · 씨야 이보람, 반짝 헤어핀 스타일링…전국투어 고양 공연 대기실 셀카 | 황선용 기자 | 톱스타뉴스",
         "url": "https://www.topstarnews.net/news/articleView.html?idxno=16239418",
         "publishedDate": "2026-10-06"
+      },
+      {
+        "label": "모건Morgan",
+        "url": "https://www.youtube.com/watch?v=H8fEQYVM4o8",
+        "publishedDate": "2026-12-17",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-18T05:45:06.028266+00:00",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "calendar": {
@@ -28276,7 +28282,7 @@
     "id": "20210406-gyuri-onoff",
     "date": "2021-04-06",
     "addedAt": "2026-09-18",
-    "updatedAt": "2026-12-14T14:42:12.363545+00:00",
+    "updatedAt": "2026-12-18T05:45:06.028266+00:00",
     "title": "남규리 · 온앤오프 · 일상과 복싱",
     "program": "tvN 온앤오프",
     "type": "variety",
@@ -28301,6 +28307,12 @@
       {
         "label": "tvN Joy",
         "url": "https://www.youtube.com/watch?v=WhKiCMBI0Mk",
+        "publishedDate": "2021-04-09",
+        "autoDiscovery": true
+      },
+      {
+        "label": "tvN Joy",
+        "url": "https://www.youtube.com/watch?v=tR6xtdITsNg",
         "publishedDate": "2021-04-09",
         "autoDiscovery": true
       }
@@ -28737,6 +28749,12 @@
         "url": "https://www.youtube.com/watch?v=E6rCsTcU1Wc",
         "publishedDate": "2021-02-18",
         "autoDiscovery": true
+      },
+      {
+        "label": "TVCHOSUN - TV조선",
+        "url": "https://www.youtube.com/watch?v=Uian-2cAw4o",
+        "publishedDate": "2021-02-18",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -28747,7 +28765,7 @@
     "note": "",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "updatedAt": "2026-11-27T08:55:22.196266+00:00"
+    "updatedAt": "2026-12-18T05:45:06.028266+00:00"
   },
   {
     "id": "v4145-wKsaKuZebsM",
@@ -29055,6 +29073,12 @@
         "url": "https://www.youtube.com/watch?v=JpGRfQ5KUmc",
         "publishedDate": "2021-01-14",
         "autoDiscovery": true
+      },
+      {
+        "label": "TVCHOSUN JOY",
+        "url": "https://www.youtube.com/watch?v=7PXKW7Rlddk",
+        "publishedDate": "2021-01-21",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -29065,7 +29089,7 @@
     "note": "",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "updatedAt": "2026-11-26T08:44:33.976574+00:00"
+    "updatedAt": "2026-12-18T05:45:06.028266+00:00"
   },
   {
     "id": "v4145-nLpIgkzAa1A",
@@ -55679,7 +55703,7 @@
     "id": "20261216-boram-six-2000",
     "date": "2026-12-16",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-17T06:21:31.483618+00:00",
+    "updatedAt": "2026-12-18T05:45:06.028266+00:00",
     "title": "이보람 · 식스 더 뮤지컬 「시모어」 첫 공연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -55779,6 +55803,12 @@
         "label": "씨야 갤러리 · 식스 1차 캐스팅표",
         "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
         "publishedDate": "2026-09-30"
+      },
+      {
+        "label": "🐿람보바라기",
+        "url": "https://www.youtube.com/watch?v=FFFBuBgg_j4",
+        "publishedDate": "2026-12-17",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
