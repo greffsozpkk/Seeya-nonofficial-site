@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   "places": [
     {
@@ -4571,9 +4571,9 @@
         "공연"
       ],
       "date": "2026-12-18",
-      "dateBasis": "공연 예정일",
-      "story": "12월 18일 오후 6시 30분 DK·이보람 MOIFIN LIVE가 예정된 시설입니다. 12월 3일 공식 안내 기준 스카이 특별무대에서 열리는 야외 공연입니다. 오션점 주차·기프트샵 티켓 구매 후 안내 배너를 따라 이동해 주세요.",
-      "note": "핀은 스카이점 건물 위치입니다. 특별무대의 정확한 입구·구역은 공식 좌석 배치도와 현장 안내를 확인해 주세요.",
+      "dateBasis": "공연일",
+      "story": "12월 18일 저녁, 모이핀 스카이 야외 특별무대에서 이보람과 DK가 함께한 MOIFIN LIVE가 열렸습니다. 이보람은 「처음 그 자리에」와 「빛의 반대편에서」 등을 불렀습니다.",
+      "note": "지도는 야외 공연이 열린 모이핀 스카이의 건물 위치를 표시합니다.",
       "source": {
         "label": "모이핀 공식 · 스카이 특별무대·현장 판매·입장 안내",
         "url": "https://www.instagram.com/p/DgeqMsYkhwd/",
@@ -4585,10 +4585,20 @@
         {
           "label": "여수시 관광 공식 · 모이핀 스카이",
           "url": "https://yeosu.go.kr/tour/travel/mt_temple?idx=6834&mode=view"
+        },
+        {
+          "label": "모이핀 공식 · 당일 현장 티켓 판매 및 공연 시간",
+          "url": "https://www.instagram.com/p/DhE1x1jyXMW/",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "label": "씨야 갤러리 · 관객이 기록한 여수 모이핀 이보람 무대 10곡",
+          "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262122",
+          "publishedDate": "2026-12-18"
         }
       ],
       "recordId": "20261218-boram-moifin-live",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-18",
       "archiveOnly": true
     },
     {
@@ -4848,6 +4858,56 @@
       ],
       "note": "남규리 게시물의 위치 태그와 매장 주소를 대조했습니다. 표시된 날짜는 방문 사진을 공개한 날입니다.",
       "recordId": "20261217-gyuri-unkind-home"
+    },
+    {
+      "id": "gangnam-square",
+      "name": "강남스퀘어",
+      "members": [
+        "남규리"
+      ],
+      "city": "서울",
+      "region": "서울",
+      "category": "공연장",
+      "date": "2026-12-18",
+      "dateBasis": "공연일",
+      "group": "",
+      "relations": [
+        "공연"
+      ],
+      "address": "서울특별시 강남구 강남대로 396 (강남역 11·12번 출구 사이)",
+      "coordinates": [
+        37.498323,
+        127.027851
+      ],
+      "locationPrecision": "area",
+      "source": {
+        "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+        "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+        "publishedDate": "2026-12-01"
+      },
+      "addressSource": "https://www.gangnam.go.kr/contents/gn_square/1/view.do?mid=ID04_04075501",
+      "coordinateSource": "https://map.kakao.com/link/map/18617850",
+      "story": "남규리가 12월 18일 오후 5시, 6시, 7시에 강남아트 게릴라 버스킹을 펼친 광장입니다. 신곡 「첫눈이 뭐길래」를 들려주고 마지막 공연 후 팬들과 사진을 남겼습니다.",
+      "note": "강남역 11번 출구 쪽 광장입니다. 공연 후 무대 포토존 운영 기간은 12월 26일까지로 공지됐습니다.",
+      "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1700",
+      "evidence": [
+        {
+          "label": "강남구청 · 광장 위치와 약도",
+          "url": "https://www.gangnam.go.kr/contents/gn_square/1/view.do?mid=ID04_04075501"
+        },
+        {
+          "label": "남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트",
+          "url": "https://www.instagram.com/p/Dge4Ex-k_ER/",
+          "publishedDate": "2026-12-03"
+        },
+        {
+          "label": "Zi0 Repository Idol · 강남스퀘어 17시 버스킹 현장 영상",
+          "url": "https://www.youtube.com/watch?v=AmoG2g3CfEU",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "checkedAt": "2026-12-18",
+      "archiveOnly": true
     }
   ],
   "researchQueue": [
@@ -6494,7 +6554,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -7264,6 +7324,11 @@
         "placeId": "unkind-home-hannam",
         "recordId": "20261217-gyuri-unkind-home",
         "status": "existing"
+      },
+      {
+        "placeId": "gangnam-square",
+        "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1700",
+        "status": "linked"
       }
     ]
   }

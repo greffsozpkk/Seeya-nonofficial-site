@@ -19419,5 +19419,457 @@
       "20261216-yeonji-fanmeeting-survey",
       "20261217-gyuri-unkind-home"
     ]
+  },
+  {
+    "id": "archive-2026-12-18-gangnam-moifin-gyulmung",
+    "checkedAt": "2026-12-18",
+    "additions": [
+      {
+        "id": "20261218-seeya-ent-recruitment",
+        "date": "2026-12-18",
+        "addedAt": "2026-12-18",
+        "updatedAt": "2026-12-18",
+        "title": "씨야 · 씨야엔터테인먼트 신규 채용 및 콘서트 민원 접수",
+        "program": "(주)씨야엔터",
+        "type": "official",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SEEYA Official · 본격적으로 업무 개시! 신규 채용 및 콘서트 민원 접수",
+          "url": "https://www.youtube.com/watch?v=W0tpTcF_cGQ",
+          "publishedDate": "2026-12-18"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "전국 투어 「THE FAN」에서 상영한 씨야엔터 두 번째 영상입니다. 세 멤버가 신규 채용과 콘서트 민원 접수에 나섭니다. 씨야 공식 채널은 콘서트 VCR을 순서대로 공개한다고 밝혔습니다.",
+        "publishedDate": "2026-12-18"
+      },
+      {
+        "id": "20261218-gyuri-gyulmung-special-first-snow",
+        "date": "2026-12-18",
+        "addedAt": "2026-12-18",
+        "updatedAt": "2026-12-18",
+        "title": "남규리 · 귤멍 스페셜 클립 「첫눈이 뭐길래」 챌린지 비하인드 2편",
+        "program": "남규리의 귤멍",
+        "type": "official",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리의 귤멍 · 첫눈이 뭐길래 챌린지 비하인드 두 번째",
+          "url": "https://www.youtube.com/watch?v=eYHERpBoVC4",
+          "publishedDate": "2026-12-18"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "tags": [
+          "2026",
+          "귤멍",
+          "챌린지"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "버거형, 윤박, 송하예, 슬레이(SLAY), 소란 고영배, 장재인과 함께한 「첫눈이 뭐길래」 챌린지의 촬영 뒷이야기를 모은 24분짜리 특별 영상입니다.",
+        "publishedDate": "2026-12-18"
+      },
+      {
+        "id": "20261218-gyuri-first-snow-paul-kim",
+        "date": "2026-12-18",
+        "addedAt": "2026-12-18",
+        "updatedAt": "2026-12-18",
+        "title": "남규리 · 폴킴과 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 폴킴 버전",
+          "url": "https://www.youtube.com/watch?v=6cxxjDbXX4s",
+          "publishedDate": "2026-12-18"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 폴킴 버전",
+            "url": "https://www.instagram.com/reel/DhEvTLzstaE/",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 폴킴이 함께한 「첫눈이 뭐길래」 챌린지입니다. 유튜브 쇼츠와 인스타그램 릴스로 공개됐습니다.",
+        "publishedDate": "2026-12-18"
+      },
+      {
+        "id": "20261218-gyuri-first-snow-shin-yong-jae",
+        "date": "2026-12-18",
+        "addedAt": "2026-12-18",
+        "updatedAt": "2026-12-18",
+        "title": "남규리 · 신용재와 함께한 「첫눈이 뭐길래」 챌린지",
+        "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "남규리 공식 유튜브 · 신용재 버전",
+          "url": "https://www.youtube.com/watch?v=z1xbFYCXksc",
+          "publishedDate": "2026-12-18"
+        },
+        "additionalSources": [
+          {
+            "label": "남규리 공식 인스타그램 · 신용재 버전",
+            "url": "https://www.instagram.com/reel/DhFYbqLsZYg/",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "남규리와 신용재가 함께한 「첫눈이 뭐길래」 챌린지입니다. 유튜브 쇼츠와 인스타그램 릴스로 공개됐습니다.",
+        "publishedDate": "2026-12-18"
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1700",
+        "sources": [
+          {
+            "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+            "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+            "publishedDate": "2026-12-01"
+          },
+          {
+            "label": "씨야 갤러리 · 관객이 기록한 강남 버스킹 곡 목록",
+            "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262110",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "source": {
+              "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+              "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+              "publishedDate": "2026-12-01"
+            },
+            "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 1회(17:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ]
+          },
+          "values": {
+            "source": {
+              "label": "Zi0 Repository Idol · 강남스퀘어 17시 버스킹 현장 영상",
+              "url": "https://www.youtube.com/watch?v=AmoG2g3CfEU",
+              "publishedDate": "2026-12-18"
+            },
+            "note": "12월 18일 17시, 강남역 11번 출구 앞 강남스퀘어에서 남규리가 펼친 첫눈 버스킹 1회 공연입니다.\n현장 관객이 이날 기록한 곡에는 「사랑의 인사」, 「결혼할까요」, 「첫눈이 뭐길래」, 크리스마스 캐럴과 「December Dream」 등이 있습니다. 회차별로 곡 순서와 앙코르는 다를 수 있습니다.",
+            "status": "available",
+            "eventState": "completed",
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=AmoG2g3CfEU"
+            },
+            "tags": [
+              "2026",
+              "버스킹",
+              "강남아트"
+            ]
+          }
+        }
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1800",
+        "sources": [
+          {
+            "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+            "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+            "publishedDate": "2026-12-01"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "source": {
+              "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+              "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+              "publishedDate": "2026-12-01"
+            },
+            "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 2회(18:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ]
+          },
+          "values": {
+            "source": {
+              "label": "Zi0 Repository Idol · 강남스퀘어 18시 버스킹 현장 영상",
+              "url": "https://www.youtube.com/watch?v=v0PwWF7WpWQ",
+              "publishedDate": "2026-12-18"
+            },
+            "note": "12월 18일 18시, 강남역 11번 출구 앞 강남스퀘어에서 남규리가 펼친 첫눈 버스킹 2회 공연입니다.",
+            "status": "available",
+            "eventState": "completed",
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=v0PwWF7WpWQ"
+            },
+            "tags": [
+              "2026",
+              "버스킹",
+              "강남아트"
+            ]
+          }
+        }
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
+        "sources": [
+          {
+            "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+            "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+            "publishedDate": "2026-12-01"
+          },
+          {
+            "label": "David Park · 강남역 버스킹 3회 직캠",
+            "url": "https://www.youtube.com/watch?v=1Nwbn5KJ7o8",
+            "publishedDate": "2026-12-18"
+          },
+          {
+            "label": "씨야 갤러리 · 공연 후 포토타임 현장",
+            "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262117",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgZxjiQGR6V/",
+          "expected": {
+            "source": {
+              "label": "남규리 공식 인스타그램 · 첫눈 이벤트·강남아트 버스킹 안내",
+              "url": "https://www.instagram.com/p/DgZxjiQGR6V/",
+              "publishedDate": "2026-12-01"
+            },
+            "note": "남규리 공식 계정이 안내한 12월 18일 게릴라 버스킹입니다. 장소는 강남스퀘어 (강남역 11번 출구)이며, 오후 5시·6시·7시에 각각 진행됩니다.\n이 기록은 3회(19:00) 일정입니다. 회차별 종료 시각은 안내되지 않았습니다. 12월 3일 공식 안내에서 「사랑의 인사」 크리스마스 버전, 「첫눈이 뭐길래」, 크리스마스 캐럴 무대를 예고했습니다. 실제 공연 완료 기록과는 구분합니다.\n첫눈 스팟 제보 이벤트와는 별도로 날짜·장소가 정해진 공연입니다. 변경 사항은 공식 게시물을 확인해 주세요.",
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ]
+          },
+          "values": {
+            "source": {
+              "label": "Zi0 Repository Idol · 강남스퀘어 19시 버스킹 현장 영상",
+              "url": "https://www.youtube.com/watch?v=a9I_VoV8AGM",
+              "publishedDate": "2026-12-18"
+            },
+            "note": "12월 18일 19시, 강남역 11번 출구 앞 강남스퀘어에서 남규리가 펼친 첫눈 버스킹 3회 공연입니다. 마지막 공연을 마친 뒤 팬들과 사진을 찍었습니다.",
+            "status": "available",
+            "eventState": "completed",
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=a9I_VoV8AGM"
+            },
+            "tags": [
+              "2026",
+              "버스킹",
+              "강남아트"
+            ]
+          }
+        }
+      },
+      {
+        "id": "20261218-boram-moifin-live",
+        "sources": [
+          {
+            "label": "모이핀 공식 · 당일 현장 티켓 판매 및 공연 시간",
+            "url": "https://www.instagram.com/p/DhE1x1jyXMW/",
+            "publishedDate": "2026-12-18"
+          },
+          {
+            "label": "씨야 갤러리 · 관객이 기록한 여수 모이핀 이보람 무대 10곡",
+            "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262122",
+            "publishedDate": "2026-12-18"
+          },
+          {
+            "label": "람보바라기 · 모이핀 라이브 공연 후 이보람 퇴근길",
+            "url": "https://www.youtube.com/watch?v=opWBdPhvAPU",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgeqMsYkhwd/",
+          "expected": {
+            "eventState": "changed",
+            "calendar": {
+              "enabled": true,
+              "time": "18:30",
+              "timeLabel": "공연 시작",
+              "sequence": 3,
+              "state": "changed"
+            },
+            "tags": [
+              "2026",
+              "예정",
+              "MOIFIN LIVE"
+            ],
+            "note": "12월 18일(금) 오후 6시 30분, DK와 이보람의 MOIFIN LIVE가 열립니다. 12월 3일 공식 후속 안내의 장소는 모이핀 스카이 특별무대(야외)이며, 이전 오션점 1층 전시관 안내를 정정합니다.\n입장 17:00 시작·18:00 마감, 공연은 약 90분으로 안내됐습니다.\n티켓은 당일 12:00~17:00 모이핀 기프트샵에서 현장 판매합니다. 1매 50,000원·1인 최대 2매, 전석 지정좌석이며 구매 시 잔여 좌석을 선택합니다.\n기프트샵 앞 주차는 불가하므로 오션점 주차 후 계단으로 기프트샵에 이동하고, 티켓 구매 후 안내 배너를 따라 특별무대로 이동합니다. 방한용품을 준비하고 입장 팔찌는 공연 종료까지 착용해 주세요. 우천 시 장소 변경·매진 여부는 공식 계정에서 안내합니다.\n12월 17일 주최 측은 모이핀 스카이 야외공연장과 진행자 MC배를 안내했습니다. 현장 판매는 정오부터 오후 5시까지, 입장은 오후 5시, 공연은 오후 6시 30분입니다.",
+            "songs": []
+          },
+          "values": {
+            "eventState": "completed",
+            "calendar": {
+              "enabled": true,
+              "time": "18:30",
+              "timeLabel": "공연 시작",
+              "sequence": 4
+            },
+            "tags": [
+              "2026",
+              "MOIFIN LIVE"
+            ],
+            "note": "12월 18일 오후 6시 30분 여수 모이핀 스카이 야외 특별무대에서 DK와 이보람의 라이브 공연이 열렸습니다. 진행은 MC배가 맡았습니다.\n현장 관객이 공유한 이보람의 선곡은 「처음 그 자리에」부터 「여성시대」까지 10곡입니다. 연결된 영상은 공연을 마친 뒤의 모습입니다.",
+            "songs": [
+              "처음 그 자리에",
+              "너를 사랑하니까",
+              "너의 키스를",
+              "지금 술 한잔했어",
+              "사랑의 인사",
+              "그때 그 순간 그대로",
+              "당신을 위하여",
+              "빛의 반대편에서",
+              "원더우먼",
+              "여성시대"
+            ]
+          }
+        }
+      },
+      {
+        "id": "20261218-boram-moifin-ticket-sales",
+        "sources": [
+          {
+            "label": "모이핀 공식 · 당일 현장 티켓 판매 및 공연 시간",
+            "url": "https://www.instagram.com/p/DhE1x1jyXMW/",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/DgeqMsYkhwd/",
+          "expected": {
+            "eventState": "scheduled",
+            "tags": [
+              "2026"
+            ],
+            "note": "12월 18일 12:00~17:00 모이핀 기프트샵에서 현장 판매합니다. 1매 50,000원·1인 최대 2매, 전석 지정좌석이며 남아 있는 좌석을 선택합니다.\n온라인 예매가 아닌 당일 현장 판매입니다. 오션점에 주차한 뒤 기프트샵으로 이동합니다. 공연은 18:30 모이핀 스카이 특별무대에서 시작합니다."
+          },
+          "values": {
+            "eventState": "completed",
+            "tags": [
+              "2026",
+              "MOIFIN LIVE"
+            ],
+            "note": "모이핀 라이브 티켓은 공연 당일 기프트샵에서 현장 판매했습니다. 주최 측이 안내한 판매 시간은 12시부터 17시까지로, 전석 지정좌석 1매 5만 원에 1인 2매까지 구매할 수 있었습니다."
+          }
+        }
+      },
+      {
+        "id": "20261215-boram-six-season",
+        "sources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · 야광봉 자율 배부 안내",
+            "url": "https://www.instagram.com/p/DhFIFVjTFs3/",
+            "publishedDate": "2026-12-18"
+          }
+        ],
+        "noteAppend": "12월 18일부터 공연장 내 지정된 위치에서 관객이 야광봉을 직접 받을 수 있습니다. 1인 1개씩, 회차별 한정 수량입니다."
+      },
+      {
+        "id": "20261216-boram-six-2000",
+        "sources": [
+          {
+            "label": "람보바라기 · 이보람 시모어 첫 공연 커튼콜",
+            "url": "https://www.youtube.com/watch?v=ENtJzC3oAyI",
+            "publishedDate": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "20261217-boram-six-2000",
+        "sources": [
+          {
+            "label": "늦덕보람 · 12월 17일 시모어 이보람과 밴드 엔딩",
+            "url": "https://www.youtube.com/watch?v=lHbMcfsP0Bk",
+            "publishedDate": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "20261004-the-fan-goyang",
+        "sources": [
+          {
+            "label": "모건Morgan · 오프닝 후 김예찬 소개",
+            "url": "https://www.youtube.com/watch?v=Q_FM-vJTc2w",
+            "publishedDate": "2026-12-18"
+          },
+          {
+            "label": "모건Morgan · 남규리·이보람의 마지막 무대 소개",
+            "url": "https://www.youtube.com/watch?v=XEzON-h6uFY",
+            "publishedDate": "2026-12-18"
+          }
+        ]
+      }
+    ]
   }
 ]
