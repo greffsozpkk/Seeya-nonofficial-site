@@ -27,7 +27,7 @@ const sbs12=rows.filter(r=>r.id==='20260917-gyuri-yeonji-sbs12n');assert.equal(s
 const ena24=rows.find(r=>r.id==='20260929-gyuri-ena-kpopup-24');
 assert.equal(ena24.eventState,'completed');
 assert.equal(ena24.date,'2026-09-29');assert.equal(ena24.recordedDate,'2026-09-16');
-assert(ena24.source.url.includes('H2GXG9xRlK8'),'Completed ENA broadcast must link the official full episode');
+assert(ena24.source.url.includes('YMRvsqIF7QM'),'Completed ENA broadcast must link the official performance clip');
 for(const id of ['DQXhiJZBxX8','eNQWfc3T39U','nx2S5EZn24U'])assert(ena24.additionalSources.some(s=>s.url.includes(id)));
 const charity=rows.find(r=>r.id==='20260920-gyuri-gwangju-charity');
 assert.equal(charity.dateStatus,'confirmed');assert.equal(charity.eventState,'completed');

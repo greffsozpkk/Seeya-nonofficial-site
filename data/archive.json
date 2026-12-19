@@ -153,11 +153,16 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "한국경제 · LG텔레콤 씨야폰 한정 제작·경품 안내",
-      "url": "https://www.hankyung.com/article/2007062191081",
-      "publishedDate": "2007-06-21"
+      "label": "파이낸셜뉴스 · LG텔레콤 씨야폰 제작·경품 행사",
+      "url": "https://www.fnnews.com/news/200706210914441728"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "한국경제 · LG텔레콤 씨야폰 한정 제작·경품 안내",
+        "url": "https://www.hankyung.com/article/2007062191081",
+        "publishedDate": "2007-06-21"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "article-published",
@@ -195,8 +200,8 @@
         "publishedDate": "2026-11-15"
       },
       {
-        "label": "일간스포츠 · 남규리, 12월 9일 솔로 신곡 발매 ‘깜짝 스포’ - 일간스포츠",
-        "url": "http://isplus.live.joins.com/article/view/isp202611150056",
+        "label": "일간스포츠 · 남규리, 12월 9일 솔로 신곡 발매 예고",
+        "url": "https://isplus.com/article/view/isp202611150056",
         "publishedDate": "2026-11-15"
       },
       {
@@ -6201,9 +6206,9 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "ENA K-POP 공식 · 케이팝업 차트쇼 24회 본편",
-      "url": "https://www.youtube.com/watch?v=H2GXG9xRlK8",
-      "publishedDate": "2026-09-29"
+      "label": "ENA K-POP 공식 · 24회 남규리·KoN 무대 (4분 1초)",
+      "url": "https://www.youtube.com/watch?v=YMRvsqIF7QM",
+      "publishedDate": "2026-10-02"
     },
     "status": "available",
     "eventState": "completed",
@@ -6212,7 +6217,7 @@
       "2026",
       "KoN"
     ],
-    "note": "9월 29일 방송된 ENA 케이팝업 차트쇼 24회에서 남규리가 바이올리니스트 KoN과 함께 ‘우리 사랑 그런 거 해요 Part.2’ 무대를 선보였습니다.\n9월 16일 일산 빛마루센터에서 녹화한 무대입니다.\nENA 공식 본편과 THE IDOL × Nikon의 가로·세로·비주얼 직캠, 남규리가 공개한 무대 사진을 함께 볼 수 있습니다.\n메이크업 담당자가 공개한 음악방송 현장 사진을 함께 연결했습니다.",
+    "note": "9월 29일 방송된 ENA 케이팝업 차트쇼 24회에서 남규리가 바이올리니스트 KoN과 함께 ‘우리 사랑 그런 거 해요 Part.2’ 무대를 선보였습니다.\n9월 16일 일산 빛마루센터에서 녹화한 무대입니다.\nENA 공식 무대 영상과 THE IDOL × Nikon의 가로·세로·비주얼 직캠, 남규리가 공개한 무대 사진을 함께 볼 수 있습니다.\n메이크업 담당자가 공개한 음악방송 현장 사진을 함께 연결했습니다.",
     "venue": "일산 빛마루센터",
     "dateBasis": "broadcast",
     "recordedDate": "2026-09-16",
@@ -6254,12 +6259,6 @@
       {
         "label": "메이크업 담당 한수연 · 남규리 음악방송 현장 사진",
         "url": "https://www.instagram.com/1_hansuyeon/p/Dd3xgGpk9JG/"
-      },
-      {
-        "label": "ENA K-POP",
-        "url": "https://www.youtube.com/watch?v=YMRvsqIF7QM",
-        "publishedDate": "2026-10-02",
-        "autoDiscovery": true
       },
       {
         "label": "텐아시아 · 42세 남규리 가수 컴백하더니 과감해졌네…블랙 시스루룩 입고 강렬한 비주얼 | 텐아시아",
@@ -9704,9 +9703,9 @@
         "publishedDate": "2026-08-30"
       },
       {
-        "label": "타갓 · 260829 씨야 - 우리(2026 씨야 콘서트 The Fan in 서울)",
-        "url": "https://www.youtube.com/watch?v=lp2dlQ5NOlQ",
-        "publishedDate": "2026-08-30"
+        "label": "람보바라기 · 260829 씨야 서울 콘서트 첫날 우리 직캠",
+        "url": "https://www.youtube.com/watch?v=kZVjikulCvI",
+        "publishedDate": "2026-09-07"
       },
       {
         "label": "RainTiger · [4k]구두-씨야(20260829 씨야20주년콘서트 The fan)",
@@ -9719,9 +9718,9 @@
         "publishedDate": "2026-08-30"
       },
       {
-        "label": "타갓 · 260829 씨야 - 그럼에도 우린(2026 씨야 콘서트 The Fan in 서울 앵콜)",
-        "url": "https://www.youtube.com/watch?v=OJLvi34BDjI",
-        "publishedDate": "2026-08-30"
+        "label": "람보바라기 · 260829 씨야 서울 콘서트 첫날 그럼에도 우린 직캠",
+        "url": "https://www.youtube.com/watch?v=ywkMtCBuT34",
+        "publishedDate": "2026-09-05"
       },
       {
         "label": "투카로그 · [4K]260829 씨야 서울 콘서트 미워요 직캠",
@@ -9744,9 +9743,9 @@
         "publishedDate": "2026-08-30"
       },
       {
-        "label": "타갓 · 260829 씨야 - 그 놈 목소리(2026 씨야 콘서트 The Fan in 서울)",
-        "url": "https://www.youtube.com/watch?v=CnkCezubxU8",
-        "publishedDate": "2026-08-30"
+        "label": "칡 · 260829 씨야 서울 콘서트 첫날 그 놈 목소리 직캠",
+        "url": "https://www.youtube.com/watch?v=sXbBWJNvg3k",
+        "publishedDate": "2026-09-01"
       },
       {
         "label": "투카로그 · [4K]260829 씨야 서울 콘서트 미워요 직캠",
@@ -9889,9 +9888,9 @@
         "publishedDate": "2026-09-01"
       },
       {
-        "label": "타갓 · 260830 김연지 - 노래 일부(씨야 콘서트 The Fan in 서울)",
-        "url": "https://www.youtube.com/watch?v=T5frb43Q2GQ",
-        "publishedDate": "2026-09-01"
+        "label": "칡 · 260830 씨야 서울 콘서트 둘째 날 김연지 노래 직캠",
+        "url": "https://www.youtube.com/watch?v=SYGgIa9JQBE",
+        "publishedDate": "2026-08-31"
       },
       {
         "label": "햄햄햄 · 2026 08 30 우리 - SEEYA 20주년 기념 콘서트 THE FAN 직캠 4K60P",
@@ -10626,7 +10625,7 @@
     "thumbnail": "",
     "source": {
       "label": "티브이데일리 인터뷰",
-      "url": "https://sports.news.nate.com/view/20260902n20549"
+      "url": "https://m.news.nate.com/view/20260902n20549"
     },
     "additionalSources": [],
     "status": "documented",
@@ -12670,16 +12669,56 @@
       "남규리"
     ],
     "songs": [
-      "Stay"
+      "잠 못 드는 밤 비는 내리고",
+      "사랑의 인사",
+      "삼겹살송",
+      "기댈 곳",
+      "Stay",
+      "사랑스러워"
     ],
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "대구 롤리 버스킹 · Stay 직캠",
-      "url": "https://www.youtube.com/watch?v=xBmjJGAYa7A",
-      "publishedDate": "2026-09-10"
+      "label": "제리제이 · 대구 룰리버스킹 전체 직캠 (38분 43초)",
+      "url": "https://www.youtube.com/watch?v=SJcUr4QWgqE",
+      "publishedDate": "2026-06-29",
+      "chapters": [
+        {
+          "title": "잠 못 드는 밤 비는 내리고",
+          "start": 5
+        },
+        {
+          "title": "사랑의 인사",
+          "start": 687
+        },
+        {
+          "title": "삼겹살송",
+          "start": 1046
+        },
+        {
+          "title": "기댈 곳",
+          "start": 1283
+        },
+        {
+          "title": "Stay",
+          "start": 1763
+        },
+        {
+          "title": "사랑스러워",
+          "start": 2043
+        }
+      ]
     },
     "additionalSources": [
+      {
+        "label": "대구 룰리버스킹 · Stay 직캠",
+        "url": "https://www.youtube.com/watch?v=xBmjJGAYa7A",
+        "publishedDate": "2026-09-10"
+      },
+      {
+        "label": "대구 룰리버스킹 · 관객과의 대화 (04:50)",
+        "url": "https://www.youtube.com/watch?v=SJcUr4QWgqE&t=290s"
+      },
       {
         "label": "씨야 일정표",
         "url": "https://docs.google.com/spreadsheets/d/1r7aGbHpoYf6f-ixZI3dNZ9v7Pnt0CAVRgKWWNxPdPhI/edit#range=%27%EC%A7%80%EB%82%98%EA%B0%84%EA%B2%83%EB%93%A4%27%21A31%3AF31"
@@ -12731,12 +12770,6 @@
         "label": "무대인사매니아",
         "url": "https://www.youtube.com/watch?v=S0V9LWrmOLs",
         "publishedDate": "2026-07-18",
-        "autoDiscovery": true
-      },
-      {
-        "label": "제리제이 Jerry.j",
-        "url": "https://www.youtube.com/watch?v=SJcUr4QWgqE",
-        "publishedDate": "2026-06-29",
         "autoDiscovery": true
       },
       {
@@ -14445,7 +14478,7 @@
       },
       {
         "label": "비즈엔터 완전체 출연 보도",
-        "url": "https://news.nate.com/view/20260525n15131"
+        "url": "https://m.news.nate.com/view/20260525n15131"
       },
       {
         "label": "tvN STORY 티비엔 스토리 · 공식 영상",
@@ -20884,7 +20917,7 @@
     "thumbnail": "",
     "source": {
       "label": "작품 출연 보도",
-      "url": "https://news.nate.com/view/20241128n05970"
+      "url": "https://m.news.nate.com/view/20241128n05970"
     },
     "additionalSources": [],
     "status": "documented",
@@ -31920,6 +31953,10 @@
     },
     "additionalSources": [
       {
+        "label": "파이낸셜뉴스 · LG텔레콤 씨야폰 제작·경품 행사",
+        "url": "https://www.fnnews.com/news/200706210914441728"
+      },
+      {
         "label": "한국경제 · LG텔레콤 씨야폰 한정 제작·경품 안내",
         "url": "https://www.hankyung.com/article/2007062191081",
         "publishedDate": "2007-06-21"
@@ -37715,13 +37752,13 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "관련 보도",
-      "url": "https://news.nate.com/view/20150627n14066?mid=e1200"
+      "label": "KBS · 잃어버린 우산 공식 무대",
+      "url": "https://www.youtube.com/watch?v=Gbnz7uR9e2E"
     },
     "additionalSources": [
       {
-        "label": "KBS · 잃어버린 우산 공식 무대",
-        "url": "https://www.youtube.com/watch?v=Gbnz7uR9e2E"
+        "label": "스타뉴스 · 불후의 명곡 7인의 디바 경연 종합",
+        "url": "https://www.starnewskorea.com/broadcast-show/2015/06/27/2015062719152784417"
       },
       {
         "label": "KBS Kpop · [HIT] 불후의명곡 - 김연지, 폭발적인 가창력으로 ‘잃어버린 우산’ 열창. 20150627",
@@ -39833,7 +39870,7 @@
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · 파이낸셜뉴스",
-      "url": "https://news.nate.com/view/20110704n25913"
+      "url": "https://m.news.nate.com/view/20110704n25913"
     },
     "additionalSources": [],
     "status": "available",
@@ -39914,7 +39951,7 @@
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · 스포츠코리아",
-      "url": "https://news.nate.com/view/20110704n25733"
+      "url": "https://m.news.nate.com/view/20110704n25733"
     },
     "additionalSources": [],
     "status": "available",
@@ -40074,7 +40111,7 @@
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · 메디컬투데이",
-      "url": "https://news.nate.com/view/20110505n17488"
+      "url": "https://m.news.nate.com/view/20110505n17488"
     },
     "additionalSources": [],
     "status": "available",
@@ -40309,7 +40346,12 @@
       "label": "기사 읽기 · 한국경제",
       "url": "https://www.hankyung.com/article/2011030841697"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 49일 제작발표회 촬영 일화",
+        "url": "https://www.joynews24.com/view/555476"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -40336,7 +40378,12 @@
       "label": "기사 읽기 · 한국경제",
       "url": "https://www.hankyung.com/article/2011030846537"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스포츠조선 · 49일 촬영 준비 현장 취재 (3월 13일)",
+        "url": "https://www.chosun.com/site/data/html_dir/2011/03/13/2011031300619.html"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -40425,7 +40472,12 @@
       "label": "기사 읽기 · 한국경제",
       "url": "https://www.hankyung.com/article/2011030382167"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 49일 남규리·배수빈 약혼식 촬영 사진",
+        "url": "https://www.joynews24.com/view/554078"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -40454,7 +40506,7 @@
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · OSEN",
-      "url": "https://news.nate.com/view/20110131n20237"
+      "url": "https://m.news.nate.com/view/20110131n20237"
     },
     "additionalSources": [],
     "status": "available",
@@ -40483,7 +40535,7 @@
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · 일간스포츠",
-      "url": "https://news.nate.com/view/20110130n09566"
+      "url": "https://m.news.nate.com/view/20110130n09566"
     },
     "additionalSources": [],
     "status": "available",
@@ -42774,10 +42826,15 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "방송·공연 기록",
-      "url": "https://www.hankyung.com/article/2009111260297"
+      "label": "bnt뉴스 · 오~굿! 콘서트 이보람 무대 사진",
+      "url": "https://www.bntnews.co.kr/article/view/bnt200911120026"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "방송·공연 기록",
+        "url": "https://www.hankyung.com/article/2009111260297"
+      }
+    ],
     "status": "documented",
     "tags": [
       "공연"
@@ -44434,6 +44491,10 @@
     },
     "additionalSources": [
       {
+        "label": "스타뉴스 · 뮤직뱅크 연말 결산 합동 무대",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2008/12/27/2008122709375746668"
+      },
+      {
         "label": "한국경제 · 합동 무대 방송 보도",
         "url": "https://www.hankyung.com/article/2008122750107"
       }
@@ -44500,13 +44561,13 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2008121721961"
+      "label": "동일 집계 보도 · 스타뉴스",
+      "url": "https://www.starnewskorea.com/music/2008/12/17/2008121710263590896"
     },
     "additionalSources": [
       {
-        "label": "동일 집계 보도 · 스타뉴스",
-        "url": "https://www.starnewskorea.com/music/2008/12/17/2008121710263590896"
+        "label": "기사 읽기 · 한국경제",
+        "url": "https://www.hankyung.com/article/2008121721961"
       }
     ],
     "status": "available",
@@ -45550,7 +45611,12 @@
       "label": "기사 읽기 · 한국경제",
       "url": "https://www.hankyung.com/article/2008092481317"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "매일경제 · 씨야 3집 티저 공개 예고",
+        "url": "https://www.mk.co.kr/news/culture/4489868"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사"
@@ -46935,8 +47001,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "한국경제",
-      "url": "https://www.hankyung.com/article/2008013113707"
+      "label": "이데일리 · 서울가요대상 본상 수상 명단",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01236566586283296"
     },
     "status": "available",
     "tags": [
@@ -46950,6 +47016,10 @@
     "awardName": "제17회 하이원 서울가요대상",
     "awardCategory": "본상",
     "additionalSources": [
+      {
+        "label": "한국경제",
+        "url": "https://www.hankyung.com/article/2008013113707"
+      },
       {
         "label": "씨야박물관 · 팬 보관 영상",
         "url": "https://www.youtube.com/watch?v=ZFMwtm3ziGE",
@@ -47698,7 +47768,12 @@
       "label": "기사 읽기 · 한국경제",
       "url": "https://www.hankyung.com/article/2007122301467"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "OSEN · 같은 축하 무대의 남규리 사진",
+        "url": "https://www.osen.co.kr/article/G0712230005"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -48041,7 +48116,7 @@
     "additionalSources": [
       {
         "label": "스포츠코리아 현장 사진 기사",
-        "url": "https://sports.news.nate.com/view/20071211n16783"
+        "url": "https://m.news.nate.com/view/20071211n16783"
       },
       {
         "label": "보람아몇씨야",
@@ -50294,7 +50369,12 @@
       "label": "기사 읽기 · 한국경제",
       "url": "https://www.hankyung.com/article/2007061267197"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뉴스핌 · 다날의 씨야 2집 음원 유통 성과",
+        "url": "https://www.newspim.com/news/view/20070612000208"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -54789,8 +54869,8 @@
         "publishedDate": "2026-10-02"
       },
       {
-        "label": "뉴데일리 · [영상] 삼겹살송 부르는 남규리 | 프린트 | 뉴데일리",
-        "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/01/2026100100160.html",
+        "label": "뉴데일리 · 삼겹살송 부르는 남규리",
+        "url": "https://www.newdaily.co.kr/site/data/html/2026/10/01/2026100100160.html",
         "publishedDate": "2026-10-01"
       },
       {
@@ -55496,8 +55576,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "SBS Radio 에라오 · 10월 5일 공식 생녹방",
-      "url": "https://www.youtube.com/watch?v=Tjaa9aegm0k",
+      "label": "배성재의 텐 공식 · 10월 5일 남규리 생녹방 (1시간 13분 35초)",
+      "url": "https://www.youtube.com/watch?v=Acoxfhef0PA",
       "publishedDate": "2026-10-05"
     },
     "additionalSources": [
@@ -55514,12 +55594,6 @@
       {
         "label": "난아메리카노 [배성재의 텐]",
         "url": "https://www.youtube.com/watch?v=80affUSV-Kc",
-        "publishedDate": "2026-10-05",
-        "autoDiscovery": true
-      },
-      {
-        "label": "코빨간배춘기 [배성재의 텐]",
-        "url": "https://www.youtube.com/watch?v=Acoxfhef0PA",
         "publishedDate": "2026-10-05",
         "autoDiscovery": true
       },
@@ -55599,7 +55673,7 @@
     "tags": [
       "2026"
     ],
-    "note": "남규리가 ‘대강 결정해드립니다’의 쇼핑 고민 코너에 단독 게스트로 함께했습니다.\n10월 5일 생녹방 후, 10월 6일 라디오로 방송됐습니다. 카드 날짜는 SBS 공식 팟캐스트에서 확인한 본방송일입니다.\n유튜브 월요일 라이브에는 정예인의 ‘티끌논쟁’ 녹화도 함께 포함됩니다. 남규리 출연분만 들으려면 공식 팟캐스트 회차를 열어주세요.",
+    "note": "남규리가 ‘대강 결정해드립니다’의 쇼핑 고민 코너에 단독 게스트로 함께했습니다.\n10월 5일 생녹방 후, 10월 6일 라디오로 방송됐습니다. 카드 날짜는 SBS 공식 팟캐스트에서 확인한 본방송일입니다.\n유튜브에서 남규리 출연 코너의 생녹방을, SBS 공식 팟캐스트에서 본방송을 들을 수 있습니다.",
     "eventState": "completed"
   },
   {
@@ -65193,7 +65267,7 @@
     "additionalSources": [
       {
         "label": "bnt뉴스 · 영월 전기카트·달빛동물원·청령포 여행",
-        "url": "https://img.bntnews.co.kr/article/view/bnt202612060071",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202612060071",
         "publishedDate": "2026-12-06"
       },
       {
@@ -65257,7 +65331,7 @@
     "additionalSources": [
       {
         "label": "bnt뉴스 · 귤멍 74회와 강남역 버스킹 안내",
-        "url": "https://img.bntnews.co.kr/article/view/bnt202612130065",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202612130065",
         "publishedDate": "2026-12-13"
       }
     ],
@@ -65459,8 +65533,8 @@
       },
       {
         "label": "행복한대규 공식 · 김연지 토크 2부 (23분 25초)",
-        "url": "https://www.youtube.com/watch?v=f5kx8yLV9jo",
-        "publishedDate": "2026-12-04"
+        "url": "https://www.youtube.com/watch?v=ypM4o_aSOvI",
+        "publishedDate": "2026-12-05"
       },
       {
         "label": "행복한대규 공식 · DK × 김연지 미친 사랑의 노래 풀 라이브 (3분 51초)",
@@ -65479,7 +65553,7 @@
       "DK",
       "듀엣"
     ],
-    "note": "김연지가 DK의 「행복한대규」에 출연해 우정과 듀엣에 관한 이야기를 나눴습니다.\n토크 1부는 11월 28일, 「혼자 왔어요」 듀엣 클립은 11월 29일 같은 채널에 공개됐습니다. 같은 출연의 본편과 노래 클립을 한 기록에 모았습니다. 실제 녹화일은 확인되지 않았습니다.\n12월 4일 토크 2부 「성대 치료 후 안 나오던 소리까지 나온다(ft. 씨야 김연지)」가 공개됐습니다. 같은 출연의 후속 영상으로 연결했으며, 실제 녹화일을 공개일로 바꾸지 않았습니다.\n12월 5일 「미친 사랑의 노래」 듀엣 풀 라이브(3분 51초)가 같은 공식 채널에 공개됐습니다. 기존 출연 기록에 후속 노래 영상을 연결하며, 공개일은 자료별로 구분합니다.",
+    "note": "김연지가 DK의 「행복한대규」에 출연해 우정과 듀엣에 관한 이야기를 나눴습니다.\n토크 1부는 11월 28일, 「혼자 왔어요」 듀엣 클립은 11월 29일 같은 채널에 공개됐습니다. 같은 출연의 본편과 노래 클립을 한 기록에 모았습니다. 실제 녹화일은 확인되지 않았습니다.\n12월 4일 토크 2부 「성대 치료 후 안 나오던 소리까지 나온다(ft. 씨야 김연지)」가 공개됐습니다. 현재 연결한 영상은 같은 공식 채널에 12월 5일 게시된 2부입니다.\n12월 5일 「미친 사랑의 노래」 듀엣 풀 라이브(3분 51초)가 같은 공식 채널에 공개됐습니다. 기존 출연 기록에 후속 노래 영상을 연결하며, 공개일은 자료별로 구분합니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": false
@@ -66796,9 +66870,9 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "KBS CoolFM 공식 · 출연분 다시보기",
-      "url": "https://www.youtube.com/watch?v=AMMcGvxAAIM",
-      "publishedDate": "2026-12-07"
+      "label": "KBS CoolFM 공식 · 김지우·이보람 출연분 (39분 1초)",
+      "url": "https://www.youtube.com/watch?v=E9Pyk8TDV5Y",
+      "publishedDate": "2026-12-08"
     },
     "additionalSources": [
       {
@@ -66814,12 +66888,6 @@
         "label": "식스 더 뮤지컬 공식 · 12월 7일 21시 출연 안내",
         "url": "https://www.instagram.com/p/DgoBZ1OzybO/",
         "publishedDate": "2026-12-07"
-      },
-      {
-        "label": "KBS CoolFM",
-        "url": "https://www.youtube.com/watch?v=E9Pyk8TDV5Y",
-        "publishedDate": "2026-12-08",
-        "autoDiscovery": true
       },
       {
         "label": "KBS CoolFM 공식 · 김지우·이보람·효정 SIX 풀 라이브",
@@ -66851,7 +66919,7 @@
       "KBS CoolFM",
       "다시보기"
     ],
-    "note": "김지우·이보람이 「식스 더 뮤지컬」 출연자로 함께한 12월 7일 보이는 라디오의 공식 다시보기입니다.\n식스 공식 출연 안내에 따라 출연 시작 시각을 21:00로 보정했습니다. 프로그램 전체 편성은 20:00~22:00이며, 공개된 게스트 출연분 영상은 55분 30초입니다.\n12월 8일 공개된 출연분 편집본(39분 1초), SIX 풀 라이브(4분 3초), CLOSER 짧은 커버(48초), SIX 하이라이트(1분 3초)를 추가했습니다. 기존 55분 30초 다시보기는 유지하며, 짧은 커버를 완곡으로 표시하지 않습니다.",
+    "note": "12월 7일 김지우와 이보람이 「식스 더 뮤지컬」 출연자로 함께했습니다. 전체 방송은 20:00~22:00이며 두 배우의 출연은 21:00부터입니다.\n12월 8일 공개된 공식 출연분(39분 1초)과 SIX 풀 라이브(4분 3초), CLOSER 짧은 커버(48초), SIX 하이라이트(1분 3초)를 함께 볼 수 있습니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": true,
@@ -66861,7 +66929,7 @@
       "sequence": 1
     },
     "homeActions": {
-      "watch": "https://www.youtube.com/watch?v=AMMcGvxAAIM",
+      "watch": "https://www.youtube.com/watch?v=E9Pyk8TDV5Y",
       "notice": "https://www.instagram.com/p/DghARg2BhlO/"
     },
     "publishedDate": "2026-12-07"
@@ -66883,8 +66951,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "KBS CoolFM 공식 · 남규리·효린 보이는 라디오 다시보기",
-      "url": "https://www.youtube.com/watch?v=6Xd5zKkFBZE",
+      "label": "KBS CoolFM 공식 · 남규리·효린 출연분 (43분 9초)",
+      "url": "https://www.youtube.com/watch?v=CZrfRM15cJE",
       "publishedDate": "2026-12-10"
     },
     "additionalSources": [
@@ -66906,18 +66974,6 @@
       {
         "label": "유튜브매니한",
         "url": "https://www.youtube.com/watch?v=lPIWXgLC3V4",
-        "publishedDate": "2026-12-10",
-        "autoDiscovery": true
-      },
-      {
-        "label": "KBS CoolFM",
-        "url": "https://www.youtube.com/watch?v=6Xd5zKkFBZE",
-        "publishedDate": "2026-12-10",
-        "autoDiscovery": true
-      },
-      {
-        "label": "KBS CoolFM",
-        "url": "https://www.youtube.com/watch?v=CZrfRM15cJE",
         "publishedDate": "2026-12-10",
         "autoDiscovery": true
       },
@@ -67013,7 +67069,7 @@
     "tags": [
       "2026"
     ],
-    "note": "12월 10일 남규리·효린이 출연한 KBS Cool FM 보이는 라디오입니다. 공식 다시보기(55분 35초), 출연분 편집본(43분 9초), 남규리의 「첫눈이 뭐길래」 완곡 라이브를 연결했습니다.\n12:00~14:00은 프로그램 전체 방송 시간이며 게스트 등장 시각과 구분합니다. 짧은 토크·한 소절 모음은 별도 보조 링크입니다.\n12월 6일 공개된 공식 주간 게스트 안내에서도 12월 10일 남규리·효린 출연을 재확인했습니다. 보이는 라디오·오픈 스튜디오로 진행합니다.",
+    "note": "12월 10일 남규리·효린이 출연한 KBS Cool FM 보이는 라디오입니다. 공식 출연분 영상(43분 9초)과 남규리의 「첫눈이 뭐길래」 완곡 라이브를 연결했습니다.\n12:00~14:00은 프로그램 전체 방송 시간이며 게스트 등장 시각과 구분합니다. 짧은 토크·한 소절 모음은 별도 보조 링크입니다.\n12월 6일 공개된 공식 주간 게스트 안내에서도 12월 10일 남규리·효린 출연을 재확인했습니다. 보이는 라디오·오픈 스튜디오로 진행합니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": true,
@@ -67023,7 +67079,7 @@
       "timeLabel": "프로그램 방송 시간 · 게스트 출연 시각 별도 미공지"
     },
     "homeActions": {
-      "watch": "https://www.youtube.com/watch?v=6Xd5zKkFBZE"
+      "watch": "https://www.youtube.com/watch?v=CZrfRM15cJE"
     }
   },
   {
