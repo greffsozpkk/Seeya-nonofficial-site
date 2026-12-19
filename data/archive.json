@@ -591,7 +591,7 @@
     "id": "20261119-yeonji-shine-message",
     "date": "2026-11-19",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-20",
     "title": "김연지 · 「넌 빛날꺼야」 수험생 응원 영상",
     "program": "김연지 공식 Instagram",
     "type": "official",
@@ -606,7 +606,13 @@
       "url": "https://www.instagram.com/reel/Df6aJ72pGCz/",
       "publishedDate": "2026-11-19"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "전남일보 · 김연지의 수험생 응원과 김종서 「넌 빛날꺼야」 소개",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000084803",
+        "publishedDate": "2026-11-20"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "post-published",
@@ -1167,6 +1173,26 @@
         "label": "땅콩크림샌드 · [이보람/직캠] 너의 키스를_MOFIN LIVE (2026.12.18)",
         "url": "https://www.youtube.com/watch?v=as6qVH96HDI",
         "publishedDate": "2026-12-18"
+      },
+      {
+        "label": "팬 촬영 · @_jerry.j_ramficial · 무대 입장 전 이보람",
+        "url": "https://www.instagram.com/reel/DhHM1yygoRy/",
+        "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "팬 촬영 · @_jerry.j_ramficial · 「너의 키스를」 무대",
+        "url": "https://www.instagram.com/reel/DhHCr5FArQI/",
+        "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "팬 촬영 · @_jerry.j_ramficial · 여수 모이핀 라이브 공연 사진",
+        "url": "https://www.instagram.com/p/DhGFPHdgfIJ/",
+        "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "팬 촬영 · @boram_flowerway · 이보람 여수 무대 사진",
+        "url": "https://www.instagram.com/p/DhH5BGznUeM/",
+        "publishedDate": "2026-12-19"
       }
     ],
     "status": "available",
@@ -60914,7 +60940,7 @@
     "id": "20261216-boram-six-2000",
     "date": "2026-12-16",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-18T05:45:06.028266+00:00",
+    "updatedAt": "2026-12-20",
     "title": "이보람 · 식스 더 뮤지컬 「시모어」 첫 공연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61025,6 +61051,11 @@
         "label": "람보바라기 · 이보람 시모어 첫 공연 커튼콜",
         "url": "https://www.youtube.com/watch?v=ENtJzC3oAyI",
         "publishedDate": "2026-12-18"
+      },
+      {
+        "label": "팬 촬영 · @cup_soohans · 첫 공연 커튼콜",
+        "url": "https://www.instagram.com/reel/DhH5RxkRBzq/",
+        "publishedDate": "2026-12-19"
       }
     ],
     "status": "available",
@@ -61119,7 +61150,7 @@
     "id": "20261219-boram-six-1700",
     "date": "2026-12-19",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-20",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 19일 17:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61134,11 +61165,17 @@
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
       "publishedDate": "2026-09-30"
     },
-    "additionalSources": [],
-    "status": "documented",
+    "additionalSources": [
+      {
+        "label": "팬 촬영 · @nam_hee0928 · 오후 5시 공연 커튼콜",
+        "url": "https://www.instagram.com/reel/DhIGRw3TODS/",
+        "publishedDate": "2026-12-19"
+      }
+    ],
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "venue": "홍익대 대학로 아트센터 대극장",
     "tags": [
       "2026",
@@ -61146,7 +61183,7 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.\n12월 19일 오후 5시 홍익대 대학로 아트센터 대극장 공연에 이보람이 제인 시모어 역으로 출연했습니다. 이날 커튼콜 영상도 함께 볼 수 있습니다.",
     "calendar": {
       "time": "17:00",
       "timeLabel": "공연 시작",
@@ -63637,6 +63674,16 @@
         "label": "잔향 · 씨야 무대에 경쟁 가수가 반칙이라고",
         "url": "https://www.youtube.com/watch?v=wLVSazozMvg",
         "publishedDate": "2026-11-27"
+      },
+      {
+        "label": "톱스타뉴스 · 아티스트 왁스 편 출연진과 경연곡",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16275461",
+        "publishedDate": "2026-11-13"
+      },
+      {
+        "label": "bnt뉴스 · 네 번째 무대에 오른 씨야와 경연 결과",
+        "url": "https://img.bntnews.co.kr/article/view/bnt202611150014",
+        "publishedDate": "2026-11-15"
       }
     ],
     "status": "available",
@@ -63648,7 +63695,7 @@
       "왁스",
       "라이브"
     ],
-    "note": "11월 14일 KBS2에서 방송된 불후의 명곡 780회 「아티스트 왁스」 편입니다. 씨야 세 멤버가 「사랑하고 싶어」를 불렀으며, 액터뮤지션 KoN(콘)이 함께 참여했습니다.\n원곡자 왁스는 씨야의 보컬과 곡이 잘 어울린다며 무대에 대한 감상을 전했습니다.\nKBS 공식 무대·토크 영상과 함께, 무대 반응 및 씨야의 데뷔 비하인드를 다룬 기사 원문을 볼 수 있습니다.",
+    "note": "11월 14일 KBS2에서 방송된 불후의 명곡 780회 「아티스트 왁스」 편입니다. 씨야 세 멤버가 「사랑하고 싶어」를 불렀으며, 액터뮤지션 KoN(콘)이 함께 참여했습니다.\n원곡자 왁스는 씨야의 보컬과 곡이 잘 어울린다며 무대에 대한 감상을 전했습니다.\nKBS 공식 무대·토크 영상과 함께, 무대 반응 및 씨야의 데뷔 비하인드를 다룬 기사 원문을 볼 수 있습니다.\n씨야는 이날 네 번째 순서로 무대에 올랐습니다. 세 사람의 화음에 오케스트라 연주가 더해졌고, 손승연과의 대결에서는 손승연이 승리했습니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": true,
@@ -65952,7 +65999,7 @@
     "id": "20261028-boram-kickagoal-238",
     "date": "2026-10-28",
     "addedAt": "2026-10-29",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-20",
     "title": "이보람 · 골 때리는 그녀들 238회 FC발라드림 경기",
     "program": "SBS · 골 때리는 그녀들",
     "type": "variety",
@@ -66022,6 +66069,31 @@
         "label": "뉴스인사이드 · ‘골때녀’ 이보람, FC발라드림 데뷔전서 맹활약 < 기획 < 연예 < 기사본문 - 뉴스인사이드",
         "url": "https://www.newsinside.kr/news/articleView.html?idxno=5035879",
         "publishedDate": "2026-10-29"
+      },
+      {
+        "label": "SBS 공식 · 골 때리는 그녀들 238회 다시보기",
+        "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/kickagoal/22000638892",
+        "publishedDate": "2026-10-28"
+      },
+      {
+        "label": "톱스타뉴스 · 이보람의 패스와 FC발라드림 4강 진출",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16262218",
+        "publishedDate": "2026-10-29"
+      },
+      {
+        "label": "지피코리아 · FC아나콘다전 득점으로 이어진 패스",
+        "url": "https://www.gpkorea.com/news/articleView.html?idxno=148055",
+        "publishedDate": "2026-10-29"
+      },
+      {
+        "label": "스포츠경향 · 이보람의 도움과 수비 장면",
+        "url": "https://sports.khan.co.kr/article/202610291028003",
+        "publishedDate": "2026-10-29"
+      },
+      {
+        "label": "비즈엔터 · FC발라드림의 4강 진출과 이보람의 활약",
+        "url": "https://enter.etoday.co.kr/news/view/304435",
+        "publishedDate": "2026-10-29"
       }
     ],
     "status": "available",
@@ -66031,7 +66103,7 @@
       "2026",
       "SBS · 골 때리는 그녀들"
     ],
-    "note": "FC발라드림과 FC아나콘다의 경기 회차입니다.\n이보람이 FC발라드림 멤버로 출연한 경기 영상과 경기 후 라커룸 이야기를 함께 볼 수 있습니다.\n10월 28일 오후 9시 SBS 방송입니다.",
+    "note": "FC발라드림과 FC아나콘다의 경기 회차입니다.\n이보람이 FC발라드림 멤버로 출연한 경기 영상과 경기 후 라커룸 이야기를 함께 볼 수 있습니다.\n10월 28일 오후 9시 SBS 방송입니다.\n이보람은 동료의 득점으로 이어진 패스로 도움을 기록했습니다. 상대의 공격을 몸으로 막아내며 FC발라드림의 4강 진출에 힘을 보탰습니다.",
     "eventState": "completed",
     "calendar": {
       "enabled": true,
@@ -70535,6 +70607,11 @@
         "label": "투카로그 · 은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연",
         "url": "https://www.youtube.com/watch?v=FhrhFWUhQMc",
         "publishedDate": "2026-11-30"
+      },
+      {
+        "label": "전남일보 · 「은목서」 소개와 공연장 안내 (예매일 변경 전 기사)",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000087471",
+        "publishedDate": "2026-11-27"
       }
     ],
     "status": "documented",
@@ -70886,6 +70963,21 @@
         "label": "낭만나그네임홍규 · 진짜 구체관절 인형? 최유정의 아이돌 포즈👩‍🎤🍊🎶",
         "url": "https://www.youtube.com/watch?v=8AdZGq4g5a4",
         "publishedDate": "2026-12-16"
+      },
+      {
+        "label": "스포츠경향 · 여섯 게스트와 함께한 「첫눈이 뭐길래」 챌린지",
+        "url": "https://sports.khan.co.kr/article/202612140844023",
+        "publishedDate": "2026-12-14"
+      },
+      {
+        "label": "티브이데일리 · 최유정의 엔딩 포즈와 케이의 학창 시절 이야기",
+        "url": "https://www.tvdaily.co.kr/read.php3?aid=17971415101813324010",
+        "publishedDate": "2026-12-13"
+      },
+      {
+        "label": "톱스타뉴스 · 황가람부터 케이까지, 챌린지 촬영 현장",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299857",
+        "publishedDate": "2026-12-13"
       }
     ],
     "status": "available",
@@ -70896,7 +70988,7 @@
       "귤멍",
       "챌린지"
     ],
-    "note": "황가람·조권·랄랄·이진성·최유정·케이와 나눈 이야기와 「첫눈이 뭐길래」 챌린지 촬영 뒷이야기를 담은 34분 48초 영상입니다. 이번 회차는 12월 13일 낮 12시에 공개됐습니다.\n29분 26초부터 케이가 예전 롯데월드 행사에서 남규리와 대기실을 함께 썼던 이야기를 들려줍니다. 2015년 4월 24일 나이트파티에 남규리와 러블리즈가 함께 출연한 기록이 있습니다.",
+    "note": "황가람·조권·랄랄·이진성·최유정·케이와 나눈 이야기와 「첫눈이 뭐길래」 챌린지 촬영 뒷이야기를 담은 34분 48초 영상입니다. 이번 회차는 12월 13일 낮 12시에 공개됐습니다.\n29분 26초부터 케이가 예전 롯데월드 행사에서 남규리와 대기실을 함께 썼던 이야기를 들려줍니다. 2015년 4월 24일 나이트파티에 남규리와 러블리즈가 함께 출연한 기록이 있습니다.\n최유정은 음악 방송의 엔딩 포즈를 알려줬고, 케이는 학창 시절 축제에서 씨야 노래를 부를 때 남규리 파트를 맡았다고 이야기했습니다.",
     "eventState": "completed",
     "recurringSchedule": "gyuri-gyulmung",
     "calendar": {
@@ -73911,6 +74003,11 @@
         "label": "남규리 Nam Gyu Ri · 첫눈이 뭐길래 우디 ver. 🎤 #남규리 #우디 #첫눈이뭐길래 with @Woody_offcl",
         "url": "https://www.youtube.com/watch?v=zNY6ONfQimg",
         "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "남규리 공식 인스타그램 · 우디와 함께한 「첫눈이 뭐길래」",
+        "url": "https://www.instagram.com/reel/DhHUCM2T9XP/",
+        "publishedDate": "2026-12-19"
       }
     ],
     "status": "available",
@@ -73923,7 +74020,7 @@
     "calendar": {
       "enabled": false
     },
-    "note": "우디네 공식 채널의 남규리 출연 영상입니다. 씨야 활동·재결합·귤멍·신곡 이야기를 나눴습니다.\n제작진이 제공한 구간 안내: 27:39 「첫눈이 뭐길래」 라이브, 30:35 「그 남자 그 여자」 라이브. 전체 영상은 37분이며 공개일 기준으로 기록합니다.\n12월 13일에는 남규리와 우디가 함께 부른 「사랑의 인사」 미공개 라이브가 41초 영상으로 공개됐습니다."
+    "note": "우디네 공식 채널의 남규리 출연 영상입니다. 씨야 활동·재결합·귤멍·신곡 이야기를 나눴습니다.\n제작진이 제공한 구간 안내: 27:39 「첫눈이 뭐길래」 라이브, 30:35 「그 남자 그 여자」 라이브. 전체 영상은 37분이며 공개일 기준으로 기록합니다.\n12월 13일에는 남규리와 우디가 함께 부른 「사랑의 인사」 미공개 라이브가 41초 영상으로 공개됐습니다.\n12월 19일 남규리 공식 유튜브와 인스타그램에 우디와 함께한 「첫눈이 뭐길래」 챌린지가 공개됐습니다."
   },
   {
     "id": "20261217-boram-six-third-booking",
@@ -74516,7 +74613,9 @@
     "members": [
       "남규리"
     ],
-    "songs": [],
+    "songs": [
+      "결혼할까요"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -74614,6 +74713,11 @@
         "label": "톱스타뉴스 · 씨야 남규리, ‘개그콘서트’ 출격…나이?",
         "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300139",
         "publishedDate": "2026-12-14"
+      },
+      {
+        "label": "스포츠경향 · 공개재판 속 「결혼할까요」 엔딩 포즈 소개",
+        "url": "https://sports.khan.co.kr/article/202612130812003",
+        "publishedDate": "2026-12-14"
       }
     ],
     "status": "available",
@@ -74629,7 +74733,7 @@
       "time": "22:35",
       "timeLabel": "KBS2 본방송 시작"
     },
-    "note": "남규리가 KBS2 「개그콘서트」 1202회 ‘공개재판’에 피고로 출연했습니다. 13일 선공개 영상과 14일 공개된 무삭제 풀버전을 함께 볼 수 있습니다.",
+    "note": "남규리가 KBS2 「개그콘서트」 1202회 ‘공개재판’에 피고로 출연했습니다. 13일 선공개 영상과 14일 공개된 무삭제 풀버전을 함께 볼 수 있습니다.\n‘정범균보다 누나인 죄’로 재판을 받는 설정입니다. 방송 예고에서는 남규리가 씨야의 「결혼할까요」를 짧게 부르고 엔딩 포즈를 취하는 장면을 소개했습니다.",
     "homeActions": {
       "watch": "https://www.youtube.com/watch?v=xuVQBRIZjPo"
     }
@@ -74741,7 +74845,7 @@
       "endTime": "14:00",
       "timeLabel": "정오의 희망곡 전체 방송 시간 · 남규리는 13시대 출연"
     },
-    "note": "스페셜 DJ 김윤주가 진행한 MBC FM4U 「정오의 희망곡」에서 남규리가 신곡 「첫눈이 뭐길래」를 라이브로 불렀습니다. 정오부터 2시까지 방송된 프로그램 중 1시대 남규리 출연분을 다시 볼 수 있습니다. 하이라이트 영상에서는 23분 17초부터 라이브가 시작됩니다.",
+    "note": "스페셜 DJ 김윤주가 진행한 MBC FM4U 「정오의 희망곡」에서 남규리가 신곡 「첫눈이 뭐길래」를 라이브로 불렀습니다. 정오부터 2시까지 방송된 프로그램 중 1시대 남규리 출연분을 다시 볼 수 있습니다. 하이라이트 영상에서는 23분 17초부터 라이브가 시작됩니다.\n「봄이 좋냐??」를 부른 10CM 권정열과의 인연을 돌아보며 「첫눈이 뭐길래」 챌린지를 함께하고 싶다는 뜻을 밝혔습니다.",
     "homeActions": {
       "watch": "https://www.youtube.com/watch?v=S3HAEGyX0Jo"
     }
@@ -75388,7 +75492,7 @@
     "id": "20261217-gyuri-unkind-home",
     "date": "2026-12-17",
     "addedAt": "2026-12-17",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "title": "남규리 · 소이와 함께한 한남동 언카인드홈",
     "program": "",
     "type": "etc",
@@ -75403,7 +75507,23 @@
       "url": "https://www.instagram.com/p/DhCZbkxE8AX/",
       "publishedDate": "2026-12-17"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스타패션 · 소이와의 만남과 강남스퀘어 버스킹 예고",
+        "url": "https://tabview.co.kr/views/view.php?ct=42001&num=20672",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "뉴스엔 · 소이와 함께한 카페 사진",
+        "url": "https://www2.newsen.com/news_view.php?code=100100&uid=202612171454246110",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "톱스타뉴스 · 남규리의 겨울 일상 사진과 씨야 활동 소개",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303669",
+        "publishedDate": "2026-12-18"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "published",
@@ -78293,6 +78413,16 @@
       {
         "label": "UNZENAMAY · 261218 “퇴근길” NAM GYU RI 남규리 직캠",
         "url": "https://www.youtube.com/watch?v=lakLUto6nfY",
+        "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "팬 촬영 · @terry.seo_93 · 남규리와 팬의 기념사진",
+        "url": "https://www.instagram.com/p/DhF9Jewkj5y/",
+        "publishedDate": "2026-12-18"
+      },
+      {
+        "label": "팬 촬영 · @seeyaho_gyul · 남규리가 팬들에게 전한 인사",
+        "url": "https://www.instagram.com/reel/DhHzfBOSxPL/",
         "publishedDate": "2026-12-19"
       }
     ],
@@ -82985,5 +83115,46 @@
     },
     "note": "팬이 공개한 라이브 방송 기록입니다. 날짜는 원본에 기재된 라이브 일자입니다.",
     "publishedDate": "2026-11-16"
+  },
+  {
+    "id": "20261219-gyuri-first-snow-kurumi",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "title": "남규리 · 키라스 쿠루미와 함께한 「첫눈이 뭐길래」 챌린지",
+    "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 유튜브 · 키라스 쿠루미 버전",
+      "url": "https://www.youtube.com/watch?v=FiREjBdreZw",
+      "publishedDate": "2026-12-19"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 공식 인스타그램 · 키라스 쿠루미 버전",
+        "url": "https://www.instagram.com/reel/DhH9Mf6TxrS/",
+        "publishedDate": "2026-12-19"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "published",
+    "eventState": "completed",
+    "tags": [
+      "2026"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리와 키라스(KIIRAS)의 쿠루미가 함께한 「첫눈이 뭐길래」 챌린지입니다. 12월 19일 공식 유튜브 쇼츠와 인스타그램 릴스로 공개됐습니다.",
+    "publishedDate": "2026-12-19"
   }
 ]
