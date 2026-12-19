@@ -427,13 +427,13 @@
       "description": "'골때녀' 발라드림 조하·이보람·이예지 vs 아나콘다 박지혜·금채림·최지희 비즈엔터"
     }
   ],
-  "updatedAt": "2026-12-19T18:12:48.457966+00:00",
-  "lastCheckedAt": "2026-12-19T18:12:48.457966+00:00",
+  "updatedAt": "2026-12-19T18:15:55.293609+00:00",
+  "lastCheckedAt": "2026-12-19T18:15:55.293609+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-19T18:12:48.457966+00:00",
-    "남규리": "2026-12-19T18:12:48.457966+00:00",
-    "김연지": "2026-12-19T18:12:48.457966+00:00",
-    "이보람": "2026-12-19T18:12:48.457966+00:00"
+    "씨야": "2026-12-19T18:15:55.293609+00:00",
+    "남규리": "2026-12-19T18:15:55.293609+00:00",
+    "김연지": "2026-12-19T18:15:55.293609+00:00",
+    "이보람": "2026-12-19T18:15:55.293609+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-19T18:12:48.457966+00:00",
@@ -445,28 +445,28 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 30,
-      "changed": true,
-      "status": "changed"
+      "accepted": 28,
+      "changed": false,
+      "status": "unchanged"
     },
     "남규리": {
       "queries": 5,
-      "succeeded": 5,
-      "accepted": 76,
-      "changed": true,
-      "status": "changed"
+      "succeeded": 3,
+      "accepted": 69,
+      "changed": false,
+      "status": "partial"
     },
     "김연지": {
       "queries": 6,
-      "succeeded": 6,
+      "succeeded": 5,
       "accepted": 2,
       "changed": false,
-      "status": "unchanged"
+      "status": "partial"
     },
     "이보람": {
       "queries": 6,
       "succeeded": 6,
-      "accepted": 11,
+      "accepted": 12,
       "changed": false,
       "status": "unchanged"
     }
