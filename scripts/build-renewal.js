@@ -91,7 +91,14 @@ for(const file of Object.keys(require('../src/renewal/theme/meta.json'))){
  const content=read('src/renewal/'+file.replace('/index.html','.html')).replaceAll('href="/theme/','href="/renewal/test/theme/');
  writePage('renewal/test/'+file,render({key:'theme',subpage:file==='theme/index.html'?'':'적용 예시',content,extraHead:themeHead}));
 }
-for(const key of completed.filter(k=>k!=='theme')){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,extraHead:['home','play'].includes(key)?treeInviteHead:'',featureCss:key==='about'?'about.css':key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
+for(const name of ['stats.css','stats-client.js']){
+ fs.copyFileSync(path.join(root,'src/renewal',name),path.join(output,'assets',name));
+}
+writePage('renewal/test/stats/index.html',render({
+ key:'stats', content:require('../src/renewal/stats')({rows,today}),
+ featureCss:'stats.css', script:'stats-client.js'
+}));
+for(const key of completed.filter(k=>k!=='theme'&&k!=='stats')){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,extraHead:['home','play'].includes(key)?treeInviteHead:'',featureCss:key==='about'?'about.css':key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
 for(const song of require('../src/shared/stage-data').songs){writePage(`renewal/test/music/stages/${song.id}/index.html`,render({key:'stages',content:library.song(song.id,allRows),script:'library-client.js',featureCss:'library.css'}));}
 fs.writeFileSync(path.join(output,'assets/christmas-tree.js'),bundle('src/client/christmas-tree.js'));
 fs.writeFileSync(path.join(output,'assets/christmas-tree.css'),read('src/styles/christmas-tree.css'));

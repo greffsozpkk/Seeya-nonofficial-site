@@ -65,6 +65,7 @@
     "manifest.webmanifest",
     "sw.js",
     "game/christmas/index.html",
+    "archive/stats/index.html",
     "theme/example/index.html",
     "theme/index.html"
   ],
@@ -169,7 +170,9 @@
     "assets/renewal/game-my-concert.4ca351029b91.js",
     "assets/renewal/game-our-stage.d0cb2bdfede4.js",
     "assets/renewal/game-worldcup.20861e1f4f6f.js",
-    "assets/renewal/radio-client.js"
+    "assets/renewal/radio-client.js",
+    "assets/renewal/stats.css",
+    "assets/renewal/stats-client.js"
   ],
   "auxiliary": [
     "about/notifications/sw.js",
@@ -263,6 +266,7 @@
       "game/our-stage/index.html",
       "game/worldcup/index.html",
       "radio/index.html",
+      "archive/stats/index.html",
       "theme/example/index.html",
       "theme/index.html",
       "today/index.html"

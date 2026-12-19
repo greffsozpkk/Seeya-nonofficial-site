@@ -27,6 +27,7 @@ for(const name of assets){
 const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex').slice(0,12);
 const versions=html=>html.replace(/\/assets\/renewal\/[\w.-]+\.(?:css|js)(?:\?v=[\w]+)?/g,url=>{const p=url.split('?')[0];return p+'?v='+hash(p.slice(1));});
 const standalonePages={
+ 'archive/stats/index.html':{title:'숫자로 보는 씨야 | 씨야 아카이브',description:'연도별 아카이브와 멤버별 방송 출연, 라디오, 공연, 발매, 수상 기록을 살펴보세요.',color:'#8c4462'},
  ...require('../src/renewal/theme/meta.json'),
  'game/christmas/index.html':{title:'씨야 크리스마스 트리 · SEEYA PLAY',description:'좋아하는 씨야 노래 한 소절을 더해 함께 크리스마스 트리와 글자 사진을 완성해요.',color:'#060b10'}
 };

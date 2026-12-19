@@ -4,6 +4,7 @@ const routes=[
  ['/renewal/test/play/','/game/'],
  ['/renewal/test/fans/','/gallery/fans/'],
  ['/renewal/test/magazine/','/archive/magazine/first-again/'],
+ ['/renewal/test/stats/','/archive/stats/'],
  ['/home/test/','/'],
  ['/renewal/test/','/']
 ];

@@ -7,6 +7,20 @@ const {links}=require('../src/renewal/public-release');
 assert.equal(links('/renewal/test/play/worldcup/?type=group&winner=x'),'/game/worldcup/?type=group&winner=x');
 assert.equal(links('/renewal/test/fans/'),'/gallery/fans/');
 assert.equal(links('/renewal/test/magazine/'),'/archive/magazine/first-again/');
+assert.equal(links('/renewal/test/stats/'),'/archive/stats/');
+const statsPage=read('archive/stats/index.html');
+const tabs=statsPage.match(/<nav class="ed-nav"[^>]*>(.*?)<\/nav>/)[1];
+assert.deepEqual([...tabs.matchAll(/href="(#\w+)"/g)].map(m=>m[1]),['#archive','#activity']);
+const statsData=JSON.parse(statsPage.match(/id="stats-data">([\s\S]*?)<\/script>/)[1]);
+assert(!statsData.youtube&&!statsData.genie&&!statsData.edition);
+assert(statsData.records.length>0&&statsData.records.every(r=>r.date<=statsData.today));
+for(const field of ['years','types','dates']){
+ const ids=Object.values(statsData[field]).flat();
+ assert.equal(new Set(ids).size,statsData.records.length);
+ assert.equal(ids.length,statsData.records.length);
+}
+assert(statsData.activity.events.every(e=>statsData.records[e.i]&&e.date<=statsData.today));
+assert.deepEqual(statsData.activity.tour.filter(t=>t.city==='서울').map(t=>t.date),['2026-08-29','2026-08-30']);
 for(const file of [...release.pages,...release.runtime]){
  const html=read(file),runtime=release.runtime.includes(file);
  assert(!html.includes('/renewal/test/')&&!html.includes('/home/test/'),file+' contains preview navigation');
@@ -67,6 +81,7 @@ assert(fans.includes('원본 게시물 보기'));
 const theme=read('theme/index.html'),example=read('theme/example/index.html');
 for(const file of release.pages){
  const nav=read(file);
+ assert.equal((nav.match(/href="\/archive\/stats\/" data-nav-key="stats"/g)||[]).length,2,file+' stats in sidebar and menu');
  assert.equal((nav.match(/data-nav-key="theme"/g)||[]).length,2,file+' theme in sidebar and menu');
  assert(nav.includes('"key":"theme","label":"폰 테마","path":"/theme/"'),file+' theme navigation data');
 }
