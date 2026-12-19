@@ -26,7 +26,10 @@ for(const name of assets){
 }
 const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex').slice(0,12);
 const versions=html=>html.replace(/\/assets\/renewal\/[\w.-]+\.(?:css|js)(?:\?v=[\w]+)?/g,url=>{const p=url.split('?')[0];return p+'?v='+hash(p.slice(1));});
-const themePages=require('../src/renewal/theme/meta.json');
+const standalonePages={
+ ...require('../src/renewal/theme/meta.json'),
+ 'game/christmas/index.html':{title:'씨야 크리스마스 트리 · SEEYA PLAY',description:'좋아하는 씨야 노래 한 소절을 더해 함께 크리스마스 트리와 글자 사진을 완성해요.',color:'#060b10'}
+};
 function metadata(old,title,url,theme){
  const head=old.match(/<head[^>]*>([\s\S]*?)<\/head>/i)?.[1]||'';
  let tags=[...head.matchAll(/<meta\b[^>]*>|<link\b[^>]*>|<script\b[^>]*>[\s\S]*?<\/script>/gi)].map(m=>m[0]).filter(t=>
@@ -45,7 +48,7 @@ function metadata(old,title,url,theme){
 for(const page of pages){
  let html=versions(links(page.html));const runtime=page.to.includes('/runtime/'),url='/'+page.to.replace(/index\.html$/,'');
  if(!runtime){
-  const theme=themePages[page.to];
+  const theme=standalonePages[page.to];
   const old=original.get(theme?'about/index.html':page.to),title=theme?.title||old.match(/<title>(.*?)<\/title>/)?.[1]||html.match(/<title>(.*?)<\/title>/)?.[1]||'씨야 아카이브';
   html=html.replace(/<meta name="robots"[^>]*>/g,'').replace(/<title>.*?<\/title>/,`<title>${title}</title>`).replace('</head>',metadata(old,title,url,theme)+'</head>');
   const scripts=[...old.matchAll(/<script\b[^>]*src="\/assets\/(?:pwa|offline)\.[^"]+"[^>]*><\/script>/g)].map(m=>m[0]).join('\n');

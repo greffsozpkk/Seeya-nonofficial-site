@@ -1,0 +1,18 @@
+.sa-root .ct-invite {
+ display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:22px;
+ margin:24px 0; padding:12px clamp(16px, 3vw, 34px); border-radius:20px;
+ background:radial-gradient(ellipse at bottom left,#16514d,transparent 70%),#102839;
+ color:#fff; text-decoration:none; line-height:1.5; word-break:keep-all;
+}
+.ct-invite svg {width:94px}
+.ct-invite strong {display:block;font-size:1.28rem;letter-spacing:-.035em}
+.ct-invite small {display:block;font-size:.9rem;color:#d8ece7;margin-top:4px}
+.ct-invite b {color:#ffe4a5;font-size:.88rem;white-space:nowrap}
+.ct-invite:is(:hover,:focus-visible) b {text-decoration:underline;text-underline-offset:5px}
+@media(max-width:680px){
+ .sa-root .ct-invite {grid-template-columns:auto 1fr;gap:8px 14px;padding:18px 14px}
+ .ct-invite svg {grid-row:span 2;width:clamp(44px,15vw,74px)}
+ .ct-invite strong {font-size:1.08rem}
+ .ct-invite small {font-size:.82rem}
+ .ct-invite b {grid-column:2}
+}

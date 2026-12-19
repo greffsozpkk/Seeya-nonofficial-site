@@ -78,7 +78,9 @@ function writePage(target,html){
  html=html.replace(/\/renewal\/test\/assets\/[\w.-]+\.(css|js)(?=")/g,url=>url+'?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,url))).digest('hex').slice(0,10));
  fs.mkdirSync(path.dirname(path.join(root,target)),{recursive:true});fs.writeFileSync(path.join(root,target),html);
 }
-writePage('renewal/test/index.html',render({key:'home',content:testLinks(pages.home({rows,allRows,events,today,hero,diaryCatalog})),script:'pages-client.js'}));
+fs.copyFileSync(path.join(root,'src/renewal/christmas-invite.css'),path.join(output,'assets/christmas-invite.css'));
+const treeInviteHead='<link rel="stylesheet" href="/renewal/test/assets/christmas-invite.css">';
+writePage('renewal/test/index.html',render({key:'home',extraHead:treeInviteHead,content:testLinks(pages.home({rows,allRows,events,today,hero,diaryCatalog})),script:'pages-client.js'}));
 // The example uses the theme navigation item, without adding another menu entry.
 const themeAsset=name=>{
  const file='assets/theme/'+name;
@@ -89,8 +91,14 @@ for(const file of Object.keys(require('../src/renewal/theme/meta.json'))){
  const content=read('src/renewal/'+file.replace('/index.html','.html')).replaceAll('href="/theme/','href="/renewal/test/theme/');
  writePage('renewal/test/'+file,render({key:'theme',subpage:file==='theme/index.html'?'':'적용 예시',content,extraHead:themeHead}));
 }
-for(const key of completed.filter(k=>k!=='theme')){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,featureCss:key==='about'?'about.css':key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
+for(const key of completed.filter(k=>k!=='theme')){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,extraHead:['home','play'].includes(key)?treeInviteHead:'',featureCss:key==='about'?'about.css':key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}
 for(const song of require('../src/shared/stage-data').songs){writePage(`renewal/test/music/stages/${song.id}/index.html`,render({key:'stages',content:library.song(song.id,allRows),script:'library-client.js',featureCss:'library.css'}));}
+fs.writeFileSync(path.join(output,'assets/christmas-tree.js'),bundle('src/client/christmas-tree.js'));
+fs.writeFileSync(path.join(output,'assets/christmas-tree.css'),read('src/styles/christmas-tree.css'));
+writePage('renewal/test/play/christmas/index.html',render({
+ key:'play',subpage:'씨야 크리스마스 트리',content:testLinks(require('../src/pages/christmas')()),
+ script:'christmas-tree.js',extraHead:'<link rel="stylesheet" href="/renewal/test/assets/christmas-tree.css">'
+}));
 for(const game of play.games){
  const base=`renewal/test/play/${game.id}/`;
  let entry=render({key:'play',content:play.entry(game),script:'play-client.js',featureCss:'play.css'});
