@@ -117,6 +117,16 @@
 .sa-history-chapter .milestones { padding: var(--space-5); border-radius: var(--radius-md); background: var(--surface-soft); margin: var(--space-5) 0; }
 .sa-history-chapter .milestones-title { color: var(--plum); font: 600 var(--type-eyebrow) var(--font-latin); letter-spacing: .12em; margin-bottom: var(--space-3); }
 .sa-history-chapter .milestone { display: grid; grid-template-columns: 80px 55px minmax(0,1fr); gap: var(--space-3); font-size: var(--type-caption); padding: var(--space-2) 0; }
+.solo-member + .solo-member { border-top: 1px solid var(--line); }
+.solo-member summary { cursor: pointer; padding: var(--space-3) 0; color: var(--plum); }
+.sa-history-chapter .solo-member .milestone { grid-template-columns: 82px 48px minmax(0,1fr); align-items: baseline; text-decoration: none; color: var(--ink); min-height: 40px; }
+.solo-member .solo-kind { color: var(--plum); }
+.solo-member .m-text { overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-strong); }
+.solo-member a:is(:hover,:focus-visible) .m-text { color: var(--plum); text-decoration-color: currentColor; }
+@media (max-width: 540px) {
+  .sa-history-chapter .solo-member .milestone { grid-template-columns: auto 1fr; gap: 2px var(--space-2); }
+  .solo-member .m-text { grid-column: 1 / -1; font-size: var(--type-body); }
+}
 .sa-history-chapter .m-date, .sa-history-chapter .m-type { color: var(--ink-muted); font-family: var(--font-latin); }
 .sa-music-tabs { display: flex; gap: var(--space-2); flex-wrap: wrap; }
 .sa-music-feature { display: grid; grid-template-columns: 240px minmax(0,1fr); align-items: center; gap: var(--space-10); }

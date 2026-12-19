@@ -9,6 +9,7 @@ function hideDetail(){syncing=true;if(dialog.open)dialog.close();document.body.c
 if(dialog){dialog.querySelector('[data-detail-close]').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{const b=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))dialog.close();});dialog.addEventListener('close',()=>{document.body.classList.remove('sa-menu-open');opener?.focus({preventScroll:true});});}
 function initial(id,render){UI.loading(id);requestAnimationFrame(()=>{try{render();UI.ready(id);}catch{UI.error(id);}});}
 if(screen==='archive'){
+ const unavailable=new Set(data.unavailable || []);
  const keys=['q','member','type','year','sort','page','from','to','record','view'];
  const read=()=>Object.fromEntries([...new URLSearchParams(location.search)].filter(([k])=>keys.includes(k)));
  let state=read();
@@ -17,9 +18,9 @@ if(screen==='archive'){
  function reset(){state={};render();save();}
  UI.watch('archive-results',{reset,retry:()=>{try{render();}catch{UI.error('archive-results');}}});
  function change(values){state={...state,...values,page:'1'};delete state.record;render();save();}
- function syncDetail(){const row=(data.details||data.rows).find(r=>r.id===state.record);if(row)openDetail(recordDetail(row));else hideDetail();}
+ function syncDetail(){const row=(data.details||data.rows).find(r=>r.id===state.record);if(row)openDetail(recordDetail(row,unavailable));else hideDetail();}
  $('archive-search').onsubmit=e=>{e.preventDefault();change({q:$('archive-q').value.trim()});};['type','year','sort'].forEach(k=>$('archive-'+k).onchange=e=>change({[k]:e.target.value}));$('archive-reset').onclick=reset;
- document.addEventListener('click',e=>{const m=e.target.closest('[data-member]'),p=e.target.closest('[data-page]'),r=e.target.closest('[data-record-id]'),v=e.target.closest('[data-view]');if(m)change({member:m.dataset.member});if(p&&!p.disabled){state.page=p.dataset.page;render();save();$('archive-results').scrollIntoView({block:'start'});$('archive-pagination').querySelector('[aria-current]')?.focus({preventScroll:true});}if(r){const row=(data.details||data.rows).find(x=>x.id===r.dataset.recordId);if(row){state.record=row.id;save(true);openDetail(recordDetail(row),r);}}if(v){state.view=v.dataset.view;render();save();}});
+ document.addEventListener('click',e=>{const m=e.target.closest('[data-member]'),p=e.target.closest('[data-page]'),r=e.target.closest('[data-record-id]'),v=e.target.closest('[data-view]');if(m)change({member:m.dataset.member});if(p&&!p.disabled){state.page=p.dataset.page;render();save();$('archive-results').scrollIntoView({block:'start'});$('archive-pagination').querySelector('[aria-current]')?.focus({preventScroll:true});}if(r){const row=(data.details||data.rows).find(x=>x.id===r.dataset.recordId);if(row){state.record=row.id;save(true);openDetail(recordDetail(row,unavailable),r);}}if(v){state.view=v.dataset.view;render();save();}});
  dialog.addEventListener('close',()=>{if(syncing||!state.record)return;if(history.state?.renewalDetail){history.back();}else{delete state.record;save();}});
  addEventListener('popstate',()=>{state=read();render();syncDetail();});initial('archive-results',()=>{render();syncDetail();});
 }

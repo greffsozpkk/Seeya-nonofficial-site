@@ -10,6 +10,7 @@ function hideDetail(){syncing=true;if(dialog.open)dialog.close();document.body.c
 if(dialog){dialog.querySelector('[data-detail-close]').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{const b=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))dialog.close();});dialog.addEventListener('close',()=>{document.body.classList.remove('sa-menu-open');opener?.focus({preventScroll:true});});}
 function initial(id,render){UI.loading(id);requestAnimationFrame(()=>{try{render();UI.ready(id);}catch{UI.error(id);}});}
 if(screen==='archive'){
+ const unavailable=new Set(data.unavailable || []);
  const keys=['q','member','type','year','sort','page','from','to','record','view'];
  const read=()=>Object.fromEntries([...new URLSearchParams(location.search)].filter(([k])=>keys.includes(k)));
  let state=read();
@@ -18,9 +19,9 @@ if(screen==='archive'){
  function reset(){state={};render();save();}
  UI.watch('archive-results',{reset,retry:()=>{try{render();}catch{UI.error('archive-results');}}});
  function change(values){state={...state,...values,page:'1'};delete state.record;render();save();}
- function syncDetail(){const row=(data.details||data.rows).find(r=>r.id===state.record);if(row)openDetail(recordDetail(row));else hideDetail();}
+ function syncDetail(){const row=(data.details||data.rows).find(r=>r.id===state.record);if(row)openDetail(recordDetail(row,unavailable));else hideDetail();}
  $('archive-search').onsubmit=e=>{e.preventDefault();change({q:$('archive-q').value.trim()});};['type','year','sort'].forEach(k=>$('archive-'+k).onchange=e=>change({[k]:e.target.value}));$('archive-reset').onclick=reset;
- document.addEventListener('click',e=>{const m=e.target.closest('[data-member]'),p=e.target.closest('[data-page]'),r=e.target.closest('[data-record-id]'),v=e.target.closest('[data-view]');if(m)change({member:m.dataset.member});if(p&&!p.disabled){state.page=p.dataset.page;render();save();$('archive-results').scrollIntoView({block:'start'});$('archive-pagination').querySelector('[aria-current]')?.focus({preventScroll:true});}if(r){const row=(data.details||data.rows).find(x=>x.id===r.dataset.recordId);if(row){state.record=row.id;save(true);openDetail(recordDetail(row),r);}}if(v){state.view=v.dataset.view;render();save();}});
+ document.addEventListener('click',e=>{const m=e.target.closest('[data-member]'),p=e.target.closest('[data-page]'),r=e.target.closest('[data-record-id]'),v=e.target.closest('[data-view]');if(m)change({member:m.dataset.member});if(p&&!p.disabled){state.page=p.dataset.page;render();save();$('archive-results').scrollIntoView({block:'start'});$('archive-pagination').querySelector('[aria-current]')?.focus({preventScroll:true});}if(r){const row=(data.details||data.rows).find(x=>x.id===r.dataset.recordId);if(row){state.record=row.id;save(true);openDetail(recordDetail(row,unavailable),r);}}if(v){state.view=v.dataset.view;render();save();}});
  dialog.addEventListener('close',()=>{if(syncing||!state.record)return;if(history.state?.renewalDetail){history.back();}else{delete state.record;save();}});
  addEventListener('popstate',()=>{state=read();render();syncDetail();});initial('archive-results',()=>{render();syncDetail();});
 }
@@ -83,11 +84,16 @@ function pagination(page, pages) {
 function recordRows(rows) {
   return rows.length ? rows.map(r => `<article class="sa-row"><time class="sa-row__date" datetime="${esc(r.date)}"><span>${esc(r.date.slice(0,4))}</span><strong>${esc(r.date.slice(5).replace('-', '.'))}</strong></time><div class="sa-row__body"><div class="sa-row__meta"><span class="sa-tag">${esc(typeLabel(r.type))}</span><span class="sa-meta">${esc((r.members || []).join(' · '))}</span></div><h3 class="sa-row__title"><button class="sa-title-button" data-record-id="${esc(r.id)}">${esc(r.title)}</button></h3><p class="sa-row__source">${esc(r.source?.label || '')}</p></div><button class="sa-link sa-detail-link" data-record-id="${esc(r.id)}" aria-label="${esc(r.title)} 상세 보기">상세 보기</button></article>`).join('') : '<p class="sa-empty">찾는 기록이 없어요. 검색어나 필터를 바꿔 보세요.</p>';
 }
-function recordDetail(r) {
+function recordDetail(r,unavailable=new Set()) {
+  const sources = [r.source, ...(r.additionalSources || [])].filter(Boolean);
+  const missing = sources.filter(s=>unavailable.has(s.url));
+  const notice = missing.length ? '<p class="sa-meta" role="note">원본이 내려간 자료예요.</p>' : '';
+  const sourceLink = s => external(s.url, (s.label || '원본 보기')+
+    (missing.includes(s) && missing.length<sources.length ? ' (내려감)' : ''), 'sa-btn sa-btn--secondary');
   const tracks = chaptersFor(r.source);
   const chapters = tracks.length ? '<details><summary>곡별 바로 듣기 · '+tracks.length+'곡</summary><div class="sa-detail-sources">'+tracks.map(c=>external(c.url,c.time+' '+c.title,'sa-btn sa-btn--secondary')).join('')+'</div></details>' : '';
   const basis = {broadcast:'방송일',event:'행사일',release:'발매일',recording:'녹화일','video-published':'영상 게시일',published:'게시일'};
-  return `<p class="sa-eyebrow">${esc(typeLabel(r.type))}</p><h2 class="sa-h2" id="detail-title">${esc(r.title)}</h2><p class="sa-meta">${esc(r.date)} · ${esc(basis[r.dateBasis] || '기록 날짜')}${r.dateStatus !== 'confirmed' ? ' · 날짜 확인 중' : ''}</p><p>${esc((r.members || []).join(' · '))}</p>${r.note ? `<p class="sa-detail-note">${esc(r.note)}</p>` : ''}${chapters}<div class="sa-detail-sources">${[r.source, ...(r.additionalSources || [])].filter(Boolean).map(s => external(s.url, s.label || '원본 보기', 'sa-btn sa-btn--secondary')).join('')}</div>`;
+  return `<p class="sa-eyebrow">${esc(typeLabel(r.type))}</p><h2 class="sa-h2" id="detail-title">${esc(r.title)}</h2><p class="sa-meta">${esc(r.date)} · ${esc(basis[r.dateBasis] || '기록 날짜')}${r.dateStatus !== 'confirmed' ? ' · 날짜 확인 중' : ''}</p><p>${esc((r.members || []).join(' · '))}</p>${r.note ? `<p class="sa-detail-note">${esc(r.note)}</p>` : ''}${chapters}${notice}<div class="sa-detail-sources">${sources.map(sourceLink).join('')}</div>`;
 }
 function monthEvents(events, month, member = 'all') {return calendar.occurrences(events, month).filter(e => memberMatches(e.members, member));}
 function calendarGrid(events, month, selected, today) {

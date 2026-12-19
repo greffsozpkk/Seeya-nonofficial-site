@@ -1,8 +1,14 @@
 name: Build static SEEYA site
 on:
   workflow_dispatch:
+    inputs:
+      check_links:
+        description: '유튜브와 기사 원본도 점검'
+        type: boolean
+        default: false
   schedule:
     - cron: '0 15 * * *' # 00:00 Asia/Seoul
+    - cron: '23 19 * * 0' # Monday 04:23 Asia/Seoul
 permissions:
   contents: write
   pages: write
@@ -17,6 +23,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Test source checks and history links
+        run: node --test scripts/test-archive-links.js
+      - name: Check public video and article links
+        if: github.event.schedule == '23 19 * * 0' || inputs.check_links == true
+        timeout-minutes: 55
+        run: node scripts/check-archive-links.js
       - run: node build.js --legacy-layout
       - run: node scripts/check.js
       - name: Refresh preview and publish renewal with public data
@@ -33,7 +45,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add apple-touch-icon.png apple-touch-icon-precomposed.png data/archive.json data/archive-update-log.json '*.html' assets calendar sitemap.xml manifest.webmanifest sw.js about/notifications/sw.js diary/sw.js passport/sw.js build-manifest.json map/coverage.json game/worldcup/catalog.json game/my-concert/catalog.json
           git add home/test renewal/test og archive/record
-          git add _config.yml
+          git add _config.yml data/archive-link-checks.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'build: regenerate static pages'
           git push

@@ -68,6 +68,8 @@ $('admin-archive-view').onclick=()=>{history.replaceState(null,'',location.pathn
 $('admin-worldcup-view').onclick=()=>{history.replaceState(null,'',location.pathname+'#worldcup');setAdminView(true);};
 window.addEventListener('hashchange',()=>setAdminView(location.hash==='#worldcup'));
 
+require('./source-check')({$,esc,link});
+
 $('map-coverage-refresh').onclick=async()=>{
  const target=$('map-coverage-result'),button=$('map-coverage-refresh');button.disabled=true;target.textContent='지도 연결 상태를 확인하고 있어요.';
  try{

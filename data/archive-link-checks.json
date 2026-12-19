@@ -1,0 +1,502 @@
+{
+  "checkedAt": "2026-12-19T11:49:37.079Z",
+  "total": 3788,
+  "counts": {
+    "ok": 3739,
+    "missing": 17,
+    "down": 0,
+    "unknown": 32
+  },
+  "issues": [
+    {
+      "kind": "article",
+      "url": "http://isplus.live.joins.com/article/view/isp202611150056",
+      "links": [
+        "http://isplus.live.joins.com/article/view/isp202611150056"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/01/2026100100160.html",
+      "links": [
+        "https://biz.newdaily.co.kr/site/data/html/2026/10/01/2026100100160.html"
+      ],
+      "state": "missing",
+      "reason": "HTTP 404",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://img.bntnews.co.kr/article/view/bnt202612060071",
+      "links": [
+        "https://img.bntnews.co.kr/article/view/bnt202612060071"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://img.bntnews.co.kr/article/view/bnt202612130065",
+      "links": [
+        "https://img.bntnews.co.kr/article/view/bnt202612130065"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20110130n09566",
+      "links": [
+        "https://news.nate.com/view/20110130n09566"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20110131n20237",
+      "links": [
+        "https://news.nate.com/view/20110131n20237"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20110505n17488",
+      "links": [
+        "https://news.nate.com/view/20110505n17488"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20110704n25733",
+      "links": [
+        "https://news.nate.com/view/20110704n25733"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20110704n25913",
+      "links": [
+        "https://news.nate.com/view/20110704n25913"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20150627n14066?mid=e1200",
+      "links": [
+        "https://news.nate.com/view/20150627n14066?mid=e1200"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20241128n05970",
+      "links": [
+        "https://news.nate.com/view/20241128n05970"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://news.nate.com/view/20260525n15131",
+      "links": [
+        "https://news.nate.com/view/20260525n15131"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://sports.news.nate.com/view/20071211n16783",
+      "links": [
+        "https://sports.news.nate.com/view/20071211n16783"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://sports.news.nate.com/view/20260902n20549",
+      "links": [
+        "https://sports.news.nate.com/view/20260902n20549"
+      ],
+      "state": "unknown",
+      "reason": "접속 실패 또는 시간 초과",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://tvreport.co.kr/breaking/article/1085497/amp/",
+      "links": [
+        "https://tvreport.co.kr/breaking/article/1085497/amp/"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://tvreport.co.kr/entertainment/article/1076830/",
+      "links": [
+        "https://tvreport.co.kr/entertainment/article/1076830/"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2007061267197",
+      "links": [
+        "https://www.hankyung.com/article/2007061267197"
+      ],
+      "state": "unknown",
+      "reason": "사이트 응답 제한으로 보류",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2007062191081",
+      "links": [
+        "https://www.hankyung.com/article/2007062191081"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2007122301467",
+      "links": [
+        "https://www.hankyung.com/article/2007122301467"
+      ],
+      "state": "unknown",
+      "reason": "사이트 응답 제한으로 보류",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2008013113707",
+      "links": [
+        "https://www.hankyung.com/article/2008013113707"
+      ],
+      "state": "unknown",
+      "reason": "사이트 응답 제한으로 보류",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2008092481317",
+      "links": [
+        "https://www.hankyung.com/article/2008092481317"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2008121721961",
+      "links": [
+        "https://www.hankyung.com/article/2008121721961"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2008122750107",
+      "links": [
+        "https://www.hankyung.com/article/2008122750107"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2009111260297",
+      "links": [
+        "https://www.hankyung.com/article/2009111260297"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2011030382167",
+      "links": [
+        "https://www.hankyung.com/article/2011030382167"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2011030841697",
+      "links": [
+        "https://www.hankyung.com/article/2011030841697"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/2011030846537",
+      "links": [
+        "https://www.hankyung.com/article/2011030846537"
+      ],
+      "state": "unknown",
+      "reason": "HTTP 403",
+      "since": "2026-12-19T11:45:17.782Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=4tMEy0F1pDs",
+      "links": [
+        "https://www.youtube.com/watch?v=4tMEy0F1pDs"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=6Xd5zKkFBZE",
+      "links": [
+        "https://www.youtube.com/watch?v=6Xd5zKkFBZE"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=AMMcGvxAAIM",
+      "links": [
+        "https://www.youtube.com/watch?v=AMMcGvxAAIM"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=CnkCezubxU8",
+      "links": [
+        "https://www.youtube.com/watch?v=CnkCezubxU8"
+      ],
+      "state": "unknown",
+      "reason": "YouTube 확인 필요 · 404",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=d2jwU-QHvVo",
+      "links": [
+        "https://www.youtube.com/watch?v=d2jwU-QHvVo"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=E6pTLV4tikU",
+      "links": [
+        "https://www.youtube.com/watch?v=E6pTLV4tikU"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=f5kx8yLV9jo",
+      "links": [
+        "https://www.youtube.com/watch?v=f5kx8yLV9jo"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Fm8dFdz8hhs",
+      "links": [
+        "https://www.youtube.com/watch?v=Fm8dFdz8hhs"
+      ],
+      "state": "unknown",
+      "reason": "YouTube 확인 필요 · 404",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=H2GXG9xRlK8",
+      "links": [
+        "https://www.youtube.com/watch?v=H2GXG9xRlK8"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=ieSDdiZPPAg",
+      "links": [
+        "https://www.youtube.com/watch?v=ieSDdiZPPAg"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=IGqdKAGLQ-4",
+      "links": [
+        "https://www.youtube.com/watch?v=IGqdKAGLQ-4"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=inAMWuQS8rk",
+      "links": [
+        "https://www.youtube.com/watch?v=inAMWuQS8rk"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=KplDo3Kzack",
+      "links": [
+        "https://www.youtube.com/watch?v=KplDo3Kzack"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=lp2dlQ5NOlQ",
+      "links": [
+        "https://www.youtube.com/watch?v=lp2dlQ5NOlQ"
+      ],
+      "state": "unknown",
+      "reason": "YouTube 확인 필요 · 404",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=NX7SQj3TcPU",
+      "links": [
+        "https://www.youtube.com/watch?v=NX7SQj3TcPU"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=OJLvi34BDjI",
+      "links": [
+        "https://www.youtube.com/watch?v=OJLvi34BDjI"
+      ],
+      "state": "unknown",
+      "reason": "YouTube 확인 필요 · 404",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=smVjwUFIRNc",
+      "links": [
+        "https://www.youtube.com/watch?v=smVjwUFIRNc"
+      ],
+      "state": "missing",
+      "reason": "삭제된 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=T5frb43Q2GQ",
+      "links": [
+        "https://www.youtube.com/watch?v=T5frb43Q2GQ"
+      ],
+      "state": "unknown",
+      "reason": "YouTube 확인 필요 · 404",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Tjaa9aegm0k",
+      "links": [
+        "https://www.youtube.com/watch?v=Tjaa9aegm0k"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=u8GQ7TkuylI",
+      "links": [
+        "https://www.youtube.com/watch?v=u8GQ7TkuylI"
+      ],
+      "state": "unknown",
+      "reason": "YouTube 확인 필요 · 404",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=ugeASA-zV4M",
+      "links": [
+        "https://www.youtube.com/watch?v=ugeASA-zV4M"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=xb6SGynqSUA",
+      "links": [
+        "https://www.youtube.com/watch?v=xb6SGynqSUA"
+      ],
+      "state": "missing",
+      "reason": "비공개 영상",
+      "since": "2026-12-19T11:49:37.079Z"
+    }
+  ]
+}

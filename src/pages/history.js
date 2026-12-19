@@ -1,5 +1,6 @@
 const {albums,history,tarot,TODAY_SONGS,TODAY_MOODS,fanChantImages,archiveTypes,W,esc,archivePageItems,archiveSearchText,galleryCard,pickTodayMoment,newsDateParts}=require('../shared/common');
 const {newsList,galleryMoment,archiveView}=require('../shared/views');
+const soloHistory=require('../shared/history-solo');
 function historyPage(){return W(`
 <div class="history-hero">
   <div class="eye">SEEYA · HISTORY</div>
@@ -66,7 +67,21 @@ function historyPage(){return W(`
   </section>
 
   <section class="history-chapter">
-    <div><span class="history-no">04 · AGAIN, BUT NOT YET</span><span class="history-years">2020</span></div>
+    <div><span class="history-no">04 · SOLO YEARS</span><span class="history-years">2011 — 2019</span></div>
+    <h2>각자의 시간</h2>
+    <div class="history-sub">서로 다른 무대에서 이어진 세 사람의 이야기.</div>
+    <div class="history-copy">
+      <p>2011년 봄, 남규리는 드라마 <b>49일</b>에서 신지현을 연기했어요. 그해 여름 이보람은 <b>폴링 포 이브</b>로 뮤지컬 무대에 올랐고, 이듬해 김연지는 드라마 <b>빠담빠담</b>의 OST ‘사랑이 옳아요’를 불렀어요.</p>
+      <p>두 목소리가 다시 만난 날도 있었어요. 2018년 김연지와 이보람은 ‘화장을 하고’와 ‘비의 노래’를 함께 발표했어요.</p>
+    </div>
+    <div class="milestones solo-years">
+      <div class="milestones-title">MILESTONES</div>
+      ${soloHistory(require('../../data/archive.json'))}
+    </div>
+  </section>
+
+  <section class="history-chapter">
+    <div><span class="history-no">05 · AGAIN, BUT NOT YET</span><span class="history-years">2020</span></div>
     <h2>다시 만났지만, 아직은 아니었던</h2>
     <div class="history-sub">아홉 해 만의 세 사람.</div>
     <div class="history-copy">
@@ -84,7 +99,7 @@ function historyPage(){return W(`
   </section>
 
   <section class="history-chapter">
-    <div><span class="history-no">05 · FIRST, AGAIN</span><span class="history-years">NOW</span></div>
+    <div><span class="history-no">06 · FIRST, AGAIN</span><span class="history-years">NOW</span></div>
     <h2>그럼에도, 우린 다시</h2>
     <div class="history-sub">끝났던 이야기가 아니라, 다시 쓰이기 시작한 이야기.</div>
     <div class="history-copy">
