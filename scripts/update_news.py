@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import json, re, time, urllib.error, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from html import unescape
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -27,8 +27,27 @@ def fetch(q):
         "q": q if 'when:' in q else q + " when:60d", "hl":"ko", "gl":"KR", "ceid":"KR:ko"
     })
     req = urllib.request.Request(url, headers={"User-Agent":"Mozilla/5.0 SEEYA-Archive-NewsBot/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read()
+    # Pace the shared runner, then retry only transient failures. A long
+    # Retry-After is left to the next scheduled refresh.
+    time.sleep(0.6)
+    for attempt in range(3):
+        delay = (3, 10, 0)[attempt]
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.read()
+        except urllib.error.HTTPError as exc:
+            if not delay or exc.code not in (408, 429, 500, 502, 503, 504):
+                raise
+            retry_after = (exc.headers or {}).get('Retry-After', '').strip()
+            if retry_after:
+                if not retry_after.isdigit() or int(retry_after) > 30:
+                    raise
+                delay = max(delay, int(retry_after))
+            print('News HTTP', exc.code, q, 'retry in', delay)
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if not delay:
+                raise
+        time.sleep(delay)
 
 def parse(xml_bytes):
     root = ET.fromstring(xml_bytes)
@@ -64,7 +83,7 @@ def collect(previous, fetcher=fetch, now=None):
                 pool.extend(parse(fetcher(q)))
                 passed += 1
             except Exception as e:
-                print(category, q, type(e).__name__)
+                print(category, q, type(e).__name__, getattr(e, 'code', ''))
         checks[category] = {'queries': len(queries), 'succeeded': passed}
     content_updated = dict(previous.get('categoryContentUpdatedAt', {}))
     def signature(items):

@@ -1,5 +1,7 @@
 import unittest
-from update_news import collect
+from unittest.mock import patch, MagicMock
+from urllib.error import HTTPError
+from update_news import collect, fetch
 
 OLD={'updatedAt':'2026-09-08T00:00:00+00:00','김연지':[{'title':'씨야 김연지 기존 앨범 발매','link':'https://example.com/old','pubDate':'2026-09-08T00:00:00+00:00'}]}
 def rss(title):
@@ -52,6 +54,19 @@ class UpdateTests(unittest.TestCase):
         data,count=collect(OLD,lambda q:rss('김연지 대표 기업 투자'),'2026-09-09T13:00:00+00:00')
         self.assertEqual(count,0)
         self.assertEqual(data['김연지'],OLD['김연지'])
+    @patch('update_news.time.sleep')
+    @patch('update_news.urllib.request.urlopen')
+    def test_retry_transient_only(self, request, sleep):
+        ok=MagicMock()
+        ok.__enter__.return_value.read.return_value=b'feed'
+        request.side_effect=[HTTPError('url',429,'busy',{'Retry-After':'6'},None),TimeoutError(),ok]
+        self.assertEqual(fetch('씨야'),b'feed')
+        self.assertEqual([c.args[0] for c in sleep.call_args_list],[0.6,6,10])
+        for status,headers in [(403,{}),(429,{'Retry-After':'3600'}),(503,{})]:
+            request.reset_mock()
+            request.side_effect=HTTPError('url',status,'unavailable',headers,None)
+            with self.assertRaises(HTTPError):fetch('씨야')
+            self.assertEqual(request.call_count,3 if status==503 else 1)
     def test_recover_concert_and_keep_distinct_articles(self):
         def fetch(q):
             return rss('김연지 단독 공연 은목서') if '숲세권' in q else b'<rss><channel/></rss>'
