@@ -17,7 +17,7 @@ function renderFanEmbeds(){
 function draw(){
  if(screen==='news'){
   const all=member?data.groups[member]:Object.values(data.groups).flat(),seen=new Set(),rows=all.filter(r=>{const k=r.link||r.title;if(seen.has(k))return false;seen.add(k);return true;}).sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate));
-  const start=pager(rows.length,10);$('news-check').textContent=data.statuses[member||'씨야'];$('extra-results').innerHTML=rows.slice(start,start+10).map(r=>{const date=new Date(r.pubDate),label=Number.isNaN(date.getTime())?'날짜 확인 중':date.toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'});return `<article class="sa-news-row"><time>${label}</time><div><p class="sa-eyebrow">${esc(r.source||'뉴스')}</p><h2>${external(r.link,r.title,'sa-news-link')}</h2></div></article>`;}).join('')||UI.empty('등록된 기사가 없어요','다른 멤버의 소식도 살펴보세요.');
+  const start=pager(rows.length,10);$('news-check').textContent=data.statuses[member];$('extra-results').innerHTML=rows.slice(start,start+10).map(r=>{const date=new Date(r.pubDate),label=Number.isNaN(date.getTime())?'날짜 확인 중':date.toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'});return `<article class="sa-news-row"><time>${label}</time><div><p class="sa-eyebrow">${esc(r.source||'뉴스')}</p><h2>${external(r.link,r.title,'sa-news-link')}</h2></div></article>`;}).join('')||UI.empty('등록된 기사가 없어요','다른 멤버의 소식도 살펴보세요.');
  }
  if(screen==='gallery'){
   galleryRows=[...(characters?data.characters:data.photos)];if(!characters)galleryRows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||(a.order||999)-(b.order||999));if(sort==='oldest')galleryRows.reverse();

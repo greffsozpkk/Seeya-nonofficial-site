@@ -6,4 +6,12 @@ const text=newsStatus(data,'씨야');
 assert(text.includes('최근 확인')&&text.includes('기사 반영')&&text.includes('추가 기사 없음'));
 assert(newsStatus({...data,categoryStatus:{'씨야':{status:'error'}}},'씨야').includes('검색 연결 실패'));
 assert(!newsStatus({lastCheckedAt:'invalid'},'씨야').includes('Invalid'));
+const more={...data,categoryContentUpdatedAt:{...data.categoryContentUpdatedAt,남규리:'2026-10-05T05:00:00Z',김연지:'invalid'},
+ categoryStatus:{...data.categoryStatus,남규리:{status:'changed'}}};
+assert.equal(newsStatus(more,''),newsStatus(more,'남규리'));
+assert.notEqual(newsStatus(more,''),newsStatus(more,'씨야'));
+assert(!newsStatus(more,'').includes('추가 기사 없음'));
+assert(newsStatus({...more,categoryStatus:{씨야:{status:'error'},남규리:{status:'changed'}}},'').includes('일부 검색 연결 실패'));
+assert(newsStatus({...more,categoryStatus:{씨야:{status:'error'},남규리:{status:'error'}}},'').includes('검색 연결 실패'));
+assert.equal(newsStatus({},''),'');
 console.log('PASS news: distinct check/content dates, empty and error status.');

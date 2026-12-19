@@ -12,6 +12,10 @@ QUERIES = {
     "김연지": ['"씨야" "김연지"', '"김연지" "가수"', '"김연지" (신곡 OR 앨범 OR OST OR 뮤지컬)'],
     "이보람": ['"씨야 이보람"', '"이보람" 가수', '"이보람" 골때녀 OR 신곡 OR 앨범']
 }
+QUERIES["남규리"] += ['"남규리" "첫눈이 뭐길래"', '"남규리" 버스킹 OR 귤멍 OR 개그콘서트']
+QUERIES["김연지"] += ['"김연지" 숲세권', '"김연지" 은목서 OR 단독공연 OR 라이브']
+QUERIES["이보람"] += ['"이보람" 식스', '"이보람" "한밤의 꿈" OR "갈색 표지판"']
+MAX_PER_CATEGORY = 20  # Allow coverage of several events, even on busy press days.
 # A short, name-only search catches stories without album/singer keywords and
 # avoids Google's 100-result relevance cap hiding recent articles in 60 days.
 for _category in QUERIES:
@@ -82,16 +86,18 @@ def collect(previous, fetcher=fetch, now=None):
                 return datetime.fromisoformat(item.get('pubDate','').replace('Z','+00:00')).timestamp()
             except (ValueError, TypeError):
                 return 0
-        for item in sorted(fresh + old, key=timestamp, reverse=True):
+        seen_links = set()
+        for item in sorted(old + fresh, key=timestamp, reverse=True):
             key = re.sub(r'\s+-\s+[^-]+$', '', item['title']).strip()
-            if key not in seen:
+            if key not in seen and item['link'] not in seen_links:
                 seen.add(key)
+                seen_links.add(item['link'])
                 clean.append(item)
-        data[category] = clean[:5]
+        data[category] = clean[:MAX_PER_CATEGORY]
         changed = signature(data[category]) != signature(previous.get(category, []))
         if changed:
             content_updated[category] = now
-        checks[category].update(accepted=len(fresh), changed=changed,
+        checks[category].update(accepted=len({x['link'] for x in fresh}), changed=changed,
             status='error' if not checks[category]['succeeded'] else
                    'partial' if checks[category]['succeeded'] < checks[category]['queries'] else
                    'empty' if not fresh else 'changed' if changed else 'unchanged')

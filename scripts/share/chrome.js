@@ -25,6 +25,7 @@ async function run(tasks,draw){
  const proc=spawn(chrome,['--headless','--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-extensions','--disable-gpu','--remote-debugging-port=0','--user-data-dir='+dir,'about:blank'],{stdio:'ignore',windowsHide:true});
  let ws,failed;
  proc.on('error',e=>failed=e);
+ const closed=new Promise(resolve=>proc.once('close',resolve));
  try{
   const marker=path.join(dir,'DevToolsActivePort');
   for(let i=0;!fs.existsSync(marker)&&i<160;i++){
@@ -85,9 +86,17 @@ async function run(tasks,draw){
   }
   await preload;
  }finally{
-  ws?.close();proc.kill();
-  await sleep(300);
-  fs.rmSync(dir,{recursive:true,force:true,maxRetries:4,retryDelay:250});
+  ws?.close();
+  if(proc.exitCode===null&&!proc.signalCode)proc.kill();
+  // Chrome may still flush its disposable profile after the last frame.
+  let timer;
+  await Promise.race([closed,new Promise(resolve=>{timer=setTimeout(resolve,5000);})]);
+  clearTimeout(timer);
+  try{fs.rmSync(dir,{recursive:true,force:true,maxRetries:6,retryDelay:250});}
+  catch(e){
+   if(!['ENOTEMPTY','EBUSY','EPERM'].includes(e.code))throw e;
+   console.warn('Temporary Chrome profile still busy:',dir,e.code);
+  }
  }
 }
 module.exports=run;

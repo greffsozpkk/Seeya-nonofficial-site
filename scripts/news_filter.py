@@ -39,5 +39,10 @@ def relevant_news(item, category):
     context = [term for term in POLICY['artistContext'] if term not in ('씨야', 'SeeYa')]
     if category == '씨야':
         return group_mention(title) and any(context_mention(text, term) for term in context + POLICY['groupContext'])
+    if category not in title or re.search(re.escape(category) + r'\s*(?:' + '|'.join(POLICY['nonArtistRoles']) + r')(?!곡|작)', title):
+        return False
+    if (item.get('source') in POLICY['entertainmentSources']
+            and any(term in title for term in POLICY['entertainmentTopics'])):
+        return True
     context += POLICY.get('memberContext', {}).get(category, [])
-    return category in title and (group_mention(text) or any(context_mention(text, term) for term in context))
+    return group_mention(text) or any(context_mention(text, term) for term in context)

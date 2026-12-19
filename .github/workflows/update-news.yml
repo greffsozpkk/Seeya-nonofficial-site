@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -23,7 +25,9 @@ jobs:
         with:
           node-version: '22'
       - name: Test news collection and filtering
-        run: python -m unittest discover -s scripts -p 'test_news*.py'
+        run: |
+          python -m unittest discover -s scripts -p 'test_news*.py'
+          node scripts/check-news-status.js
       - name: Refresh news while retaining cache on failure
         id: refresh
         continue-on-error: true
@@ -50,6 +54,7 @@ jobs:
           node scripts/check-pages-assets.js
           node scripts/prepare-pages-assets.js --check
       - name: Commit news and generated files together
+        id: publish
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -59,8 +64,21 @@ jobs:
           git add _config.yml
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'chore: update news and prerendered pages'
-          git push
+          # A new push to main queues its own refresh. Never replay stale HTML
+          # on top of a newer layout, and never hide unrelated push failures.
+          if ! git push origin HEAD:main; then
+            git fetch --no-tags origin main
+            if [ "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD)" ]; then
+              echo 'Remote already updated.'
+            elif [ "$(git rev-parse FETCH_HEAD)" != "$(git rev-parse HEAD^)" ]; then
+              echo '::notice::New main revision detected. Leaving publication to its queued refresh.'
+              echo 'superseded=true' >> "$GITHUB_OUTPUT"
+            else
+              exit 1
+            fi
+          fi
       - name: Request GitHub Pages rebuild
+        if: steps.publish.outputs.superseded != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

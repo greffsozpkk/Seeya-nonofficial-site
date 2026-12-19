@@ -6,6 +6,12 @@ from news_filter import relevant_news, POLICY
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = [
+    ('남규리', '남규리, 첫눈이 뭐길래 챌린지', '', True),
+    ('남규리', '남규리, 내일은 강남역 첫눈 버스킹', '', True),
+    ('김연지', '김연지 12월 단독 공연 은목서, 숲세권 라이브', '', True),
+    ('김연지', '김연지의 연금빌드업', '', False),
+    ('이보람', '한밤의 꿈 이보람입니다', '', True),
+    ('이보람', '이보람, 신곡 내 안에 남아 있어 발표', '', False),
     ('이보람', '이보람, ‘본능적인 그대’ OST 발매', '', False),
     ('씨야', '이보람 사랑한다는 말로도 채울 수 없던 우리 발매', '', False),
     ('이보람', '이보람 (씨야) 빛의 반대편에서 발매', '', True),
@@ -67,6 +73,16 @@ CASES = [
 class FilterTests(unittest.TestCase):
     def test_python_and_browser_rules_match(self):
         rows = [dict(category=c, item=dict(title=t, description=d, link='https://example.com/article'), expected=e) for c,t,d,e in CASES]
+        for title,source,expected in [
+            ('남규리, 동안 미모·패션 화제','톱스타뉴스',True),
+            ('남규리, 얼굴에 주름이 생겨본 적 있을까‥초근접샷','뉴스엔',True),
+            ('대표의 근황을 전한 남규리 기자','뉴스엔',False),
+            ('남규리 선수의 근황','스포츠서울',False),
+            ('남규리, 패션 기업 인수','경제신문',False),
+            ('가수 근황과 화보 공개','뉴스엔',False),
+            ('남규리 대표곡 첫눈이 뭐길래','뉴스엔',True),
+        ]:
+            rows.append(dict(category='남규리',item=dict(title=title,source=source,link='https://example.com/article'),expected=expected))
         for article_id in POLICY['blockedArticleIds']:
             for category in ['씨야', '김연지']:
                 for scheme in ['http', 'https']:

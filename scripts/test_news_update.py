@@ -52,6 +52,14 @@ class UpdateTests(unittest.TestCase):
         data,count=collect(OLD,lambda q:rss('김연지 대표 기업 투자'),'2026-09-09T13:00:00+00:00')
         self.assertEqual(count,0)
         self.assertEqual(data['김연지'],OLD['김연지'])
+    def test_recover_concert_and_keep_distinct_articles(self):
+        def fetch(q):
+            return rss('김연지 단독 공연 은목서') if '숲세권' in q else b'<rss><channel/></rss>'
+        old={'김연지':[dict(OLD['김연지'][0],title=f'김연지 공연 {i} 씨야',link=f'https://example.com/{i}') for i in range(25)]}
+        data,_=collect(old,fetch)
+        self.assertEqual(len(data['김연지']),20)
+        self.assertEqual(data['김연지'][0]['title'],'김연지 단독 공연 은목서')
+        self.assertEqual(data['categoryStatus']['김연지']['accepted'],1)
     def test_new_articles_merge_newest_first(self):
         data,count=collect(OLD,lambda q:rss('씨야 김연지 신곡 발매'),'2026-09-09T13:00:00+00:00')
         self.assertGreater(count,0)

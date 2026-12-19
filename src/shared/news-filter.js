@@ -21,7 +21,9 @@ function relevantNews(item,category){
   if(Object.entries(policy.excludedMemberTopics||{}).some(([member,topics])=>text.includes(member)&&topics.some(topic=>text.includes(topic.toLowerCase()))))return false;
   if(category==='씨야')return groupMention(headline)&&[...policy.artistContext.filter(t=>!['씨야','SeeYa'].includes(t)),...policy.groupContext].some(term=>contextMention(text,term));
   // A name appearing only in a reporter credit or RSS description is insufficient.
-  return headline.includes(category)&&(groupMention(text)||[...policy.artistContext.filter(t=>!['씨야','SeeYa'].includes(t)),...(policy.memberContext?.[category]||[])].some(term=>contextMention(text,term)));
+  if(!headline.includes(category)||new RegExp(category+'\\s*(?:'+policy.nonArtistRoles.join('|')+')(?!곡|작)').test(headline))return false;
+  if(policy.entertainmentSources.includes(item.source)&&policy.entertainmentTopics.some(term=>headline.includes(term)))return true;
+  return groupMention(text)||[...policy.artistContext.filter(t=>!['씨야','SeeYa'].includes(t)),...(policy.memberContext?.[category]||[])].some(term=>contextMention(text,term));
 }
 function filterNews(items,category){return (Array.isArray(items)?items:[]).filter(item=>relevantNews(item,category));}
 module.exports={filterNews,relevantNews};
