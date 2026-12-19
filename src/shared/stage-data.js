@@ -1,3 +1,4 @@
+const {chaptersFor}=require('./stage-chapters');
 const songs=require('../data/stage-songs.json');
 const mappings=require('../data/stage-sources.json');
 const stories=require('../data/song-stories.json');
@@ -16,9 +17,13 @@ function performances(archive,songId,cutoff){
   if(!row||row.hidden||row.eventState==='scheduled'||(row.date&&row.date>cutoff))continue;
   const source=[row.source,...(row.additionalSources||[])].find(x=>x?.url===mapping.url);
   if(!source||!videoPlatform(source.url))continue;
+  const chapters=chaptersFor(source);
+  const chapter=chapters.find(c=>songByTitle(c.title)?.id===songId);
+  if(chapters.length&&!chapter)continue;
+  const clip=chapter?{...source,url:chapter.url,label:chapter.title+' · '+chapter.time+'부터'}:source;
   if(!grouped.has(row.id))grouped.set(row.id,{...row,category:mapping.category,clips:[]});
   const event=grouped.get(row.id);
-  if(!event.clips.some(x=>x.url===source.url))event.clips.push({...source,scope:mapping.scope});
+  if(!event.clips.some(x=>x.url===clip.url))event.clips.push({...clip,scope:mapping.scope});
  }
  return [...grouped.values()].sort((a,b)=>String(b.date).localeCompare(String(a.date))||a.id.localeCompare(b.id));
 }

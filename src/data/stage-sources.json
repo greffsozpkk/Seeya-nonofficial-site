@@ -3395,5 +3395,15 @@
     "scope": "single",
     "category": "live",
     "basis": "행복한대규 공식 채널의 DK × 김연지 「미친 사랑의 노래」 풀 라이브(3분 51초). 영상 공개일 2026-12-05, 실제 녹화일 미확인. 2026-12-06 확인."
+  },
+  {
+    "archiveId": "20261218-boram-moifin-live",
+    "url": "https://www.youtube.com/watch?v=l9qd-YFAaHk",
+    "songIds": [
+      "love-greeting"
+    ],
+    "scope": "compilation",
+    "category": "concert",
+    "basis": "제리제이 여수 모이핀 이보람 직캠 설명의 10곡 타임스탬프 중 사랑의 인사 13:30. 2026-12-19 확인."
   }
 ]

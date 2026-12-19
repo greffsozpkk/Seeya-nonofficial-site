@@ -2,6 +2,13 @@ const assert=require('node:assert/strict');
 const archive=require('../data/archive.json'),routes=require('../src/data/routes.json');
 const {songs,mappings,songPath,songByTitle,performances,videoId,videoPlatform,stories}=require('../src/shared/stage-data');
 const cutoff=require('../src/data/site.json').snapshotDate.slice(0,10);
+{
+ const row=archive.find(r=>r.id==='20261218-boram-moifin-live');
+ const tracks=require('../src/shared/stage-chapters').chaptersFor(row.source);
+ assert.deepEqual(tracks.map(t=>t.title),row.songs);
+ assert.deepEqual(tracks.map(t=>new URL(t.url).searchParams.get('t')),['5s','163s','509s','582s','810s','1017s','1286s','1821s','2260s','2376s']);
+ assert.deepEqual(performances(archive,'love-greeting',cutoff).find(r=>r.id===row.id).clips.map(c=>c.url),['https://www.youtube.com/watch?v=l9qd-YFAaHk&t=810s']);
+}
 const busking=performances(archive,'crazy-love-song',cutoff).find(r=>r.id==='20260928-yeonji-suseong-busking');
 assert.deepEqual(busking.clips.map(c=>c.url),['https://www.instagram.com/juxxu_k/reel/Dd1EkwLTInB/'],'Arrival and event announcement links are not performances');
 const byId=new Map(archive.map(x=>[x.id,x]));

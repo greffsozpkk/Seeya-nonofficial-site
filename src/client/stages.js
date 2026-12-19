@@ -12,12 +12,26 @@ function initStages(){
  function updateURL(push){const url=new URL(location.href);for(const key in defaults){url.searchParams.delete(key);if(String(state[key])!==String(defaults[key]))url.searchParams.set(key,state[key]);}if(url.href!==location.href)history[push?'pushState':'replaceState'](null,'',url);}
  function render(push=false){
   const needle=state.q.toLowerCase().replace(/\s+/g,'');
+  let trackCount=0;
+  if(catalog)for(const set of root.querySelectorAll('[data-stage-set]')){
+   const matches=text=>text.toLowerCase().replace(/\s+/g,'').includes(needle);
+   const showAll=matches(set.dataset.title);
+   let count=0;
+   for(const link of set.querySelectorAll('[data-track]')){
+    link.hidden=!showAll&&!matches(link.dataset.track);
+    if(!link.hidden)count++;
+   }
+   set.hidden=!count||state.album!=='all';
+   if(!set.hidden)trackCount+=count;
+   set.open=!set.hidden&&Boolean(needle);
+  }
   const matches=items.filter(item=>{const d=item.dataset;return catalog?(!needle||d.search.toLowerCase().replace(/\s+/g,'').includes(needle))&&(state.album==='all'||d.album===state.album):(state.type==='all'||d.type===state.type)&&(state.year==='all'||d.date.startsWith(state.year))&&(state.member==='all'||d.members.split('|').includes(state.member));});
   matches.sort((a,b)=>state.sort==='name'?a.dataset.name.localeCompare(b.dataset.name,'ko'):state.sort==='count'?Number(b.dataset.count)-Number(a.dataset.count)||a.dataset.name.localeCompare(b.dataset.name,'ko'):state.sort==='oldest'?a.dataset.date.localeCompare(b.dataset.date):b.dataset.date.localeCompare(a.dataset.date));
   const pages=Math.max(1,Math.ceil(matches.length/size));state.page=Math.min(state.page,pages);items.forEach(item=>item.hidden=true);
   matches.forEach((item,i)=>{grid.append(item);item.hidden=i<(state.page-1)*size||i>=state.page*size;});
   status.textContent=`${matches.length}${catalog?'곡':'개 무대'}${matches.length?' · '+state.page+' / '+pages+' 페이지':''}`;
-  root.querySelector('.stage-empty').hidden=matches.length>0;
+  if(needle&&trackCount)status.textContent=(matches.length?status.textContent+' · ':'')+'셋리스트 '+trackCount+'곡';
+  root.querySelector('.stage-empty').hidden=matches.length>0||trackCount>0;
   root.querySelectorAll('[data-stage-type]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.stageType===state.type)));
   const button=(p,label,disabled=false)=>`<button type="button" data-stage-page="${p}"${disabled?' disabled':''}${p===state.page&&!isNaN(Number(label))?' aria-current="page"':''}>${label}</button>`;
   pager.hidden=pages<=1;pager.innerHTML=pages<=1?'':button(state.page-1,'이전',state.page===1)+Array.from({length:pages},(_,i)=>button(i+1,String(i+1))).join('')+button(state.page+1,'다음',state.page===pages);updateURL(push);
