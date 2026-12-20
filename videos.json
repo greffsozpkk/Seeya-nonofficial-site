@@ -1,0 +1,4460 @@
+{
+  "schemaVersion": 1,
+  "snapshotAt": "2026-12-20T10:34:43+00:00",
+  "expiresAt": "2027-01-19T10:34:43+00:00",
+  "source": "youtube-public-page+youtube-feed",
+  "attempted": 310,
+  "unavailable": 0,
+  "videos": [
+    {
+      "youtubeId": "-Npm8czETkw",
+      "title": "Tears",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "김연지의 'Tears' 터졌다! 손승연 보고 있나?! 끝까지 간다 26회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 5435141,
+      "durationSeconds": 177,
+      "checkedAt": "2026-12-20T10:21:05+00:00"
+    },
+    {
+      "youtubeId": "-ahH0aTmUDY",
+      "title": "[보람씨야] 간만에 친구들이랑 성수 나들이 ☕️ | 일상 브이로그 VLOG",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261021-boram-seongsu-vlog",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] 간만에 친구들이랑 성수 나들이 ☕️ | 일상 브이로그 VLOG",
+      "channel": "보람씨야",
+      "viewCount": 27987,
+      "durationSeconds": 608,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "-cdNcji7uow",
+      "title": "그 사람이 나를 사랑해요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20070525-lovely-sweet-heart"
+      ],
+      "videoTitle": "그 사람이 나를 사랑해요",
+      "channel": "SeeYa - Topic",
+      "viewCount": 1493731,
+      "durationSeconds": 258,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "-z0OzrD2lTw",
+      "title": "미인",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "미인 - 이기찬 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 222532,
+      "durationSeconds": 208,
+      "checkedAt": "2026-12-20T10:21:05+00:00"
+    },
+    {
+      "youtubeId": "0-VgHCHe91s",
+      "title": "[Live Clip] 김연지 단독 콘서트 직캠 ✨하이라이트✨ - 2편",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-hug2019",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 김연지 단독 콘서트 직캠 ✨하이라이트✨ - 2편",
+      "channel": "김연지 Official",
+      "viewCount": 25950,
+      "durationSeconds": 519,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "05rfQa2tRYw",
+      "title": "[보람씨야] 제주도 호캉스에 천지연폭포 산책까지!🌴(2부) [제주도 여행 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-05rfQa2tRYw",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] 제주도 호캉스에 천지연폭포 산책까지!🌴(2부) [제주도 여행 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 6564,
+      "durationSeconds": 596,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "06MOxzzMPvI",
+      "title": "우리 사랑 그런 거 해요 Part.1",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs",
+        "archive:20260906-gyuri-our-love-part1-mv",
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 우리 사랑 그런 거 해요 Part.1 Official MV",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 261287,
+      "durationSeconds": 211,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "0ROaJ2Rp9UU",
+      "title": "결혼할까요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20070525-lovely-sweet-heart"
+      ],
+      "videoTitle": "결혼할까요",
+      "channel": "SeeYa - Topic",
+      "viewCount": 7996650,
+      "durationSeconds": 254,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "0d6qNoyLVII",
+      "title": "I Wish",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "I wish",
+      "channel": "SeeYa - Topic",
+      "viewCount": 104184,
+      "durationSeconds": 235,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "0jpF_LPBRsY",
+      "title": "261217 20:00 식스 더 뮤지컬 커튼콜 ",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261217-boram-six-2000"
+      ],
+      "videoTitle": "261217 20:00 식스 더 뮤지컬 커튼콜 ",
+      "channel": "미지의세계",
+      "viewCount": 865,
+      "durationSeconds": 230,
+      "checkedAt": "2026-12-20T10:30:59+00:00"
+    },
+    {
+      "youtubeId": "0vlBCQ2TqWQ",
+      "title": "남규리 · 게임광규리 3화 · 이석훈과 게임 대결",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20230627-gyuri-game3"
+      ],
+      "videoTitle": "안 봐주는 서든장인 석훈 쌤과 게임 한 판 | 게임광규리 3화",
+      "channel": "M드로메다 스튜디오",
+      "viewCount": 694509,
+      "durationSeconds": 1459,
+      "checkedAt": "2026-12-20T10:21:05+00:00"
+    },
+    {
+      "youtubeId": "171P24SS1hM",
+      "title": "[보람씨야] (2부) 15년만에 씨야 완전체 음방투어 브이로그!! [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-171P24SS1hM",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] (2부) 15년만에 씨야 완전체 음방투어 브이로그!! [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 13940,
+      "durationSeconds": 608,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "1Nwbn5KJ7o8",
+      "title": "남규리 FHD #3회차 #씨야 #SEEYA #첫눈이뭐길래 #강님역 #직캠 #FANCAM 261218 1",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261218-gyuri-gangnam-art-gangnam-square-1900"
+      ],
+      "videoTitle": "남규리 FHD #3회차 #씨야 #SEEYA #첫눈이뭐길래 #강님역 #직캠 #FANCAM 261218 1",
+      "channel": "David Park",
+      "viewCount": 345,
+      "durationSeconds": 1748,
+      "checkedAt": "2026-12-20T10:30:55+00:00"
+    },
+    {
+      "youtubeId": "1dI5mnJvHv4",
+      "title": "[#리플레이모차르트!] 시츠프로브 LIVE ♬ '난 예술가의 아내라' 김연지",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-mozart2020",
+        "playlist:PLmxZag27yVB7V2o4mbNi3a1M_kqPZlH0q"
+      ],
+      "videoTitle": "[#리플레이모차르트!] 시츠프로브 LIVE ♬ '난 예술가의 아내라' 김연지",
+      "channel": "EMK MUSICAL",
+      "viewCount": 1001909,
+      "durationSeconds": 282,
+      "checkedAt": "2026-12-20T10:34:22+00:00"
+    },
+    {
+      "youtubeId": "1hUfuaX9KHo",
+      "title": "김연지의 '더는 참지 않아' ｜ 뮤지컬 마리앙투아네뜨 (Marie Antoinette) HOMECON LIVE",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB7V2o4mbNi3a1M_kqPZlH0q"
+      ],
+      "videoTitle": "김연지의 '더는 참지 않아' ｜ 뮤지컬 마리앙투아네뜨 (Marie Antoinette) HOMECON LIVE",
+      "channel": "뉴스1 연예TV",
+      "viewCount": 6606,
+      "durationSeconds": 117,
+      "checkedAt": "2026-12-20T10:34:22+00:00"
+    },
+    {
+      "youtubeId": "1zsvEKsRU3s",
+      "title": "나 없이도",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "나 없이도",
+      "channel": "SeeYa - Topic",
+      "viewCount": 643950,
+      "durationSeconds": 282,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "2923ZP17xVA",
+      "title": "이별해보기",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "이별해보기",
+      "channel": "SeeYa - Topic",
+      "viewCount": 178819,
+      "durationSeconds": 239,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "2FBZ9Vib3Lw",
+      "title": "Ep.61 남규리, 단발로 변신! 우리 사랑 그런 거 해요 😘 뮤직비디오 현장 비하인드",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v492-2FBZ9Vib3Lw",
+        "archive:20260906-gyuri-our-love-single",
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "Ep.61 남규리, 단발로 변신! 우리 사랑 그런 거 해요 😘 뮤직비디오 현장 비하인드",
+      "channel": "남규리의 귤멍",
+      "viewCount": 61001,
+      "durationSeconds": 850,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "2WyOq7IMEnc",
+      "title": "처음 그 자리에",
+      "artist": "이보람",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "처음 그 자리에",
+      "channel": "Lee Boram - Topic",
+      "viewCount": 50796676,
+      "durationSeconds": 233,
+      "checkedAt": "2026-12-20T10:21:06+00:00"
+    },
+    {
+      "youtubeId": "31t-Ps4FHwk",
+      "title": "여인의 눈물",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "【클린버전】 김연지 - 여인의 눈물 ❤미스트롯2 5화❤ TV CHOSUN 210114 방송",
+      "channel": "미스&미스터트롯",
+      "viewCount": 2110645,
+      "durationSeconds": 235,
+      "checkedAt": "2026-12-20T10:21:07+00:00"
+    },
+    {
+      "youtubeId": "3352b3a2xk0",
+      "title": "남규리 · 정글의 법칙 173회 · 히든킹덤",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20150807-gyuri-jungle173"
+      ],
+      "videoTitle": "남규리, 카사바 캐다 부상... '상처보다 부족원 끼니 걱정' @정글의 법칙 173회 20150807",
+      "channel": "SBS Entertainment",
+      "viewCount": 508810,
+      "durationSeconds": 107,
+      "checkedAt": "2026-12-20T10:21:06+00:00"
+    },
+    {
+      "youtubeId": "3AokMjrjDD4",
+      "title": "접시꽃",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "접시꽃",
+      "channel": "SeeYa - Topic",
+      "viewCount": 880616,
+      "durationSeconds": 232,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "3MlJembFD7s",
+      "title": "Turn It Up",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Turn it up",
+      "channel": "SeeYa - Topic",
+      "viewCount": 45742,
+      "durationSeconds": 223,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "3aGZFjkZZsY",
+      "title": "The Day",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "The Day",
+      "channel": "SeeYa - Topic",
+      "viewCount": 4113125,
+      "durationSeconds": 240,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "3hGcIbMd_Lc",
+      "title": "숙녀에게",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras",
+        "archive:v4145-3hGcIbMd_Lc",
+        "playlist:PLS8IvkrRG0sVk4JJaIGjszQlaTFo3ZpqN"
+      ],
+      "videoTitle": "숙녀에게 (원곡 : 변진섭) - 송필근 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 850591,
+      "durationSeconds": 194,
+      "checkedAt": "2026-12-20T10:34:35+00:00"
+    },
+    {
+      "youtubeId": "3kYf1N-mixE",
+      "title": "남규리 - 가슴앓이 (Love, Unspoken) Official Audio",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 가슴앓이 (Love, Unspoken) Official Audio",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 1175,
+      "durationSeconds": 199,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "3nubA6ONSWk",
+      "title": "[리허설 풀캠] 레전드의 시작, 씨야(See Ya)의 데뷔곡 '여인의 향기'♪ 슈가맨3(SUGARMAN3) 12회",
+      "artist": "씨야",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "[리허설 풀캠] 레전드의 시작, 씨야(See Ya)의 데뷔곡 '여인의 향기'♪ 슈가맨3(SUGARMAN3) 12회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 228772,
+      "durationSeconds": 223,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "3puQpiw9Ps4",
+      "title": "당신을 위하여",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "당신을 위하여 / 더 크로스(The Cross) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 566037,
+      "durationSeconds": 243,
+      "checkedAt": "2026-12-20T10:21:07+00:00"
+    },
+    {
+      "youtubeId": "4H68jaY2FvY",
+      "title": "2026.12.11. 코엑스 동문 남규리 버스킹 18:00(2회차)",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261211-gyuri-gangnam-art-coex-1800"
+      ],
+      "videoTitle": "2026.12.11. 코엑스 동문 남규리 버스킹 18:00(2회차)",
+      "channel": "박정훈세상이야기",
+      "viewCount": 294,
+      "durationSeconds": 1553,
+      "checkedAt": "2026-12-20T10:31:03+00:00"
+    },
+    {
+      "youtubeId": "4LOX-hnrTVc",
+      "title": "이보람 · 놀면 뭐하니? · WSG워너비 이성경 정체 공개",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20220528-boram-hangout"
+      ],
+      "videoTitle": "[놀면 뭐하니?] 아무도 예상 못한 김고은의 정체🙈! 희극인 엄지윤 & 이성경의 정체는 명품 보컬🌟 가수 이보람, MBC 220528 방송",
+      "channel": "MBCentertainment",
+      "viewCount": 52050,
+      "durationSeconds": 298,
+      "checkedAt": "2026-12-20T10:21:07+00:00"
+    },
+    {
+      "youtubeId": "4aQEJqWtSzs",
+      "title": "가니 (feat. SG워너비 - 김용준, 황정음, Mario)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "가니 (Feat. SG워너비 김용준, 황정음, Mario)",
+      "channel": "SeeYa - Topic",
+      "viewCount": 238966,
+      "durationSeconds": 202,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "4nOFSFZO6PI",
+      "title": "헤어지는 중입니다",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[King of masked singer] 복면가왕 - 'Bulgwang-dong gasoline' 3round - good bye 20160731",
+      "channel": "MBCentertainment",
+      "viewCount": 827533,
+      "durationSeconds": 172,
+      "checkedAt": "2026-12-20T10:21:08+00:00"
+    },
+    {
+      "youtubeId": "5N8ci6Rh03g",
+      "title": "[LIVE] 이보람  - Heart of stone (식스 더 뮤지컬)",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261217-boram-curtain-call-six"
+      ],
+      "videoTitle": "[LIVE] 이보람  - Heart of stone (식스 더 뮤지컬)",
+      "channel": "이창호의 커튼콜",
+      "viewCount": 3163,
+      "durationSeconds": 237,
+      "checkedAt": "2026-12-20T10:31:00+00:00"
+    },
+    {
+      "youtubeId": "5USUHmWpPcg",
+      "title": "가슴앓이",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[MV] Nam Gyu Ri(남규리) _ Love, Unspoken(가슴앓이)",
+      "channel": "1theK (원더케이)",
+      "viewCount": 323749,
+      "durationSeconds": 225,
+      "checkedAt": "2026-12-20T10:21:09+00:00"
+    },
+    {
+      "youtubeId": "5p_WUIHRNPk",
+      "title": "[VLOG] #전시회 나들이 VIOG -당신에게 '인연'은 무엇인가요??",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] #전시회 나들이 VIOG -당신에게 '인연'은 무엇인가요??",
+      "channel": "김연지 Official",
+      "viewCount": 5967,
+      "durationSeconds": 682,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "5xVPQKrZ-yI",
+      "title": "시차 (With 다비치, 블랙펄)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "시차 (With DAVICHI, Black Pearl) (시차)",
+      "channel": "SeeYa - Topic",
+      "viewCount": 222654,
+      "durationSeconds": 229,
+      "checkedAt": "2026-12-20T10:21:09+00:00"
+    },
+    {
+      "youtubeId": "678GDIWAgPg",
+      "title": "그 놈 목소리",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "그 놈 목소리",
+      "channel": "SeeYa - Topic",
+      "viewCount": 1681116,
+      "durationSeconds": 185,
+      "checkedAt": "2026-12-20T10:21:10+00:00"
+    },
+    {
+      "youtubeId": "6EWtPi95ytY",
+      "title": "내가 울더라도",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "내가 울더라도",
+      "channel": "SeeYa - Topic",
+      "viewCount": 59961,
+      "durationSeconds": 201,
+      "checkedAt": "2026-12-20T10:21:10+00:00"
+    },
+    {
+      "youtubeId": "6GRYPTsYKJo",
+      "title": "★데뷔 13주년 기념★ 미친 사랑의 노래 - 씨야(SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-boram-cover-crazy",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "★데뷔 13주년 기념★ 미친 사랑의 노래 - 씨야(SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 2337126,
+      "durationSeconds": 237,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "6JQ1KkBQZDw",
+      "title": "사랑했다면",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "사랑했다면",
+      "channel": "SeeYa - Topic",
+      "viewCount": 225010,
+      "durationSeconds": 266,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "6_aYTp7ykHw",
+      "title": "김연지(Kim Yeon Ji) - 만남 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 241214 방송",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-immortal-2024-12-14",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지(Kim Yeon Ji) - 만남 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 241214 방송",
+      "channel": "KBS 레전드 케이팝",
+      "viewCount": 28124,
+      "durationSeconds": 352,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "6i4-sJ3e9nc",
+      "title": "이보람 · TV 로펌 솔로몬 출연 클립",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:museum-boram-solomon"
+      ],
+      "videoTitle": "씨야(보람) 티비 로펌 솔로몬 feat 똑부러지는 막내",
+      "channel": "씨야박물관",
+      "viewCount": 1885,
+      "durationSeconds": 99,
+      "checkedAt": "2026-12-20T10:21:10+00:00"
+    },
+    {
+      "youtubeId": "6kOSSc2Sk4s",
+      "title": "남자는 그래요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "남자는 그래요",
+      "channel": "SeeYa - Topic",
+      "viewCount": 73805,
+      "durationSeconds": 270,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "7CsBU-Pk-Po",
+      "title": "남규리 - 디셈버드림 (December Dream) Live Ver.",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "남규리 - 디셈버드림 (December Dream) Live Ver.",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 4475,
+      "durationSeconds": 188,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "7QKEuAqK9rA",
+      "title": "이보람 · 놀면 뭐하니? WSG워너비 첫 만남 · 결혼할까요 / 여인의 향기",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-hangout-2022-06-04"
+      ],
+      "videoTitle": "[놀면 뭐하니?] WSG 워너비 12도 처음 보는 조별 경연 무대! & 이보람 X 정지소의 즉석 듀엣 무대! ＜결혼할까요＞ 🎤, MBC 220604 방송",
+      "channel": "MBCentertainment",
+      "viewCount": 848376,
+      "durationSeconds": 307,
+      "checkedAt": "2026-12-20T10:21:11+00:00"
+    },
+    {
+      "youtubeId": "87lN0cAX-FY",
+      "title": "덩그러니",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "덩그러니",
+      "channel": "SeeYa - Topic",
+      "viewCount": 240445,
+      "durationSeconds": 274,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "8CMqMqyeapg",
+      "title": "사랑하기 때문에",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV] 씨야(SeeYa) \"여인의 향기\" - 사랑하기 때문에 (Feat. SG워너비)",
+      "channel": "DanalEntertainment",
+      "viewCount": 232667,
+      "durationSeconds": 426,
+      "checkedAt": "2026-12-20T10:21:11+00:00"
+    },
+    {
+      "youtubeId": "8D50dA-bWr8",
+      "title": "[Live Clip] 2002(Anne Marie) - 김연지 Official",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20200512-yeonji-2002",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 2002(Anne Marie) - 김연지 Official",
+      "channel": "김연지 Official",
+      "viewCount": 59118,
+      "durationSeconds": 204,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "8RfogrVyoa8",
+      "title": "↖3키 UP↗ 초고난도 곡을 완벽 소화한 이보람(Lee Boram), '바람기억'♬｜비긴어게인 오픈마이크",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLS8IvkrRG0sW_PXSKlJB1Yk-_fIjm33y6"
+      ],
+      "videoTitle": "↖3키 UP↗ 초고난도 곡을 완벽 소화한 이보람(Lee Boram), '바람기억'♬｜비긴어게인 오픈마이크",
+      "channel": "Beginagain 비긴어게인",
+      "viewCount": 167272,
+      "durationSeconds": 450,
+      "checkedAt": "2026-12-20T10:34:32+00:00"
+    },
+    {
+      "youtubeId": "8UAxgcnvk2E",
+      "title": "잊었니",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[M/V] 잊었니(Forgot) - 김연지(KIMYEONJI)",
+      "channel": "SUPER SOUND Bugs!",
+      "viewCount": 107211,
+      "durationSeconds": 220,
+      "checkedAt": "2026-12-20T10:21:11+00:00"
+    },
+    {
+      "youtubeId": "8f1Nn6_oW0c",
+      "title": "[파워보컬 100만 스페셜 무대] 이보람 - 당신을 위하여",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLS8IvkrRG0sW_PXSKlJB1Yk-_fIjm33y6"
+      ],
+      "videoTitle": "[파워보컬 100만 스페셜 무대] 이보람 - 당신을 위하여",
+      "channel": "파워보컬 / PowerVocal",
+      "viewCount": 732006,
+      "durationSeconds": 241,
+      "checkedAt": "2026-12-20T10:34:32+00:00"
+    },
+    {
+      "youtubeId": "8k-YrZ5Gg2g",
+      "title": "빨간풍선",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[Live Clip] 빨간풍선 (빨간풍선ost) - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 356722,
+      "durationSeconds": 231,
+      "checkedAt": "2026-12-20T10:21:12+00:00"
+    },
+    {
+      "youtubeId": "8qxl7p8sDPI",
+      "title": "다정히 내 이름을 부르면",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "다정히 내 이름을 부르면 - 경서예지, 전건호 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 84309,
+      "durationSeconds": 234,
+      "checkedAt": "2026-12-20T10:21:12+00:00"
+    },
+    {
+      "youtubeId": "94rtP6Vw9Ek",
+      "title": "Ep.73 강원도 영월여행 둘째 날! 남규리 어른이 수학여행 🚗🐖🪾 전기카트, 동물원, 청령포까지",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261206-gyuri-gyulmung-schedule",
+        "channel:UC_naRJKw5Isgpv5nF8yNXLw"
+      ],
+      "videoTitle": "Ep.73 강원도 영월여행 둘째 날! 남규리 어른이 수학여행 🚗🐖🪾 전기카트, 동물원, 청령포까지",
+      "channel": "남규리의 귤멍",
+      "viewCount": 56217,
+      "durationSeconds": 1224,
+      "checkedAt": "2026-12-20T10:30:07+00:00"
+    },
+    {
+      "youtubeId": "9k3M5Yc9AzQ",
+      "title": "연",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[defensive stage] 'Nightingale' - Forsake , '나이팅게일' - 연 복면가왕 20190616",
+      "channel": "MBCentertainment",
+      "viewCount": 1608395,
+      "durationSeconds": 295,
+      "checkedAt": "2026-12-20T10:21:12+00:00"
+    },
+    {
+      "youtubeId": "9klPsmjNPDw",
+      "title": "December Dream",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs",
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 디셈버드림 (December Dream) Official Music Video",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 911819,
+      "durationSeconds": 190,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "9zvQx4-uAks",
+      "title": "살다 보면",
+      "artist": "김연지 · 마리아 · 주미 · 황우림 · 트윈걸스",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "눈물 왈칵😭 하게 하는 딸부잣집 ‘살다보면’♫ TV CHOSUN 210128 방송  | [내일은 미스트롯2]  7회 | TV조선",
+      "channel": "TVCHOSUN - TV조선",
+      "viewCount": 248306,
+      "durationSeconds": 257,
+      "checkedAt": "2026-12-20T10:21:13+00:00"
+    },
+    {
+      "youtubeId": "A31zPr8rVVQ",
+      "title": "남규리 - 그래도 좋아해요 (Still, I Like You) Official Music Video",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 그래도 좋아해요 (Still, I Like You) Official Music Video",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 17800,
+      "durationSeconds": 228,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "A9RgzfE7_os",
+      "title": "너는 내 남자",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "너는 내 남자",
+      "channel": "SeeYa - Topic",
+      "viewCount": 857644,
+      "durationSeconds": 211,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "ANUSI5FfWFM",
+      "title": "바보",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV] 씨야 _ 바보",
+      "channel": "1theK (원더케이)",
+      "viewCount": 95822,
+      "durationSeconds": 205,
+      "checkedAt": "2026-12-20T10:21:13+00:00"
+    },
+    {
+      "youtubeId": "B77V1wfmhqw",
+      "title": "결혼할까요 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v4145-B77V1wfmhqw",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "결혼할까요 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 1498928,
+      "durationSeconds": 203,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "BEgPYVZ69XQ",
+      "title": "[리허설 풀캠] 씨야(See Ya) '히트곡 메들리(결혼할까요 + 미친 사랑의 노래 + 구두)'♬ 슈가맨3(SUGARMAN3) 12회",
+      "artist": "씨야",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20200221-sugarman3-reunion",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "[리허설 풀캠] 씨야(See Ya) '히트곡 메들리(결혼할까요 + 미친 사랑의 노래 + 구두)'♬ 슈가맨3(SUGARMAN3) 12회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 1762134,
+      "durationSeconds": 436,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "BezuQgMKfYA",
+      "title": "김연지 - 도망쳐 [MP3 Audio]",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB7wKq2ZUhdKLsEQFPugUvDH"
+      ],
+      "videoTitle": "김연지 - 도망쳐 [MP3 Audio]",
+      "channel": "김연지 Official",
+      "viewCount": 43282,
+      "durationSeconds": 187,
+      "checkedAt": "2026-12-20T10:34:25+00:00"
+    },
+    {
+      "youtubeId": "BizTUTWCwyc",
+      "title": "그 집 앞",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "그 집 앞 - 정동하 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 25954,
+      "durationSeconds": 234,
+      "checkedAt": "2026-12-20T10:21:13+00:00"
+    },
+    {
+      "youtubeId": "Ce8_oX93cMA",
+      "title": "우리 그만하자",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "[커버라이브] 우리 그만하자 - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 29179,
+      "durationSeconds": 293,
+      "checkedAt": "2026-12-20T10:21:14+00:00"
+    },
+    {
+      "youtubeId": "CrXWRvSuEHI",
+      "title": "[(주)씨야엔터] 아무말대잔치 믿거나말거나 씨야뉴스",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "channel:UCn6SB-9q1gNfGhx9_fFxIxg"
+      ],
+      "videoTitle": "[(주)씨야엔터] 아무말대잔치 믿거나말거나 씨야뉴스",
+      "channel": "SEEYA Official",
+      "viewCount": 867,
+      "durationSeconds": 194,
+      "checkedAt": "2026-12-20T10:30:50+00:00"
+    },
+    {
+      "youtubeId": "CySMA0bphao",
+      "title": "[보이는노래방] 사랑의 인사 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-boram-cover-greeting",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "[보이는노래방] 사랑의 인사 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 549605,
+      "durationSeconds": 278,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "Cy_JFtedmQg",
+      "title": "남규리, 이제야 깨달은 '밥보다 술'의 의미 ｜위클리상암 (26.12.14)",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261214-gyuri-weekly-sangam"
+      ],
+      "videoTitle": "남규리, 이제야 깨달은 '밥보다 술'의 의미 ｜위클리상암 (26.12.14)",
+      "channel": "스포티비뉴스#스포타임",
+      "viewCount": 3625,
+      "durationSeconds": 1690,
+      "checkedAt": "2026-12-20T10:31:05+00:00"
+    },
+    {
+      "youtubeId": "D8XBjkcX7Z0",
+      "title": "[남규리 스페셜 다큐멘터리] 이제야 말하는 진심, 노래로 전하는 고백｜씨야에서 그래도 좋아해요까지",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-D8XBjkcX7Z0",
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "[남규리 스페셜 다큐멘터리] 이제야 말하는 진심, 노래로 전하는 고백｜씨야에서 그래도 좋아해요까지",
+      "channel": "남규리의 귤멍",
+      "viewCount": 115021,
+      "durationSeconds": 941,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "DDtjY67zDNM",
+      "title": "DK·김연지 — 한강 버스킹",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-allgood48"
+      ],
+      "videoTitle": "[ENG] 고음으로 한강 찢어버린 최강 고음좌 ⭐️디셈버 DK X 씨야 김연지⭐️ | 전부 노래 잘함 Ep.48",
+      "channel": "스튜디오 피넛버터 - Studio Peanut Butter",
+      "viewCount": 3912019,
+      "durationSeconds": 2354,
+      "checkedAt": "2026-12-20T10:21:15+00:00"
+    },
+    {
+      "youtubeId": "DEdF_b1bpsw",
+      "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지 - AKMU(악뮤) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 202592,
+      "durationSeconds": 290,
+      "checkedAt": "2026-12-20T10:21:15+00:00"
+    },
+    {
+      "youtubeId": "DFBk5oSn72Y",
+      "title": "우리 사랑 그런 거 해요 Part.2 (feat. KoN)",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "남규리 - 우리 사랑 그런 거 해요 Part.2 (feat.KoN) Official MV",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 627325,
+      "durationSeconds": 240,
+      "checkedAt": "2026-12-20T10:21:15+00:00"
+    },
+    {
+      "youtubeId": "DHLZEUD8BJk",
+      "title": "[Q&A] 미스트롯? 뮤지컬?  연지가 다 알려드립니다~!",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[Q&A] 미스트롯? 뮤지컬?  연지가 다 알려드립니다~!",
+      "channel": "김연지 Official",
+      "viewCount": 41179,
+      "durationSeconds": 934,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "DQ_9e-iKRtA",
+      "title": "내 잘못입니다",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "내 잘못입니다",
+      "channel": "SeeYa - Topic",
+      "viewCount": 63885,
+      "durationSeconds": 252,
+      "checkedAt": "2026-12-20T10:21:16+00:00"
+    },
+    {
+      "youtubeId": "DmkBpa-6aJY",
+      "title": "김연지XDK – 잊지 말아요 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240824 방송",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-immortal-2024-08-24",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지XDK – 잊지 말아요 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240824 방송",
+      "channel": "KBS 레전드 케이팝",
+      "viewCount": 535460,
+      "durationSeconds": 443,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "DwJCZR3mRfg",
+      "title": "기억상실",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "김연지 '기억상실' 고음 폭발! '애잔' 끝까지 간다 26회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 215348,
+      "durationSeconds": 94,
+      "checkedAt": "2026-12-20T10:21:16+00:00"
+    },
+    {
+      "youtubeId": "EKj0dbTGa8M",
+      "title": "[보람씨야] 파격 변신!!💇‍♀️ 염색부터 NEW 앨범 라이브 촬영까지! [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-EKj0dbTGa8M",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] 파격 변신!!💇‍♀️ 염색부터 NEW 앨범 라이브 촬영까지! [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 11892,
+      "durationSeconds": 834,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "EPx3mcT-wZI",
+      "title": "[Live Clip] Whisky on the rock (우리들의 블루스 OST) - 김연지",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] Whisky on the rock (우리들의 블루스 OST) - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 345307,
+      "durationSeconds": 320,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "FYrV4XZdbFE",
+      "title": "Ep.46 안녕하세요! 정규 4집으로 돌아온 씨야입니다! 🤗 | 씨야 자켓 촬영 현장 비하인드 📸",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-FYrV4XZdbFE",
+        "playlist:PLKz-lyEDQ6n4u0MUNznKOZpexistXXybH"
+      ],
+      "videoTitle": "Ep.46 안녕하세요! 정규 4집으로 돌아온 씨야입니다! 🤗 | 씨야 자켓 촬영 현장 비하인드 📸",
+      "channel": "남규리의 귤멍",
+      "viewCount": 31196,
+      "durationSeconds": 504,
+      "checkedAt": "2026-12-20T10:34:38+00:00"
+    },
+    {
+      "youtubeId": "FyN34Vw1SAw",
+      "title": "T-Gana (티가나)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "T-Gana",
+      "channel": "SeeYa - Topic",
+      "viewCount": 79305,
+      "durationSeconds": 204,
+      "checkedAt": "2026-12-20T10:21:16+00:00"
+    },
+    {
+      "youtubeId": "GM8MyJ7ejJ4",
+      "title": "그 사람 (구두 Ⅲ)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "그 사람 (구두 Ⅲ)",
+      "channel": "SeeYa - Topic",
+      "viewCount": 858604,
+      "durationSeconds": 212,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "GY6vfEMDlyc",
+      "title": "어떤가요",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[King of masked singer] 복면가왕 - 'Bulgwang-dong gasoline' 2round - How Are You 20160731",
+      "channel": "MBCentertainment",
+      "viewCount": 431223,
+      "durationSeconds": 173,
+      "checkedAt": "2026-12-20T10:21:17+00:00"
+    },
+    {
+      "youtubeId": "Gbt93X7CnGk",
+      "title": "김연지 - 애인 있어요 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240203 방송",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-immortal-2024-02-03",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지 - 애인 있어요 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240203 방송",
+      "channel": "KBS 레전드 케이팝",
+      "viewCount": 1327382,
+      "durationSeconds": 354,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "Gc1_sEj-IrU",
+      "title": "[보이는노래방] 여성시대 - 씨야, 다비치, 티아라 / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v4145-Gc1_sEj-IrU",
+        "playlist:PLS8IvkrRG0sVcA0TrHh7ansyVQQHxxBdG"
+      ],
+      "videoTitle": "[보이는노래방] 여성시대 - 씨야, 다비치, 티아라 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 231500,
+      "durationSeconds": 218,
+      "checkedAt": "2026-12-20T10:34:36+00:00"
+    },
+    {
+      "youtubeId": "Gc22_o5fXkE",
+      "title": "남규리 · MBC 황금어장 · 라디오스타 101회",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v481-archive-012"
+      ],
+      "videoTitle": "The Radio Star, Nam Gyu-ri, #12, 남규리 20080723",
+      "channel": "MBCentertainment",
+      "viewCount": 9872,
+      "durationSeconds": 489,
+      "checkedAt": "2026-12-20T10:21:17+00:00"
+    },
+    {
+      "youtubeId": "GoI_Qu_elh4",
+      "title": "Ep.71 귤 사전에 포기란 없다! 남규리의 우당탕탕 롱보드 여신 도전기 (with 고효주 님) 🛹🩷",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261122-gyuri-gyulmung71",
+        "channel:UC_naRJKw5Isgpv5nF8yNXLw"
+      ],
+      "videoTitle": "Ep.71 귤 사전에 포기란 없다! 남규리의 우당탕탕 롱보드 여신 도전기 (with 고효주 님) 🛹🩷",
+      "channel": "남규리의 귤멍",
+      "viewCount": 275358,
+      "durationSeconds": 949,
+      "checkedAt": "2026-12-20T10:30:07+00:00"
+    },
+    {
+      "youtubeId": "GuKsyXoX-wE",
+      "title": "어떻게 결혼을 여섯명이나..ㅣ 손승연 배수정 이보람 (식스 더 뮤지컬)",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261217-boram-curtain-call-six"
+      ],
+      "videoTitle": "어떻게 결혼을 여섯명이나..ㅣ 손승연 배수정 이보람 (식스 더 뮤지컬)",
+      "channel": "이창호의 커튼콜",
+      "viewCount": 6474,
+      "durationSeconds": 2140,
+      "checkedAt": "2026-12-20T10:31:00+00:00"
+    },
+    {
+      "youtubeId": "GvjvBSwl7Pk",
+      "title": "5월의 일상 모음.zip  (일하고🎤먹고🥐놀고🐶힐링하고🌿) [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-GvjvBSwl7Pk",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "5월의 일상 모음.zip  (일하고🎤먹고🥐놀고🐶힐링하고🌿) [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 27052,
+      "durationSeconds": 819,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "HCkuUnEnFqY",
+      "title": "어제 오늘 그리고",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[defensive stage] 'Nightingale' - Yesterday, Today and , '나이팅게일' - 어제 오늘 그리고 복면가왕 20190721",
+      "channel": "MBCentertainment",
+      "viewCount": 299275,
+      "durationSeconds": 263,
+      "checkedAt": "2026-12-20T10:21:18+00:00"
+    },
+    {
+      "youtubeId": "HuTfUAuwkdU",
+      "title": "원더우먼",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "원더우먼",
+      "channel": "SeeYa - Topic",
+      "viewCount": 20289760,
+      "durationSeconds": 218,
+      "checkedAt": "2026-12-20T10:21:18+00:00"
+    },
+    {
+      "youtubeId": "HvlsJ-sHt04",
+      "title": "[Live Clip] 비가오면 마음껏 울어도 되니까 - 김연지",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 비가오면 마음껏 울어도 되니까 - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 33963,
+      "durationSeconds": 194,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "Hw4zJ634t4s",
+      "title": "놀고 먹는 갓벽한 편의점 세일 제품 먹방편 🍽️ [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-Hw4zJ634t4s",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "놀고 먹는 갓벽한 편의점 세일 제품 먹방편 🍽️ [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 39093,
+      "durationSeconds": 753,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "I1zhkwIuZ0A",
+      "title": "Stay · SEEYA 버전",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "씨야 SEEYA - Stay Official MV (SEEYA Ver.)",
+      "channel": "SEEYA Official",
+      "viewCount": 2434530,
+      "durationSeconds": 202,
+      "checkedAt": "2026-12-20T10:21:18+00:00"
+    },
+    {
+      "youtubeId": "IHGTxWrJRag",
+      "title": "'그그그' 커버 녹음하던 날🎙｜거제 행사 가던 날 🎤 VLOG",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-IHGTxWrJRag",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "'그그그' 커버 녹음하던 날🎙｜거제 행사 가던 날 🎤 VLOG",
+      "channel": "보람씨야",
+      "viewCount": 44854,
+      "durationSeconds": 318,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "IllQVfXCrRY",
+      "title": "타인",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "【클린버전】 김연지 - 타인 ❤미스트롯2 1화❤",
+      "channel": "미스&미스터트롯",
+      "viewCount": 1572179,
+      "durationSeconds": 160,
+      "checkedAt": "2026-12-20T10:21:19+00:00"
+    },
+    {
+      "youtubeId": "Ip9XvKCeEkA",
+      "title": "[대구콘서트 스케치] 모두들 풍성한 한가위 보내시고 곧 고양에서 만나요! 🌕🩷",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260912-the-fan-daegu",
+        "channel:UCn6SB-9q1gNfGhx9_fFxIxg"
+      ],
+      "videoTitle": "[대구콘서트 스케치] 모두들 풍성한 한가위 보내시고 곧 고양에서 만나요! 🌕🩷",
+      "channel": "SEEYA Official",
+      "viewCount": 15030,
+      "durationSeconds": 292,
+      "checkedAt": "2026-12-20T10:30:50+00:00"
+    },
+    {
+      "youtubeId": "IwU9XiTITMs",
+      "title": "남",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "남",
+      "channel": "SeeYa - Topic",
+      "viewCount": 345531,
+      "durationSeconds": 238,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "JIpU0HXvc_E",
+      "title": "노래",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "목소리를 되찾은 김연지의 진짜 이야기 | 김연지 (Kim Yeon Ji) - 노래ㅣ숲세권 라이브 (For:Rest LIVE)",
+      "channel": "숲세권 라이브 (For:Rest LIVE)",
+      "viewCount": 154560,
+      "durationSeconds": 339,
+      "checkedAt": "2026-12-20T10:21:19+00:00"
+    },
+    {
+      "youtubeId": "JQ-5-HjuSv0",
+      "title": "여성시대",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20090506-womens-generation"
+      ],
+      "videoTitle": "여성시대",
+      "channel": "SeeYa - Topic",
+      "viewCount": 8386104,
+      "durationSeconds": 213,
+      "checkedAt": "2026-12-20T10:33:49+00:00"
+    },
+    {
+      "youtubeId": "JaAHEh5XsxI",
+      "title": "물망초",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[미스트롯2] 점점 화려해지는 트롯 퀸 김연지의 무대 '물망초' #TVCHOSUNJOY #TV조선조이 #미스트롯2 (TV CHOSUN 210218 방송)",
+      "channel": "TVCHOSUN JOY",
+      "viewCount": 447286,
+      "durationSeconds": 358,
+      "checkedAt": "2026-12-20T10:21:19+00:00"
+    },
+    {
+      "youtubeId": "JdrpcI95Wpk",
+      "title": "십분내로",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "【클린버전】 김연지 - 10분 내로 ❤미스트롯2 8화❤ TV CHOSUN 210204 방송",
+      "channel": "미스&미스터트롯",
+      "viewCount": 1263347,
+      "durationSeconds": 193,
+      "checkedAt": "2026-12-20T10:21:20+00:00"
+    },
+    {
+      "youtubeId": "JeNLPdkh6FM",
+      "title": "봄처럼 그댄",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "씨야 SEEYA - 봄처럼 그댄 Official MV",
+      "channel": "SEEYA Official",
+      "viewCount": 200836,
+      "durationSeconds": 267,
+      "checkedAt": "2026-12-20T10:21:20+00:00"
+    },
+    {
+      "youtubeId": "JhkPGLBMDyw",
+      "title": "[(주)씨야엔터] 씨야엔터테인먼트 긴급 주주 총회! 콘서트.. 잘 마칠 수 있겠죠? 🤪",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261219-seeya-ent-meeting",
+        "channel:UCn6SB-9q1gNfGhx9_fFxIxg"
+      ],
+      "videoTitle": "[(주)씨야엔터] 씨야엔터테인먼트 긴급 주주 총회! 콘서트.. 잘 마칠 수 있겠죠? 🤪",
+      "channel": "SEEYA Official",
+      "viewCount": 16551,
+      "durationSeconds": 237,
+      "checkedAt": "2026-12-20T10:30:50+00:00"
+    },
+    {
+      "youtubeId": "Jl-jbPsxK4Y",
+      "title": "Ep.75 남규리, 철권에 이어 MMA까지 섭렵?! 🤼‍♀️ 남타리나 MMA 파이터 도전기 feat. 김소율 선수, 박보현 선수, 이보배 선수",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "channel:UC_naRJKw5Isgpv5nF8yNXLw"
+      ],
+      "videoTitle": "Ep.75 남규리, 철권에 이어 MMA까지 섭렵?! 🤼‍♀️ 남타리나 MMA 파이터 도전기 feat. 김소율 선수, 박보현 선수, 이보배 선수",
+      "channel": "남규리의 귤멍",
+      "viewCount": 11538,
+      "durationSeconds": 1570,
+      "checkedAt": "2026-12-20T10:30:07+00:00"
+    },
+    {
+      "youtubeId": "K02MHUVQ-6k",
+      "title": "[Live Clip] 김연지 단독 콘서트 직캠  ✨하이라이트✨ - 1편",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-hug2019",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 김연지 단독 콘서트 직캠  ✨하이라이트✨ - 1편",
+      "channel": "김연지 Official",
+      "viewCount": 35471,
+      "durationSeconds": 540,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "K9bkqIrGJuY",
+      "title": "해바라기도 가끔 목이 아프죠",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "해바라기도 가끔 목이 아프죠 - 엠씨더맥스 (M.C the MAX) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 982925,
+      "durationSeconds": 269,
+      "checkedAt": "2026-12-20T10:21:20+00:00"
+    },
+    {
+      "youtubeId": "KOaoNhyq0Sw",
+      "title": "이보람 도전천곡 439회 — 다비치와 출연",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v487-history-003"
+      ],
+      "videoTitle": "이보람 강민경 이해리 #도전천곡 EP.439",
+      "channel": "SBS 옛날 예능 - 빽능",
+      "viewCount": 33885,
+      "durationSeconds": 734,
+      "checkedAt": "2026-12-20T10:21:21+00:00"
+    },
+    {
+      "youtubeId": "Ka07tmkE3h8",
+      "title": "남규리 · 스타의 친구를 소개합니다 6회",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20080705-gyuri-starfriend6"
+      ],
+      "videoTitle": "Introduce the Star's Friend, Jun Jin, Boom (1), #04",
+      "channel": "MBCentertainment",
+      "viewCount": 27393,
+      "durationSeconds": 1585,
+      "checkedAt": "2026-12-20T10:21:21+00:00"
+    },
+    {
+      "youtubeId": "Kj9EJpYLU6U",
+      "title": "그 시절 헤어졌던 X를 회상하게 하는 씨야의 명곡...🥺 이보람(Lee Boram) '미워요'♬｜비긴어게인 오픈마이크",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLS8IvkrRG0sW_PXSKlJB1Yk-_fIjm33y6"
+      ],
+      "videoTitle": "그 시절 헤어졌던 X를 회상하게 하는 씨야의 명곡...🥺 이보람(Lee Boram) '미워요'♬｜비긴어게인 오픈마이크",
+      "channel": "Beginagain 비긴어게인",
+      "viewCount": 70464,
+      "durationSeconds": 361,
+      "checkedAt": "2026-12-20T10:34:32+00:00"
+    },
+    {
+      "youtubeId": "L5Cn7BpkEeQ",
+      "title": "FREAK (Korean Version)",
+      "artist": "이보람",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "FREAK (Korean Version)",
+      "channel": "Lee Boram - Topic",
+      "viewCount": 7396,
+      "durationSeconds": 203,
+      "checkedAt": "2026-12-20T10:21:22+00:00"
+    },
+    {
+      "youtubeId": "MR4HGTG0CfQ",
+      "title": "구두 - 씨야(SeeYa) / 씨야의 '구두 시리즈' 첫 번째 이야기 / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-boram-cover-shoes",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "구두 - 씨야(SeeYa) / 씨야의 '구두 시리즈' 첫 번째 이야기 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 1164469,
+      "durationSeconds": 248,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "Mjl8tBDX5Ik",
+      "title": "고백하는 거 맞아",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[Special Clip] 남규리(Nam Gyu Ri)_고백하는 거 맞아(I'm in love with you)",
+      "channel": "뮤직카우",
+      "viewCount": 163606,
+      "durationSeconds": 249,
+      "checkedAt": "2026-12-20T10:21:22+00:00"
+    },
+    {
+      "youtubeId": "MrpO55KORTE",
+      "title": "오랜만에 보컬쌤으로 보낸 하루 ㅣ 셀프메이크업 ㅣ 노래 잘 부르는 꿀팁전수 ㅣ카페투어 ㅣ마무리는 고기🥩🍖[일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-MrpO55KORTE",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "오랜만에 보컬쌤으로 보낸 하루 ㅣ 셀프메이크업 ㅣ 노래 잘 부르는 꿀팁전수 ㅣ카페투어 ㅣ마무리는 고기🥩🍖[일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 39341,
+      "durationSeconds": 766,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "MzfMWx7hTuE",
+      "title": "사모곡",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20080926-brillant-change"
+      ],
+      "videoTitle": "사모곡",
+      "channel": "SeeYa - Topic",
+      "viewCount": 86667,
+      "durationSeconds": 214,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "N4z5AUvKkaw",
+      "title": "미워요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "미워요",
+      "channel": "SeeYa - Topic",
+      "viewCount": 6969702,
+      "durationSeconds": 259,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "NH0uUxO0MCw",
+      "title": "오르막길",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "오르막길 - 정인, 윤종신 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 656594,
+      "durationSeconds": 281,
+      "checkedAt": "2026-12-20T10:21:22+00:00"
+    },
+    {
+      "youtubeId": "NMdBd-aZdYQ",
+      "title": "김연지 - 더는 참지 않아 - 뮤지컬 [마리 앙투아네트] [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-sketchbook-20200306",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지 - 더는 참지 않아 - 뮤지컬 [마리 앙투아네트] [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
+      "channel": "KBS Kpop",
+      "viewCount": 11543,
+      "durationSeconds": 145,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "NVA1IdgcuBA",
+      "title": "잊어가지마",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "잊어가지마 (Prod. 로코베리) - 윤미래 / 이보람 (Lee boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 106028,
+      "durationSeconds": 134,
+      "checkedAt": "2026-12-20T10:21:23+00:00"
+    },
+    {
+      "youtubeId": "O80eQwDaEuI",
+      "title": "Loving You",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Loving you",
+      "channel": "SeeYa - Topic",
+      "viewCount": 75996,
+      "durationSeconds": 208,
+      "checkedAt": "2026-12-20T10:21:24+00:00"
+    },
+    {
+      "youtubeId": "OFAHe024sH0",
+      "title": "씨야 김연지, 성대 수술 6개월 만에 처음 노래해 봤습니다",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20250725-yeonji-singing",
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "씨야 김연지, 성대 수술 6개월 만에 처음 노래해 봤습니다",
+      "channel": "김연지 Official",
+      "viewCount": 66662,
+      "durationSeconds": 623,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "OXB3-lYDQic",
+      "title": "처음 그 자리에",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20080102-california-dream"
+      ],
+      "videoTitle": "처음 그 자리에",
+      "channel": "SeeYa - Topic",
+      "viewCount": 757276,
+      "durationSeconds": 227,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "ObSPf7YptQY",
+      "title": "[보이는노래방] 처음 그 자리에(풀하우스 OST) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-boram-cover-firstplace",
+        "playlist:PLS8IvkrRG0sVcA0TrHh7ansyVQQHxxBdG"
+      ],
+      "videoTitle": "[보이는노래방] 처음 그 자리에(풀하우스 OST) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 335784,
+      "durationSeconds": 248,
+      "checkedAt": "2026-12-20T10:34:36+00:00"
+    },
+    {
+      "youtubeId": "OfaMxNJlD_I",
+      "title": "우리 Live Ver.",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20260514-first-again"
+      ],
+      "videoTitle": "씨야 SEEYA - 우리 Live Ver. Official MV",
+      "channel": "SEEYA Official",
+      "viewCount": 105347,
+      "durationSeconds": 279,
+      "checkedAt": "2026-12-20T10:33:46+00:00"
+    },
+    {
+      "youtubeId": "Outw2iebvDs",
+      "title": "오늘도 빛나는 너에게",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "오늘도 빛나는 너에게 (To You My Light) (Feat. 이라온) - 마크툽(Maktub) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 1705984,
+      "durationSeconds": 225,
+      "checkedAt": "2026-12-20T10:21:23+00:00"
+    },
+    {
+      "youtubeId": "OxDF2uhgSKg",
+      "title": "꿈에",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "명불허전 김연지 '꿈에♬' 끝까지 간다 25회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 5842252,
+      "durationSeconds": 216,
+      "checkedAt": "2026-12-20T10:21:24+00:00"
+    },
+    {
+      "youtubeId": "OyJonmYm7mc",
+      "title": "남규리 · 스타의 친구를 소개합니다 7회",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20080712-gyuri-starfriend7"
+      ],
+      "videoTitle": "Introduce the Star's Friend, Jun Jin, Boom (2), #05",
+      "channel": "MBCentertainment",
+      "viewCount": 4392,
+      "durationSeconds": 1129,
+      "checkedAt": "2026-12-20T10:21:25+00:00"
+    },
+    {
+      "youtubeId": "PHQbDyffSTw",
+      "title": "계절사이",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[MV] 김연지 \"군주 - 가면의 주인 OST Part.5\" (Ruler: Master Of The Mask OST Part 5) - 계절사이 (Between Seasons)",
+      "channel": "DanalEntertainment",
+      "viewCount": 836544,
+      "durationSeconds": 275,
+      "checkedAt": "2026-12-20T10:21:25+00:00"
+    },
+    {
+      "youtubeId": "PHigJJ-Lx8Q",
+      "title": "구두",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "SeeYa (씨야) - Shoes (구두) MV [HD 1080p]",
+      "channel": "MVKorea",
+      "viewCount": 360257,
+      "durationSeconds": 426,
+      "checkedAt": "2026-12-20T10:21:25+00:00"
+    },
+    {
+      "youtubeId": "PHnUSQOS59c",
+      "title": "그립고 그립고 그립다",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[King of masked singer] 복면가왕 - 'gasoline' defensive stage - Miss, Miss And Miss 20160814",
+      "channel": "MBCentertainment",
+      "viewCount": 128039,
+      "durationSeconds": 109,
+      "checkedAt": "2026-12-20T10:21:26+00:00"
+    },
+    {
+      "youtubeId": "PQuBCS74HxM",
+      "title": "Ep.63 남규리, 10만 유튜버 되다! 실버버튼 언박싱과 구독자 Q&A 함께 해요! 🍊♥️",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260920-gyuri-starnews-silver",
+        "archive:20260920-gyuri-sportschosun-silver",
+        "archive:20260920-gyuri-gyulmung-ep63",
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "Ep.63 남규리, 10만 유튜버 되다! 실버버튼 언박싱과 구독자 Q&A 함께 해요! 🍊♥️",
+      "channel": "남규리의 귤멍",
+      "viewCount": 52154,
+      "durationSeconds": 979,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "PdwUJOZzy-A",
+      "title": "남규리 - 첫눈이 뭐길래 Official MV",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "archive:20261209-gyuri-solo-release",
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 첫눈이 뭐길래 Official MV",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 588347,
+      "durationSeconds": 175,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "QHICHwHcz4Y",
+      "title": "바람 바람 바람",
+      "artist": "김연지 · 영지 · 나비 · 김현정",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "【클린버전】 70년산 영지버섯 - 바람 바람 바람 ❤미스트롯2 4화❤(영지, 나비, 김연지, 김현정) TV CHOSUN 210107 방송",
+      "channel": "미스&미스터트롯",
+      "viewCount": 199261,
+      "durationSeconds": 254,
+      "checkedAt": "2026-12-20T10:21:26+00:00"
+    },
+    {
+      "youtubeId": "QLCHun_k69Q",
+      "title": "[Special Clip] 그래도 좋아해요 MV 비하인드 토크",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-QLCHun_k69Q",
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "[Special Clip] 그래도 좋아해요 MV 비하인드 토크",
+      "channel": "남규리의 귤멍",
+      "viewCount": 4019,
+      "durationSeconds": 891,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "QiSUtXJY_ws",
+      "title": "눈물의 여왕",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "눈물의 여왕",
+      "channel": "SeeYa - Topic",
+      "viewCount": 573136,
+      "durationSeconds": 263,
+      "checkedAt": "2026-12-20T10:33:44+00:00"
+    },
+    {
+      "youtubeId": "Qq5vnQOAo70",
+      "title": "사랑하기 때문에 (feat. SG 워너비)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "사랑하기때문에",
+      "channel": "SeeYa - Topic",
+      "viewCount": 2585851,
+      "durationSeconds": 236,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "QwEAjrfN8WE",
+      "title": "Ep.40 그럼에도 우린 씨야입니다 💗 |  씨야 남규리, 김연지, 이보람 브이로그",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v488-audit-044",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "Ep.40 그럼에도 우린 씨야입니다 💗 |  씨야 남규리, 김연지, 이보람 브이로그",
+      "channel": "남규리의 귤멍",
+      "viewCount": 228547,
+      "durationSeconds": 884,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "R7trKzGtTtU",
+      "title": "기억을 걷는 시간",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "기억을 걷는 시간 - 넬(NELL) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 536488,
+      "durationSeconds": 294,
+      "checkedAt": "2026-12-20T10:21:26+00:00"
+    },
+    {
+      "youtubeId": "RMNcT5AqLGA",
+      "title": "Stay · 드라마 버전",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "씨야 SEEYA - Stay Official MV",
+      "channel": "SEEYA Official",
+      "viewCount": 543877,
+      "durationSeconds": 229,
+      "checkedAt": "2026-12-20T10:21:27+00:00"
+    },
+    {
+      "youtubeId": "RNVM8F3QKak",
+      "title": "씨야 · 노빠꾸탁재훈 출연",
+      "artist": "남규리 · 김연지 · 이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v475-sheet2-row51"
+      ],
+      "videoTitle": "씨야, 유행 따라 음악 장르 바꾸고 창법도 바꾸는 가요계의 우디르│ 노빠꾸탁재훈 시즌4 EP.38",
+      "channel": "노빠꾸탁재훈",
+      "viewCount": 701762,
+      "durationSeconds": 1478,
+      "checkedAt": "2026-12-20T10:21:27+00:00"
+    },
+    {
+      "youtubeId": "RShXr9We_DA",
+      "title": "어떻게 널 잊겠니",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "어떻게 널 잊겠니",
+      "channel": "SeeYa - Topic",
+      "viewCount": 2356944,
+      "durationSeconds": 256,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "RaCg40e8gAU",
+      "title": "이보람 · 놀면 뭐하니? · WSG워너비 대청봉 조 경연",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20220514-boram-hangout"
+      ],
+      "videoTitle": "[놀면 뭐하니?] 美친 가창력 뽐내는 죽음의 조 \"대청봉 조\"가 부르는 \"You And I\" MBC 220514 방송 (Hangout with Yoo)",
+      "channel": "놀면 뭐하니?",
+      "viewCount": 5151935,
+      "durationSeconds": 523,
+      "checkedAt": "2026-12-20T10:21:27+00:00"
+    },
+    {
+      "youtubeId": "Ro5cJa_sfPY",
+      "title": "솔로로 컴백한 씨야의 감성 보컬 김연지! 그녀가 선보일 무대는? [불후의 명곡2 전설을 노래하다/Immortal Songs 2] 20200328",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-immortal-2020-03-28",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "솔로로 컴백한 씨야의 감성 보컬 김연지! 그녀가 선보일 무대는? [불후의 명곡2 전설을 노래하다/Immortal Songs 2] 20200328",
+      "channel": "KBS Kpop",
+      "viewCount": 6584,
+      "durationSeconds": 74,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "SS2W1KpMIvc",
+      "title": "사랑..그게 뭔데",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "사랑..그게 뭔데 - 지아 (원곡 : 양파) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 98041,
+      "durationSeconds": 226,
+      "checkedAt": "2026-12-20T10:21:28+00:00"
+    },
+    {
+      "youtubeId": "SiQa6tzVkUw",
+      "title": "너에게 닿기를",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "너에게 닿기를 - 10CM / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 167273,
+      "durationSeconds": 154,
+      "checkedAt": "2026-12-20T10:21:28+00:00"
+    },
+    {
+      "youtubeId": "Sn7YYiXgQ6Y",
+      "title": "깊은 밤을 날아서",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "깊은 밤을 날아서",
+      "channel": "SeeYa - Topic",
+      "viewCount": 2129671,
+      "durationSeconds": 122,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "Sp0HDqM-xHU",
+      "title": "[Official Audio] 바람이 불면 - 김연지 Official",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB7wKq2ZUhdKLsEQFPugUvDH"
+      ],
+      "videoTitle": "[Official Audio] 바람이 불면 - 김연지 Official",
+      "channel": "김연지 Official",
+      "viewCount": 11583,
+      "durationSeconds": 251,
+      "checkedAt": "2026-12-20T10:34:25+00:00"
+    },
+    {
+      "youtubeId": "Sqfu6BzSj-k",
+      "title": "[(주)씨야엔터] 우당탕탕 씨야엔터테인먼트 OPEN!",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261217-seeya-ent-open",
+        "channel:UCn6SB-9q1gNfGhx9_fFxIxg"
+      ],
+      "videoTitle": "[(주)씨야엔터] 우당탕탕 씨야엔터테인먼트 OPEN!",
+      "channel": "SEEYA Official",
+      "viewCount": 71241,
+      "durationSeconds": 186,
+      "checkedAt": "2026-12-20T10:30:50+00:00"
+    },
+    {
+      "youtubeId": "Sv123H1lVI0",
+      "title": "유죄",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "유죄",
+      "channel": "SeeYa - Topic",
+      "viewCount": 880995,
+      "durationSeconds": 246,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "Swo_UcXurL8",
+      "title": "Dirty Dancing",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Dirty Dancing",
+      "channel": "SeeYa - Topic",
+      "viewCount": 45427,
+      "durationSeconds": 239,
+      "checkedAt": "2026-12-20T10:21:29+00:00"
+    },
+    {
+      "youtubeId": "T2Vy2QnAxLg",
+      "title": "[보이는노래방] ▶LIVE◀ 흩어지는 중 - 이보람 (Lee Boram) / [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v490-album-909796",
+        "playlist:PLS8IvkrRG0sVcA0TrHh7ansyVQQHxxBdG"
+      ],
+      "videoTitle": "[보이는노래방] ▶LIVE◀ 흩어지는 중 - 이보람 (Lee Boram) / [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 42234,
+      "durationSeconds": 165,
+      "checkedAt": "2026-12-20T10:34:36+00:00"
+    },
+    {
+      "youtubeId": "T9UJ3PcPxu0",
+      "title": "[VLOG] 2주만에 불후의명곡 우승하는 방법!!",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] 2주만에 불후의명곡 우승하는 방법!!",
+      "channel": "김연지 Official",
+      "viewCount": 16546,
+      "durationSeconds": 1641,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "TJ0-zmvetoQ",
+      "title": "이보람 · 골 때리는 그녀들 238회 FC발라드림 경기",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261028-boram-kickagoal-238"
+      ],
+      "videoTitle": "민서, 빠진 공 2차 슈팅으로 연결하며 한 발 더 달아나는 추가골 득점!",
+      "channel": "SBS Entertainment",
+      "viewCount": 63363,
+      "durationSeconds": 89,
+      "checkedAt": "2026-12-20T10:21:29+00:00"
+    },
+    {
+      "youtubeId": "TRxoWKKDY6A",
+      "title": "김연지 - 개여울 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240601 방송",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-immortal-2024-06-01",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지 - 개여울 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240601 방송",
+      "channel": "KBS 레전드 케이팝",
+      "viewCount": 63721,
+      "durationSeconds": 293,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "TTEB9BXpMuk",
+      "title": "앗차!",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "앗차!",
+      "channel": "SeeYa - Topic",
+      "viewCount": 32170,
+      "durationSeconds": 176,
+      "checkedAt": "2026-12-20T10:33:44+00:00"
+    },
+    {
+      "youtubeId": "U8xKCKSkhhk",
+      "title": "Ep.64 남규리, 울보된 날! 왜 자꾸 눈물이 날까요? 🥲음악방송 비하인드 (feat. KoN)",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260929-gyuri-ena-kpopup-24",
+        "archive:20260927-gyuri-news1-backstage",
+        "archive:20260927-gyuri-gyulmung-64",
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "Ep.64 남규리, 울보된 날! 왜 자꾸 눈물이 날까요? 🥲음악방송 비하인드 (feat. KoN)",
+      "channel": "남규리의 귤멍",
+      "viewCount": 86668,
+      "durationSeconds": 1051,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "UaHYX1FOiOw",
+      "title": "숲",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "남규리 – 숲 (원곡:최유리) l 피크닉라이브 소풍 l EP.143",
+      "channel": "피크닉라이브 소풍",
+      "viewCount": 17826,
+      "durationSeconds": 217,
+      "checkedAt": "2026-12-20T10:21:30+00:00"
+    },
+    {
+      "youtubeId": "Ud_KJY1I1vQ",
+      "title": "Ep.47 오늘 밤은 씨야와 함께 STAY 🌟 🤗 | 씨야 정규 4집 타이틀곡 촬영현장 (with 아이키)",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-Ud_KJY1I1vQ",
+        "playlist:PLKz-lyEDQ6n4u0MUNznKOZpexistXXybH"
+      ],
+      "videoTitle": "Ep.47 오늘 밤은 씨야와 함께 STAY 🌟 🤗 | 씨야 정규 4집 타이틀곡 촬영현장 (with 아이키)",
+      "channel": "남규리의 귤멍",
+      "viewCount": 24814,
+      "durationSeconds": 560,
+      "checkedAt": "2026-12-20T10:34:38+00:00"
+    },
+    {
+      "youtubeId": "Uq9Tw4NERmQ",
+      "title": "계절은 돌고 돌아",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Returning to You",
+      "channel": "SeeYa - Topic",
+      "viewCount": 753563,
+      "durationSeconds": 218,
+      "checkedAt": "2026-12-20T10:33:46+00:00"
+    },
+    {
+      "youtubeId": "Ut_QWvPwvgA",
+      "title": "결혼할까요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV] 씨야(SeeYa) \"Lovely Sweet Heart\" - 결혼할까요",
+      "channel": "DanalEntertainment",
+      "viewCount": 450089,
+      "durationSeconds": 255,
+      "checkedAt": "2026-12-20T10:21:30+00:00"
+    },
+    {
+      "youtubeId": "VEiJReLCEKA",
+      "title": "씨야 · 스쿨오브락 — 휘문고 편",
+      "artist": "남규리 · 김연지 · 이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v487-history-020"
+      ],
+      "videoTitle": "씨야 스쿨오브락 휘문고편 (2007)",
+      "channel": "씨야박물관",
+      "viewCount": 10093,
+      "durationSeconds": 1408,
+      "checkedAt": "2026-12-20T10:21:31+00:00"
+    },
+    {
+      "youtubeId": "VYvKqDIxERQ",
+      "title": "Hot Girl",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Hot girl",
+      "channel": "SeeYa - Topic",
+      "viewCount": 337011,
+      "durationSeconds": 196,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "Vtbod5RDRog",
+      "title": "상상",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras",
+        "archive:discovered-7c078b92881180b2",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 상상 (이상한변호사우영우ost) -김연지 Official",
+      "channel": "김연지 Official",
+      "viewCount": 28868,
+      "durationSeconds": 186,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "W0tpTcF_cGQ",
+      "title": "[(주)씨야엔터] 🏢씨야엔터테인먼트 본격적으로 업무 개시! 신규 채용 및 콘서트 민원 접수",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261218-seeya-ent-recruitment",
+        "channel:UCn6SB-9q1gNfGhx9_fFxIxg"
+      ],
+      "videoTitle": "[(주)씨야엔터] 🏢씨야엔터테인먼트 본격적으로 업무 개시! 신규 채용 및 콘서트 민원 접수",
+      "channel": "SEEYA Official",
+      "viewCount": 22967,
+      "durationSeconds": 132,
+      "checkedAt": "2026-12-20T10:30:50+00:00"
+    },
+    {
+      "youtubeId": "WLc4782-c9U",
+      "title": "남규리 · 완선한 수다 · 김완선과 솔직 토크",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20250822-gyuri-wansun-talk"
+      ],
+      "videoTitle": "[완선한 수다] 언니美 폭발🔥김완선&남규리 솔직 토크",
+      "channel": "김완선 TV",
+      "viewCount": 54993,
+      "durationSeconds": 1288,
+      "checkedAt": "2026-12-20T10:21:31+00:00"
+    },
+    {
+      "youtubeId": "WeMuc0cFk0I",
+      "title": "미워요 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v4145-WeMuc0cFk0I",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "미워요 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 2181839,
+      "durationSeconds": 255,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "Wu2mflg_tyk",
+      "title": "그래도 좋아",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "그래도 좋아",
+      "channel": "SeeYa - Topic",
+      "viewCount": 1226768,
+      "durationSeconds": 267,
+      "checkedAt": "2026-12-20T10:21:31+00:00"
+    },
+    {
+      "youtubeId": "XjcLvNN1YDk",
+      "title": "🐯기아타이거즈 응원가 메들리⚾ |【Cover by 이보람】",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLS8IvkrRG0sVk4JJaIGjszQlaTFo3ZpqN"
+      ],
+      "videoTitle": "🐯기아타이거즈 응원가 메들리⚾ |【Cover by 이보람】",
+      "channel": "UNM9 언메나",
+      "viewCount": 147977,
+      "durationSeconds": 245,
+      "checkedAt": "2026-12-20T10:34:35+00:00"
+    },
+    {
+      "youtubeId": "Xr4oVBMUqgA",
+      "title": "261216. SIX the Musical Korea. 식스 더 뮤지컬 #장보람 #김지우 #이보람 #최현선 #효정 #주다온",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261216-boram-six-2000"
+      ],
+      "videoTitle": "261216. SIX the Musical Korea. 식스 더 뮤지컬 #장보람 #김지우 #이보람 #최현선 #효정 #주다온",
+      "channel": "keunni큰니",
+      "viewCount": 1832,
+      "durationSeconds": 150,
+      "checkedAt": "2026-12-20T10:31:02+00:00"
+    },
+    {
+      "youtubeId": "Y1eBMRxDtLo",
+      "title": "김연지 - 우리 다시 만나요 [MP3 Audio]",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB7wKq2ZUhdKLsEQFPugUvDH"
+      ],
+      "videoTitle": "김연지 - 우리 다시 만나요 [MP3 Audio]",
+      "channel": "김연지 Official",
+      "viewCount": 127730,
+      "durationSeconds": 250,
+      "checkedAt": "2026-12-20T10:34:25+00:00"
+    },
+    {
+      "youtubeId": "Y5niUKlWVQY",
+      "title": "20년 차 가수가 목소리를 낼 수 없게 된다면?",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "20년 차 가수가 목소리를 낼 수 없게 된다면?",
+      "channel": "김연지 Official",
+      "viewCount": 20210,
+      "durationSeconds": 724,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "YKW0KSHTF1k",
+      "title": "여인의 향기",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "여인의 향기",
+      "channel": "SeeYa - Topic",
+      "viewCount": 16551240,
+      "durationSeconds": 228,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "YTjhddY18WI",
+      "title": "[Live Clip] 미친사랑의 노래 (SeeYa_씨야) - 김연지 Official",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-cover-YTjhddY18WI",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 미친사랑의 노래 (SeeYa_씨야) - 김연지 Official",
+      "channel": "김연지 Official",
+      "viewCount": 2706124,
+      "durationSeconds": 241,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "Yax4nGDtkW4",
+      "title": "내겐 너무 멋진 그대",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "MV | 씨야(SeeYa) - 내겐 너무 멋진 그대 | See You Again",
+      "channel": "DanalEntertainment",
+      "viewCount": 160180,
+      "durationSeconds": 227,
+      "checkedAt": "2026-12-20T10:21:32+00:00"
+    },
+    {
+      "youtubeId": "Z7P6qAhYcio",
+      "title": "현명한 선택",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[3round] 'Nightingale' - Wise choice , '나이팅게일' - 현명한 선택   복면가왕 20190602",
+      "channel": "MBCentertainment",
+      "viewCount": 1163569,
+      "durationSeconds": 220,
+      "checkedAt": "2026-12-20T10:21:32+00:00"
+    },
+    {
+      "youtubeId": "_8nBbgv5DJI",
+      "title": "여인의 향기",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV] 씨야(SeeYa) \"여인의 향기\" - 여인의 향기",
+      "channel": "DanalEntertainment",
+      "viewCount": 19719,
+      "durationSeconds": 451,
+      "checkedAt": "2026-12-20T10:21:32+00:00"
+    },
+    {
+      "youtubeId": "_AbFDbCDAHI",
+      "title": "[보람씨야] 제주도 호캉스! (1부)🌴✈️ 먹고! 놀고! 쉬고! [제주도 여행 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-_AbFDbCDAHI",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] 제주도 호캉스! (1부)🌴✈️ 먹고! 놀고! 쉬고! [제주도 여행 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 14451,
+      "durationSeconds": 907,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "_CGekO1IRGc",
+      "title": "I Believe",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "씨야 SEEYA - I Believe Official MV",
+      "channel": "SEEYA Official",
+      "viewCount": 253185,
+      "durationSeconds": 260,
+      "checkedAt": "2026-12-20T10:21:33+00:00"
+    },
+    {
+      "youtubeId": "_L-E3PSBJzw",
+      "title": "이보람(Lee Boram)과 DK(디셈버)의 목소리로 전하는 진정한 사랑 메시지💌 '남과 여'♬｜비긴어게인 오픈마이크",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLS8IvkrRG0sW_PXSKlJB1Yk-_fIjm33y6"
+      ],
+      "videoTitle": "이보람(Lee Boram)과 DK(디셈버)의 목소리로 전하는 진정한 사랑 메시지💌 '남과 여'♬｜비긴어게인 오픈마이크",
+      "channel": "Beginagain 비긴어게인",
+      "viewCount": 80962,
+      "durationSeconds": 401,
+      "checkedAt": "2026-12-20T10:34:32+00:00"
+    },
+    {
+      "youtubeId": "_Vq6xCg4Vro",
+      "title": "이럴거면",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "이럴거면 - 아이비 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 404334,
+      "durationSeconds": 234,
+      "checkedAt": "2026-12-20T10:21:33+00:00"
+    },
+    {
+      "youtubeId": "_esZucb02gs",
+      "title": "그 놈 목소리",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "MV | 씨야(SeeYa) - 그 놈 목소리 (His Voice) | Rebloom",
+      "channel": "DanalEntertainment",
+      "viewCount": 15271,
+      "durationSeconds": 185,
+      "checkedAt": "2026-12-20T10:21:33+00:00"
+    },
+    {
+      "youtubeId": "_ghnqdvLHVc",
+      "title": "HAPPY",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "HAPPY - DAY6(데이식스) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 114686,
+      "durationSeconds": 187,
+      "checkedAt": "2026-12-20T10:21:34+00:00"
+    },
+    {
+      "youtubeId": "_qtM-1O_fpE",
+      "title": "리즈 갱신 DK x 김연지 Live 미친사랑의노래 Songclip",
+      "artist": "김연지 · DK",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261128-yeonji-happy-dk-talk",
+        "playlist:PLOIX72E3z0V8"
+      ],
+      "videoTitle": "리즈 갱신 DK x 김연지 Live 미친사랑의노래 Songclip",
+      "channel": "행복한대규",
+      "viewCount": 29369,
+      "durationSeconds": 232,
+      "checkedAt": "2026-12-20T10:34:41+00:00"
+    },
+    {
+      "youtubeId": "_veObwyUQj8",
+      "title": "얼음인형",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV] 씨야(SeeYa) \"Lovely Sweet Heart\" - 얼음인형",
+      "channel": "DanalEntertainment",
+      "viewCount": 55999,
+      "durationSeconds": 289,
+      "checkedAt": "2026-12-20T10:21:34+00:00"
+    },
+    {
+      "youtubeId": "_y5Pbme0BBo",
+      "title": "형 (兄)",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "한계라고 느껴질 때... 이보람(Lee Boram)이 전하는 마음 '형 (兄)'♬｜비긴어게인 오픈마이크",
+      "channel": "Beginagain 비긴어게인",
+      "viewCount": 1859716,
+      "durationSeconds": 401,
+      "checkedAt": "2026-12-20T10:21:34+00:00"
+    },
+    {
+      "youtubeId": "a2Q-Psdhi4I",
+      "title": "데뷔 20년 만에 말 못하는 멤버를 처음 보는 씨야 보람이 반응",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:discovered-80e90ff790c91c77",
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "데뷔 20년 만에 말 못하는 멤버를 처음 보는 씨야 보람이 반응",
+      "channel": "김연지 Official",
+      "viewCount": 140315,
+      "durationSeconds": 1289,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "aECHa9GVJok",
+      "title": "안돼요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Please Don't",
+      "channel": "SeeYa - Topic",
+      "viewCount": 1124670,
+      "durationSeconds": 242,
+      "checkedAt": "2026-12-20T10:21:35+00:00"
+    },
+    {
+      "youtubeId": "aKETDAjvSJA",
+      "title": "남규리 · KBS 체험! 삶의 현장 · 파충류 돌보기",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20210211-gyuri-experience-reptiles"
+      ],
+      "videoTitle": "남규리의 파충류 돌보기★ 도마뱀에 이어 구렁이까지♨ [TV라떼는] | KBS 210211 방송",
+      "channel": "KBS Entertain",
+      "viewCount": 1092,
+      "durationSeconds": 151,
+      "checkedAt": "2026-12-20T10:21:35+00:00"
+    },
+    {
+      "youtubeId": "afKjPTLXcWI",
+      "title": "씨야 · Mnet 밥퍼스 1회",
+      "artist": "남규리 · 김연지 · 이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20080221-seeya-bobpers"
+      ],
+      "videoTitle": "씨야 밥퍼스",
+      "channel": "씨야박물관",
+      "viewCount": 1394,
+      "durationSeconds": 336,
+      "checkedAt": "2026-12-20T10:21:36+00:00"
+    },
+    {
+      "youtubeId": "afk_AwDkE1Y",
+      "title": "이걸 다시 부른다고요? 성대수술 후 ‘구두’ 로 돌아왔습니다!",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260412-yeonji-shoes-recording-vlog",
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "이걸 다시 부른다고요? 성대수술 후 ‘구두’ 로 돌아왔습니다!",
+      "channel": "김연지 Official",
+      "viewCount": 28284,
+      "durationSeconds": 911,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "agF9scgEA5E",
+      "title": "사랑아",
+      "artist": "김연지 · 은가은",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "【클린버전】 김연지 & 은가은 - 사랑아 ❤미스트롯2 10화❤ TV CHOSUN 210218 방송",
+      "channel": "미스&미스터트롯",
+      "viewCount": 1134019,
+      "durationSeconds": 211,
+      "checkedAt": "2026-12-20T10:21:36+00:00"
+    },
+    {
+      "youtubeId": "alI0-z40e1U",
+      "title": "사랑이 간다",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "사랑이 간다",
+      "channel": "SeeYa - Topic",
+      "viewCount": 501058,
+      "durationSeconds": 172,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "arpS8-h1aA0",
+      "title": "안 들은 사람은 있어도 한번만 들은 사람은 없다는 디셈버DK x 씨야 김연지 듀엣 video(song clip. 혼자 왔어요)",
+      "artist": "김연지 · DK",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20261128-yeonji-happy-dk-talk",
+        "playlist:PLOIX72E3z0V8"
+      ],
+      "videoTitle": "안 들은 사람은 있어도 한번만 들은 사람은 없다는 디셈버DK x 씨야 김연지 듀엣 video(song clip. 혼자 왔어요)",
+      "channel": "행복한대규",
+      "viewCount": 106789,
+      "durationSeconds": 269,
+      "checkedAt": "2026-12-20T10:34:41+00:00"
+    },
+    {
+      "youtubeId": "atp-TU4Xezs",
+      "title": "가슴으로 운다",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[Live Clip] 가슴으로운다 - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 1735721,
+      "durationSeconds": 206,
+      "checkedAt": "2026-12-20T10:21:37+00:00"
+    },
+    {
+      "youtubeId": "auAYFYwlb3k",
+      "title": "널 위한거야",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "김연지의 '널 위한거야' 빠져드는 목소리! 끝까지 간다 26회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 644068,
+      "durationSeconds": 156,
+      "checkedAt": "2026-12-20T10:21:37+00:00"
+    },
+    {
+      "youtubeId": "b17N4UnAMts",
+      "title": "[VLOG] 🏕연지의 가을 글램핑 VLOG - 매니저 1일 체험, 휴게소 간식 flex, 과자 asmr, 바닷가 라이브, 불멍까지🔥",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] 🏕연지의 가을 글램핑 VLOG - 매니저 1일 체험, 휴게소 간식 flex, 과자 asmr, 바닷가 라이브, 불멍까지🔥",
+      "channel": "김연지 Official",
+      "viewCount": 35610,
+      "durationSeconds": 577,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "bA8F0v603OM",
+      "title": "그냥",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "그냥",
+      "channel": "SeeYa - Topic",
+      "viewCount": 181182,
+      "durationSeconds": 265,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "bfIuA6LYbRQ",
+      "title": "꽃",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "【클린버전】 김연지 - 꽃 ❤미스트롯2 토크 콘서트 2회❤ TV CHOSUN 210325 방송",
+      "channel": "미스&미스터트롯",
+      "viewCount": 223547,
+      "durationSeconds": 149,
+      "checkedAt": "2026-12-20T10:21:37+00:00"
+    },
+    {
+      "youtubeId": "cFEE7KZZUy0",
+      "title": "슬픈 발걸음",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "슬픈 발걸음 (구두 II)",
+      "channel": "SeeYa - Topic",
+      "viewCount": 2235872,
+      "durationSeconds": 270,
+      "checkedAt": "2026-12-20T10:21:38+00:00"
+    },
+    {
+      "youtubeId": "cav_38-1kBU",
+      "title": "Classic",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Classic",
+      "channel": "SeeYa - Topic",
+      "viewCount": 341217,
+      "durationSeconds": 201,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "cb96dqwR6tM",
+      "title": "OHAYO MY NIGHT",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "OHAYO MY NIGHT - 디핵(D-Hack), PATEKO(파테코) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 435551,
+      "durationSeconds": 193,
+      "checkedAt": "2026-12-20T10:21:38+00:00"
+    },
+    {
+      "youtubeId": "cjuv_qVAgRA",
+      "title": "HALO",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[MV] Nam Kyu Ri(남규리) _ HALO",
+      "channel": "1theK (원더케이)",
+      "viewCount": 73894,
+      "durationSeconds": 186,
+      "checkedAt": "2026-12-20T10:21:39+00:00"
+    },
+    {
+      "youtubeId": "cojgPoISAf0",
+      "title": "이보람 · 놀면 뭐하니? · 가야G 첫 쇼케이스",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20220716-boram-hangout"
+      ],
+      "videoTitle": "이보람x소연xHYNNx정지소 가야G, 가야G, 정상 가야G✨의 첫 번째 쇼케이스!🎉소연을 울린 어르신 청중의 한 마디😭  | 놀면뭐하니?  | TVPP | MBC 220716 방송",
+      "channel": "TV-People",
+      "viewCount": 1937,
+      "durationSeconds": 537,
+      "checkedAt": "2026-12-20T10:21:39+00:00"
+    },
+    {
+      "youtubeId": "cwkQh77MmWQ",
+      "title": "남규리 · 투명인간 11회 · 호텔리어 체험 1부",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20150325-gyuri-invisible11"
+      ],
+      "videoTitle": "남규리 폭풍 식탐 공개😋 지배인님 몰래 먹을 생각뿐~🍴ㅣ투명인간 EP.11ㅣKBS 150325 방송",
+      "channel": "KBS StarTV: 인물사전",
+      "viewCount": 225486,
+      "durationSeconds": 1571,
+      "checkedAt": "2026-12-20T10:21:39+00:00"
+    },
+    {
+      "youtubeId": "d-W2SfCnXLY",
+      "title": "남규리 x SLAY - 디셈버드림 (December Dream) 녹음실 ver.",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "남규리 x SLAY - 디셈버드림 (December Dream) 녹음실 ver.",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 5156,
+      "durationSeconds": 232,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "d25C3kMqdps",
+      "title": "집으로 돌아오는 길 (feat. SG워너비 - 김진호)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs",
+        "archive:20080926-brillant-change"
+      ],
+      "videoTitle": "집으로 돌아오는길 (Feat. SG워너비 김진호)",
+      "channel": "SeeYa - Topic",
+      "viewCount": 108453,
+      "durationSeconds": 214,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "dW8vBqXwWGE",
+      "title": "[보람씨야] 씨야 콘서트 '대구' VLOG 🎤 | 짧음 주의! 대구 콘서트 비하인드",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260918-boram-daegu-vlog",
+        "archive:20260912-the-fan-daegu",
+        "channel:UCz11CPccQ2AnizJrdp58Bog"
+      ],
+      "videoTitle": "[보람씨야] 씨야 콘서트 '대구' VLOG 🎤 | 짧음 주의! 대구 콘서트 비하인드",
+      "channel": "보람씨야",
+      "viewCount": 27155,
+      "durationSeconds": 176,
+      "checkedAt": "2026-12-20T10:30:51+00:00"
+    },
+    {
+      "youtubeId": "dmsw-tEenZ0",
+      "title": "그럼에도, 우린",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "씨야 SEEYA - 그럼에도 우린 Official MV",
+      "channel": "SEEYA Official",
+      "viewCount": 818329,
+      "durationSeconds": 222,
+      "checkedAt": "2026-12-20T10:21:40+00:00"
+    },
+    {
+      "youtubeId": "e1vREttKhAo",
+      "title": "남규리, 씨야 극비 재결합 전모 대공개 ｜위클리상암 (26.12.14)",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261214-gyuri-weekly-sangam"
+      ],
+      "videoTitle": "남규리, 씨야 극비 재결합 전모 대공개 ｜위클리상암 (26.12.14)",
+      "channel": "스포티비뉴스#스포타임",
+      "viewCount": 2882,
+      "durationSeconds": 1492,
+      "checkedAt": "2026-12-20T10:31:05+00:00"
+    },
+    {
+      "youtubeId": "e2-TRuJUoVM",
+      "title": "[보람씨야] 조카네 집에 놀러 왔어요! 👶🏻 | 일상 브이로그 VLOG",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261028-boram-nephew-vlog",
+        "channel:UCz11CPccQ2AnizJrdp58Bog"
+      ],
+      "videoTitle": "[보람씨야] 조카네 집에 놀러 왔어요! 👶🏻 | 일상 브이로그 VLOG",
+      "channel": "보람씨야",
+      "viewCount": 40119,
+      "durationSeconds": 448,
+      "checkedAt": "2026-12-20T10:30:51+00:00"
+    },
+    {
+      "youtubeId": "e2h2Cl5ZDsg",
+      "title": "남규리 — 게임광규리 8화",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-gamegyuri-8"
+      ],
+      "videoTitle": "남규리 VS 테이 VS 무릎. 채널 걸고 철권 빅매치 최.초.공.개  | 게임광규리 8화",
+      "channel": "M드로메다 스튜디오",
+      "viewCount": 903000,
+      "durationSeconds": 1708,
+      "checkedAt": "2026-12-20T10:21:41+00:00"
+    },
+    {
+      "youtubeId": "eJcxC1f-YTM",
+      "title": "[Live Clip] 사랑의인사 (씨야_SeeYa)  - 김연지 Official",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-cover-eJcxC1f-YTM",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 사랑의인사 (씨야_SeeYa)  - 김연지 Official",
+      "channel": "김연지 Official",
+      "viewCount": 830842,
+      "durationSeconds": 275,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "eP4cvTgvRys",
+      "title": "당신을 위하여 - 더크로스 김혁건x이보람 / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-cover-eP4cvTgvRys",
+        "playlist:PLS8IvkrRG0sVk4JJaIGjszQlaTFo3ZpqN"
+      ],
+      "videoTitle": "당신을 위하여 - 더크로스 김혁건x이보람 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 756970,
+      "durationSeconds": 235,
+      "checkedAt": "2026-12-20T10:34:35+00:00"
+    },
+    {
+      "youtubeId": "eYHERpBoVC4",
+      "title": "[Special Clip] 첫눈이 뭐길래 챌린지 비하인드 두번째 with 버거형, 윤박, 송하예, SLAY, 소란 고영배, 장재인",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261218-gyuri-gyulmung-special-first-snow",
+        "channel:UC_naRJKw5Isgpv5nF8yNXLw"
+      ],
+      "videoTitle": "[Special Clip] 첫눈이 뭐길래 챌린지 비하인드 두번째 with 버거형, 윤박, 송하예, SLAY, 소란 고영배, 장재인",
+      "channel": "남규리의 귤멍",
+      "viewCount": 11509,
+      "durationSeconds": 1441,
+      "checkedAt": "2026-12-20T10:30:07+00:00"
+    },
+    {
+      "youtubeId": "erONHczFnGA",
+      "title": "삭제",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "삭제 - 이승기 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 2645944,
+      "durationSeconds": 236,
+      "checkedAt": "2026-12-20T10:21:40+00:00"
+    },
+    {
+      "youtubeId": "evYuFOqyJys",
+      "title": "Ep.41 15년을 기다린 꿈같은 하루 ✨️ |  씨야 신곡 그럼에도 우린 뮤직비디오 촬영현장 브이로그 🎵",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-evYuFOqyJys",
+        "playlist:PLKz-lyEDQ6n4u0MUNznKOZpexistXXybH"
+      ],
+      "videoTitle": "Ep.41 15년을 기다린 꿈같은 하루 ✨️ |  씨야 신곡 그럼에도 우린 뮤직비디오 촬영현장 브이로그 🎵",
+      "channel": "남규리의 귤멍",
+      "viewCount": 49613,
+      "durationSeconds": 961,
+      "checkedAt": "2026-12-20T10:34:38+00:00"
+    },
+    {
+      "youtubeId": "fI8ESH_lGsA",
+      "title": "씨야 · 스쿨오브락 — 여수고 편",
+      "artist": "남규리 · 김연지 · 이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v487-history-019"
+      ],
+      "videoTitle": "씨야 스쿨오브락 여수고편 (2006)",
+      "channel": "씨야박물관",
+      "viewCount": 7933,
+      "durationSeconds": 1453,
+      "checkedAt": "2026-12-20T10:21:41+00:00"
+    },
+    {
+      "youtubeId": "fo71F1c1Nqc",
+      "title": "남규리 · SBS 일요일이 좋다 · X맨 117회",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v481-archive-001"
+      ],
+      "videoTitle": "[#X맨] 엉뚱한 남규리 당연하지 ep.117",
+      "channel": "SBS 옛날 예능 - 빽능",
+      "viewCount": 56488,
+      "durationSeconds": 587,
+      "checkedAt": "2026-12-20T10:21:42+00:00"
+    },
+    {
+      "youtubeId": "fpwo3qTQxuY",
+      "title": "[VLOG] 연지의 퍼스널 컬러는?",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] 연지의 퍼스널 컬러는?",
+      "channel": "김연지 Official",
+      "viewCount": 11977,
+      "durationSeconds": 568,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "g0E4acYX9f0",
+      "title": "추억의 발라드",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "김연지 '추억의 발라드' ♪ 어깨춤이 들썩들썩~ 끝까지 간다 37회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 141147,
+      "durationSeconds": 113,
+      "checkedAt": "2026-12-20T10:21:42+00:00"
+    },
+    {
+      "youtubeId": "g2YE1HfEDv0",
+      "title": "RETURN",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras",
+        "archive:v4145-g2YE1HfEDv0",
+        "playlist:PLS8IvkrRG0sVk4JJaIGjszQlaTFo3ZpqN"
+      ],
+      "videoTitle": "RETURN - DK(디셈버) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 35938,
+      "durationSeconds": 309,
+      "checkedAt": "2026-12-20T10:34:35+00:00"
+    },
+    {
+      "youtubeId": "g5ZJBeFQuGg",
+      "title": "Jingle Bell Rock",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras",
+        "channel:UCjLZIdvRV7fQ3m_DA9NEkOg"
+      ],
+      "videoTitle": "[Real live] 🔔Jingle Bell Rock 🔔- 캐롤송 🎶🎄",
+      "channel": "김연지 Official",
+      "viewCount": 6675,
+      "durationSeconds": 80,
+      "checkedAt": "2026-12-20T10:30:53+00:00"
+    },
+    {
+      "youtubeId": "gCc_mJwuZTs",
+      "title": "Tearsandfears",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "TearsandFears",
+      "channel": "SeeYa - Topic",
+      "viewCount": 45181,
+      "durationSeconds": 209,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "gLoFe4TpFSA",
+      "title": "[보람씨야] 갸보람 8년만에 시구하고 왔어요! 🐯⚾️ [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v475-sheet2-row14",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] 갸보람 8년만에 시구하고 왔어요! 🐯⚾️ [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 29536,
+      "durationSeconds": 550,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "gr-3lz0y9kQ",
+      "title": "남규리 · 투명인간 12회 · 호텔리어 체험 2부",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20150401-gyuri-invisible12"
+      ],
+      "videoTitle": "그만... 그만....!! 끝도 없는 설거지 남규리 찐으로 일만 하다가 갑니다😱ㅣ투명인간 EP.12ㅣKBS 150325 방송",
+      "channel": "KBS StarTV: 인물사전",
+      "viewCount": 30384,
+      "durationSeconds": 2146,
+      "checkedAt": "2026-12-20T10:21:42+00:00"
+    },
+    {
+      "youtubeId": "gwRkvYc59_s",
+      "title": "사랑의 인사",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs"
+      ],
+      "videoTitle": "[Live Clip] 사랑의인사 - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 157985,
+      "durationSeconds": 254,
+      "checkedAt": "2026-12-20T10:21:43+00:00"
+    },
+    {
+      "youtubeId": "haW2RdDxZJM",
+      "title": "솜사탕",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "솜사탕",
+      "channel": "SeeYa - Topic",
+      "viewCount": 77830,
+      "durationSeconds": 191,
+      "checkedAt": "2026-12-20T10:33:41+00:00"
+    },
+    {
+      "youtubeId": "hcaCPLuKsFg",
+      "title": "바람기억",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "바람기억 - 나얼 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 2655748,
+      "durationSeconds": 295,
+      "checkedAt": "2026-12-20T10:21:43+00:00"
+    },
+    {
+      "youtubeId": "hpPNSxHK2Mw",
+      "title": "다 컸잖아",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "씨야 그리고 다비치 - 다 컸잖아 (다 컸잖아)",
+      "channel": "SeeYa - Topic",
+      "viewCount": 234430,
+      "durationSeconds": 218,
+      "checkedAt": "2026-12-20T10:21:43+00:00"
+    },
+    {
+      "youtubeId": "i0iVyaJVyc4",
+      "title": "[Live Clip] Shallow(A Star Is Born OST) - 김연지  Official",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:20201011-yeonji-shallow",
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] Shallow(A Star Is Born OST) - 김연지  Official",
+      "channel": "김연지 Official",
+      "viewCount": 24988,
+      "durationSeconds": 218,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "i1aFaLwsqvM",
+      "title": "사계 (하루살이)",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "사계 (하루살이) - 엠씨더맥스 (M.C The Max) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 823518,
+      "durationSeconds": 166,
+      "checkedAt": "2026-12-20T10:21:44+00:00"
+    },
+    {
+      "youtubeId": "iIgUm9J3csg",
+      "title": "사랑아",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "사랑아",
+      "channel": "SeeYa - Topic",
+      "viewCount": 567914,
+      "durationSeconds": 262,
+      "checkedAt": "2026-12-20T10:21:44+00:00"
+    },
+    {
+      "youtubeId": "iOQddZHdcLQ",
+      "title": "끝내 꺾이지 않는 것",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "The Unbroken",
+      "channel": "SeeYa - Topic",
+      "viewCount": 363451,
+      "durationSeconds": 224,
+      "checkedAt": "2026-12-20T10:21:45+00:00"
+    },
+    {
+      "youtubeId": "j8NQs6eXdsU",
+      "title": "이보람 ‘빛의 반대편에서’ Special Clip",
+      "artist": "이보람",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLS8IvkrRG0sW_PXSKlJB1Yk-_fIjm33y6"
+      ],
+      "videoTitle": "이보람 ‘빛의 반대편에서’ Special Clip",
+      "channel": "MAJOR9 메이저나인",
+      "viewCount": 41180,
+      "durationSeconds": 210,
+      "checkedAt": "2026-12-20T10:34:32+00:00"
+    },
+    {
+      "youtubeId": "jIPUa3A9AA0",
+      "title": "Hot Girl",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "Seeya(씨야)  - Hot girl",
+      "channel": "STONE MUSIC",
+      "viewCount": 216755,
+      "durationSeconds": 220,
+      "checkedAt": "2026-12-20T10:21:45+00:00"
+    },
+    {
+      "youtubeId": "jnRBe9IktFs",
+      "title": "감동을 주세요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "감동을 주세요",
+      "channel": "SeeYa - Topic",
+      "viewCount": 547720,
+      "durationSeconds": 246,
+      "checkedAt": "2026-12-20T10:21:45+00:00"
+    },
+    {
+      "youtubeId": "jsZqyfW7-7M",
+      "title": "남규리 - 가슴앓이 (Love, Unspoken) LIVE Clip",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-album-4120228",
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 가슴앓이 (Love, Unspoken) LIVE Clip",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 6927,
+      "durationSeconds": 197,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "k9nKPduDfUg",
+      "title": "얼음인형",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "얼음인형",
+      "channel": "SeeYa - Topic",
+      "viewCount": 753110,
+      "durationSeconds": 218,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "kU7HZHZ0AWg",
+      "title": "Ep.74 첫눈이 뭐길래 챌린지 대잔치가 열렸을까?! with 황가람 & 조권 & 랄랄 & 이진성 & 최유정 & 케이 ☃️♥️",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261213-gyuri-gyulmung-schedule",
+        "channel:UC_naRJKw5Isgpv5nF8yNXLw"
+      ],
+      "videoTitle": "Ep.74 첫눈이 뭐길래 챌린지 대잔치가 열렸을까?! with 황가람 & 조권 & 랄랄 & 이진성 & 최유정 & 케이 ☃️♥️",
+      "channel": "남규리의 귤멍",
+      "viewCount": 120366,
+      "durationSeconds": 2088,
+      "checkedAt": "2026-12-20T10:30:07+00:00"
+    },
+    {
+      "youtubeId": "kfgEH8WBpsc",
+      "title": "바람핀다 믿었니",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "바람핀다 믿었니",
+      "channel": "SeeYa - Topic",
+      "viewCount": 496477,
+      "durationSeconds": 194,
+      "checkedAt": "2026-12-20T10:33:44+00:00"
+    },
+    {
+      "youtubeId": "khHra8dCxUY",
+      "title": "미워요",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "씨야(SeeYa) - 미워요(hateful)",
+      "channel": "STONE MUSIC",
+      "viewCount": 418111,
+      "durationSeconds": 616,
+      "checkedAt": "2026-12-20T10:21:46+00:00"
+    },
+    {
+      "youtubeId": "kkjuZvmpLFo",
+      "title": "내겐 너무 멋진 그대",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "내겐 너무 멋진 그대",
+      "channel": "SeeYa - Topic",
+      "viewCount": 3470342,
+      "durationSeconds": 230,
+      "checkedAt": "2026-12-20T10:33:43+00:00"
+    },
+    {
+      "youtubeId": "lOvBRahMvtQ",
+      "title": "바람이 불면",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-solo-songs",
+        "archive:v491-sketchbook-20200306",
+        "archive:v491-album-20307775",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지 - 바람이 불면 [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
+      "channel": "KBS Kpop",
+      "viewCount": 236352,
+      "durationSeconds": 252,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "lu1kJ25OWfg",
+      "title": "사랑의 인사",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV] 씨야(SeeYa) \"Lovely Sweet Heart\" - 사랑의 인사",
+      "channel": "DanalEntertainment",
+      "viewCount": 211254,
+      "durationSeconds": 368,
+      "checkedAt": "2026-12-20T10:21:46+00:00"
+    },
+    {
+      "youtubeId": "mOerxaO_16I",
+      "title": "씨야 · 남겨서 뭐하게 44회 완전체 출연",
+      "artist": "남규리 · 김연지 · 이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260525-gyuri-namgyeoseo"
+      ],
+      "videoTitle": "갑작스럽게 끝난 씨야의 전성기💥 남규리 탈퇴 후 불화설 뒤에 숨겨진 씨야의 진짜 이야기🗯️ #남겨서뭐하게",
+      "channel": "tvN STORY 티비엔 스토리",
+      "viewCount": 16236,
+      "durationSeconds": 1157,
+      "checkedAt": "2026-12-20T10:21:46+00:00"
+    },
+    {
+      "youtubeId": "mWWdgoRRTYk",
+      "title": "사랑보다 깊은 상처",
+      "artist": "김연지 · 김태우",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "명품 듀엣 김태우&김연지의 '사랑보다 깊은 상처' ♪ 끝까지 간다 37회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 576795,
+      "durationSeconds": 170,
+      "checkedAt": "2026-12-20T10:21:46+00:00"
+    },
+    {
+      "youtubeId": "mhmDf1o1hw0",
+      "title": "가슴이 뭉클",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Personal Taste (Original Television Soundtrack) Pt. 2 - My heart is touched (개인의 취향...",
+      "channel": "SeeYa - Topic",
+      "viewCount": 1272588,
+      "durationSeconds": 231,
+      "checkedAt": "2026-12-20T10:33:52+00:00"
+    },
+    {
+      "youtubeId": "mlNsbQEm8Yw",
+      "title": "20년 차 가수 생활.. 중단해야할까요?",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "20년 차 가수 생활.. 중단해야할까요?",
+      "channel": "김연지 Official",
+      "viewCount": 46595,
+      "durationSeconds": 733,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "mzUoZ-0sctQ",
+      "title": "[MV] 김연지(Kim Yeon Ji) - 10년이나 버티니 (10 Years Without You)",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "archive:v490-album-20235951",
+        "playlist:PLmxZag27yVB5WWiiIeeYPoPTiXgBZ1ay_"
+      ],
+      "videoTitle": "[MV] 김연지(Kim Yeon Ji) - 10년이나 버티니 (10 Years Without You)",
+      "channel": "Most Works",
+      "viewCount": 8821,
+      "durationSeconds": 210,
+      "checkedAt": "2026-12-20T10:34:27+00:00"
+    },
+    {
+      "youtubeId": "nFo1grp3Bjw",
+      "title": "잔향",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Traces of You",
+      "channel": "SeeYa - Topic",
+      "viewCount": 390480,
+      "durationSeconds": 236,
+      "checkedAt": "2026-12-20T10:33:46+00:00"
+    },
+    {
+      "youtubeId": "nnzrfxXrBkY",
+      "title": "남규리 — 강심장VS 출연",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-strongheart2024"
+      ],
+      "videoTitle": "[선공개] ‘깜짝 고백’ 씨야 남규리, 다시 노래할 수 있게 해준 한 사람 공개!",
+      "channel": "SBS Entertainment",
+      "viewCount": 30486,
+      "durationSeconds": 127,
+      "checkedAt": "2026-12-20T10:21:47+00:00"
+    },
+    {
+      "youtubeId": "o7iYsuxWLz0",
+      "title": "[VLOG] 막방 가야G ..",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-o7iYsuxWLz0",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[VLOG] 막방 가야G ..",
+      "channel": "보람씨야",
+      "viewCount": 62348,
+      "durationSeconds": 443,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "oIWCLgFO0so",
+      "title": "[김연지] 야생화 [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-sketchbook-20200306",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "[김연지] 야생화 [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
+      "channel": "KBS Kpop",
+      "viewCount": 980443,
+      "durationSeconds": 332,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "opBqF2_3PdQ",
+      "title": "남규리 — 일상과 철권 이야기",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-onoff2020"
+      ],
+      "videoTitle": "[#하이라이트#] 스튜디오 역대급으로 웃겨버린 다혈질 남규리의 OFF! 새침 공주가 아니라 4차원이었음 ㅋㅋㅋㅋㅋ#온앤오프 EP.29 | tvN 201121 방송",
+      "channel": "tvN Joy",
+      "viewCount": 2422639,
+      "durationSeconds": 842,
+      "checkedAt": "2026-12-20T10:21:47+00:00"
+    },
+    {
+      "youtubeId": "p8vMZP9T1t4",
+      "title": "정",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "정",
+      "channel": "SeeYa - Topic",
+      "viewCount": 4797612,
+      "durationSeconds": 230,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "p9M3n_ayuOw",
+      "title": "[VLOG] 연지의 부산여행 - 해변요가ㅣ브런치ㅣ요트투어ㅣ친구집에서 수다 타임까지ㅣ힐링여행",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] 연지의 부산여행 - 해변요가ㅣ브런치ㅣ요트투어ㅣ친구집에서 수다 타임까지ㅣ힐링여행",
+      "channel": "김연지 Official",
+      "viewCount": 13061,
+      "durationSeconds": 882,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "pdtsjuq9cQQ",
+      "title": "[보람씨야] 씨야 마지막 콘서트! 🎤 | 잊지 못할 마지막 무대 비하인드 VLOG",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261111-boram-final-concert-vlog",
+        "archive:20261031-the-fan-incheon",
+        "channel:UCz11CPccQ2AnizJrdp58Bog"
+      ],
+      "videoTitle": "[보람씨야] 씨야 마지막 콘서트! 🎤 | 잊지 못할 마지막 무대 비하인드 VLOG",
+      "channel": "보람씨야",
+      "viewCount": 30398,
+      "durationSeconds": 478,
+      "checkedAt": "2026-12-20T10:30:51+00:00"
+    },
+    {
+      "youtubeId": "pvwPEdvChds",
+      "title": "슬픈 발걸음",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "[MV]SeeYa-Sad Footstep",
+      "channel": "pan2cute",
+      "viewCount": 1797,
+      "durationSeconds": 545,
+      "checkedAt": "2026-12-20T10:21:48+00:00"
+    },
+    {
+      "youtubeId": "pzt5GLPsSyM",
+      "title": "남규리 - 가슴앓이 (Love, Unspoken) Official Music Video",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "archive:v491-album-4120228",
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 가슴앓이 (Love, Unspoken) Official Music Video",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 5004,
+      "durationSeconds": 225,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "qH-VA8u8BVY",
+      "title": "나트랑 브이로그 🥭🌿🪂🔥 주로 먹고 노는 여행🍽️ [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-qH-VA8u8BVY",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "나트랑 브이로그 🥭🌿🪂🔥 주로 먹고 노는 여행🍽️ [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 30005,
+      "durationSeconds": 767,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "qJ-_JHI-TWI",
+      "title": "김연지 - Memory [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 230422 방송",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v491-immortal-2023-04-22",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지 - Memory [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 230422 방송",
+      "channel": "KBS 레전드 케이팝",
+      "viewCount": 50513,
+      "durationSeconds": 320,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "qJQQQi5Tdx8",
+      "title": "Summer Dream",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Summer Dream",
+      "channel": "SeeYa - Topic",
+      "viewCount": 80427,
+      "durationSeconds": 255,
+      "checkedAt": "2026-12-20T10:21:48+00:00"
+    },
+    {
+      "youtubeId": "qMxYWkAXPXU",
+      "title": "[스페셜 클립] 씨야 SEEYA 정규 4집 앨범 'First, Again' 랜선음감회 🎧 여러분의 최애곡은?! 🩷",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-qMxYWkAXPXU",
+        "playlist:PLKz-lyEDQ6n725zlbGxNrXRjFCz62HKIW"
+      ],
+      "videoTitle": "[스페셜 클립] 씨야 SEEYA 정규 4집 앨범 'First, Again' 랜선음감회 🎧 여러분의 최애곡은?! 🩷",
+      "channel": "남규리의 귤멍",
+      "viewCount": 28031,
+      "durationSeconds": 692,
+      "checkedAt": "2026-12-20T10:34:40+00:00"
+    },
+    {
+      "youtubeId": "qSUpPP7vHpc",
+      "title": "[비하인드] ★ M/V 촬영 비하인드!!★\"비가오면 마음껏울어도되니까\" 뮤비 준비과정 &촬영현장 대.공.개!!",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "channel:UCjLZIdvRV7fQ3m_DA9NEkOg"
+      ],
+      "videoTitle": "[비하인드] ★ M/V 촬영 비하인드!!★\"비가오면 마음껏울어도되니까\" 뮤비 준비과정 &촬영현장 대.공.개!!",
+      "channel": "김연지 Official",
+      "viewCount": 8382,
+      "durationSeconds": 624,
+      "checkedAt": "2026-12-20T10:30:53+00:00"
+    },
+    {
+      "youtubeId": "qZ6GCuD8CFU",
+      "title": "김연지 - 제발 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240413 방송",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v474-stage-research-040",
+        "playlist:PLmxZag27yVB4QmBuEybRLV_wZ8u9kHDla"
+      ],
+      "videoTitle": "김연지 - 제발 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240413 방송",
+      "channel": "KBS 레전드 케이팝",
+      "viewCount": 763665,
+      "durationSeconds": 360,
+      "checkedAt": "2026-12-20T10:34:24+00:00"
+    },
+    {
+      "youtubeId": "qqvOlrAx4p4",
+      "title": "[비하인드 클립] Nice to See You Again!",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLKz-lyEDQ6n4u0MUNznKOZpexistXXybH"
+      ],
+      "videoTitle": "[비하인드 클립] Nice to See You Again!",
+      "channel": "SEEYA Official",
+      "viewCount": 16423,
+      "durationSeconds": 162,
+      "checkedAt": "2026-12-20T10:34:38+00:00"
+    },
+    {
+      "youtubeId": "qrPmy0itA3c",
+      "title": "남규리 · 밥묵자 출연",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v492-qrPmy0itA3c"
+      ],
+      "videoTitle": "[밥묵자] 보면 볼수록 빠져드는 알 수 없는 매력의 소유자 남규리와 함께 삼겹살 한 끼",
+      "channel": "꼰대희",
+      "viewCount": 1154825,
+      "durationSeconds": 1788,
+      "checkedAt": "2026-12-20T10:21:48+00:00"
+    },
+    {
+      "youtubeId": "r99O8h-lY40",
+      "title": "[VLOG] 김연지, 불후의 명곡 레전드 도전💛 | 왕중왕전 브이로그👑 (feat. DK 오빠) #잊지말아요",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-immortal-2024-08-24",
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] 김연지, 불후의 명곡 레전드 도전💛 | 왕중왕전 브이로그👑 (feat. DK 오빠) #잊지말아요",
+      "channel": "김연지 Official",
+      "viewCount": 15979,
+      "durationSeconds": 1837,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "rGHp7liEyoI",
+      "title": "좋은 사람",
+      "artist": "김연지 · 예미니",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[Duet song festival] 듀엣가요제 - Kim Yeonji & Ye Mini, 'Good person' 20170120",
+      "channel": "MBCentertainment",
+      "viewCount": 31662,
+      "durationSeconds": 171,
+      "checkedAt": "2026-12-20T10:21:49+00:00"
+    },
+    {
+      "youtubeId": "rTIDmR0Zf04",
+      "title": "이별이 오지 못하게",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "이별이 오지 못하게 - 씨야(SeeYa)",
+      "channel": "귀머거리 촌딱",
+      "viewCount": 904,
+      "durationSeconds": 236,
+      "checkedAt": "2026-12-20T10:21:49+00:00"
+    },
+    {
+      "youtubeId": "riu4J8y3ESg",
+      "title": "이보람 — 콘서트 연습 비하인드",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-hangout-2022-08-13"
+      ],
+      "videoTitle": "[놀면 뭐하니?] 콘서트 연습을 위해 모인 가야G! ✨ 댄스 과부하 온 정지소를 위한 보람쌤의 개인 과외까지 💕, MBC 220813 방송",
+      "channel": "MBCentertainment",
+      "viewCount": 180287,
+      "durationSeconds": 272,
+      "checkedAt": "2026-12-20T10:21:50+00:00"
+    },
+    {
+      "youtubeId": "rrMkSeKS4eM",
+      "title": "[(주)씨야엔터] 괴성과 고함이 난무한 씨야엔터 굿즈 아이템 회의?! 🐷⏰️👕",
+      "artist": "씨야",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261016-seeya-goods-meeting",
+        "channel:UCn6SB-9q1gNfGhx9_fFxIxg"
+      ],
+      "videoTitle": "[(주)씨야엔터] 괴성과 고함이 난무한 씨야엔터 굿즈 아이템 회의?! 🐷⏰️👕",
+      "channel": "SEEYA Official",
+      "viewCount": 20323,
+      "durationSeconds": 113,
+      "checkedAt": "2026-12-20T10:30:50+00:00"
+    },
+    {
+      "youtubeId": "sIkd5n4Nppw",
+      "title": "여인의 향기 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v4145-sIkd5n4Nppw",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "여인의 향기 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 1619586,
+      "durationSeconds": 226,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "sT377BTDQkk",
+      "title": "이보람 — 블라인드 오디션 — 살다가",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-hangout-2022-04-16"
+      ],
+      "videoTitle": "[놀면 뭐하니? 후공개] WSG 워너비 블라인드 오디션 풀영상 [이성경 - 살다가] (Hangout with Yoo - WSG Wannabe YooPalBong)",
+      "channel": "놀면 뭐하니?",
+      "viewCount": 1806792,
+      "durationSeconds": 282,
+      "checkedAt": "2026-12-20T10:21:50+00:00"
+    },
+    {
+      "youtubeId": "sVRdHDy1i5c",
+      "title": "물고기자리",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras",
+        "archive:v4145-sVRdHDy1i5c",
+        "playlist:PLS8IvkrRG0sVk4JJaIGjszQlaTFo3ZpqN"
+      ],
+      "videoTitle": "물고기자리 -이안 / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 502472,
+      "durationSeconds": 249,
+      "checkedAt": "2026-12-20T10:34:35+00:00"
+    },
+    {
+      "youtubeId": "sgpSPvBDUlI",
+      "title": "처음부터 또다시",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "처음부터 또다시",
+      "channel": "SeeYa - Topic",
+      "viewCount": 585724,
+      "durationSeconds": 264,
+      "checkedAt": "2026-12-20T10:21:51+00:00"
+    },
+    {
+      "youtubeId": "t-btii-76E0",
+      "title": "행복하니",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-cover-extras"
+      ],
+      "videoTitle": "행복하니 - 케이시(Kassy) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 631083,
+      "durationSeconds": 224,
+      "checkedAt": "2026-12-20T10:21:51+00:00"
+    },
+    {
+      "youtubeId": "tDFsPmjW3uc",
+      "title": "연가",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "연가",
+      "channel": "SeeYa - Topic",
+      "viewCount": 237781,
+      "durationSeconds": 231,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "tnIhUZr2H0c",
+      "title": "남규리 — 게임광규리 1화",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v491-gamegyuri-1"
+      ],
+      "videoTitle": "철권신 '무릎'이 져줬다고요? 재대결합니다. | 게임광규리 1화",
+      "channel": "M드로메다 스튜디오",
+      "viewCount": 1990072,
+      "durationSeconds": 1421,
+      "checkedAt": "2026-12-20T10:21:51+00:00"
+    },
+    {
+      "youtubeId": "tnjV-wOYok8",
+      "title": "미친 사랑의 노래",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "미친 사랑의 노래",
+      "channel": "SeeYa - Topic",
+      "viewCount": 15864946,
+      "durationSeconds": 240,
+      "checkedAt": "2026-12-20T10:33:40+00:00"
+    },
+    {
+      "youtubeId": "tr5cuKqaKYY",
+      "title": "남규리 - 그래도 좋아해요 (Still, I Like You) Official Audio",
+      "artist": "남규리",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLP5oNLBD_txTd0IAkQ1FVXxa2L96wiOpb"
+      ],
+      "videoTitle": "남규리 - 그래도 좋아해요 (Still, I Like You) Official Audio",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 2479,
+      "durationSeconds": 205,
+      "checkedAt": "2026-12-20T10:34:19+00:00"
+    },
+    {
+      "youtubeId": "uZ15Br_Zrvo",
+      "title": "생일주간 브이로그🥳🎂 선물 언박싱 🎁｜애플워치SE 44mm｜커스텀에어팟｜브레오 눈마사지기｜브리츠 블루투스 스피커｜후원증서,고기,화장품,족욕기｜밀리 자동급식기😻",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-uZ15Br_Zrvo",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "생일주간 브이로그🥳🎂 선물 언박싱 🎁｜애플워치SE 44mm｜커스텀에어팟｜브레오 눈마사지기｜브리츠 블루투스 스피커｜후원증서,고기,화장품,족욕기｜밀리 자동급식기😻",
+      "channel": "보람씨야",
+      "viewCount": 17788,
+      "durationSeconds": 888,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "upDaeZO1nx8",
+      "title": "남규리 · 방구석1열 4회 · 데자뷰 이야기",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20180525-gyuri-movieroom4"
+      ],
+      "videoTitle": "남규리, [데자뷰] 역할 몰입을 위해 이규한 외면! 방구석1열 4회",
+      "channel": "JTBC Entertainment",
+      "viewCount": 3645,
+      "durationSeconds": 152,
+      "checkedAt": "2026-12-20T10:21:52+00:00"
+    },
+    {
+      "youtubeId": "v3UuHcS3Unk",
+      "title": "DK 잡도리하는 씨야 김연지 😳Talk show 1부",
+      "artist": "김연지 · DK",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261128-yeonji-happy-dk-talk",
+        "playlist:PLSRTTsJo0R50"
+      ],
+      "videoTitle": "DK 잡도리하는 씨야 김연지 😳Talk show 1부",
+      "channel": "행복한대규",
+      "viewCount": 46439,
+      "durationSeconds": 1956,
+      "checkedAt": "2026-12-20T10:34:43+00:00"
+    },
+    {
+      "youtubeId": "vDnG9CcbLs4",
+      "title": "남규리 · 이수근채널 · 인생 첫 당구 도전",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260928-gyuri-sugeun-billiards"
+      ],
+      "videoTitle": "이수근 채널에 남규리 등장?!  | 남규리의 인생 첫 당구 도전!🎱",
+      "channel": "이수근채널",
+      "viewCount": 1246814,
+      "durationSeconds": 1377,
+      "checkedAt": "2026-12-20T10:21:52+00:00"
+    },
+    {
+      "youtubeId": "vEbiLplHd-M",
+      "title": "그 사람 (구두 III)",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "Seeya(씨야) - 그 사람 (구두 Ⅲ)",
+      "channel": "STONE MUSIC",
+      "viewCount": 1879658,
+      "durationSeconds": 696,
+      "checkedAt": "2026-12-20T10:21:52+00:00"
+    },
+    {
+      "youtubeId": "vScm0bPIGG8",
+      "title": "난생 처음 성대 수술하는 20년 차 가수의 슬기로운 '수술' 브이로그 .!",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "난생 처음 성대 수술하는 20년 차 가수의 슬기로운 '수술' 브이로그 .!",
+      "channel": "김연지 Official",
+      "viewCount": 19410,
+      "durationSeconds": 537,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "veOpm8hExQU",
+      "title": "내 아픔 아시는 당신께",
+      "artist": "김연지 · 예미니",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[Duet song festival] 듀엣가요제- Kim Yeonji & Ye Mini, 'You know my pain' 20170210",
+      "channel": "MBCentertainment",
+      "viewCount": 10090,
+      "durationSeconds": 159,
+      "checkedAt": "2026-12-20T10:21:53+00:00"
+    },
+    {
+      "youtubeId": "w4DHifb4nCE",
+      "title": "9년 만에 부르는!! 내겐 너무 멋진 그대 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "archive:v4145-w4DHifb4nCE",
+        "playlist:PLS8IvkrRG0sU60-y7o4bQPepMdt5WQ08a"
+      ],
+      "videoTitle": "9년 만에 부르는!! 내겐 너무 멋진 그대 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
+      "channel": "보람씨야",
+      "viewCount": 648833,
+      "durationSeconds": 227,
+      "checkedAt": "2026-12-20T10:34:30+00:00"
+    },
+    {
+      "youtubeId": "wC3qIDX3xKk",
+      "title": "남규리 x SLAY - 디셈버드림 (December Dream) Duet Ver.",
+      "artist": "남규리",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLP5oNLBD_txRwL-WhylC_ASPJDysaDJm8"
+      ],
+      "videoTitle": "남규리 x SLAY - 디셈버드림 (December Dream) Duet Ver.",
+      "channel": "남규리 Nam Gyu Ri",
+      "viewCount": 37786,
+      "durationSeconds": 232,
+      "checkedAt": "2026-12-20T10:34:17+00:00"
+    },
+    {
+      "youtubeId": "wGRlWbfddJk",
+      "title": "The Last",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "The last",
+      "channel": "SeeYa - Topic",
+      "viewCount": 415340,
+      "durationSeconds": 204,
+      "checkedAt": "2026-12-20T10:33:43+00:00"
+    },
+    {
+      "youtubeId": "wRdNZKsh_a0",
+      "title": "사랑의 인사",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "사랑의 인사",
+      "channel": "SeeYa - Topic",
+      "viewCount": 51365624,
+      "durationSeconds": 275,
+      "checkedAt": "2026-12-20T10:21:53+00:00"
+    },
+    {
+      "youtubeId": "wRyD0sv1k8c",
+      "title": "[MV] 바람이 불면 (When The Wind Blows) - 김연지 Official",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5WWiiIeeYPoPTiXgBZ1ay_"
+      ],
+      "videoTitle": "[MV] 바람이 불면 (When The Wind Blows) - 김연지 Official",
+      "channel": "김연지 Official",
+      "viewCount": 47539,
+      "durationSeconds": 254,
+      "checkedAt": "2026-12-20T10:34:27+00:00"
+    },
+    {
+      "youtubeId": "wUBH9MJAO_w",
+      "title": "[보람씨야] (1부) 15년만에 씨야 완전체 음방투어 브이로그!! [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-wUBH9MJAO_w",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] (1부) 15년만에 씨야 완전체 음방투어 브이로그!! [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 24241,
+      "durationSeconds": 671,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "wq97rW4qkfM",
+      "title": "잠시만 안녕",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[2round] 'Nightingale' - Goodbye for a moment  , '나이팅게일' - 잠시만 안녕    복면가왕 20190602",
+      "channel": "MBCentertainment",
+      "viewCount": 3228931,
+      "durationSeconds": 244,
+      "checkedAt": "2026-12-20T10:21:53+00:00"
+    },
+    {
+      "youtubeId": "xOklnY6P6aA",
+      "title": "남규리 · 친절의 신 1회 · 홍콩 편",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20170811-gyuri-kindness"
+      ],
+      "videoTitle": "친절의 신 - 친절을 찾아 나선 연예인들, 홍콩의 친절한 호텔에 감탄!. 20170811",
+      "channel": "KBS 교양",
+      "viewCount": 701,
+      "durationSeconds": 180,
+      "checkedAt": "2026-12-20T10:21:54+00:00"
+    },
+    {
+      "youtubeId": "xWVlz_ThGTk",
+      "title": "Promise U",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "Promise U",
+      "channel": "SeeYa - Topic",
+      "viewCount": 1341017,
+      "durationSeconds": 221,
+      "checkedAt": "2026-12-20T10:21:54+00:00"
+    },
+    {
+      "youtubeId": "xiHuOabOH9c",
+      "title": "미친 사랑의 노래",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-mvs"
+      ],
+      "videoTitle": "MV 씨야SeeYa   미친사랑의노래",
+      "channel": "moggnik",
+      "viewCount": 169509,
+      "durationSeconds": 405,
+      "checkedAt": "2026-12-20T10:21:55+00:00"
+    },
+    {
+      "youtubeId": "xpTUn8asbfc",
+      "title": "Lie",
+      "artist": "이보람",
+      "category": "stage",
+      "sourceRefs": [
+        "worldcup:worldcup-covers"
+      ],
+      "videoTitle": "[defensive stage] 'Nightingale' - Lie , '나이팅게일' - Lie 복면가왕 20190707",
+      "channel": "MBCentertainment",
+      "viewCount": 2688943,
+      "durationSeconds": 265,
+      "checkedAt": "2026-12-20T10:21:55+00:00"
+    },
+    {
+      "youtubeId": "yKevwM9DHk8",
+      "title": "씨야 노래를... 다시 부를 수 있을까요? (성대 수술 후 첫 도전)",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20250712-yeonji-return",
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "씨야 노래를... 다시 부를 수 있을까요? (성대 수술 후 첫 도전)",
+      "channel": "김연지 Official",
+      "viewCount": 126252,
+      "durationSeconds": 861,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "yRYZeoEBWDU",
+      "title": "[보람씨야] 맛있는 것도 먹고! 우석대학교 씨야 행사🎤 | [일상 브이로그/VLOG]",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20260921-woosuk-festival",
+        "playlist:PLS8IvkrRG0sV-gxS5o9tfMeu4ErKK37Gt"
+      ],
+      "videoTitle": "[보람씨야] 맛있는 것도 먹고! 우석대학교 씨야 행사🎤 | [일상 브이로그/VLOG]",
+      "channel": "보람씨야",
+      "viewCount": 33156,
+      "durationSeconds": 381,
+      "checkedAt": "2026-12-20T10:34:33+00:00"
+    },
+    {
+      "youtubeId": "yXxUQU6V8XU",
+      "title": "Ep.72 강원도 영월에서 힐링(?) 킬링(!) 촌캉스! 남규리의 우당탕탕 삼시한끼 🍚",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261129-gyuri-gyulmung72",
+        "channel:UC_naRJKw5Isgpv5nF8yNXLw"
+      ],
+      "videoTitle": "Ep.72 강원도 영월에서 힐링(?) 킬링(!) 촌캉스! 남규리의 우당탕탕 삼시한끼 🍚",
+      "channel": "남규리의 귤멍",
+      "viewCount": 54627,
+      "durationSeconds": 1555,
+      "checkedAt": "2026-12-20T10:30:07+00:00"
+    },
+    {
+      "youtubeId": "yhRSBlT-zq8",
+      "title": "[Live Clip] 시간이 지나면 잊혀진다 누가 그랬어 (뷰티풀모먼트ost) - 김연지",
+      "artist": "김연지",
+      "category": "stage",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB6MsfpbO9imAzHdRflNgu72"
+      ],
+      "videoTitle": "[Live Clip] 시간이 지나면 잊혀진다 누가 그랬어 (뷰티풀모먼트ost) - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 67059,
+      "durationSeconds": 249,
+      "checkedAt": "2026-12-20T10:34:28+00:00"
+    },
+    {
+      "youtubeId": "ylpCN-CXWJQ",
+      "title": "[Official Audio] 10년이나 버티니 - 김연지",
+      "artist": "김연지",
+      "category": "music",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB7wKq2ZUhdKLsEQFPugUvDH"
+      ],
+      "videoTitle": "[Official Audio] 10년이나 버티니 - 김연지",
+      "channel": "김연지 Official",
+      "viewCount": 6324,
+      "durationSeconds": 211,
+      "checkedAt": "2026-12-20T10:34:25+00:00"
+    },
+    {
+      "youtubeId": "ypM4o_aSOvI",
+      "title": "성대 치료 후 안 나오던 소리까지 나온다(ft. 씨야 김연지)",
+      "artist": "김연지 · DK",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20261128-yeonji-happy-dk-talk",
+        "playlist:PLSRTTsJo0R50"
+      ],
+      "videoTitle": "성대 치료 후 안 나오던 소리까지 나온다(ft. 씨야 김연지)",
+      "channel": "행복한대규",
+      "viewCount": 28943,
+      "durationSeconds": 1405,
+      "checkedAt": "2026-12-20T10:34:43+00:00"
+    },
+    {
+      "youtubeId": "yu2GPWuI4oI",
+      "title": "구두",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "구두",
+      "channel": "SeeYa - Topic",
+      "viewCount": 5575060,
+      "durationSeconds": 251,
+      "checkedAt": "2026-12-20T10:33:36+00:00"
+    },
+    {
+      "youtubeId": "yyj8xNAfjUs",
+      "title": "[보람씨야] 눈물광광🥹 테라리움 만들고 왔어요! 🌿 | 일상 브이로그 VLOG",
+      "artist": "이보람",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v4145-yyj8xNAfjUs",
+        "channel:UCz11CPccQ2AnizJrdp58Bog"
+      ],
+      "videoTitle": "[보람씨야] 눈물광광🥹 테라리움 만들고 왔어요! 🌿 | 일상 브이로그 VLOG",
+      "channel": "보람씨야",
+      "viewCount": 14205,
+      "durationSeconds": 680,
+      "checkedAt": "2026-12-20T10:30:51+00:00"
+    },
+    {
+      "youtubeId": "zK-pL3A1MeM",
+      "title": "순애보",
+      "artist": "씨야",
+      "category": "music",
+      "sourceRefs": [
+        "worldcup:worldcup-songs"
+      ],
+      "videoTitle": "순애보",
+      "channel": "SeeYa - Topic",
+      "viewCount": 698114,
+      "durationSeconds": 296,
+      "checkedAt": "2026-12-20T10:33:38+00:00"
+    },
+    {
+      "youtubeId": "zTsje6_Qm8I",
+      "title": "김연지 · 공연에 반하다 8회 · 마리 앙투아네트 토크와 라이브",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "archive:20210919-yeonji-performance8"
+      ],
+      "videoTitle": "Ep.8-7 연지는 참지않긔!! 출구 없는 김연지의 '더는 참지 않아' 라이브  | 공연에 반하다 뮤지컬 ‘마리 앙투아네트' 편",
+      "channel": "맢슐랭",
+      "viewCount": 5638,
+      "durationSeconds": 237,
+      "checkedAt": "2026-12-20T10:21:56+00:00"
+    },
+    {
+      "youtubeId": "zcgC6NDD0tQ",
+      "title": "[VLOG] ✨연지 노래방 OPEN✨ - 글램핑 브이로그 2탄",
+      "artist": "김연지",
+      "category": "content",
+      "sourceRefs": [
+        "playlist:PLmxZag27yVB5jfVbpEHwoC71WFY55Jk3y"
+      ],
+      "videoTitle": "[VLOG] ✨연지 노래방 OPEN✨ - 글램핑 브이로그 2탄",
+      "channel": "김연지 Official",
+      "viewCount": 28601,
+      "durationSeconds": 794,
+      "checkedAt": "2026-12-20T10:34:20+00:00"
+    },
+    {
+      "youtubeId": "zk5a2PqzDDo",
+      "title": "남규리 · SBS 일요일이 좋다 · X맨 119회",
+      "artist": "남규리",
+      "category": "content",
+      "sourceRefs": [
+        "archive:v481-archive-003"
+      ],
+      "videoTitle": "[#X맨] 가요계의 송혜교 남규리 ep.119",
+      "channel": "SBS 옛날 예능 - 빽능",
+      "viewCount": 43456,
+      "durationSeconds": 514,
+      "checkedAt": "2026-12-20T10:21:56+00:00"
+    }
+  ]
+}
