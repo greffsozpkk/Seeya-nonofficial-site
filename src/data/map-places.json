@@ -375,11 +375,12 @@
       ],
       "group": "",
       "relations": [
-        "영상 방문"
+        "영상 방문",
+        "멤버 추천"
       ],
       "date": "2026-01-11",
       "dateBasis": "영상 게시일",
-      "story": "남규리가 귤멍 Ep.29에서 소개한 강릉 커피 투어 장소입니다.\n공식 영상 설명에 매장명과 주소가 실려 있습니다.",
+      "story": "남규리가 귤멍 29회 강릉 커피 맛집 투어에서 크림 옹심이 커피를 맛봤어요. 옹심이와 커피가 생각보다 잘 어울린다고 했습니다.",
       "source": {
         "label": "남규리의 귤멍 · 강릉 커피 투어",
         "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc"
@@ -398,7 +399,13 @@
         "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=130s",
         "status": "workbook-timestamp",
         "note": "원본 영상에 연결된 추가 탐색 시점. 자동 방문일 보정에 사용하지 않음."
-      }
+      },
+      "evidence": [
+        {
+          "label": "귤멍 29회 · 크림 옹심이 커피 02:58",
+          "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=178s"
+        }
+      ]
     },
     {
       "id": "choding",
@@ -412,11 +419,12 @@
       ],
       "group": "",
       "relations": [
-        "영상 방문"
+        "영상 방문",
+        "멤버 추천"
       ],
       "date": "2026-01-11",
       "dateBasis": "영상 게시일",
-      "story": "남규리가 귤멍 Ep.29에서 소개한 강릉 커피 투어 장소입니다.\n공식 영상 설명에 매장명과 주소가 실려 있습니다.",
+      "story": "남규리가 귤멍 29회에서 두부 아포가토를 추천하고 초당옥수수 푸딩도 맛봤어요. 커피와 디저트가 많이 달지 않은 점을 마음에 들어 했습니다.",
       "source": {
         "label": "남규리의 귤멍 · 강릉 커피 투어",
         "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc"
@@ -435,7 +443,17 @@
         "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=277s",
         "status": "workbook-timestamp",
         "note": "원본 영상에 연결된 추가 탐색 시점. 자동 방문일 보정에 사용하지 않음."
-      }
+      },
+      "evidence": [
+        {
+          "label": "귤멍 29회 · 두부 아포가토 05:58",
+          "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=358s"
+        },
+        {
+          "label": "귤멍 29회 · 이곳을 좋아하는 이유 07:12",
+          "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=432s"
+        }
+      ]
     },
     {
       "id": "ijinri",
@@ -449,11 +467,12 @@
       ],
       "group": "",
       "relations": [
-        "영상 방문"
+        "영상 방문",
+        "멤버 추천"
       ],
       "date": "2026-01-11",
       "dateBasis": "영상 게시일",
-      "story": "남규리가 귤멍 Ep.29에서 소개한 강릉 커피 투어 장소입니다.\n공식 영상 설명에 매장명과 주소가 실려 있습니다.",
+      "story": "남규리가 귤멍 29회에서 색다른 커피를 마셔 보고 싶은 분들에게 후추 커피를 적극 추천했어요.",
       "source": {
         "label": "남규리의 귤멍 · 강릉 커피 투어",
         "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc"
@@ -472,7 +491,13 @@
         "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=451s",
         "status": "workbook-timestamp",
         "note": "원본 영상에 연결된 추가 탐색 시점. 자동 방문일 보정에 사용하지 않음."
-      }
+      },
+      "evidence": [
+        {
+          "label": "귤멍 29회 · 후추 커피 추천 09:16",
+          "url": "https://www.youtube.com/watch?v=RaK_jf5PwRc&t=556s"
+        }
+      ]
     },
     {
       "id": "grandma-sister",
@@ -2503,9 +2528,10 @@
       },
       "addressSource": "https://www.tabling.co.kr/restaurant/6637",
       "coordinateSource": "https://www.diningcode.com/profile.php?rid=zOC1dHqy1drF",
-      "story": "씨야가 아카라카 무대를 마친 뒤 함께 감자탕과 볶음밥을 먹은 곳입니다.\n스튜디오 수제 ‘간절한입’ 씨야 편에서 남규리의 10년 단골 맛집으로 소개되었습니다. 날짜는 방문일이 아닌 영상 공개일입니다.",
+      "story": "아카라카 무대를 마친 씨야가 함께 감자탕과 볶음밥을 먹은 곳입니다. ‘간절한입’에서 남규리가 10년 넘게 다닌 단골집으로 소개했고, 세 멤버가 모두 좋아하는 메뉴로 묵은지 감자탕을 꼽았어요.\n날짜는 영상 공개일입니다.",
       "relations": [
-        "영상 방문"
+        "영상 방문",
+        "멤버 추천"
       ],
       "researchRefs": [
         "C10"
@@ -2516,6 +2542,14 @@
         {
           "label": "영상 속 식당·방문 구간 대조",
           "url": "https://gajagoapp.com/channel/스튜디오-수제"
+        },
+        {
+          "label": "간절한입 · 남규리의 단골집 12:43",
+          "url": "https://www.youtube.com/watch?v=yjANRRS1t5w&t=763s"
+        },
+        {
+          "label": "간절한입 · 세 멤버가 고른 묵은지 감자탕 13:22",
+          "url": "https://www.youtube.com/watch?v=yjANRRS1t5w&t=802s"
         }
       ]
     },
@@ -3848,13 +3882,14 @@
       ],
       "group": "",
       "relations": [
-        "SNS 방문"
+        "SNS 방문",
+        "멤버 추천"
       ],
       "date": "2020-06-18",
       "dateBasis": "자료 모음 게시일 · 방문일 미상",
-      "story": "김연지가 인스타그램 스토리에서 유하제과 마카롱과 함께 #유하제과 #마카롱맛집을 소개했습니다.\n2020년 자료에 대응하는 압구정점의 옛 위치로, 다른 지점과 구분합니다.",
+      "story": "김연지가 인스타그램 스토리에 옥수수 마카롱 사진을 올리며 유하제과를 ‘마카롱 맛집’으로 소개했어요.\n2020년 자료에 나온 압구정점의 옛 위치입니다. 현재 영업 여부는 확인되지 않았습니다.",
       "source": {
-        "label": "씨야 갤러리 · 방문 사진·SNS 모음",
+        "label": "씨야 갤러리 · 김연지 스토리 캡처 5번째 사진",
         "url": "https://gall.dcinside.com/board/view/?id=seeya&no=200477"
       },
       "addressSource": "https://kr.pinterest.com/pin/574420127476577409/",
@@ -5389,6 +5424,117 @@
       ],
       "checkedAt": "2026-12-18",
       "archiveOnly": true
+    },
+    {
+      "id": "myeongga-milmyeon-hwamyeong",
+      "name": "명가밀면",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산 북구 · 화명동",
+      "address": "부산광역시 북구 금곡대로303번길 70 2층",
+      "category": "식당",
+      "members": [
+        "남규리"
+      ],
+      "relations": [
+        "영상 방문",
+        "멤버 추천"
+      ],
+      "date": "2026-05-31",
+      "dateBasis": "영상 게시일",
+      "story": "남규리가 부산 출장 중 추천받아 찾은 화명동 밀면집이에요. 귤멍 48회에서 밀면을 맛본 뒤 시원하고 맛있다며 맛집이라고 소개했습니다.",
+      "source": {
+        "label": "귤멍 48회 · 밀면을 맛본 소감 01:57",
+        "url": "https://www.youtube.com/watch?v=b8d3lpKFLrE&t=117s"
+      },
+      "evidence": [
+        {
+          "label": "귤멍 48회 · 명가밀면 간판 01:40",
+          "url": "https://www.youtube.com/watch?v=b8d3lpKFLrE&t=100s"
+        }
+      ],
+      "addressSource": "https://polle.com/place/4GjtuY/%EB%AA%85%EA%B0%80%EB%B0%80%EB%A9%B4",
+      "coordinateSource": "https://www.tabling.co.kr/place/677cc8d066de5f069877abb4",
+      "coordinates": [
+        35.2360664,
+        129.0099787
+      ],
+      "recordId": "v4145-b8d3lpKFLrE",
+      "researchRefs": [
+        "C06"
+      ],
+      "group": "",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "region": "서울",
+      "city": "서울",
+      "members": [
+        "김연지"
+      ],
+      "relations": [
+        "SNS 방문",
+        "멤버 추천"
+      ],
+      "date": "2020-09-18",
+      "dateBasis": "스토리 캡처 게시일 · 방문일 미상",
+      "source": {
+        "label": "씨야 갤러리 · 김연지 스토리 캡처 1·2번째 사진",
+        "url": "https://gall.dcinside.com/board/view/?id=seeya&no=207472"
+      },
+      "recordId": "20200918-yeonji-food-stories",
+      "id": "menya-miko-cheongdam",
+      "name": "멘야미코 청담역점",
+      "category": "식당",
+      "locality": "서울 강남구 · 삼성동",
+      "address": "서울특별시 강남구 삼성로 642 삼성빌딩 103호",
+      "coordinates": [
+        37.5174014,
+        127.0513228
+      ],
+      "addressSource": "https://polle.com/place/3IaH9v/%EB%A9%98%EC%95%BC%EB%AF%B8%EC%BD%94",
+      "coordinateSource": "https://www.tabling.co.kr/place/677ccb6066de5f06987d1ffc",
+      "story": "김연지가 인스타그램 스토리에 매운 해물 낙지 우동과 특직화 우삼겹 덮밥을 올리고, 덮밥의 불맛에 엄지를 들어 보였어요.\n위치 태그에는 ‘멘야미코’로만 표시돼 있어 같은 시기 해당 메뉴가 확인되는 청담역점으로 안내합니다.",
+      "evidence": [
+        {
+          "label": "2020년 9월 · 청담역점 메뉴 참고",
+          "url": "https://www.youtube.com/watch?v=yqERYiO-U1w"
+        }
+      ],
+      "group": "",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "region": "서울",
+      "city": "서울",
+      "members": [
+        "김연지"
+      ],
+      "relations": [
+        "SNS 방문",
+        "멤버 추천"
+      ],
+      "date": "2020-09-18",
+      "dateBasis": "스토리 캡처 게시일 · 방문일 미상",
+      "source": {
+        "label": "씨야 갤러리 · 김연지 스토리 캡처 3번째 사진",
+        "url": "https://gall.dcinside.com/board/view/?id=seeya&no=207472"
+      },
+      "recordId": "20200918-yeonji-food-stories",
+      "id": "dangok-sinsa",
+      "name": "당옥",
+      "category": "카페",
+      "locality": "서울 강남구 · 신사동",
+      "address": "서울특별시 강남구 강남대로162길 22 1층 101호",
+      "coordinates": [
+        37.5201092,
+        127.0204436
+      ],
+      "addressSource": "https://polle.com/place/3sgOsZ/%EB%8B%B9%EC%98%A5",
+      "coordinateSource": "https://polle.com/place/3sgOsZ/%EB%8B%B9%EC%98%A5",
+      "story": "김연지가 인스타그램 스토리에 당옥을 태그하고 과일 빙수 사진을 올렸어요. 과일을 손질한 솜씨에 감탄하며 빙수가 고급스럽다고 칭찬했습니다.",
+      "group": "",
+      "checkedAt": "2026-12-20"
     }
   ],
   "researchQueue": [
@@ -5730,18 +5876,6 @@
       ],
       "sources": [
         "https://www.youtube.com/watch?v=p9M3n_ayuOw&t=285s"
-      ]
-    },
-    {
-      "name": "부산 · 이름 미상 밀면집",
-      "member": "남규리",
-      "reason": "상호 미확인. 기존 ‘부산 출장 영상’ 단서를 식사 구간으로 구체화; 상호·지점·원본 영상·타임스탬프 확인 전 공개 보류",
-      "checkedAt": "2026-10-07",
-      "researchRefs": [
-        "C06"
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=b8d3lpKFLrE&t=84s"
       ]
     },
     {
@@ -6728,8 +6862,9 @@
         "sources": [
           "https://www.youtube.com/watch?v=b8d3lpKFLrE&t=84s"
         ],
-        "status": "pending",
-        "reason": "상호 미확인. 기존 ‘부산 출장 영상’ 단서를 식사 구간으로 구체화; 상호·지점·원본 영상·타임스탬프 확인 전 공개 보류"
+        "status": "confirmed",
+        "reason": "귤멍 48회 01:40 간판의 명가밀면·2층·335-4004를 화명동 매장 정보와 대조하고 01:57 시식 소감을 확인했습니다.",
+        "placeId": "myeongga-milmyeon-hwamyeong"
       },
       {
         "id": "C07",
@@ -7809,6 +7944,21 @@
       {
         "placeId": "sukseongdo-jungmun",
         "recordId": "v4145-_AbFDbCDAHI",
+        "status": "existing"
+      },
+      {
+        "placeId": "myeongga-milmyeon-hwamyeong",
+        "recordId": "v4145-b8d3lpKFLrE",
+        "status": "existing"
+      },
+      {
+        "placeId": "menya-miko-cheongdam",
+        "recordId": "20200918-yeonji-food-stories",
+        "status": "existing"
+      },
+      {
+        "placeId": "dangok-sinsa",
+        "recordId": "20200918-yeonji-food-stories",
         "status": "existing"
       }
     ]

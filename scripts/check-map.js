@@ -31,7 +31,7 @@ const {promoStatus}=shared;
 for(const p of allRows){assert(p.addressSource&&p.coordinateSource&&p.source.url&&p.dateBasis);assert(p.coordinates.every(Number.isFinite));assert(html.includes(p.name));assert(detail(p).includes(p.source.url.replaceAll('&','&amp;')));}
 assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{relation:'콘서트 혜택'}).length,15);
 assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{relation:'사진·사인'}).length,1);
-assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{category:'카페'}).length,26);
+assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{category:'카페'}).length,27);
 assert(filterPlaces(allRows,{category:'카페',member:'남규리',region:'서울'}).some(p=>p.id==='unkind-home-hannam'&&p.recordId==='20261217-gyuri-unkind-home'));
 assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{member:'씨야'}).length,29);
 assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{member:'이보람'}).length,56);
@@ -42,7 +42,7 @@ assert.equal(promoStatus(ohji,'2026-10-10T23:59:59+09:00'),'혜택 기간');
 assert.equal(promoStatus(ohji,'2026-10-11T01:00:01+09:00'),'혜택 종료');
 assert.equal(promoStatus(ohji,'2026-10-05T23:59:59+09:00'),'혜택 예정');
 assert(!detail(allRows.find(p=>p.id==='maboklim')).includes('20주년 콘서트 기록관'));
-assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{category:'식당',region:'서울'}).length,12);
+assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{category:'식당',region:'서울'}).length,13);
 assert.equal(resolvePlaces(config,archive.filter(r=>r.id!=='v4145-NIeNbStvYa0')).find(p=>p.id==='maboklim').recordId,null);
 console.log('PASS: map preview isolation, verified places and seven tour venues, filters, clustering, escaping and library-failure fallback.');
 
@@ -75,7 +75,7 @@ assert.equal(allRows.find(p=>p.id==='old-kim-you-jeong-station').coordinates[0],
 assert.equal(allRows.find(p=>p.id==='geumdwaeji-sikdang').dateBasis,'SNS 게시일 · 기사 확인');
 assert(cards([allRows.find(p=>p.id==='ict-valley-floria')]).includes('공연 예정'));
 assert(!detail(allRows.find(p=>p.id==='uiam-lake')).includes('link/to/'));
-assert.equal(review.filter(r=>r.status==='pending').length,46);
+assert.equal(review.filter(r=>r.status==='pending').length,45);
 
 // Every map place must have an archive disposition; multiple locations may share one broadcast.
 assert.equal(config.archiveAudit.rows.length, config.places.length);
@@ -88,12 +88,25 @@ for(const p of config.places){
  if(id) assert(archive.some(r=>r.id===id),'Unresolved archive record: '+p.id);
  else assert(p.archiveExclusion&&audit.status==='map-only','Unexplained archive omission: '+p.id);
 }
+const foodPicks={
+ '남규리':['mother','choding','ijinri','hannam-gamjatang','myeongga-milmyeon-hwamyeong'],
+ '김연지':['menya-miko-cheongdam','dangok-sinsa','yuha-apgujeong-historic','hannam-gamjatang']
+};
+for(const [member,ids] of Object.entries(foodPicks)){
+ const picks=filterPlaces(allRows,{member,relation:'멤버 추천'});
+ assert.deepEqual(picks.map(p=>p.id).sort(),ids.sort());
+ for(const p of picks){
+  assert(p.records.length,p.id);
+  if(p.relations.includes('영상 방문')) assert([p.source,...(p.evidence||[])].some(s=>s.url.includes('&t=')),p.id);
+ }
+}
 const mapOnlyIncheon=['donghae-makguksu-yeongjong','hwanghae-kalguksu-yeongjong','97c-kalguksu-yeongjong','yeongjong-ssambap','haesong-ssambap'];
 assert.deepEqual(config.archiveAudit.rows.filter(r=>r.status==='map-only').map(r=>r.placeId).sort(),['seohae',...mapOnlyIncheon].sort());
 const incheon=filterPlaces(allRows,{query:'인천 맛집',member:'이보람',region:'인천',relation:'멤버 추천'});
 assert.equal(incheon.length,8);
 const boramFood=filterPlaces(allRows,{category:'식당',member:'이보람',relation:'멤버 추천'}).filter(p=>p.region!=='인천');
 const recommendations={
+ 'v475-sheet2-row17':['hannam-gamjatang'],
  'v475-sheet2-row5':['aengdu','baekhap','chowon'],
  'v475-sheet2-row10':['seongsu-jokbal'],
  'v488-audit-009':['sungsimdang-daejeon'],
@@ -111,7 +124,7 @@ for(const [id,ids] of Object.entries(recommendations)){
 }
 for(const member of ['남규리','김연지']){
  assert.equal(filterPlaces(boramFood,{member,relation:'방송 방문'}).length,3);
- assert.equal(filterPlaces(boramFood,{member,relation:'멤버 추천'}).length,0);
+ assert.deepEqual(filterPlaces(boramFood,{member,relation:'멤버 추천'}).map(p=>p.id),['hannam-gamjatang']);
 }
 assert.equal(boramFood.find(p=>p.id==='sungsimdang-daejeon').locationPrecision,'area');
 assert.equal(filterPlaces(incheon,{query:'황해칼국수'})[0].id,'hwanghae-kalguksu-yeongjong');

@@ -16141,7 +16141,7 @@
     "id": "v4145-b8d3lpKFLrE",
     "date": "2026-05-31",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-20",
     "title": "남규리 · 귤멍 Ep.48 · 부산 출장·이보람 콘서트",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -16164,7 +16164,7 @@
       "남규리의 귤멍",
       "공식 영상"
     ],
-    "note": "남규리의 귤멍 48회 공식 영상입니다.\n부산 출장·이보람 콘서트 이야기를 전합니다.\n부산 출장과 이보람 콘서트 방문을 담은 영상으로, 광안리해변에서의 장면이 포함되어 있습니다.",
+    "note": "남규리의 귤멍 48회로, 부산 출장과 이보람 콘서트 방문을 담았습니다.\n화명동 명가밀면(01:40)에서 밀면을 맛보고 광안리해변도 찾았습니다.",
     "publishedDate": "2026-05-31",
     "episode": 48
   },
@@ -83156,5 +83156,41 @@
     },
     "note": "남규리와 키라스(KIIRAS)의 쿠루미가 함께한 「첫눈이 뭐길래」 챌린지입니다. 12월 19일 공식 유튜브 쇼츠와 인스타그램 릴스로 공개됐습니다.",
     "publishedDate": "2026-12-19"
+  },
+  {
+    "id": "20200918-yeonji-food-stories",
+    "date": "2020-09-18",
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "title": "김연지 · 멘야미코와 당옥 메뉴를 소개한 인스타그램 스토리",
+    "program": "김연지 인스타그램 스토리",
+    "type": "other",
+    "members": [
+      "김연지"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "씨야 갤러리 · 김연지 스토리 캡처 3장",
+      "url": "https://gall.dcinside.com/board/view/?id=seeya&no=207472"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "post-published",
+    "publishedDate": "2020-09-18",
+    "tags": [
+      "2020",
+      "SNS",
+      "식당",
+      "카페",
+      "성지순례"
+    ],
+    "note": "김연지(@rorakim0927)가 멘야미코의 우동과 우삼겹 덮밥, 당옥의 과일 빙수를 소개했습니다. 날짜는 팬이 스토리 캡처를 게시한 날이며 실제 방문일은 확인되지 않았습니다.",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    }
   }
 ]
