@@ -201,7 +201,7 @@
     "id": "20070621-seeya-phone-launch",
     "date": "2007-06-21",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-20",
     "title": "씨야 · 씨야폰 한정 제작·경품 이벤트 공개",
     "program": "LG텔레콤·엠넷미디어 씨야폰",
     "type": "news",
@@ -219,9 +219,8 @@
     },
     "additionalSources": [
       {
-        "label": "한국경제 · LG텔레콤 씨야폰 한정 제작·경품 안내",
-        "url": "https://www.hankyung.com/article/2007062191081",
-        "publishedDate": "2007-06-21"
+        "label": "중앙일보 · 씨야폰 사진과 한정 제작·경품 안내",
+        "url": "https://www.joongang.co.kr/article/2768110"
       }
     ],
     "status": "available",
@@ -1902,6 +1901,21 @@
         "publishedDate": "2026-10-30"
       },
       {
+        "label": "람보바라기 · 인천 앵콜 그럼에도 우린·바보",
+        "url": "https://www.youtube.com/watch?v=-Zb6W28fT9I",
+        "publishedDate": "2026-11-04"
+      },
+      {
+        "label": "김시우 · 인천 김연지 직캠 Festival",
+        "url": "https://www.youtube.com/watch?v=qJAYjQw2s-o",
+        "publishedDate": "2026-11-10"
+      },
+      {
+        "label": "김시우 · 인천 김연지 직캠 예술이야",
+        "url": "https://www.youtube.com/watch?v=1IEOxZQ2DJs",
+        "publishedDate": "2026-11-16"
+      },
+      {
         "label": "기록용 · 261031 씨야 (SEEYA) - 내겐 너무 멋진 그대 | 2026 씨야 20주년 전국 투어 콘서트 : THE FAN",
         "url": "https://www.youtube.com/watch?v=WFv9kWTSXIE",
         "publishedDate": "2026-10-31"
@@ -2067,26 +2081,8 @@
         "autoDiscovery": true
       },
       {
-        "label": "SPONG",
-        "url": "https://www.youtube.com/watch?v=ugeASA-zV4M",
-        "publishedDate": "2026-11-01",
-        "autoDiscovery": true
-      },
-      {
         "label": "냥펀치",
         "url": "https://www.youtube.com/watch?v=Dhy-iACgMFQ",
-        "publishedDate": "2026-11-01",
-        "autoDiscovery": true
-      },
-      {
-        "label": "SPONG",
-        "url": "https://www.youtube.com/watch?v=ieSDdiZPPAg",
-        "publishedDate": "2026-11-01",
-        "autoDiscovery": true
-      },
-      {
-        "label": "SPONG",
-        "url": "https://www.youtube.com/watch?v=4tMEy0F1pDs",
         "publishedDate": "2026-11-01",
         "autoDiscovery": true
       },
@@ -2336,12 +2332,6 @@
       {
         "label": "투카로그",
         "url": "https://www.youtube.com/watch?v=VLYPi1LtZHc",
-        "publishedDate": "2026-11-04",
-        "autoDiscovery": true
-      },
-      {
-        "label": "🐿람보바라기",
-        "url": "https://www.youtube.com/watch?v=-Zb6W28fT9I",
         "publishedDate": "2026-11-04",
         "autoDiscovery": true
       },
@@ -2855,11 +2845,6 @@
         "publishedDate": "2026-11-08"
       },
       {
-        "label": "김시우 · 261031 김연지 ‘Festival’",
-        "url": "https://www.youtube.com/watch?v=qJAYjQw2s-o",
-        "publishedDate": "2026-11-10"
-      },
-      {
         "label": "김시우 · 261031 김연지 ‘그 사람이 나를 사랑해요’",
         "url": "https://www.youtube.com/watch?v=a-YHDvtqdV0",
         "publishedDate": "2026-11-11"
@@ -2873,11 +2858,6 @@
         "label": "출구없는남규리(aka.출남) · 씨야 막콘 ‘우리’",
         "url": "https://www.youtube.com/watch?v=0SgEBaXGW-4",
         "publishedDate": "2026-11-15"
-      },
-      {
-        "label": "김시우 · 261031 김연지 ‘예술이야’",
-        "url": "https://www.youtube.com/watch?v=1IEOxZQ2DJs",
-        "publishedDate": "2026-11-16"
       },
       {
         "label": "제리제이 Jerry.j · 씨야(SEEYA) 콘서트 엔딩 직캠, 261031 씨야 20주년 전국 투어 콘서트",
@@ -3283,6 +3263,16 @@
         "url": "https://www.instagram.com/seeya_ent_official/p/Dbmf-AGvcA8/"
       },
       {
+        "label": "람보사랑 · 수원 봄처럼 그댄·그럼에도 우린·Festival·예술이야",
+        "url": "https://www.youtube.com/watch?v=-mUSRFlI450",
+        "publishedDate": "2026-10-22"
+      },
+      {
+        "label": "냥펀치 · 수원 예술이야",
+        "url": "https://www.youtube.com/watch?v=nQVAWNNf1Rc",
+        "publishedDate": "2026-10-18"
+      },
+      {
         "label": "냥펀치",
         "url": "https://www.youtube.com/watch?v=pJrUpI2nskw",
         "publishedDate": "2026-10-17",
@@ -3315,12 +3305,6 @@
       {
         "label": "냥펀치",
         "url": "https://www.youtube.com/watch?v=dGaax6TsNwU",
-        "publishedDate": "2026-10-18",
-        "autoDiscovery": true
-      },
-      {
-        "label": "냥펀치",
-        "url": "https://www.youtube.com/watch?v=nQVAWNNf1Rc",
         "publishedDate": "2026-10-18",
         "autoDiscovery": true
       },
@@ -3415,12 +3399,6 @@
         "autoDiscovery": true
       },
       {
-        "label": "SPONG",
-        "url": "https://www.youtube.com/watch?v=inAMWuQS8rk",
-        "publishedDate": "2026-10-18",
-        "autoDiscovery": true
-      },
-      {
         "label": "냥펀치",
         "url": "https://www.youtube.com/watch?v=06ofHdA-U6E",
         "publishedDate": "2026-10-18",
@@ -3435,12 +3413,6 @@
       {
         "label": "감미로운 음악생활",
         "url": "https://www.youtube.com/watch?v=rk5evS_Kilg",
-        "publishedDate": "2026-10-18",
-        "autoDiscovery": true
-      },
-      {
-        "label": "SPONG",
-        "url": "https://www.youtube.com/watch?v=xb6SGynqSUA",
         "publishedDate": "2026-10-18",
         "autoDiscovery": true
       },
@@ -3554,12 +3526,6 @@
         "label": "칡",
         "url": "https://www.youtube.com/watch?v=q-0KvNV-3JQ",
         "publishedDate": "2026-10-18",
-        "autoDiscovery": true
-      },
-      {
-        "label": "람보사랑",
-        "url": "https://www.youtube.com/watch?v=-mUSRFlI450",
-        "publishedDate": "2026-10-22",
         "autoDiscovery": true
       },
       {
@@ -14567,13 +14533,27 @@
     },
     "additionalSources": [
       {
-        "label": "대구 룰리버스킹 · Stay 직캠",
-        "url": "https://www.youtube.com/watch?v=xBmjJGAYa7A",
-        "publishedDate": "2026-09-10"
+        "label": "룰리커피 공식 · 남규리 룰리버스킹 현장 (1분 16초)",
+        "url": "https://www.youtube.com/watch?v=kdllhcA8YcA",
+        "publishedDate": "2026-07-09"
+      },
+      {
+        "label": "아터스84 · 남규리 룰리버스킹 현장 직캠 (29분 58초)",
+        "url": "https://www.youtube.com/watch?v=tYaWiVrJWTQ",
+        "publishedDate": "2026-06-29"
       },
       {
         "label": "대구 룰리버스킹 · 관객과의 대화 (04:50)",
         "url": "https://www.youtube.com/watch?v=SJcUr4QWgqE&t=290s"
+      },
+      {
+        "label": "대구 룰리버스킹 · 앵콜 (32:55)",
+        "url": "https://www.youtube.com/watch?v=SJcUr4QWgqE&t=1975s"
+      },
+      {
+        "label": "대구 룰리버스킹 · Stay 직캠",
+        "url": "https://www.youtube.com/watch?v=xBmjJGAYa7A",
+        "publishedDate": "2026-09-10"
       },
       {
         "label": "씨야 일정표",
@@ -14629,12 +14609,6 @@
         "autoDiscovery": true
       },
       {
-        "label": "DK엔터테인먼트 방송 대행사",
-        "url": "https://www.youtube.com/watch?v=u8GQ7TkuylI",
-        "publishedDate": "2026-06-29",
-        "autoDiscovery": true
-      },
-      {
         "label": "무대인사매니아",
         "url": "https://www.youtube.com/watch?v=JyuioIfv0GE",
         "publishedDate": "2026-06-28",
@@ -14677,29 +14651,8 @@
         "autoDiscovery": true
       },
       {
-        "label": "DK엔터테인먼트 방송 대행사",
-        "url": "https://www.youtube.com/watch?v=Fm8dFdz8hhs",
-        "publishedDate": "2026-06-29",
-        "autoDiscovery": true
-      },
-      {
-        "label": "공연 스나이퍼 · 왜 이렇게 빨리 지나가죠? 어떡하지 #남규리",
-        "url": "https://www.youtube.com/watch?v=d2jwU-QHvVo",
-        "publishedDate": "2026-06-28"
-      },
-      {
-        "label": "공연 스나이퍼 · #남규리 실물 본 후기 : 진짜 인형처럼 생김",
-        "url": "https://www.youtube.com/watch?v=KplDo3Kzack",
-        "publishedDate": "2026-06-28"
-      },
-      {
         "label": "강남매TV · [26.6.28] 대구 롤리커피 씨야 남규리 공연#사랑의인사#대구공연 #라이브공연#씨야#남규리#롤리커피#대구카페#seeya#kpop#명곡#싸이월드#케이팝#커버곡#노래#가수#여신",
         "url": "https://www.youtube.com/watch?v=SfZzyw2yXKU",
-        "publishedDate": "2026-06-29"
-      },
-      {
-        "label": "공연 스나이퍼 · 미모 재정비중인 #남규리 대구 룰리커피 가창점 버스킹 직캠",
-        "url": "https://www.youtube.com/watch?v=smVjwUFIRNc",
         "publishedDate": "2026-06-29"
       },
       {
@@ -14711,16 +14664,6 @@
         "label": "강남매TV · [26.6.28] 대구 롤리커피 씨야 남규리 공연#사랑스러워#대구공연 #라이브공연#씨야#남규리#롤리커피#대구카페#seeya#kpop#명곡#싸이월드#케이팝#커버곡#노래#가수#김종국",
         "url": "https://www.youtube.com/watch?v=e5QiAVZm_3Q",
         "publishedDate": "2026-06-29"
-      },
-      {
-        "label": "공연 스나이퍼 · 물 마시고 팬 반겨주는 #남규리",
-        "url": "https://www.youtube.com/watch?v=NX7SQj3TcPU",
-        "publishedDate": "2026-06-29"
-      },
-      {
-        "label": "공연 스나이퍼 · 아쉽죠? 그러니깐 콘서트에 오세요 #남규리",
-        "url": "https://www.youtube.com/watch?v=IGqdKAGLQ-4",
-        "publishedDate": "2026-06-30"
       },
       {
         "label": "강남매TV · [26.6.28] 대구 롤리커피 씨야 남규리 공연#잠못드는밤비는내리고#대구공연 #라이브공연#씨야#남규리#롤리커피#대구카페#seeya#kpop#명곡#싸이월드#케이팝#커버곡#노래#가수",
@@ -14741,11 +14684,6 @@
         "label": "현서캠 · 아이 놀래라😨😨😨🍑사랑스러워 #남규리 #씨야 #kpop #직캠 #팬캠",
         "url": "https://www.youtube.com/watch?v=IcJiRd1bWRM",
         "publishedDate": "2026-07-01"
-      },
-      {
-        "label": "공연 스나이퍼 · #남규리 머리 넘기는 모습 대구 버스킹 행사",
-        "url": "https://www.youtube.com/watch?v=E6pTLV4tikU",
-        "publishedDate": "2026-07-08"
       },
       {
         "label": "드러머조대철TV · #남규리 #룰리버스킹 #김연귀트리오🥁",
@@ -14771,6 +14709,36 @@
         "label": "예또맘 · 남규리님 대구 왔을때 가창2번 버스기사님 ㅋㅋㅋㅋ",
         "url": "https://www.youtube.com/watch?v=9AxRfuXYXqQ",
         "publishedDate": "2026-06-30"
+      },
+      {
+        "label": "공연 스나이퍼 · 왜 이렇게 빨리 지나가죠? 어떡하지 #남규리",
+        "url": "https://www.youtube.com/watch?v=d2jwU-QHvVo",
+        "publishedDate": "2026-06-28"
+      },
+      {
+        "label": "공연 스나이퍼 · #남규리 머리 넘기는 모습 대구 버스킹 행사",
+        "url": "https://www.youtube.com/watch?v=E6pTLV4tikU",
+        "publishedDate": "2026-07-08"
+      },
+      {
+        "label": "공연 스나이퍼 · 아쉽죠? 그러니깐 콘서트에 오세요 #남규리",
+        "url": "https://www.youtube.com/watch?v=IGqdKAGLQ-4",
+        "publishedDate": "2026-06-30"
+      },
+      {
+        "label": "공연 스나이퍼 · #남규리 실물 본 후기 : 진짜 인형처럼 생김",
+        "url": "https://www.youtube.com/watch?v=KplDo3Kzack",
+        "publishedDate": "2026-06-28"
+      },
+      {
+        "label": "공연 스나이퍼 · 물 마시고 팬 반겨주는 #남규리",
+        "url": "https://www.youtube.com/watch?v=NX7SQj3TcPU",
+        "publishedDate": "2026-06-29"
+      },
+      {
+        "label": "공연 스나이퍼 · 미모 재정비중인 #남규리 대구 룰리커피 가창점 버스킹 직캠",
+        "url": "https://www.youtube.com/watch?v=smVjwUFIRNc",
+        "publishedDate": "2026-06-29"
       }
     ],
     "status": "available",
@@ -35834,7 +35802,7 @@
     "id": "20200307-seeya-phone-reaction",
     "date": "2020-03-07",
     "addedAt": "2026-09-20",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-20",
     "title": "씨야 · 씨야폰 공개 현장",
     "program": "씨야폰 공개 현장",
     "type": "interview",
@@ -35857,9 +35825,8 @@
         "url": "https://www.fnnews.com/news/200706210914441728"
       },
       {
-        "label": "한국경제 · LG텔레콤 씨야폰 한정 제작·경품 안내",
-        "url": "https://www.hankyung.com/article/2007062191081",
-        "publishedDate": "2007-06-21"
+        "label": "중앙일보 · 씨야폰 사진과 한정 제작·경품 안내",
+        "url": "https://www.joongang.co.kr/article/2768110"
       }
     ],
     "status": "available",
@@ -44857,7 +44824,7 @@
     "date": "2011-03-08",
     "addedAt": "2026-09-12",
     "title": "남규리 · 49일 제작발표회 촬영 경험",
-    "program": "한국경제",
+    "program": "조이뉴스24",
     "type": "news",
     "members": [
       "남규리"
@@ -44866,15 +44833,10 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2011030841697"
+      "label": "조이뉴스24 · 49일 제작발표회 촬영 일화",
+      "url": "https://www.joynews24.com/view/555476"
     },
-    "additionalSources": [
-      {
-        "label": "조이뉴스24 · 49일 제작발표회 촬영 일화",
-        "url": "https://www.joynews24.com/view/555476"
-      }
-    ],
+    "additionalSources": [],
     "status": "available",
     "tags": [
       "기사",
@@ -44882,14 +44844,15 @@
     ],
     "note": "제작발표회에서 밝힌 배역과 촬영 경험에 관한 기사.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v485-news-0d3e4e5f34c9",
     "date": "2011-03-08",
     "addedAt": "2026-09-12",
     "title": "남규리 · 첫 미니시리즈 도전과 촬영 준비",
-    "program": "한국경제",
+    "program": "스타뉴스",
     "type": "news",
     "members": [
       "남규리"
@@ -44898,10 +44861,16 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2011030846537"
+      "label": "스타뉴스 · 49일 제작발표회와 첫 미니시리즈 출연 소감",
+      "url": "https://www.starnewskorea.com/broadcast-drama/2011/03/08/2011030814131684332",
+      "publishedDate": "2011-03-08"
     },
     "additionalSources": [
+      {
+        "label": "픽콘 · 49일 제작발표회 현장 영상",
+        "url": "https://www.youtube.com/watch?v=5ZmBpIqPWMU",
+        "publishedDate": "2011-03-09"
+      },
       {
         "label": "스포츠조선 · 49일 촬영 준비 현장 취재 (3월 13일)",
         "url": "https://www.chosun.com/site/data/html_dir/2011/03/13/2011031300619.html"
@@ -44912,9 +44881,10 @@
       "기사",
       "드라마"
     ],
-    "note": "빠른 촬영 일정과 연기 준비에 관해 밝힌 제작발표회 발언.",
+    "note": "3월 8일 SBS 드라마 《49일》 제작발표회에서 남규리가 첫 미니시리즈 출연 소감과 촬영 경험을 전했습니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v482-event-011",
@@ -44983,7 +44953,7 @@
     "date": "2011-03-03",
     "addedAt": "2026-09-12",
     "title": "남규리 · 49일 극중 약혼식 사진",
-    "program": "한국경제",
+    "program": "조이뉴스24",
     "type": "news",
     "members": [
       "남규리"
@@ -44992,15 +44962,10 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2011030382167"
+      "label": "조이뉴스24 · 49일 남규리·배수빈 약혼식 촬영 사진",
+      "url": "https://www.joynews24.com/view/554078"
     },
-    "additionalSources": [
-      {
-        "label": "조이뉴스24 · 49일 남규리·배수빈 약혼식 촬영 사진",
-        "url": "https://www.joynews24.com/view/554078"
-      }
-    ],
+    "additionalSources": [],
     "status": "available",
     "tags": [
       "기사",
@@ -45008,7 +44973,8 @@
     ],
     "note": "드라마 속 약혼식 장면의 촬영 사진을 공개한 기사. 실제 약혼이 아닙니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v485-news-93271c43a461",
@@ -47386,15 +47352,16 @@
     },
     "additionalSources": [
       {
-        "label": "방송·공연 기록",
-        "url": "https://www.hankyung.com/article/2009111260297"
+        "label": "bnt뉴스 · 오~굿! 콘서트 현장과 씨야 출연",
+        "url": "https://www.bntnews.co.kr/article/view/bnt200911120082"
       }
     ],
     "status": "documented",
     "tags": [
       "공연"
     ],
-    "note": "잠실실내체육관에서 김연지·이보람·수미가 함께한 공연입니다."
+    "note": "잠실실내체육관에서 김연지·이보람·수미가 함께한 공연입니다.",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v485-news-13b0a938d199",
@@ -49083,7 +49050,7 @@
     "id": "20081226-gyuri-musicbank-buttons",
     "date": "2008-12-26",
     "addedAt": "2026-09-20",
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "title": "남규리 · 뮤직뱅크 연말결산 · Buttons 합동 무대",
     "program": "KBS 뮤직뱅크 · 2008 연말결산",
     "type": "music-show",
@@ -49106,8 +49073,9 @@
         "url": "https://www.starnewskorea.com/broadcast-drama/2008/12/27/2008122709375746668"
       },
       {
-        "label": "한국경제 · 합동 무대 방송 보도",
-        "url": "https://www.hankyung.com/article/2008122750107"
+        "label": "OSEN · 뮤직뱅크 푸시캣 돌스 합동 무대 예고",
+        "url": "https://www.osen.co.kr/article/G0812250022",
+        "publishedDate": "2008-12-25"
       }
     ],
     "status": "available",
@@ -49159,7 +49127,7 @@
     "date": "2008-12-17",
     "addedAt": "2026-09-12",
     "title": "Color Pink · KTF도시락 연간 음원 9위 보도",
-    "program": "한국경제",
+    "program": "스타뉴스",
     "type": "news",
     "members": [
       "남규리",
@@ -49177,8 +49145,8 @@
     },
     "additionalSources": [
       {
-        "label": "기사 읽기 · 한국경제",
-        "url": "https://www.hankyung.com/article/2008121721961"
+        "label": "스타뉴스 · 2008년 도시락 음원 순위와 블루문 9위",
+        "url": "https://www.starnewskorea.com/music/2008/12/17/2008121710492058144"
       }
     ],
     "status": "available",
@@ -49187,7 +49155,8 @@
     ],
     "note": "KTF도시락이 발표한 2008년 음원 랭킹에서 Blue Moon 9위. 해당 서비스 집계이며 모든 음원사이트를 합친 순위가 아닙니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "20081211-seeya-radio-simta",
@@ -50236,7 +50205,7 @@
     "date": "2008-09-24",
     "addedAt": "2026-09-12",
     "title": "씨야 · 3집 Hot Girl 티저 공개 예고",
-    "program": "한국경제",
+    "program": "매일경제",
     "type": "news",
     "members": [
       "남규리",
@@ -50249,22 +50218,18 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2008092481317"
+      "label": "매일경제 · 씨야 3집 티저 공개 예고",
+      "url": "https://www.mk.co.kr/news/culture/4489868"
     },
-    "additionalSources": [
-      {
-        "label": "매일경제 · 씨야 3집 티저 공개 예고",
-        "url": "https://www.mk.co.kr/news/culture/4489868"
-      }
-    ],
+    "additionalSources": [],
     "status": "available",
     "tags": [
       "기사"
     ],
     "note": "3집 티저와 컴백을 예고한 기사입니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v485-news-5de7b1a98b24",
@@ -51658,8 +51623,8 @@
     "awardCategory": "본상",
     "additionalSources": [
       {
-        "label": "한국경제",
-        "url": "https://www.hankyung.com/article/2008013113707"
+        "label": "스타뉴스 · 제17회 서울가요대상 본상 수상 명단",
+        "url": "https://www.starnewskorea.com/music/2008/01/31/2008013118065285361"
       },
       {
         "label": "씨야박물관 · 팬 보관 영상",
@@ -51682,7 +51647,7 @@
         "publishedDate": "2023-02-04"
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v482-event-005",
@@ -52403,7 +52368,7 @@
     "date": "2007-12-23",
     "addedAt": "2026-09-12",
     "title": "씨야 · KBS 연예대상 단체 무대 사진",
-    "program": "한국경제",
+    "program": "조이뉴스24",
     "type": "news",
     "members": [
       "남규리",
@@ -52414,8 +52379,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2007122301467"
+      "label": "조이뉴스24 · KBS 연예대상 씨야 축하 무대 단체 사진",
+      "url": "https://www.joynews24.com/view/302911"
     },
     "additionalSources": [
       {
@@ -52428,9 +52393,10 @@
       "기사",
       "현장 사진"
     ],
-    "note": "12월 22일 시상식 특별 무대를 담은 한국경제 사진.",
+    "note": "12월 22일 KBS 연예대상에서 축하 무대를 선보인 씨야의 단체 사진입니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v482-event-004",
@@ -55013,7 +54979,7 @@
     "date": "2007-06-12",
     "addedAt": "2026-09-12",
     "title": "씨야 · 사랑의 인사 음원 유통 성과 보도",
-    "program": "한국경제",
+    "program": "뉴스핌",
     "type": "news",
     "members": [
       "남규리",
@@ -55026,15 +54992,10 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "기사 읽기 · 한국경제",
-      "url": "https://www.hankyung.com/article/2007061267197"
+      "label": "뉴스핌 · 씨야 2집 온라인·모바일 음원 유통 성과",
+      "url": "https://www.newspim.com/news/view/20070612000208"
     },
-    "additionalSources": [
-      {
-        "label": "뉴스핌 · 다날의 씨야 2집 음원 유통 성과",
-        "url": "https://www.newspim.com/news/view/20070612000208"
-      }
-    ],
+    "additionalSources": [],
     "status": "available",
     "tags": [
       "기사",
@@ -55042,7 +55003,8 @@
     ],
     "note": "다날이 전한 온라인·모바일 유통 성과를 소개합니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-20"
   },
   {
     "id": "v485-news-d1df1c0baf76",
