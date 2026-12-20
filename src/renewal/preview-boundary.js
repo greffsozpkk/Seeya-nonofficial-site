@@ -16,6 +16,8 @@ const pages={
  '/today/':'/renewal/test/today/'
 };
 function links(source){
+ // Static record pages only exist on the public site. In previews, open the archive detail dialog.
+ source=source.replace(/href="\/archive\/record\/([^/"?#]+)\/"/g,'href="/archive/?record=$1"');
  return source.replace(/(["'`])\/(?:passport\/test|diary|archive|map|calendar|music|radio|about|game\/test|game|fan-letters)\//g,(match,quote,offset)=>{
   // Read-only data endpoints are shared; only page navigation enters the preview.
   const tail=source.slice(offset+match.length);

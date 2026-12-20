@@ -82,17 +82,18 @@ function page(file){
  const description=clean(html.match(/<meta name="description" content="([^"]*)"/)?.[1]||'씨야 아카이브');
  let desc=clean(main.match(/<p class="sa-lede"[^>]*>([\s\S]*?)<\/p>/)?.[1]||'')||description;
  let title=h+' | '+(/^\/game\/[^/]+\/$/.test(url)?'SEEYA PLAY':'씨야 아카이브'),image,alt;
+ if(url==='/'||url==='/history/'){
+  html=html.replace(/href="\/archive\/\?record=([^"&]+)"/g,(_,id)=>{
+   const record=rows.find(r=>r.id===decodeURIComponent(id));
+   if(!record)throw Error('Missing record '+id+' on '+url);
+   return 'href="'+recordPath(record)+'"';
+  });
+ }
  const theme=require('../../src/renewal/theme/meta.json')[file];
  if(theme){
   title=theme.shareTitle;desc=theme.description;alt=theme.alt;
   image=root+'/og/theme.jpg?v='+hash(fs.readFileSync('og/theme.jpg'));
  }else if(url==='/'){
-  // Only published home cards have corresponding static preview endpoints.
-  html=html.replace(/href="\/archive\/\?record=([^"&]+)"/g,(_,id)=>{
-   const record=rows.find(r=>r.id===decodeURIComponent(id));
-   if(!record)throw Error('Missing home record '+id);
-   return 'href="'+recordPath(record)+'"';
-  });
   desc=description;title='씨야 SeeYa 팬 아카이브 | SEEYA ARCHIVE';
   const summary='기록 '+visible.length.toLocaleString('ko-KR')+'개 · 일정 · 라디오 · 팬 놀이터';
   image=add({kind:'home',out:'og/home.jpg',desc:summary,image:chars});

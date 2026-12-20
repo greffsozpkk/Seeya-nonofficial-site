@@ -4,6 +4,11 @@ const root=path.resolve(__dirname,'..');process.chdir(root);
 const B=require('../src/renewal/preview-boundary');
 assert.equal(B.links('href="https://example.org/archive/a"'),'href="https://example.org/archive/a"');
 assert.equal(B.links(B.links('href="/archive/concerts/the-fan-2026/"')),'href="/renewal/test/archive/concerts/the-fan-2026/"');
+const detail='href="/renewal/test/archive/?record=v482-event-011"';
+assert.equal(B.links('href="/archive/record/v482-event-011/"'),detail);
+assert.equal(B.links(detail),detail);
+const external='href="https://seeya-fanpage.com/archive/record/v482-event-011/"';
+assert.equal(B.links(external),external);
 // Data requests keep the shared endpoint while page links enter the preview.
 for(const url of ['/game/my-concert/catalog.json','/game/worldcup/catalog.json?v=1','/archive/records.json']){
  assert.equal(B.links(`fetch('${url}')`),`fetch('${url}')`);
@@ -29,6 +34,15 @@ assert.equal(values.get('seeya-renewal-passport-v1'),'OLD_PREVIEW_SENTINEL');
 assert(!values.has('seeya-renewal-passport-play-auto-v1'));
 const keys="seeya-passport-v1 seeya-diary-image-draft-v1 seeya-radio-v1 'seeya-my-concert-test-v1' 'seeya-our-stage-public-v1' 'seeya-worldcup-v1'";
 assert.equal(B.storage(keys),keys);
+// A valid archive URL must also select the correct record in the preview payload.
+const previewHistory=fs.readFileSync('renewal/test/history/index.html','utf8');
+const archive=JSON.parse(fs.readFileSync('renewal/test/archive/index.html','utf8').match(/id="renewal-page-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+const available=new Set((archive.details||archive.rows).map(r=>r.id));
+const expected=[...require('../src/renewal/pages').history().matchAll(/href="\/archive\/record\/([^/]+)\/"/g)].map(m=>decodeURIComponent(m[1]));
+const actual=[...previewHistory.matchAll(/href="\/renewal\/test\/archive\/\?record=([^"&]+)"/g)].map(m=>decodeURIComponent(m[1]));
+assert(expected.length>0);
+assert.deepEqual(actual,expected);
+for(const id of actual)assert(available.has(id),'Missing preview detail '+id);
 // Every static preview destination and quoted dynamic directory must resolve.
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}
 const htmls=['home/test/index.html',...files('renewal/test').filter(f=>f.endsWith('.html'))];
