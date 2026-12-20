@@ -1,12 +1,13 @@
 'use strict';
 const G=require('../shared/updown');
+const Passport=require('./play-passport');
 const app=document.getElementById('updownApp');
 const modal=document.getElementById('updownExport');
 const KEY='seeya-updown-best-v1';
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const number=n=>n.toLocaleString('ko-KR');
 const date=s=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(s));
-let data,mode='all',game,best={},storageOK=true,imageUrl;
+let playId,data,mode='all',game,best={},storageOK=true,imageUrl;
 try{const saved=JSON.parse(localStorage.getItem(KEY)||'{}');for(const k of Object.keys(G.MODES))if(Number.isSafeInteger(saved?.[k])&&saved[k]>=0)best[k]=saved[k];}catch(_){storageOK=false;}
 function saveBest(){if(game.score>(best[mode]||0)){best[mode]=game.score;try{localStorage.setItem(KEY,JSON.stringify(best));}catch(_){storageOK=false;}}}
 function pool(){return G.poolFor(data.videos,mode);}
@@ -19,7 +20,8 @@ function welcome(){
  const featured=data.videos.filter(v=>v.category==='music').slice(0,3);
  render(`<header class="ud-heading"><p class="eye">SEEYA · UP & DOWN</p><h1>씨야 조회수 업다운</h1><p>어느 영상이 더 많이 재생됐을까요?<br>익숙한 노래도, 의외의 무대도. 나의 감으로 골라보세요.</p></header>
  <div class="ud-welcome"><div class="ud-art" aria-hidden="true"><div class="ud-art-label">MORE <span>OR</span> LESS</div><div class="ud-filmstrip">${featured.map(v=>`<figure><img src="${thumb(v)}" alt=""><figcaption>${E(v.title)}</figcaption></figure>`).join('')}</div><p>얼마나 많이 봤을까,<br><strong>얼마나 오래 기억할까.</strong></p></div>
- <div class="ud-start"><span class="ud-pill">조회수로 만나는 씨야</span><h2>나의 감은 몇 번까지<br>맞을까요?</h2><p>비교 영상의 조회수가 기준보다 많은지, 적은지 골라주세요.<br>맞히면 다음 영상으로 이어집니다.</p><fieldset><legend>영상 범위</legend><div class="ud-modes">${choices}</div></fieldset><div class="ud-best">이 범위의 내 최고 기록 <strong>${best[mode]||0} 연속 정답</strong></div><button class="ud-primary ud-start-button" data-action="start" ${expired()?'disabled':''}>${expired()?'조회수 갱신이 필요해요':'도전 시작하기'}</button><p class="ud-small">매번 새로운 순서 · 새 후보는 중복 없이 등장<br>조회수가 같으면 어느 쪽을 골라도 정답이에요.</p></div></div>${stamp()}${expired()?'<p class="ud-warning" role="status">확인한 지 30일이 지난 데이터입니다. 새 조회수로 갱신한 뒤 플레이할 수 있어요.</p>':''}${!storageOK?'<p class="ud-warning">브라우저 저장소를 사용할 수 없어 최고 기록은 이번 접속 동안만 유지됩니다.</p>':''}`);
+ <div class="ud-start"><span class="ud-pill">조회수로 만나는 씨야</span><h2>나의 감은 몇 번까지<br>맞을까요?</h2><p>비교 영상의 조회수가 기준보다 많은지, 적은지 골라주세요.<br>맞히면 다음 영상으로 이어집니다.</p><fieldset><legend>영상 범위</legend><div class="ud-modes">${choices}</div></fieldset><div class="ud-best">이 범위의 내 최고 기록 <strong>${best[mode]||0} 연속 정답</strong></div><button class="ud-primary ud-start-button" data-action="start" ${expired()?'disabled':''}>${expired()?'조회수 갱신이 필요해요':'도전 시작하기'}</button><p class="ud-small">매번 새로운 순서 · 새 후보는 중복 없이 등장<br>조회수가 같으면 어느 쪽을 골라도 정답이에요.</p></div></div>${stamp()}${expired()?'<p class="ud-warning" role="status">확인한 지 30일이 지난 데이터입니다. 새 조회수로 갱신한 뒤 플레이할 수 있어요.</p>':''}${!storageOK?'<p class="ud-warning">브라우저 저장소를 사용할 수 없어 최고 기록은 이번 접속 동안만 유지됩니다.</p>':''}<details class="ud-diary"><summary>다이어리 자동 저장</summary><div data-ud-diary></div></details>`);
+ Passport.mount(app.querySelector('[data-ud-diary]'),null,{game:'updown',mode});
 }
 function playVideo(button){
  const id=button.dataset.play;
@@ -62,7 +64,9 @@ function round(focus){
 function titleForScore(){return game.score>=20?'조회수 감별사':game.score>=10?'무대 탐정':game.score>=5?'씨야 감각 충전 완료':'다음엔 더 멀리!';}
 function result(){
  saveBest();const complete=game.score===game.deck.length-1;
- render(`<section class="ud-result"><p class="eye">SEEYA · UP & DOWN</p><h1 tabindex="-1">${complete?'모든 영상을 맞혔어요!':titleForScore()}</h1><p class="ud-result-caption">나의 연속 정답 기록</p><div class="ud-result-score">${game.score}<span>개</span></div><p>${G.MODES[mode]} · 내 최고 기록 ${best[mode]||0}개</p><div class="ud-actions"><button class="ud-primary" data-action="start">다시 도전하기</button><button data-action="export">결과 이미지 저장</button><button data-action="home">영상 범위 바꾸기</button></div>${!storageOK?'<p class="ud-warning">최고 기록을 브라우저에 저장하지 못했어요. 결과 이미지로 남겨 주세요.</p>':''}<details><summary>이번에 만난 영상 ${game.history.length}쌍</summary><ol class="ud-history">${game.history.map(h=>{const a=data.videos.find(v=>v.youtubeId===h.left),b=data.videos.find(v=>v.youtubeId===h.right);return `<li><span class="${h.correct?'ud-correct':'ud-wrong'}">${h.correct?'정답':'오답'}</span><div><a href="https://www.youtube.com/watch?v=${a.youtubeId}" target="_blank" rel="noopener noreferrer">${E(a.videoTitle)}</a><small>${E(a.channel)} · ${number(a.viewCount)}회</small><span class="ud-history-vs">VS</span><a href="https://www.youtube.com/watch?v=${b.youtubeId}" target="_blank" rel="noopener noreferrer">${E(b.videoTitle)}</a><small>${E(b.channel)} · ${number(b.viewCount)}회</small></div></li>`;}).join('')}</ol></details>${stamp()}</section>`,'h1');
+ render(`<section class="ud-result"><p class="eye">SEEYA · UP & DOWN</p><h1 tabindex="-1">${complete?'모든 영상을 맞혔어요!':titleForScore()}</h1><p class="ud-result-caption">나의 연속 정답 기록</p><div class="ud-result-score">${game.score}<span>개</span></div><p>${G.MODES[mode]} · 내 최고 기록 ${best[mode]||0}개</p><div class="ud-actions"><button class="ud-primary" data-action="start">다시 도전하기</button><button data-action="export">결과 이미지 저장</button><button data-action="home">영상 범위 바꾸기</button></div><div data-ud-diary></div>${!storageOK?'<p class="ud-warning">최고 기록을 브라우저에 저장하지 못했어요. 결과 이미지로 남겨 주세요.</p>':''}<details><summary>이번에 만난 영상 ${game.history.length}쌍</summary><ol class="ud-history">${game.history.map(h=>{const a=data.videos.find(v=>v.youtubeId===h.left),b=data.videos.find(v=>v.youtubeId===h.right);return `<li><span class="${h.correct?'ud-correct':'ud-wrong'}">${h.correct?'정답':'오답'}</span><div><a href="https://www.youtube.com/watch?v=${a.youtubeId}" target="_blank" rel="noopener noreferrer">${E(a.videoTitle)}</a><small>${E(a.channel)} · ${number(a.viewCount)}회</small><span class="ud-history-vs">VS</span><a href="https://www.youtube.com/watch?v=${b.youtubeId}" target="_blank" rel="noopener noreferrer">${E(b.videoTitle)}</a><small>${E(b.channel)} · ${number(b.viewCount)}회</small></div></li>`;}).join('')}</ol></details>${stamp()}</section>`,'h1');
+ const entry=G.diaryResult(game,mode);
+ if(entry)Passport.mount(app.querySelector('[data-ud-diary]'),Passport.result(playId,entry.details),{manualOnly:entry.manualOnly});
 }
 async function exportImage(){
  const button=app.querySelector('[data-action="export"]');button.disabled=true;
@@ -84,7 +88,7 @@ app.addEventListener('click',event=>{
  const choice=event.target.closest('[data-choice]');if(choice&&game){if(G.answer(game,choice.dataset.choice)){saveBest();round('#udFeedback');}return;}
  const action=event.target.closest('[data-action]')?.dataset.action;
  if(action==='stop'){stopVideo(true);return;}
- if(action==='start'){if(expired()){load();return;}game=G.createGame(pool());round();app.scrollIntoView({behavior:'smooth',block:'start'});}
+ if(action==='start'){if(expired()){load();return;}playId=crypto.randomUUID();game=G.createGame(pool());round();app.scrollIntoView({behavior:'smooth',block:'start'});}
  if(action==='next'&&game){G.advance(game)?round():result();}
  if(action==='home')welcome();
  if(action==='finish'&&game){game.phase='finished';result();}

@@ -30,4 +30,12 @@ function advance(game) {
  if(!game.correct||game.index===game.deck.length-1){game.phase='finished';return false;}
  game.index++;game.phase='question';game.correct=null;return true;
 }
-module.exports={MODES,validVideo,poolFor,createGame,pair,answer,advance};
+function diaryResult(game,mode) {
+ if(game.phase!=='finished'||!game.history.length)return null;
+ const last=game.history[game.history.length-1];
+ return {
+  details:{game:'updown',mode:MODES[mode],correct:game.score,total:game.history.length},
+  manualOnly:last.correct&&game.history.length<game.deck.length-1
+ };
+}
+module.exports={MODES,diaryResult,validVideo,poolFor,createGame,pair,answer,advance};
