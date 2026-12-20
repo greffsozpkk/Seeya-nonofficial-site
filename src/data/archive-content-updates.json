@@ -20312,5 +20312,398 @@
         }
       }
     ]
+  },
+  {
+    "id": "archive-2026-12-20-gyulmung75-six-havy",
+    "checkedAt": "2026-12-20",
+    "additions": [
+      {
+        "id": "20261219-boram-immortal-six-queens",
+        "date": "2026-12-19",
+        "addedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "title": "이보람 · 불후의 명곡 「식스 퀸즈」 It’s Raining Men",
+        "program": "KBS2 · 불후의 명곡 785회",
+        "type": "music-show",
+        "members": [
+          "이보람"
+        ],
+        "songs": [
+          "It’s Raining Men"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "KBS 레전드 케이팝 · 식스 퀸즈 무대 방송본",
+          "url": "https://www.youtube.com/watch?v=SctCYTtwUp8",
+          "publishedDate": "2026-12-19"
+        },
+        "additionalSources": [
+          {
+            "label": "KBS 레전드 케이팝 · 식스 퀸즈 공식 직캠",
+            "url": "https://www.youtube.com/watch?v=3V08q_TRwug",
+            "publishedDate": "2026-12-19"
+          },
+          {
+            "label": "KBS 레전드 케이팝 · 식스 퀸즈 대기실 토크",
+            "url": "https://www.youtube.com/watch?v=ObauVAw1vfs",
+            "publishedDate": "2026-12-19"
+          },
+          {
+            "label": "불후의 명곡 공식 인스타그램 · 식스 퀸즈 무대 미리 보기",
+            "url": "https://www.instagram.com/p/DhC1-vVN0LL/"
+          },
+          {
+            "label": "아이즈 · 조수미 특집 1부 출연진과 선곡",
+            "url": "https://www.ize.co.kr/news/articleView.html?idxno=83744",
+            "publishedDate": "2026-12-20"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "broadcast",
+        "eventState": "completed",
+        "tags": [
+          "2026",
+          "불후의 명곡",
+          "식스 퀸즈",
+          "라이브"
+        ],
+        "calendar": {
+          "enabled": true,
+          "time": "18:05",
+          "timeLabel": "방송 시작",
+          "sequence": 0
+        },
+        "note": "조수미 세계 무대 데뷔 40주년 특집 1부의 첫 무대입니다. 뮤지컬 「식스」의 손승연·김지우·이보람·최현선·효정·유주혜가 식스 퀸즈로 함께했습니다. 11월 23일 녹화해 12월 19일 방송했습니다.",
+        "publishedDate": "2026-12-19",
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=SctCYTtwUp8"
+        }
+      },
+      {
+        "id": "20261220-seeya-ent-news",
+        "date": "2026-12-20",
+        "addedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "title": "씨야 · 씨야엔터테인먼트 「아무말대잔치 믿거나말거나 씨야뉴스」",
+        "program": "(주)씨야엔터",
+        "type": "official",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SEEYA Official · 아무말대잔치 믿거나말거나 씨야뉴스",
+          "url": "https://www.youtube.com/watch?v=CrXWRvSuEHI",
+          "publishedDate": "2026-12-20"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "tags": [
+          "2026",
+          "씨야엔터",
+          "THE FAN"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "씨야 공식 채널에서 공개한 씨야엔터 시리즈의 네 번째 영상입니다. 긴급 주주 총회에 이어 세 멤버가 뉴스 형식으로 이야기를 전합니다.",
+        "publishedDate": "2026-12-20",
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=CrXWRvSuEHI"
+        }
+      },
+      {
+        "id": "20261220-gyuri-havy-christmas",
+        "date": "2026-12-20",
+        "addedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "title": "남규리·김용준 · 하비 드라이브앤라이브 크리스마스 특집",
+        "program": "하비 · 드라이브앤라이브",
+        "type": "video",
+        "members": [
+          "남규리"
+        ],
+        "songs": [
+          "사랑의 인사",
+          "라라라",
+          "첫눈이 뭐길래",
+          "Must Have Love"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "하비 Havy · 크리스마스에 온 선물 · 남규리와 김용준",
+          "url": "https://www.youtube.com/watch?v=88nFFnC2bvM",
+          "publishedDate": "2026-12-20"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "tags": [
+          "2026",
+          "라이브",
+          "크리스마스"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "압구정로데오 부엉이산장에서 촬영한 깜짝 라이브입니다. 남규리는 「사랑의 인사」와 「첫눈이 뭐길래」를 불렀고 김용준과 「라라라」, 「Must Have Love」를 함께 불렀습니다. 날짜는 영상 공개일입니다.",
+        "publishedDate": "2026-12-20",
+        "venue": "부엉이산장 압구정로데오",
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=88nFFnC2bvM"
+        }
+      },
+      {
+        "id": "20261220-boram-six-support",
+        "date": "2026-12-20",
+        "addedAt": "2026-12-20",
+        "updatedAt": "2026-12-20",
+        "title": "이보람 · 식스 의류·음료 서포트 감사 인사",
+        "program": "이보람 공식 인스타그램",
+        "type": "official",
+        "members": [
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "이보람 공식 인스타그램 · 식스 서포트 감사 인사",
+          "url": "https://www.instagram.com/p/DhKy0c6k8H3/",
+          "publishedDate": "2026-12-20"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "published",
+        "eventState": "completed",
+        "tags": [
+          "2026",
+          "식스 더 뮤지컬"
+        ],
+        "calendar": {
+          "enabled": false
+        },
+        "note": "뮤지컬 「식스」에 출연 중인 이보람이 팬들이 선물한 바지와 음료에 감사 인사를 전했습니다.",
+        "publishedDate": "2026-12-20"
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261220-gyuri-gyulmung-schedule",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리의 MMA 도전과 세 선수의 지도",
+            "url": "https://sports.khan.co.kr/article/202612201258003",
+            "publishedDate": "2026-12-20"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
+          "expected": {
+            "title": "남규리 · 귤멍 새 영상 공개 예정",
+            "source": {
+              "label": "남규리의 귤멍 공식 유튜브",
+              "url": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+            },
+            "status": "documented",
+            "eventState": "scheduled",
+            "dateBasis": "broadcast",
+            "tags": [
+              "2026",
+              "예정",
+              "정기 공개"
+            ],
+            "note": "매주 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 주세요.",
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "10:00",
+              "timeLabel": "매주 일요일 · 정기 공개"
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
+              "notice": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+            }
+          },
+          "values": {
+            "title": "남규리 · 귤멍 EP.75 남타리나 MMA 파이터 도전기",
+            "source": {
+              "label": "남규리의 귤멍 · EP.75 남타리나 MMA 파이터 도전기",
+              "url": "https://www.youtube.com/watch?v=Jl-jbPsxK4Y",
+              "publishedDate": "2026-12-20"
+            },
+            "status": "available",
+            "eventState": "completed",
+            "dateBasis": "video-published",
+            "publishedDate": "2026-12-20",
+            "tags": [
+              "2026",
+              "귤멍",
+              "MMA"
+            ],
+            "venue": "MOB 체육관",
+            "note": "추성훈의 은퇴 경기를 관람한 남규리가 MOB 체육관에서 김소율·박보현·이보배 선수에게 종합격투기를 배웠습니다. 링네임은 철권 캐릭터 카타리나에서 따온 ‘남타리나’입니다. 12월 20일 오전 10시에 공개된 26분 9초 영상입니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "10:00",
+              "timeLabel": "영상 공개 시각",
+              "sequence": 1
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=Jl-jbPsxK4Y"
+            }
+          }
+        }
+      },
+      {
+        "id": "20261123-boram-immortal-sumi-recording",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://kbsticket.kbs.co.kr/requestnew/list.do?m_seq=114",
+          "expected": {
+            "note": "11월 23일 KBS 신관 공개홀에서 진행한 조수미 데뷔 40주년 특집 녹화 일정입니다. 이보람은 손승연·효정·김지우·최현선·유주혜와 함께 식스 팀으로 출연이 공지됐습니다.\n12월 12일 공개된 영상은 특집 1부 예고편입니다. 식스 팀 무대의 본방송 날짜는 별도 확인이 필요합니다.",
+            "songs": []
+          },
+          "values": {
+            "note": "11월 23일 KBS 신관 공개홀에서 진행한 조수미 데뷔 40주년 특집 녹화 일정입니다. 이보람은 손승연·효정·김지우·최현선·유주혜와 함께 식스 팀으로 출연이 공지됐습니다.\n식스 퀸즈의 「It’s Raining Men」 무대는 12월 19일 KBS2 「불후의 명곡」 785회에서 방송됐습니다.",
+            "songs": [
+              "It’s Raining Men"
+            ]
+          }
+        }
+      },
+      {
+        "id": "20261213-gyuri-gyulmung-schedule",
+        "sources": [
+          {
+            "label": "아시아뉴스통신 · 귤멍 74회 챌린지 출연진과 촬영 이야기",
+            "url": "https://m.anewsa.com/article_sub3.php?number=3227670",
+            "publishedDate": "2026-12-14"
+          },
+          {
+            "label": "남규리의 귤멍 · 이진성과 함께한 이람보 이야기 · 공식 쇼츠",
+            "url": "https://www.youtube.com/watch?v=jcsaj3O4h1Y",
+            "publishedDate": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "id": "20261223-yeonji-for-rest-osmanthus",
+        "sources": [
+          {
+            "label": "씨야 갤러리 · 팬들이 제안한 휴대폰 플래시 응원",
+            "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262169",
+            "publishedDate": "2026-12-20"
+          }
+        ],
+        "noteAppend": "씨야 갤러리 팬들이 신곡 「노래」를 부르는 동안 휴대폰 플래시를 켜는 응원을 제안했습니다. 팬들이 준비하는 자율 참여 이벤트입니다."
+      },
+      {
+        "id": "20261216-boram-six-2000",
+        "sources": [
+          {
+            "label": "람보사랑 · 12월 16일 첫 공연 커튼콜",
+            "url": "https://www.youtube.com/watch?v=iNnD5GUbXo4",
+            "publishedDate": "2026-12-16"
+          },
+          {
+            "label": "팬 촬영 · @nam_hee0928 · 첫 공연 커튼콜",
+            "url": "https://www.instagram.com/reel/DhKVYM5T6va/",
+            "publishedDate": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "20261219-boram-six-1700",
+        "sources": [
+          {
+            "label": "제리제이 Jerry.j · 오후 5시 공연 커튼콜 직캠",
+            "url": "https://www.youtube.com/watch?v=qmpJqMokMRc",
+            "publishedDate": "2026-12-19"
+          },
+          {
+            "label": "팬 촬영 · @nam_hee0928 · 오후 5시 공연 사진",
+            "url": "https://www.instagram.com/p/DhIJa6cE-1S/",
+            "publishedDate": "2026-12-19"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
+          "expected": {
+            "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.\n12월 19일 오후 5시 홍익대 대학로 아트센터 대극장 공연에 이보람이 제인 시모어 역으로 출연했습니다. 이날 커튼콜 영상도 함께 볼 수 있습니다."
+          },
+          "values": {
+            "note": "12월 19일 오후 5시 홍익대 대학로 아트센터 대극장 공연에 이보람이 제인 시모어 역으로 출연했습니다. 이날 커튼콜 영상도 함께 볼 수 있습니다.",
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=qmpJqMokMRc"
+            }
+          }
+        }
+      },
+      {
+        "id": "20261218-boram-moifin-live",
+        "sources": [
+          {
+            "label": "팬 촬영 · @cup_soohans · 여수 모이핀 라이브 하이라이트",
+            "url": "https://www.instagram.com/reel/DhKcSczxq_T/",
+            "publishedDate": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1800",
+        "sources": [
+          {
+            "label": "인다하우스 · 오후 6시 공연 네 곡 현장 영상",
+            "url": "https://www.youtube.com/watch?v=p3RNkVyiAqo",
+            "publishedDate": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
+        "sources": [
+          {
+            "label": "UNZENAMAY · 오후 7시 공연 현장 영상",
+            "url": "https://www.youtube.com/watch?v=6ISPb3NCLEI",
+            "publishedDate": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "id": "20261218-gyuri-gangnam-square-busking-clips",
+        "sources": [
+          {
+            "label": "강남구 · 강남아트 게릴라 콘서트 공식 안내",
+            "url": "https://www.youtube.com/watch?v=DZZFebaNR7g",
+            "publishedDate": "2026-12-14"
+          },
+          {
+            "label": "팬 촬영 · @seeyaho_gyul · 강남스퀘어 버스킹 현장 사진",
+            "url": "https://www.instagram.com/p/DhK8op9ktsA/",
+            "publishedDate": "2026-12-20"
+          },
+          {
+            "label": "팬 촬영 · @seeyaho_gyul · 강남스퀘어 무대 사진",
+            "url": "https://www.instagram.com/p/DhK1ih7kouj/",
+            "publishedDate": "2026-12-20"
+          }
+        ]
+      }
+    ]
   }
 ]

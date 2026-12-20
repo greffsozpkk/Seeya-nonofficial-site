@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 192,
-    "venues": 154,
+    "records": 194,
+    "venues": 156,
     "linked": 124,
-    "pending": 68,
+    "pending": 70,
     "unreviewed": 0
   },
   "rows": [
@@ -1482,6 +1482,14 @@
       "reason": "2026-11-27 SIX with LUSH 현장 영상 확인. 방문 지점의 공식 주소·좌표를 추가 확인한 뒤 지도에 연결합니다."
     },
     {
+      "recordId": "20261220-gyuri-gyulmung-schedule",
+      "title": "남규리 · 귤멍 EP.75 남타리나 MMA 파이터 도전기",
+      "venue": "MOB 체육관",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-20 귤멍 EP.75 공식 설명에서 촬영 장소를 확인했습니다. 실제 촬영 지점과 좌표를 대조한 뒤 연결합니다."
+    },
+    {
       "recordId": "20261129-gyuri-gyulmung72",
       "title": "남규리 · 귤멍 EP.72 영월 촌캉스",
       "venue": "영월 서부시장",
@@ -1686,6 +1694,14 @@
         "unkind-home-hannam"
       ],
       "status": "linked"
+    },
+    {
+      "recordId": "20261220-gyuri-havy-christmas",
+      "title": "남규리·김용준 · 하비 드라이브앤라이브 크리스마스 특집",
+      "venue": "부엉이산장 압구정로데오",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-20 하비 드라이브앤라이브 공식 설명에서 촬영 장소를 확인했습니다. 지점명과 좌표를 대조한 뒤 연결합니다."
     }
   ]
 }
