@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-20T11:11:43+00:00",
-  "expiresAt": "2027-01-19T11:11:43+00:00",
+  "snapshotAt": "2026-12-20T11:57:34+00:00",
+  "expiresAt": "2027-01-19T11:57:34+00:00",
   "source": "youtube-data-api",
-  "attempted": 1223,
-  "unavailable": 875,
+  "attempted": 1221,
+  "unavailable": 902,
   "videos": [
     {
       "youtubeId": "-Npm8czETkw",
@@ -16,10 +16,11 @@
       ],
       "videoTitle": "김연지의 'Tears' 터졌다! 손승연 보고 있나?! 끝까지 간다 26회",
       "channel": "JTBC Entertainment",
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
       "viewCount": 5435151,
       "durationSeconds": 177,
       "publishedAt": "2015-04-28T14:33:09Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "-ahH0aTmUDY",
@@ -32,25 +33,11 @@
       ],
       "videoTitle": "[보람씨야] 간만에 친구들이랑 성수 나들이 ☕️ | 일상 브이로그 VLOG",
       "channel": "보람씨야",
-      "viewCount": 27988,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 27987,
       "durationSeconds": 608,
       "publishedAt": "2026-10-21T11:00:07Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "-an9op6yAKA",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261209-gyuri-solo-release"
-      ],
-      "title": "[2026년 12월 9일 수요일] 남규리 신곡 '첫눈이 뭐길래' 공개 기념 인스타그램 라이브 방송 풀버전",
-      "category": "stage",
-      "videoTitle": "[2026년 12월 9일 수요일] 남규리 신곡 '첫눈이 뭐길래' 공개 기념 인스타그램 라이브 방송 풀버전",
-      "channel": "무릎팍타짱",
-      "viewCount": 23,
-      "durationSeconds": 2001,
-      "publishedAt": "2026-12-09T14:12:53Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "-cdNcji7uow",
@@ -63,10 +50,11 @@
       ],
       "videoTitle": "그 사람이 나를 사랑해요",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 1493820,
       "durationSeconds": 258,
       "publishedAt": "2016-11-05T00:50:07Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "-z0OzrD2lTw",
@@ -78,10 +66,11 @@
       ],
       "videoTitle": "미인 - 이기찬 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 222550,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 222553,
       "durationSeconds": 208,
       "publishedAt": "2024-08-15T04:00:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "05rfQa2tRYw",
@@ -94,10 +83,11 @@
       ],
       "videoTitle": "[보람씨야] 제주도 호캉스에 천지연폭포 산책까지!🌴(2부) [제주도 여행 브이로그/VLOG]",
       "channel": "보람씨야",
-      "viewCount": 6564,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 6563,
       "durationSeconds": 596,
       "publishedAt": "2026-08-05T11:00:07Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "06MOxzzMPvI",
@@ -111,10 +101,11 @@
       ],
       "videoTitle": "남규리 - 우리 사랑 그런 거 해요 Part.1 Official MV",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 261351,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 261362,
       "durationSeconds": 211,
       "publishedAt": "2026-09-06T09:00:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "0ROaJ2Rp9UU",
@@ -127,10 +118,11 @@
       ],
       "videoTitle": "결혼할까요",
       "channel": "SeeYa - Topic",
-      "viewCount": 7997256,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 7997260,
       "durationSeconds": 254,
       "publishedAt": "2016-11-05T00:52:47Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "0d6qNoyLVII",
@@ -142,25 +134,11 @@
       ],
       "videoTitle": "I wish",
       "channel": "SeeYa - Topic",
-      "viewCount": 104191,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 104198,
       "durationSeconds": 235,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "0enjr71ev6Y",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261213-gyuri-kbs-gagconcert"
-      ],
-      "title": "261209 개그콘서트 공개재판 게스트 남규리 출연인터뷰 🥰 #개그콘서트 #kbs",
-      "category": "content",
-      "videoTitle": "261209 개그콘서트 공개재판 게스트 남규리 출연인터뷰 🥰 #개그콘서트 #kbs",
-      "channel": "젤리젤리",
-      "viewCount": 1072,
-      "durationSeconds": 60,
-      "publishedAt": "2026-12-16T06:21:32Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "0vlBCQ2TqWQ",
@@ -172,10 +150,11 @@
       ],
       "videoTitle": "안 봐주는 서든장인 석훈 쌤과 게임 한 판 | 게임광규리 3화",
       "channel": "M드로메다 스튜디오",
+      "channelId": "UCxQXvvaqwA2NzPXs5775ogw",
       "viewCount": 694518,
       "durationSeconds": 1460,
       "publishedAt": "2023-06-27T09:30:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "171P24SS1hM",
@@ -188,10 +167,11 @@
       ],
       "videoTitle": "[보람씨야] (2부) 15년만에 씨야 완전체 음방투어 브이로그!! [일상 브이로그/VLOG]",
       "channel": "보람씨야",
-      "viewCount": 13939,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 13940,
       "durationSeconds": 608,
       "publishedAt": "2026-07-01T11:30:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "1dI5mnJvHv4",
@@ -204,10 +184,11 @@
       ],
       "videoTitle": "[#리플레이모차르트!] 시츠프로브 LIVE ♬ '난 예술가의 아내라' 김연지",
       "channel": "EMK MUSICAL",
-      "viewCount": 1001928,
+      "channelId": "UCf7dAuLcfkHLkYupK1jCegA",
+      "viewCount": 1001934,
       "durationSeconds": 282,
       "publishedAt": "2020-07-29T07:15:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "1hUfuaX9KHo",
@@ -219,10 +200,11 @@
       ],
       "videoTitle": "김연지의 '더는 참지 않아' ｜ 뮤지컬 마리앙투아네뜨 (Marie Antoinette) HOMECON LIVE",
       "channel": "뉴스1 연예TV",
+      "channelId": "UCW0gUNVr2NE4ujQnIXoAL7A",
       "viewCount": 6606,
       "durationSeconds": 117,
       "publishedAt": "2021-08-07T00:00:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "1zsvEKsRU3s",
@@ -234,25 +216,11 @@
       ],
       "videoTitle": "나 없이도",
       "channel": "SeeYa - Topic",
-      "viewCount": 643960,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 644016,
       "durationSeconds": 282,
       "publishedAt": "2020-02-24T09:05:20Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "22k49cHx0dI",
-      "artist": "남규리 · 김연지 · 이보람",
-      "sourceRefs": [
-        "archive:20261114-seeya-immortal-wax-broadcast"
-      ],
-      "title": "불후의 명곡 씨야(SEEYA) - 사랑하고 싶어 #씨야 #왁스 #사랑하고싶어 #비엔티엔 #라오스 #Patuxai",
-      "category": "stage",
-      "videoTitle": "불후의 명곡 씨야(SEEYA) - 사랑하고 싶어 #씨야 #왁스 #사랑하고싶어 #비엔티엔 #라오스 #Patuxai",
-      "channel": "황금소나무 뮤직카페 - Goldenpine Music Café",
-      "viewCount": 282,
-      "durationSeconds": 60,
-      "publishedAt": "2026-11-30T07:20:18Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "2923ZP17xVA",
@@ -264,10 +232,11 @@
       ],
       "videoTitle": "이별해보기",
       "channel": "SeeYa - Topic",
-      "viewCount": 178836,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 178807,
       "durationSeconds": 239,
       "publishedAt": "2016-11-11T00:53:33Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "2FBZ9Vib3Lw",
@@ -281,10 +250,11 @@
       ],
       "videoTitle": "Ep.61 남규리, 단발로 변신! 우리 사랑 그런 거 해요 😘 뮤직비디오 현장 비하인드",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 61001,
       "durationSeconds": 850,
       "publishedAt": "2026-09-06T01:00:03Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "2WyOq7IMEnc",
@@ -296,10 +266,11 @@
       ],
       "videoTitle": "처음 그 자리에",
       "channel": "Lee Boram - Topic",
-      "viewCount": 50803510,
+      "channelId": "UCO_OtqR33fYqev4XIZ69jvQ",
+      "viewCount": 50803522,
       "durationSeconds": 234,
       "publishedAt": "2023-03-06T08:46:54Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "31t-Ps4FHwk",
@@ -311,10 +282,11 @@
       ],
       "videoTitle": "【클린버전】 김연지 - 여인의 눈물 ❤미스트롯2 5화❤ TV CHOSUN 210114 방송",
       "channel": "미스&미스터트롯",
-      "viewCount": 2110670,
+      "channelId": "UCskIKQGpjI5sG2ZLtWLYSmw",
+      "viewCount": 2110645,
       "durationSeconds": 235,
       "publishedAt": "2021-01-15T11:27:09Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3352b3a2xk0",
@@ -326,10 +298,11 @@
       ],
       "videoTitle": "남규리, 카사바 캐다 부상... '상처보다 부족원 끼니 걱정' @정글의 법칙 173회 20150807",
       "channel": "SBS Entertainment",
-      "viewCount": 508811,
+      "channelId": "UCmjNKt6kITwaZTqvWuaSPLg",
+      "viewCount": 508810,
       "durationSeconds": 108,
       "publishedAt": "2015-08-07T16:32:50Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3AokMjrjDD4",
@@ -341,10 +314,11 @@
       ],
       "videoTitle": "접시꽃",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 880685,
       "durationSeconds": 232,
       "publishedAt": "2016-11-11T00:54:38Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3MlJembFD7s",
@@ -356,10 +330,11 @@
       ],
       "videoTitle": "Turn it up",
       "channel": "SeeYa - Topic",
-      "viewCount": 45747,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 45741,
       "durationSeconds": 223,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3aGZFjkZZsY",
@@ -371,10 +346,11 @@
       ],
       "videoTitle": "The Day",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 4113280,
       "durationSeconds": 240,
       "publishedAt": "2014-07-25T13:24:14Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3hGcIbMd_Lc",
@@ -388,10 +364,11 @@
       ],
       "videoTitle": "숙녀에게 (원곡 : 변진섭) - 송필근 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 850621,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 850582,
       "durationSeconds": 194,
       "publishedAt": "2025-08-13T09:52:11Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3kYf1N-mixE",
@@ -403,10 +380,11 @@
       ],
       "videoTitle": "남규리 - 가슴앓이 (Love, Unspoken) Official Audio",
       "channel": "남규리 Nam Gyu Ri",
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
       "viewCount": 1175,
       "durationSeconds": 199,
       "publishedAt": "2025-11-19T03:13:29Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3nubA6ONSWk",
@@ -418,10 +396,11 @@
       ],
       "videoTitle": "[리허설 풀캠] 레전드의 시작, 씨야(See Ya)의 데뷔곡 '여인의 향기'♪ 슈가맨3(SUGARMAN3) 12회",
       "channel": "JTBC Entertainment",
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
       "viewCount": 228772,
       "durationSeconds": 223,
       "publishedAt": "2020-02-21T14:16:45Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "3puQpiw9Ps4",
@@ -433,25 +412,11 @@
       ],
       "videoTitle": "당신을 위하여 / 더 크로스(The Cross) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 566101,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 566076,
       "durationSeconds": 243,
       "publishedAt": "2025-09-22T09:27:48Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "3s4qViwGnAg",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261202-gyuri-first-snow-teaser"
-      ],
-      "title": "남규리, 동화 속 주인공으로 변신! 새 싱글 ‘첫눈이 뭐길래’로 겨울 감성 예고",
-      "category": "content",
-      "videoTitle": "남규리, 동화 속 주인공으로 변신! 새 싱글 ‘첫눈이 뭐길래’로 겨울 감성 예고",
-      "channel": "연예핫톡",
-      "viewCount": 51,
-      "durationSeconds": 120,
-      "publishedAt": "2026-12-03T03:48:30Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "4LOX-hnrTVc",
@@ -463,10 +428,11 @@
       ],
       "videoTitle": "[놀면 뭐하니?] 아무도 예상 못한 김고은의 정체🙈! 희극인 엄지윤 & 이성경의 정체는 명품 보컬🌟 가수 이보람, MBC 220528 방송",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 52050,
       "durationSeconds": 298,
       "publishedAt": "2022-05-28T10:46:57Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "4aQEJqWtSzs",
@@ -478,10 +444,11 @@
       ],
       "videoTitle": "가니 (Feat. SG워너비 김용준, 황정음, Mario)",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 239038,
       "durationSeconds": 202,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "4nOFSFZO6PI",
@@ -493,10 +460,11 @@
       ],
       "videoTitle": "[King of masked singer] 복면가왕 - 'Bulgwang-dong gasoline' 3round - good bye 20160731",
       "channel": "MBCentertainment",
-      "viewCount": 827540,
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
+      "viewCount": 827550,
       "durationSeconds": 172,
       "publishedAt": "2016-07-31T09:43:18Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "5N8ci6Rh03g",
@@ -508,10 +476,11 @@
       ],
       "videoTitle": "[LIVE] 이보람  - Heart of stone (식스 더 뮤지컬)",
       "channel": "이창호의 커튼콜",
+      "channelId": "UC9rOYwleYTeNE5veEwhZMJw",
       "viewCount": 3223,
       "durationSeconds": 238,
       "publishedAt": "2026-12-17T10:15:15Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "5USUHmWpPcg",
@@ -523,10 +492,11 @@
       ],
       "videoTitle": "[MV] Nam Gyu Ri(남규리) _ Love, Unspoken(가슴앓이)",
       "channel": "1theK (원더케이)",
+      "channelId": "UCweOkPb1wVVH0Q0Tlj4a5Pw",
       "viewCount": 323755,
       "durationSeconds": 225,
       "publishedAt": "2025-05-25T09:00:10Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "5p_WUIHRNPk",
@@ -538,10 +508,11 @@
       ],
       "videoTitle": "[VLOG] #전시회 나들이 VIOG -당신에게 '인연'은 무엇인가요??",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 5967,
       "durationSeconds": 682,
       "publishedAt": "2023-06-20T09:00:07Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "5xVPQKrZ-yI",
@@ -553,10 +524,11 @@
       ],
       "videoTitle": "시차 (With DAVICHI, Black Pearl) (시차)",
       "channel": "SeeYa - Topic",
-      "viewCount": 222630,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 222648,
       "durationSeconds": 229,
       "publishedAt": "2025-03-31T15:00:11Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "678GDIWAgPg",
@@ -568,10 +540,11 @@
       ],
       "videoTitle": "그 놈 목소리",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 1681118,
       "durationSeconds": 185,
       "publishedAt": "2021-04-02T09:59:33Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6EWtPi95ytY",
@@ -583,10 +556,11 @@
       ],
       "videoTitle": "내가 울더라도",
       "channel": "SeeYa - Topic",
-      "viewCount": 59968,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 59962,
       "durationSeconds": 201,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6GRYPTsYKJo",
@@ -599,10 +573,11 @@
       ],
       "videoTitle": "★데뷔 13주년 기념★ 미친 사랑의 노래 - 씨야(SeeYa) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 2337131,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 2337126,
       "durationSeconds": 237,
       "publishedAt": "2019-03-12T09:00:01Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6JQ1KkBQZDw",
@@ -614,40 +589,27 @@
       ],
       "videoTitle": "사랑했다면",
       "channel": "SeeYa - Topic",
-      "viewCount": 225035,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 225028,
       "durationSeconds": 266,
       "publishedAt": "2016-11-11T00:50:57Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6P0hk-WN3eo",
+      "title": "박명수의 휘낭시에 with 나윤권, 남규리 / [박명수의 라디오쇼] | KBS 261207 방송",
       "artist": "남규리",
+      "category": "content",
       "sourceRefs": [
         "archive:20261207-gyuri-kbs-radioshow"
       ],
-      "title": "박명수의 휘낭시에 with 나윤권, 남규리 / [박명수의 라디오쇼] | KBS 261207 방송",
-      "category": "content",
       "videoTitle": "박명수의 휘낭시에 with 나윤권, 남규리 / [박명수의 라디오쇼] | KBS 261207 방송",
       "channel": "KBS CoolFM",
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
       "viewCount": 11001,
       "durationSeconds": 1900,
       "publishedAt": "2026-12-07T06:39:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "6X3MkQa-bCk",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261209-gyuri-solo-release"
-      ],
-      "title": "남규리 〈첫눈이 뭐길래〉, 씨야 20주년 투어 뒤 박근태와 만든 겨울 노래",
-      "category": "content",
-      "videoTitle": "남규리 〈첫눈이 뭐길래〉, 씨야 20주년 투어 뒤 박근태와 만든 겨울 노래",
-      "channel": "잇팁감성",
-      "viewCount": 8,
-      "durationSeconds": 144,
-      "publishedAt": "2026-12-10T05:30:14Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6_aYTp7ykHw",
@@ -660,25 +622,11 @@
       ],
       "videoTitle": "김연지(Kim Yeon Ji) - 만남 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 241214 방송",
       "channel": "KBS 레전드 케이팝",
-      "viewCount": 28132,
+      "channelId": "UCR5cyf8hncN_AaQPfmvmlgA",
+      "viewCount": 28128,
       "durationSeconds": 352,
       "publishedAt": "2024-12-14T09:59:09Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "6i4-sJ3e9nc",
-      "title": "이보람 · TV 로펌 솔로몬 출연 클립",
-      "artist": "이보람",
-      "category": "content",
-      "sourceRefs": [
-        "archive:museum-boram-solomon"
-      ],
-      "videoTitle": "씨야(보람) 티비 로펌 솔로몬 feat 똑부러지는 막내",
-      "channel": "씨야박물관",
-      "viewCount": 1885,
-      "durationSeconds": 100,
-      "publishedAt": "2020-04-03T12:31:44Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6kOSSc2Sk4s",
@@ -690,10 +638,11 @@
       ],
       "videoTitle": "남자는 그래요",
       "channel": "SeeYa - Topic",
-      "viewCount": 73815,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 73816,
       "durationSeconds": 270,
       "publishedAt": "2020-02-24T09:05:20Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "6mstRDcrrNg",
@@ -705,10 +654,11 @@
       "category": "content",
       "videoTitle": "남규리 X 강남아트 in 코엑스 5시",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 7799,
       "durationSeconds": 1489,
       "publishedAt": "2026-12-11T08:22:36Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "7CsBU-Pk-Po",
@@ -720,10 +670,11 @@
       ],
       "videoTitle": "남규리 - 디셈버드림 (December Dream) Live Ver.",
       "channel": "남규리 Nam Gyu Ri",
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
       "viewCount": 4475,
       "durationSeconds": 188,
       "publishedAt": "2025-12-28T01:00:09Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "7QKEuAqK9rA",
@@ -735,10 +686,11 @@
       ],
       "videoTitle": "[놀면 뭐하니?] WSG 워너비 12도 처음 보는 조별 경연 무대! & 이보람 X 정지소의 즉석 듀엣 무대! ＜결혼할까요＞ 🎤, MBC 220604 방송",
       "channel": "MBCentertainment",
-      "viewCount": 848378,
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
+      "viewCount": 848380,
       "durationSeconds": 308,
       "publishedAt": "2022-06-04T10:08:58Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "87lN0cAX-FY",
@@ -750,10 +702,11 @@
       ],
       "videoTitle": "덩그러니",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 240449,
       "durationSeconds": 274,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8CMqMqyeapg",
@@ -765,10 +718,11 @@
       ],
       "videoTitle": "[MV] 씨야(SeeYa) \"여인의 향기\" - 사랑하기 때문에 (Feat. SG워너비)",
       "channel": "DanalEntertainment",
-      "viewCount": 232668,
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
+      "viewCount": 232667,
       "durationSeconds": 427,
       "publishedAt": "2015-08-12T08:29:12Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8D50dA-bWr8",
@@ -781,25 +735,11 @@
       ],
       "videoTitle": "[Live Clip] 2002(Anne Marie) - 김연지 Official",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 59118,
       "durationSeconds": 204,
       "publishedAt": "2020-05-12T09:00:04Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "8MEbAgAOwlU",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261129-gyuri-gyulmung72"
-      ],
-      "title": "힐링하러 갔다가 예능 찍고 온 남규리의 우당탕탕 삼시한끼 🍊🍚❤️ #남규리 #귤멍 #삼시한끼 #촌캉스 #씨야",
-      "category": "content",
-      "videoTitle": "힐링하러 갔다가 예능 찍고 온 남규리의 우당탕탕 삼시한끼 🍊🍚❤️ #남규리 #귤멍 #삼시한끼 #촌캉스 #씨야",
-      "channel": "낭만나그네임홍규",
-      "viewCount": 100,
-      "durationSeconds": 1111,
-      "publishedAt": "2026-11-29T21:00:05Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8RfogrVyoa8",
@@ -811,10 +751,11 @@
       ],
       "videoTitle": "↖3키 UP↗ 초고난도 곡을 완벽 소화한 이보람(Lee Boram), '바람기억'♬｜비긴어게인 오픈마이크",
       "channel": "Beginagain 비긴어게인",
-      "viewCount": 167272,
+      "channelId": "UC8WoHUeN-eLynnLKGkwajYQ",
+      "viewCount": 167270,
       "durationSeconds": 450,
       "publishedAt": "2025-11-26T09:02:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8UAxgcnvk2E",
@@ -826,10 +767,11 @@
       ],
       "videoTitle": "[M/V] 잊었니(Forgot) - 김연지(KIMYEONJI)",
       "channel": "SUPER SOUND Bugs!",
+      "channelId": "UC9PVYlrwFSlqG7w8TDsqRvQ",
       "viewCount": 107211,
       "durationSeconds": 220,
       "publishedAt": "2015-04-07T03:00:01Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8f1Nn6_oW0c",
@@ -841,10 +783,11 @@
       ],
       "videoTitle": "[파워보컬 100만 스페셜 무대] 이보람 - 당신을 위하여",
       "channel": "파워보컬 / PowerVocal",
+      "channelId": "UCmGvij9dd1ar4dt8yYa0RcQ",
       "viewCount": 732006,
       "durationSeconds": 241,
       "publishedAt": "2025-11-20T11:00:31Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8k-YrZ5Gg2g",
@@ -856,10 +799,11 @@
       ],
       "videoTitle": "[Live Clip] 빨간풍선 (빨간풍선ost) - 김연지",
       "channel": "김연지 Official",
-      "viewCount": 356727,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 356722,
       "durationSeconds": 231,
       "publishedAt": "2022-12-25T14:00:04Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "8qxl7p8sDPI",
@@ -871,10 +815,11 @@
       ],
       "videoTitle": "다정히 내 이름을 부르면 - 경서예지, 전건호 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 84310,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 84309,
       "durationSeconds": 235,
       "publishedAt": "2025-05-26T09:00:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "94rtP6Vw9Ek",
@@ -887,10 +832,11 @@
       ],
       "videoTitle": "Ep.73 강원도 영월여행 둘째 날! 남규리 어른이 수학여행 🚗🐖🪾 전기카트, 동물원, 청령포까지",
       "channel": "남규리의 귤멍",
-      "viewCount": 56217,
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
+      "viewCount": 56216,
       "durationSeconds": 1224,
       "publishedAt": "2026-12-06T01:00:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "9k3M5Yc9AzQ",
@@ -902,10 +848,11 @@
       ],
       "videoTitle": "[defensive stage] 'Nightingale' - Forsake , '나이팅게일' - 연 복면가왕 20190616",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 1608406,
       "durationSeconds": 295,
       "publishedAt": "2019-06-17T05:42:49Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "9klPsmjNPDw",
@@ -918,10 +865,11 @@
       ],
       "videoTitle": "남규리 - 디셈버드림 (December Dream) Official Music Video",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 911818,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 911819,
       "durationSeconds": 190,
       "publishedAt": "2025-12-23T09:00:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "9zvQx4-uAks",
@@ -933,10 +881,11 @@
       ],
       "videoTitle": "눈물 왈칵😭 하게 하는 딸부잣집 ‘살다보면’♫ TV CHOSUN 210128 방송  | [내일은 미스트롯2]  7회 | TV조선",
       "channel": "TVCHOSUN - TV조선",
-      "viewCount": 248312,
+      "channelId": "UCuw1hxBo5mDVUhgMzRDk3aw",
+      "viewCount": 248310,
       "durationSeconds": 257,
       "publishedAt": "2021-01-28T14:09:14Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "A31zPr8rVVQ",
@@ -948,10 +897,11 @@
       ],
       "videoTitle": "남규리 - 그래도 좋아해요 (Still, I Like You) Official Music Video",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 17809,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 17815,
       "durationSeconds": 228,
       "publishedAt": "2025-11-18T02:15:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "A9RgzfE7_os",
@@ -963,10 +913,11 @@
       ],
       "videoTitle": "너는 내 남자",
       "channel": "SeeYa - Topic",
-      "viewCount": 857649,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 857680,
       "durationSeconds": 211,
       "publishedAt": "2016-11-05T00:48:30Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "A9kLiPzrxTQ",
@@ -978,10 +929,11 @@
       "category": "content",
       "videoTitle": "강남역 전광판에 쫙 깔린 씨야 남규리, 무슨 일? / [박명수의 라디오쇼] | KBS 261207 방송",
       "channel": "KBS CoolFM",
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
       "viewCount": 2733,
       "durationSeconds": 67,
       "publishedAt": "2026-12-08T00:59:15Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "ANUSI5FfWFM",
@@ -993,10 +945,11 @@
       ],
       "videoTitle": "[MV] 씨야 _ 바보",
       "channel": "1theK (원더케이)",
-      "viewCount": 95798,
+      "channelId": "UCweOkPb1wVVH0Q0Tlj4a5Pw",
+      "viewCount": 95824,
       "durationSeconds": 206,
       "publishedAt": "2023-06-20T20:00:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "B77V1wfmhqw",
@@ -1009,10 +962,11 @@
       ],
       "videoTitle": "결혼할까요 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 1498949,
       "durationSeconds": 203,
       "publishedAt": "2020-03-11T23:00:05Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "BEgPYVZ69XQ",
@@ -1025,25 +979,27 @@
       ],
       "videoTitle": "[리허설 풀캠] 씨야(See Ya) '히트곡 메들리(결혼할까요 + 미친 사랑의 노래 + 구두)'♬ 슈가맨3(SUGARMAN3) 12회",
       "channel": "JTBC Entertainment",
-      "viewCount": 1762131,
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
+      "viewCount": 1762135,
       "durationSeconds": 436,
       "publishedAt": "2020-02-21T14:13:17Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "BOHGhZrQrgQ",
+      "title": "[라디오스타] 이슬만 먹고 살 것 같은 👑여신 남규리👑의 반전! 라스에서 ＂편집해주세요＂ 눈물 쏟은 이유는?!MBC260506방송 #남규리 #라스",
       "artist": "남규리",
+      "category": "content",
       "sourceRefs": [
         "archive:20260506-gyuri-radio-star"
       ],
-      "title": "[라디오스타] 이슬만 먹고 살 것 같은 👑여신 남규리👑의 반전! 라스에서 ＂편집해주세요＂ 눈물 쏟은 이유는?!MBC260506방송 #남규리 #라스",
-      "category": "content",
       "videoTitle": "[라디오스타] 이슬만 먹고 살 것 같은 👑여신 남규리👑의 반전! 라스에서 ＂편집해주세요＂ 눈물 쏟은 이유는?!MBC260506방송 #남규리 #라스",
       "channel": "픽잇 :Pick it",
+      "channelId": "UC-oZBYC-XXCMde-13YjyD2g",
       "viewCount": 58101,
       "durationSeconds": 1168,
       "publishedAt": "2026-12-09T06:00:31Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "BezuQgMKfYA",
@@ -1055,10 +1011,11 @@
       ],
       "videoTitle": "김연지 - 도망쳐 [MP3 Audio]",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 43282,
       "durationSeconds": 187,
       "publishedAt": "2018-08-12T11:36:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "BizTUTWCwyc",
@@ -1070,10 +1027,11 @@
       ],
       "videoTitle": "그 집 앞 - 정동하 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 25961,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 25958,
       "durationSeconds": 234,
       "publishedAt": "2025-12-22T09:00:18Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "C7IVnXW-m8U",
@@ -1085,10 +1043,11 @@
       "category": "content",
       "videoTitle": "동갑내기 남규리가 불편한 이유#MBCRADIO #Mhz #므흐즈 #정오의희망곡 #남규리 #김윤주",
       "channel": "Mhz 므흐즈: MBC RADIO",
+      "channelId": "UCKNZsAeQXpvI-Mpoc0ZKhsA",
       "viewCount": 528,
       "durationSeconds": 61,
       "publishedAt": "2026-12-15T10:15:18Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "Ce8_oX93cMA",
@@ -1100,10 +1059,11 @@
       ],
       "videoTitle": "[커버라이브] 우리 그만하자 - 김연지",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 29179,
       "durationSeconds": 294,
       "publishedAt": "2020-02-11T09:00:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "CrXWRvSuEHI",
@@ -1115,10 +1075,11 @@
       ],
       "videoTitle": "[(주)씨야엔터] 아무말대잔치 믿거나말거나 씨야뉴스",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 876,
       "durationSeconds": 194,
       "publishedAt": "2026-12-20T08:00:11Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "CySMA0bphao",
@@ -1131,10 +1092,11 @@
       ],
       "videoTitle": "[보이는노래방] 사랑의 인사 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 549606,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 549604,
       "durationSeconds": 278,
       "publishedAt": "2019-03-30T05:00:01Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Cy_JFtedmQg",
@@ -1146,10 +1108,11 @@
       ],
       "videoTitle": "남규리, 이제야 깨달은 '밥보다 술'의 의미 ｜위클리상암 (26.12.14)",
       "channel": "스포티비뉴스#스포타임",
+      "channelId": "UCNf7wBR7U_C8xAnbYNgu1sw",
       "viewCount": 3625,
       "durationSeconds": 1691,
       "publishedAt": "2026-12-15T06:21:13Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "D8XBjkcX7Z0",
@@ -1162,10 +1125,11 @@
       ],
       "videoTitle": "[남규리 스페셜 다큐멘터리] 이제야 말하는 진심, 노래로 전하는 고백｜씨야에서 그래도 좋아해요까지",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 115021,
       "durationSeconds": 941,
       "publishedAt": "2025-08-10T09:00:30Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DDtjY67zDNM",
@@ -1177,10 +1141,11 @@
       ],
       "videoTitle": "[ENG] 고음으로 한강 찢어버린 최강 고음좌 ⭐️디셈버 DK X 씨야 김연지⭐️ | 전부 노래 잘함 Ep.48",
       "channel": "스튜디오 피넛버터 - Studio Peanut Butter",
+      "channelId": "UCp0OmOWCVNzKh4du1dCvpLQ",
       "viewCount": 3912053,
       "durationSeconds": 2354,
       "publishedAt": "2023-04-07T09:00:12Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DEdF_b1bpsw",
@@ -1192,10 +1157,11 @@
       ],
       "videoTitle": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지 - AKMU(악뮤) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 202590,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 202594,
       "durationSeconds": 291,
       "publishedAt": "2024-11-17T03:00:10Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DFBk5oSn72Y",
@@ -1207,10 +1173,11 @@
       ],
       "videoTitle": "남규리 - 우리 사랑 그런 거 해요 Part.2 (feat.KoN) Official MV",
       "channel": "남규리 Nam Gyu Ri",
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
       "viewCount": 627582,
       "durationSeconds": 241,
       "publishedAt": "2026-09-06T09:00:34Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DHLZEUD8BJk",
@@ -1222,10 +1189,11 @@
       ],
       "videoTitle": "[Q&A] 미스트롯? 뮤지컬?  연지가 다 알려드립니다~!",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 41179,
       "durationSeconds": 934,
       "publishedAt": "2021-05-21T09:00:03Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DQ_9e-iKRtA",
@@ -1237,10 +1205,11 @@
       ],
       "videoTitle": "내 잘못입니다",
       "channel": "SeeYa - Topic",
-      "viewCount": 63876,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 63889,
       "durationSeconds": 253,
       "publishedAt": "2016-11-11T00:53:04Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DmkBpa-6aJY",
@@ -1253,10 +1222,11 @@
       ],
       "videoTitle": "김연지XDK – 잊지 말아요 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240824 방송",
       "channel": "KBS 레전드 케이팝",
-      "viewCount": 535443,
+      "channelId": "UCR5cyf8hncN_AaQPfmvmlgA",
+      "viewCount": 535494,
       "durationSeconds": 443,
       "publishedAt": "2024-08-24T09:51:05Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "DwJCZR3mRfg",
@@ -1268,10 +1238,11 @@
       ],
       "videoTitle": "김연지 '기억상실' 고음 폭발! '애잔' 끝까지 간다 26회",
       "channel": "JTBC Entertainment",
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
       "viewCount": 215348,
       "durationSeconds": 95,
       "publishedAt": "2015-04-28T14:34:01Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "E9Pyk8TDV5Y",
@@ -1283,10 +1254,11 @@
       "category": "content",
       "videoTitle": "볼륨 초대석 : 최효정의 비밀정원 with 김지우, 이보람 full ver. / [오마이걸 효정의 볼륨을 높여요] | KBS 261207 방송",
       "channel": "KBS CoolFM",
-      "viewCount": 4422,
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
+      "viewCount": 4427,
       "durationSeconds": 2342,
       "publishedAt": "2026-12-07T15:30:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "EKj0dbTGa8M",
@@ -1299,10 +1271,11 @@
       ],
       "videoTitle": "[보람씨야] 파격 변신!!💇‍♀️ 염색부터 NEW 앨범 라이브 촬영까지! [일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 11892,
       "durationSeconds": 834,
       "publishedAt": "2026-07-22T11:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "EPx3mcT-wZI",
@@ -1314,10 +1287,11 @@
       ],
       "videoTitle": "[Live Clip] Whisky on the rock (우리들의 블루스 OST) - 김연지",
       "channel": "김연지 Official",
-      "viewCount": 345309,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 345303,
       "durationSeconds": 320,
       "publishedAt": "2022-06-12T15:30:07Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "FYrV4XZdbFE",
@@ -1330,10 +1304,11 @@
       ],
       "videoTitle": "Ep.46 안녕하세요! 정규 4집으로 돌아온 씨야입니다! 🤗 | 씨야 자켓 촬영 현장 비하인드 📸",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 31195,
       "durationSeconds": 504,
       "publishedAt": "2026-05-10T01:00:11Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "FyN34Vw1SAw",
@@ -1345,10 +1320,11 @@
       ],
       "videoTitle": "T-Gana",
       "channel": "SeeYa - Topic",
-      "viewCount": 79305,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 79311,
       "durationSeconds": 205,
       "publishedAt": "2021-04-02T10:00:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "GM8MyJ7ejJ4",
@@ -1360,10 +1336,11 @@
       ],
       "videoTitle": "그 사람 (구두 Ⅲ)",
       "channel": "SeeYa - Topic",
-      "viewCount": 858546,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 858692,
       "durationSeconds": 212,
       "publishedAt": "2020-02-24T09:05:20Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "GY6vfEMDlyc",
@@ -1375,10 +1352,11 @@
       ],
       "videoTitle": "[King of masked singer] 복면가왕 - 'Bulgwang-dong gasoline' 2round - How Are You 20160731",
       "channel": "MBCentertainment",
-      "viewCount": 431210,
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
+      "viewCount": 431232,
       "durationSeconds": 174,
       "publishedAt": "2016-07-31T09:41:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Gbt93X7CnGk",
@@ -1391,10 +1369,11 @@
       ],
       "videoTitle": "김연지 - 애인 있어요 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240203 방송",
       "channel": "KBS 레전드 케이팝",
+      "channelId": "UCR5cyf8hncN_AaQPfmvmlgA",
       "viewCount": 1327473,
       "durationSeconds": 354,
       "publishedAt": "2024-02-03T10:03:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Gc1_sEj-IrU",
@@ -1407,10 +1386,11 @@
       ],
       "videoTitle": "[보이는노래방] 여성시대 - 씨야, 다비치, 티아라 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 231501,
       "durationSeconds": 218,
       "publishedAt": "2019-03-30T03:00:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Gc22_o5fXkE",
@@ -1422,10 +1402,11 @@
       ],
       "videoTitle": "The Radio Star, Nam Gyu-ri, #12, 남규리 20080723",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 9872,
       "durationSeconds": 490,
       "publishedAt": "2012-04-23T02:54:33Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "GoI_Qu_elh4",
@@ -1438,10 +1419,11 @@
       ],
       "videoTitle": "Ep.71 귤 사전에 포기란 없다! 남규리의 우당탕탕 롱보드 여신 도전기 (with 고효주 님) 🛹🩷",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 275381,
       "durationSeconds": 949,
       "publishedAt": "2026-11-22T01:00:39Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "GuKsyXoX-wE",
@@ -1453,10 +1435,11 @@
       ],
       "videoTitle": "어떻게 결혼을 여섯명이나..ㅣ 손승연 배수정 이보람 (식스 더 뮤지컬)",
       "channel": "이창호의 커튼콜",
+      "channelId": "UC9rOYwleYTeNE5veEwhZMJw",
       "viewCount": 6474,
       "durationSeconds": 2141,
       "publishedAt": "2026-12-17T10:00:12Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "GvjvBSwl7Pk",
@@ -1469,10 +1452,11 @@
       ],
       "videoTitle": "5월의 일상 모음.zip  (일하고🎤먹고🥐놀고🐶힐링하고🌿) [일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 27052,
       "durationSeconds": 819,
       "publishedAt": "2023-06-19T09:30:03Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "HCkuUnEnFqY",
@@ -1484,10 +1468,11 @@
       ],
       "videoTitle": "[defensive stage] 'Nightingale' - Yesterday, Today and , '나이팅게일' - 어제 오늘 그리고 복면가왕 20190721",
       "channel": "MBCentertainment",
-      "viewCount": 299275,
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
+      "viewCount": 299277,
       "durationSeconds": 263,
       "publishedAt": "2019-07-22T06:09:50Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "HahsdkuwsJU",
@@ -1499,10 +1484,11 @@
       "category": "stage",
       "videoTitle": "쿨룩 LIVE ▷ 김지우, 이보람, 효정 - 'SIX' (식스 더 뮤지컬 OST) / [오마이걸 효정의 볼륨을 높여요] / KBS 261207 방송",
       "channel": "KBS CoolFM",
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
       "viewCount": 5611,
       "durationSeconds": 244,
       "publishedAt": "2026-12-07T15:31:24Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "HuTfUAuwkdU",
@@ -1514,10 +1500,11 @@
       ],
       "videoTitle": "원더우먼",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 20293726,
       "durationSeconds": 218,
       "publishedAt": "2021-04-02T09:59:32Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "HvlsJ-sHt04",
@@ -1529,10 +1516,11 @@
       ],
       "videoTitle": "[Live Clip] 비가오면 마음껏 울어도 되니까 - 김연지",
       "channel": "김연지 Official",
-      "viewCount": 33963,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 33964,
       "durationSeconds": 194,
       "publishedAt": "2023-06-28T10:00:12Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Hw4zJ634t4s",
@@ -1545,10 +1533,11 @@
       ],
       "videoTitle": "놀고 먹는 갓벽한 편의점 세일 제품 먹방편 🍽️ [일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 39093,
       "durationSeconds": 753,
       "publishedAt": "2023-06-23T09:00:09Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "I1zhkwIuZ0A",
@@ -1560,10 +1549,11 @@
       ],
       "videoTitle": "씨야 SEEYA - Stay Official MV (SEEYA Ver.)",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 2435900,
       "durationSeconds": 203,
       "publishedAt": "2026-05-17T12:30:22Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "IHGTxWrJRag",
@@ -1576,25 +1566,11 @@
       ],
       "videoTitle": "'그그그' 커버 녹음하던 날🎙｜거제 행사 가던 날 🎤 VLOG",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 44857,
       "durationSeconds": 318,
       "publishedAt": "2022-10-24T10:07:21Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "IZvODB8JBBg",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:v491-tak2024"
-      ],
-      "title": "23년째 연애 안 하냐는 남규리 역공에 바닥에 쓰러진 탁재훈",
-      "category": "content",
-      "videoTitle": "23년째 연애 안 하냐는 남규리 역공에 바닥에 쓰러진 탁재훈",
-      "channel": "니나노tv",
-      "viewCount": 17,
-      "durationSeconds": 72,
-      "publishedAt": "2026-12-03T23:30:32Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "IllQVfXCrRY",
@@ -1606,10 +1582,11 @@
       ],
       "videoTitle": "【클린버전】 김연지 - 타인 ❤미스트롯2 1화❤",
       "channel": "미스&미스터트롯",
+      "channelId": "UCskIKQGpjI5sG2ZLtWLYSmw",
       "viewCount": 1572179,
       "durationSeconds": 160,
       "publishedAt": "2020-12-18T11:50:03Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Ip9XvKCeEkA",
@@ -1622,10 +1599,11 @@
       ],
       "videoTitle": "[대구콘서트 스케치] 모두들 풍성한 한가위 보내시고 곧 고양에서 만나요! 🌕🩷",
       "channel": "SEEYA Official",
-      "viewCount": 15028,
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
+      "viewCount": 15041,
       "durationSeconds": 292,
       "publishedAt": "2026-09-25T01:00:12Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "IwU9XiTITMs",
@@ -1637,10 +1615,11 @@
       ],
       "videoTitle": "남",
       "channel": "SeeYa - Topic",
-      "viewCount": 345525,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 345560,
       "durationSeconds": 238,
       "publishedAt": "2016-11-05T00:51:29Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "JIpU0HXvc_E",
@@ -1652,10 +1631,11 @@
       ],
       "videoTitle": "목소리를 되찾은 김연지의 진짜 이야기 | 김연지 (Kim Yeon Ji) - 노래ㅣ숲세권 라이브 (For:Rest LIVE)",
       "channel": "숲세권 라이브 (For:Rest LIVE)",
-      "viewCount": 154561,
+      "channelId": "UCEDGYiAk2qmg63pamdGMHSQ",
+      "viewCount": 154562,
       "durationSeconds": 339,
       "publishedAt": "2026-10-10T11:00:11Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "JQ-5-HjuSv0",
@@ -1668,10 +1648,11 @@
       ],
       "videoTitle": "여성시대",
       "channel": "SeeYa - Topic",
-      "viewCount": 8386476,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 8386477,
       "durationSeconds": 213,
       "publishedAt": "2016-10-13T23:29:13Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "JaAHEh5XsxI",
@@ -1683,10 +1664,11 @@
       ],
       "videoTitle": "[미스트롯2] 점점 화려해지는 트롯 퀸 김연지의 무대 '물망초' #TVCHOSUNJOY #TV조선조이 #미스트롯2 (TV CHOSUN 210218 방송)",
       "channel": "TVCHOSUN JOY",
+      "channelId": "UCYeeEwH_s9yD9HQe4e2JuBw",
       "viewCount": 447292,
       "durationSeconds": 359,
       "publishedAt": "2021-02-23T01:15:01Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "JdrpcI95Wpk",
@@ -1698,10 +1680,11 @@
       ],
       "videoTitle": "【클린버전】 김연지 - 10분 내로 ❤미스트롯2 8화❤ TV CHOSUN 210204 방송",
       "channel": "미스&미스터트롯",
+      "channelId": "UCskIKQGpjI5sG2ZLtWLYSmw",
       "viewCount": 1263364,
       "durationSeconds": 193,
       "publishedAt": "2021-02-05T10:24:49Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "JeNLPdkh6FM",
@@ -1713,10 +1696,11 @@
       ],
       "videoTitle": "씨야 SEEYA - 봄처럼 그댄 Official MV",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 200837,
       "durationSeconds": 268,
       "publishedAt": "2026-05-28T10:08:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "JhkPGLBMDyw",
@@ -1729,10 +1713,11 @@
       ],
       "videoTitle": "[(주)씨야엔터] 씨야엔터테인먼트 긴급 주주 총회! 콘서트.. 잘 마칠 수 있겠죠? 🤪",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 16994,
       "durationSeconds": 237,
       "publishedAt": "2026-12-19T04:00:28Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Jl-jbPsxK4Y",
@@ -1744,10 +1729,11 @@
       ],
       "videoTitle": "Ep.75 남규리, 철권에 이어 MMA까지 섭렵?! 🤼‍♀️ 남타리나 MMA 파이터 도전기 feat. 김소율 선수, 박보현 선수, 이보배 선수",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 16355,
       "durationSeconds": 1570,
       "publishedAt": "2026-12-20T01:00:09Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "K9bkqIrGJuY",
@@ -1759,10 +1745,11 @@
       ],
       "videoTitle": "해바라기도 가끔 목이 아프죠 - 엠씨더맥스 (M.C the MAX) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 982934,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 982997,
       "durationSeconds": 269,
       "publishedAt": "2021-06-28T09:11:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "KOaoNhyq0Sw",
@@ -1774,10 +1761,11 @@
       ],
       "videoTitle": "이보람 강민경 이해리 #도전천곡 EP.439",
       "channel": "SBS 옛날 예능 - 빽능",
+      "channelId": "UCvRIeQeTZDHRcqVZRu0XBug",
       "viewCount": 33890,
       "durationSeconds": 735,
       "publishedAt": "2022-12-08T08:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Ka07tmkE3h8",
@@ -1789,10 +1777,11 @@
       ],
       "videoTitle": "Introduce the Star's Friend, Jun Jin, Boom (1), #04",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 27393,
       "durationSeconds": 1586,
       "publishedAt": "2012-08-03T14:36:36Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Kj9EJpYLU6U",
@@ -1804,10 +1793,11 @@
       ],
       "videoTitle": "그 시절 헤어졌던 X를 회상하게 하는 씨야의 명곡...🥺 이보람(Lee Boram) '미워요'♬｜비긴어게인 오픈마이크",
       "channel": "Beginagain 비긴어게인",
-      "viewCount": 70480,
+      "channelId": "UC8WoHUeN-eLynnLKGkwajYQ",
+      "viewCount": 70477,
       "durationSeconds": 361,
       "publishedAt": "2025-12-10T09:05:47Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "L5Cn7BpkEeQ",
@@ -1819,10 +1809,11 @@
       ],
       "videoTitle": "FREAK (Korean Version)",
       "channel": "Lee Boram - Topic",
+      "channelId": "UCO_OtqR33fYqev4XIZ69jvQ",
       "viewCount": 7396,
       "durationSeconds": 203,
       "publishedAt": "2025-02-27T10:04:49Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "LR_Frr1ibvo",
@@ -1834,25 +1825,11 @@
       "category": "content",
       "videoTitle": "귤별이처럼 아름다운 강원도 영월의 밤하늘 🌃",
       "channel": "남규리의 귤멍",
-      "viewCount": 2647,
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
+      "viewCount": 2645,
       "durationSeconds": 64,
       "publishedAt": "2026-12-01T03:43:32Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "MOgJSkfqt5Y",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261213-gyuri-gyulmung-schedule"
-      ],
-      "title": "첫눈이 뭐길래 남규리의 초호화 챌린지 대잔치 with 황가람 조권 랄랄 이진성 최유정 케이 ❄️☃️🎶🍊 #남규리 #첫눈이뭐길래 #남규리의귤멍 #첫눈이뭐길래챌린지 #NamGyuri",
-      "category": "content",
-      "videoTitle": "첫눈이 뭐길래 남규리의 초호화 챌린지 대잔치 with 황가람 조권 랄랄 이진성 최유정 케이 ❄️☃️🎶🍊 #남규리 #첫눈이뭐길래 #남규리의귤멍 #첫눈이뭐길래챌린지 #NamGyuri",
-      "channel": "낭만나그네임홍규",
-      "viewCount": 82,
-      "durationSeconds": 1852,
-      "publishedAt": "2026-12-13T23:37:44Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "MR4HGTG0CfQ",
@@ -1865,10 +1842,11 @@
       ],
       "videoTitle": "구두 - 씨야(SeeYa) / 씨야의 '구두 시리즈' 첫 번째 이야기 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 1164477,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 1164505,
       "durationSeconds": 248,
       "publishedAt": "2019-03-13T09:00:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Mjl8tBDX5Ik",
@@ -1880,10 +1858,11 @@
       ],
       "videoTitle": "[Special Clip] 남규리(Nam Gyu Ri)_고백하는 거 맞아(I'm in love with you)",
       "channel": "뮤직카우",
-      "viewCount": 163598,
+      "channelId": "UCWMPzEshTKfeQZKFRxyX8_w",
+      "viewCount": 163609,
       "durationSeconds": 249,
       "publishedAt": "2024-04-08T09:00:20Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "MrpO55KORTE",
@@ -1896,10 +1875,11 @@
       ],
       "videoTitle": "오랜만에 보컬쌤으로 보낸 하루 ㅣ 셀프메이크업 ㅣ 노래 잘 부르는 꿀팁전수 ㅣ카페투어 ㅣ마무리는 고기🥩🍖[일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 39341,
       "durationSeconds": 766,
       "publishedAt": "2022-11-17T08:30:03Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "MzfMWx7hTuE",
@@ -1912,10 +1892,11 @@
       ],
       "videoTitle": "사모곡",
       "channel": "SeeYa - Topic",
-      "viewCount": 86679,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 86670,
       "durationSeconds": 214,
       "publishedAt": "2020-02-24T09:05:20Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "N4z5AUvKkaw",
@@ -1927,10 +1908,11 @@
       ],
       "videoTitle": "미워요",
       "channel": "SeeYa - Topic",
-      "viewCount": 6970085,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 6970088,
       "durationSeconds": 259,
       "publishedAt": "2014-07-25T13:25:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "NH0uUxO0MCw",
@@ -1942,10 +1924,11 @@
       ],
       "videoTitle": "오르막길 - 정인, 윤종신 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 656615,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 656594,
       "durationSeconds": 282,
       "publishedAt": "2021-04-19T09:00:18Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "NMdBd-aZdYQ",
@@ -1958,10 +1941,11 @@
       ],
       "videoTitle": "김연지 - 더는 참지 않아 - 뮤지컬 [마리 앙투아네트] [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
       "channel": "KBS Kpop",
+      "channelId": "UCeLPm9yH_a_QH8n6445G-Ow",
       "viewCount": 11543,
       "durationSeconds": 145,
       "publishedAt": "2020-03-06T14:59:21Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "NVA1IdgcuBA",
@@ -1973,10 +1957,11 @@
       ],
       "videoTitle": "잊어가지마 (Prod. 로코베리) - 윤미래 / 이보람 (Lee boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 106028,
       "durationSeconds": 135,
       "publishedAt": "2019-04-12T02:00:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "O80eQwDaEuI",
@@ -1988,10 +1973,11 @@
       ],
       "videoTitle": "Loving you",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 75997,
       "durationSeconds": 208,
       "publishedAt": "2020-02-24T09:05:20Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "OFAHe024sH0",
@@ -2004,10 +1990,11 @@
       ],
       "videoTitle": "씨야 김연지, 성대 수술 6개월 만에 처음 노래해 봤습니다",
       "channel": "김연지 Official",
-      "viewCount": 66666,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 66664,
       "durationSeconds": 623,
       "publishedAt": "2025-07-25T10:00:43Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "OXB3-lYDQic",
@@ -2020,10 +2007,11 @@
       ],
       "videoTitle": "처음 그 자리에",
       "channel": "SeeYa - Topic",
-      "viewCount": 757276,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 757285,
       "durationSeconds": 227,
       "publishedAt": "2014-07-25T13:36:45Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "ObSPf7YptQY",
@@ -2036,10 +2024,11 @@
       ],
       "videoTitle": "[보이는노래방] 처음 그 자리에(풀하우스 OST) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 335786,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 335785,
       "durationSeconds": 248,
       "publishedAt": "2019-03-21T16:06:40Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "OfaMxNJlD_I",
@@ -2052,10 +2041,11 @@
       ],
       "videoTitle": "씨야 SEEYA - 우리 Live Ver. Official MV",
       "channel": "SEEYA Official",
-      "viewCount": 105351,
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
+      "viewCount": 105369,
       "durationSeconds": 279,
       "publishedAt": "2026-06-04T09:00:23Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Outw2iebvDs",
@@ -2067,10 +2057,11 @@
       ],
       "videoTitle": "오늘도 빛나는 너에게 (To You My Light) (Feat. 이라온) - 마크툽(Maktub) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 1705983,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 1705986,
       "durationSeconds": 225,
       "publishedAt": "2019-10-21T03:00:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "OxDF2uhgSKg",
@@ -2082,10 +2073,11 @@
       ],
       "videoTitle": "명불허전 김연지 '꿈에♬' 끝까지 간다 25회",
       "channel": "JTBC Entertainment",
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
       "viewCount": 5842255,
       "durationSeconds": 216,
       "publishedAt": "2015-04-21T15:09:25Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "OyJonmYm7mc",
@@ -2097,10 +2089,11 @@
       ],
       "videoTitle": "Introduce the Star's Friend, Jun Jin, Boom (2), #05",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 4392,
       "durationSeconds": 1129,
       "publishedAt": "2012-08-03T13:26:49Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "PHQbDyffSTw",
@@ -2112,25 +2105,11 @@
       ],
       "videoTitle": "[MV] 김연지 \"군주 - 가면의 주인 OST Part.5\" (Ruler: Master Of The Mask OST Part 5) - 계절사이 (Between Seasons)",
       "channel": "DanalEntertainment",
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
       "viewCount": 836549,
       "durationSeconds": 276,
       "publishedAt": "2017-05-31T06:32:14Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "PHigJJ-Lx8Q",
-      "title": "구두",
-      "artist": "씨야",
-      "category": "music",
-      "sourceRefs": [
-        "worldcup:worldcup-mvs"
-      ],
-      "videoTitle": "SeeYa (씨야) - Shoes (구두) MV [HD 1080p]",
-      "channel": "MVKorea",
-      "viewCount": 360254,
-      "durationSeconds": 426,
-      "publishedAt": "2011-02-17T16:27:36Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "PHnUSQOS59c",
@@ -2142,10 +2121,11 @@
       ],
       "videoTitle": "[King of masked singer] 복면가왕 - 'gasoline' defensive stage - Miss, Miss And Miss 20160814",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 128041,
       "durationSeconds": 110,
       "publishedAt": "2016-08-14T09:47:57Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "PQuBCS74HxM",
@@ -2160,10 +2140,11 @@
       ],
       "videoTitle": "Ep.63 남규리, 10만 유튜버 되다! 실버버튼 언박싱과 구독자 Q&A 함께 해요! 🍊♥️",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 52159,
       "durationSeconds": 979,
       "publishedAt": "2026-09-20T01:00:14Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "PdwUJOZzy-A",
@@ -2176,10 +2157,11 @@
       ],
       "videoTitle": "남규리 - 첫눈이 뭐길래 Official MV",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 588809,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 589090,
       "durationSeconds": 175,
       "publishedAt": "2026-12-09T09:00:23Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "QHICHwHcz4Y",
@@ -2191,10 +2173,11 @@
       ],
       "videoTitle": "【클린버전】 70년산 영지버섯 - 바람 바람 바람 ❤미스트롯2 4화❤(영지, 나비, 김연지, 김현정) TV CHOSUN 210107 방송",
       "channel": "미스&미스터트롯",
+      "channelId": "UCskIKQGpjI5sG2ZLtWLYSmw",
       "viewCount": 199262,
       "durationSeconds": 254,
       "publishedAt": "2021-01-08T10:47:46Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "QLCHun_k69Q",
@@ -2207,10 +2190,11 @@
       ],
       "videoTitle": "[Special Clip] 그래도 좋아해요 MV 비하인드 토크",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 4019,
       "durationSeconds": 891,
       "publishedAt": "2025-08-23T01:00:22Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "QiSUtXJY_ws",
@@ -2222,10 +2206,11 @@
       ],
       "videoTitle": "눈물의 여왕",
       "channel": "SeeYa - Topic",
-      "viewCount": 573161,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 573250,
       "durationSeconds": 263,
       "publishedAt": "2021-04-02T10:00:17Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Qq5vnQOAo70",
@@ -2237,25 +2222,11 @@
       ],
       "videoTitle": "사랑하기때문에",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 2586242,
       "durationSeconds": 236,
       "publishedAt": "2016-11-11T00:59:52Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "QvrDQ0Ni75I",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261206-gyuri-gyulmung-schedule"
-      ],
-      "title": "동심으로 돌아간 남규리의 어른이 수학여행 영월에서 만난 힐링과 역사 🚗🐷🌳🍊 #남규리 #귤멍 #영월여행 #청령포 #씨야",
-      "category": "content",
-      "videoTitle": "동심으로 돌아간 남규리의 어른이 수학여행 영월에서 만난 힐링과 역사 🚗🐷🌳🍊 #남규리 #귤멍 #영월여행 #청령포 #씨야",
-      "channel": "낭만나그네임홍규",
-      "viewCount": 67,
-      "durationSeconds": 893,
-      "publishedAt": "2026-12-06T14:24:13Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "QwEAjrfN8WE",
@@ -2268,10 +2239,11 @@
       ],
       "videoTitle": "Ep.40 그럼에도 우린 씨야입니다 💗 |  씨야 남규리, 김연지, 이보람 브이로그",
       "channel": "남규리의 귤멍",
-      "viewCount": 228547,
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
+      "viewCount": 228541,
       "durationSeconds": 884,
       "publishedAt": "2026-03-29T01:00:17Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "R7trKzGtTtU",
@@ -2283,10 +2255,11 @@
       ],
       "videoTitle": "기억을 걷는 시간 - 넬(NELL) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 536501,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 536495,
       "durationSeconds": 294,
       "publishedAt": "2021-10-11T09:00:24Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "RMNcT5AqLGA",
@@ -2298,10 +2271,11 @@
       ],
       "videoTitle": "씨야 SEEYA - Stay Official MV",
       "channel": "SEEYA Official",
-      "viewCount": 543935,
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
+      "viewCount": 543888,
       "durationSeconds": 229,
       "publishedAt": "2026-05-16T10:00:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "RNVM8F3QKak",
@@ -2313,10 +2287,11 @@
       ],
       "videoTitle": "씨야, 유행 따라 음악 장르 바꾸고 창법도 바꾸는 가요계의 우디르│ 노빠꾸탁재훈 시즌4 EP.38",
       "channel": "노빠꾸탁재훈",
+      "channelId": "UCSSkHIU1-nL_FeCjeZ_Xtvg",
       "viewCount": 701921,
       "durationSeconds": 1478,
       "publishedAt": "2026-07-29T09:00:34Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "RShXr9We_DA",
@@ -2328,10 +2303,11 @@
       ],
       "videoTitle": "어떻게 널 잊겠니",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 2357054,
       "durationSeconds": 256,
       "publishedAt": "2016-11-05T00:50:18Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "RaCg40e8gAU",
@@ -2343,10 +2319,11 @@
       ],
       "videoTitle": "[놀면 뭐하니?] 美친 가창력 뽐내는 죽음의 조 \"대청봉 조\"가 부르는 \"You And I\" MBC 220514 방송 (Hangout with Yoo)",
       "channel": "놀면 뭐하니?",
+      "channelId": "UCx6jsZ02B4K3SECUrkgPyzg",
       "viewCount": 5151936,
       "durationSeconds": 524,
       "publishedAt": "2022-05-14T11:00:04Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Ro5cJa_sfPY",
@@ -2359,10 +2336,11 @@
       ],
       "videoTitle": "솔로로 컴백한 씨야의 감성 보컬 김연지! 그녀가 선보일 무대는? [불후의 명곡2 전설을 노래하다/Immortal Songs 2] 20200328",
       "channel": "KBS Kpop",
+      "channelId": "UCeLPm9yH_a_QH8n6445G-Ow",
       "viewCount": 6584,
       "durationSeconds": 74,
       "publishedAt": "2020-03-28T09:50:36Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "SDfX_XQxB4Q",
@@ -2374,10 +2352,11 @@
       "category": "content",
       "videoTitle": "남규리 X 강남아트 in 코엑스 6시",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 9525,
       "durationSeconds": 1945,
       "publishedAt": "2026-12-11T09:35:49Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "SS2W1KpMIvc",
@@ -2389,10 +2368,11 @@
       ],
       "videoTitle": "사랑..그게 뭔데 - 지아 (원곡 : 양파) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 98043,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 98047,
       "durationSeconds": 226,
       "publishedAt": "2025-05-19T09:09:22Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "SiQa6tzVkUw",
@@ -2404,10 +2384,11 @@
       ],
       "videoTitle": "너에게 닿기를 - 10CM / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 167270,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 167273,
       "durationSeconds": 154,
       "publishedAt": "2025-07-08T03:00:33Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Sn7YYiXgQ6Y",
@@ -2420,10 +2401,11 @@
       ],
       "videoTitle": "깊은 밤을 날아서",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 2129880,
       "durationSeconds": 122,
       "publishedAt": "2014-07-25T13:24:58Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Sp0HDqM-xHU",
@@ -2435,10 +2417,11 @@
       ],
       "videoTitle": "[Official Audio] 바람이 불면 - 김연지 Official",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 11583,
       "durationSeconds": 251,
       "publishedAt": "2020-02-24T09:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Sqfu6BzSj-k",
@@ -2451,10 +2434,11 @@
       ],
       "videoTitle": "[(주)씨야엔터] 우당탕탕 씨야엔터테인먼트 OPEN!",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 73138,
       "durationSeconds": 186,
       "publishedAt": "2026-12-17T06:31:21Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Sv123H1lVI0",
@@ -2466,10 +2450,11 @@
       ],
       "videoTitle": "유죄",
       "channel": "SeeYa - Topic",
-      "viewCount": 880952,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 881030,
       "durationSeconds": 246,
       "publishedAt": "2016-11-11T00:52:55Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Swo_UcXurL8",
@@ -2481,10 +2466,11 @@
       ],
       "videoTitle": "Dirty Dancing",
       "channel": "SeeYa - Topic",
-      "viewCount": 45440,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 45434,
       "durationSeconds": 239,
       "publishedAt": "2016-11-05T00:48:56Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "T2Vy2QnAxLg",
@@ -2497,10 +2483,11 @@
       ],
       "videoTitle": "[보이는노래방] ▶LIVE◀ 흩어지는 중 - 이보람 (Lee Boram) / [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 42235,
       "durationSeconds": 165,
       "publishedAt": "2019-07-24T02:00:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "T9UJ3PcPxu0",
@@ -2512,10 +2499,11 @@
       ],
       "videoTitle": "[VLOG] 2주만에 불후의명곡 우승하는 방법!!",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 16546,
       "durationSeconds": 1641,
       "publishedAt": "2024-08-23T13:10:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "TJ0-zmvetoQ",
@@ -2527,10 +2515,11 @@
       ],
       "videoTitle": "민서, 빠진 공 2차 슈팅으로 연결하며 한 발 더 달아나는 추가골 득점!",
       "channel": "SBS Entertainment",
-      "viewCount": 63361,
+      "channelId": "UCmjNKt6kITwaZTqvWuaSPLg",
+      "viewCount": 63362,
       "durationSeconds": 89,
       "publishedAt": "2026-10-28T13:12:00Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "TRxoWKKDY6A",
@@ -2543,10 +2532,11 @@
       ],
       "videoTitle": "김연지 - 개여울 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240601 방송",
       "channel": "KBS 레전드 케이팝",
-      "viewCount": 63740,
+      "channelId": "UCR5cyf8hncN_AaQPfmvmlgA",
+      "viewCount": 63729,
       "durationSeconds": 293,
       "publishedAt": "2024-06-01T10:48:31Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "TTEB9BXpMuk",
@@ -2558,25 +2548,27 @@
       ],
       "videoTitle": "앗차!",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 32172,
       "durationSeconds": 176,
       "publishedAt": "2021-04-02T10:00:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Tv7MfuOwGGo",
+      "title": "청순 여신인 줄 알았는데 알고 보니 테토녀?!😲 남규리의 반전 취미 생활💥 | 남겨서뭐하게",
       "artist": "남규리 · 김연지 · 이보람",
+      "category": "content",
       "sourceRefs": [
         "archive:20260525-gyuri-namgyeoseo"
       ],
-      "title": "청순 여신인 줄 알았는데 알고 보니 테토녀?!😲 남규리의 반전 취미 생활💥 | 남겨서뭐하게",
-      "category": "content",
       "videoTitle": "청순 여신인 줄 알았는데 알고 보니 테토녀?!😲 남규리의 반전 취미 생활💥 | 남겨서뭐하게",
       "channel": "디글 클래식 :Diggle Classic",
+      "channelId": "UCRMA_Nb5VF-YoWApSVeXPVA",
       "viewCount": 4297,
       "durationSeconds": 688,
       "publishedAt": "2026-12-03T23:00:33Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "U8xKCKSkhhk",
@@ -2591,10 +2583,11 @@
       ],
       "videoTitle": "Ep.64 남규리, 울보된 날! 왜 자꾸 눈물이 날까요? 🥲음악방송 비하인드 (feat. KoN)",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 86669,
       "durationSeconds": 1051,
       "publishedAt": "2026-09-27T01:00:28Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "UO1EYIsxvmk",
@@ -2606,25 +2599,11 @@
       "category": "stage",
       "videoTitle": "효린&남규리&폴킴 라이브 한 소절 모음 / [폴킴의 가요광장] I KBS 261210 방송",
       "channel": "KBS CoolFM",
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
       "viewCount": 3819,
       "durationSeconds": 62,
       "publishedAt": "2026-12-10T12:35:23Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "UUPSQxz_uj8",
-      "artist": "남규리 · 김연지 · 이보람",
-      "sourceRefs": [
-        "archive:20260525-gyuri-namgyeoseo"
-      ],
-      "title": "씨야 남규리, 문 없는 단칸방에서 여섯 식구의 가장이 되기까지 | 인생은 아름다워 신인상과 귤멍",
-      "category": "content",
-      "videoTitle": "씨야 남규리, 문 없는 단칸방에서 여섯 식구의 가장이 되기까지 | 인생은 아름다워 신인상과 귤멍",
-      "channel": "한밤의 셀럽",
-      "viewCount": 2312,
-      "durationSeconds": 1349,
-      "publishedAt": "2026-11-29T09:00:18Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "UaHYX1FOiOw",
@@ -2636,10 +2615,11 @@
       ],
       "videoTitle": "남규리 – 숲 (원곡:최유리) l 피크닉라이브 소풍 l EP.143",
       "channel": "피크닉라이브 소풍",
+      "channelId": "UCb-E3C9E5PWZxHY94Yc5qsQ",
       "viewCount": 17826,
       "durationSeconds": 217,
       "publishedAt": "2025-11-09T01:00:41Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Ud_KJY1I1vQ",
@@ -2652,10 +2632,11 @@
       ],
       "videoTitle": "Ep.47 오늘 밤은 씨야와 함께 STAY 🌟 🤗 | 씨야 정규 4집 타이틀곡 촬영현장 (with 아이키)",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 24816,
       "durationSeconds": 560,
       "publishedAt": "2026-05-17T01:00:25Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Uq9Tw4NERmQ",
@@ -2667,10 +2648,11 @@
       ],
       "videoTitle": "Returning to You",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 753573,
       "durationSeconds": 218,
       "publishedAt": "2026-05-14T09:00:21Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Ut_QWvPwvgA",
@@ -2682,40 +2664,11 @@
       ],
       "videoTitle": "[MV] 씨야(SeeYa) \"Lovely Sweet Heart\" - 결혼할까요",
       "channel": "DanalEntertainment",
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
       "viewCount": 450101,
       "durationSeconds": 255,
       "publishedAt": "2015-08-13T00:41:01Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "VEiJReLCEKA",
-      "title": "씨야 · 스쿨오브락 — 휘문고 편",
-      "artist": "남규리 · 김연지 · 이보람",
-      "category": "content",
-      "sourceRefs": [
-        "archive:v487-history-020"
-      ],
-      "videoTitle": "씨야 스쿨오브락 휘문고편 (2007)",
-      "channel": "씨야박물관",
-      "viewCount": 10093,
-      "durationSeconds": 1409,
-      "publishedAt": "2020-02-25T07:50:46Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "VVE9jr7E9vk",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261202-gyuri-first-snow-teaser"
-      ],
-      "title": "남규리, 동화 속 소녀로 변신…새 싱글 ‘첫눈이 뭐길래’ 겨울 감성 공개",
-      "category": "content",
-      "videoTitle": "남규리, 동화 속 소녀로 변신…새 싱글 ‘첫눈이 뭐길래’ 겨울 감성 공개",
-      "channel": "오늘의 돌판",
-      "viewCount": 294,
-      "durationSeconds": 116,
-      "publishedAt": "2026-12-03T03:33:32Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "VYvKqDIxERQ",
@@ -2727,10 +2680,11 @@
       ],
       "videoTitle": "Hot girl",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 337011,
       "durationSeconds": 196,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "VqW32Uf1nsk",
@@ -2742,10 +2696,11 @@
       "category": "stage",
       "videoTitle": "추억 속 그 목소리 그대로💖15년 만에 돌아온 씨야의 완전체 무대🥺 | 남겨서뭐하게",
       "channel": "디글 클래식 :Diggle Classic",
+      "channelId": "UCRMA_Nb5VF-YoWApSVeXPVA",
       "viewCount": 3778,
       "durationSeconds": 842,
       "publishedAt": "2026-12-03T23:01:44Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "Vtbod5RDRog",
@@ -2759,10 +2714,11 @@
       ],
       "videoTitle": "[Live Clip] 상상 (이상한변호사우영우ost) -김연지 Official",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 28868,
       "durationSeconds": 186,
       "publishedAt": "2022-08-18T14:26:15Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "W0tpTcF_cGQ",
@@ -2775,10 +2731,11 @@
       ],
       "videoTitle": "[(주)씨야엔터] 🏢씨야엔터테인먼트 본격적으로 업무 개시! 신규 채용 및 콘서트 민원 접수",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 23260,
       "durationSeconds": 132,
       "publishedAt": "2026-12-18T03:36:52Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "WLc4782-c9U",
@@ -2790,10 +2747,11 @@
       ],
       "videoTitle": "[완선한 수다] 언니美 폭발🔥김완선&남규리 솔직 토크",
       "channel": "김완선 TV",
+      "channelId": "UCeUgLKBHMTjpi2p4J1LbDoQ",
       "viewCount": 54994,
       "durationSeconds": 1288,
       "publishedAt": "2025-08-22T08:00:42Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "WeMuc0cFk0I",
@@ -2806,10 +2764,11 @@
       ],
       "videoTitle": "미워요 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 2181840,
       "durationSeconds": 255,
       "publishedAt": "2020-03-05T15:00:10Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Wu2mflg_tyk",
@@ -2821,10 +2780,11 @@
       ],
       "videoTitle": "그래도 좋아",
       "channel": "SeeYa - Topic",
-      "viewCount": 1227012,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 1227013,
       "durationSeconds": 268,
       "publishedAt": "2014-07-25T13:29:56Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "XjcLvNN1YDk",
@@ -2836,10 +2796,11 @@
       ],
       "videoTitle": "🐯기아타이거즈 응원가 메들리⚾ |【Cover by 이보람】",
       "channel": "UNM9 언메나",
+      "channelId": "UCaYV6cYo4PRrvx83F3k7XdA",
       "viewCount": 147976,
       "durationSeconds": 245,
       "publishedAt": "2026-03-27T09:01:23Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Y1eBMRxDtLo",
@@ -2851,10 +2812,11 @@
       ],
       "videoTitle": "김연지 - 우리 다시 만나요 [MP3 Audio]",
       "channel": "김연지 Official",
-      "viewCount": 127728,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 127731,
       "durationSeconds": 250,
       "publishedAt": "2018-08-12T11:20:41Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Y5niUKlWVQY",
@@ -2866,10 +2828,11 @@
       ],
       "videoTitle": "20년 차 가수가 목소리를 낼 수 없게 된다면?",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 20213,
       "durationSeconds": 724,
       "publishedAt": "2025-05-31T03:00:42Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "YKW0KSHTF1k",
@@ -2881,10 +2844,11 @@
       ],
       "videoTitle": "여인의 향기",
       "channel": "SeeYa - Topic",
-      "viewCount": 16552269,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 16552271,
       "durationSeconds": 228,
       "publishedAt": "2020-02-24T05:32:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "YTjhddY18WI",
@@ -2897,10 +2861,11 @@
       ],
       "videoTitle": "[Live Clip] 미친사랑의 노래 (SeeYa_씨야) - 김연지 Official",
       "channel": "김연지 Official",
-      "viewCount": 2706124,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 2706201,
       "durationSeconds": 241,
       "publishedAt": "2020-03-18T09:00:14Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Yax4nGDtkW4",
@@ -2912,10 +2877,11 @@
       ],
       "videoTitle": "MV | 씨야(SeeYa) - 내겐 너무 멋진 그대 | See You Again",
       "channel": "DanalEntertainment",
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
       "viewCount": 160179,
       "durationSeconds": 227,
       "publishedAt": "2021-04-01T03:00:18Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "Z7P6qAhYcio",
@@ -2927,10 +2893,11 @@
       ],
       "videoTitle": "[3round] 'Nightingale' - Wise choice , '나이팅게일' - 현명한 선택   복면가왕 20190602",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 1163571,
       "durationSeconds": 221,
       "publishedAt": "2019-06-03T02:05:27Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_8nBbgv5DJI",
@@ -2942,10 +2909,11 @@
       ],
       "videoTitle": "[MV] 씨야(SeeYa) \"여인의 향기\" - 여인의 향기",
       "channel": "DanalEntertainment",
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
       "viewCount": 19719,
       "durationSeconds": 451,
       "publishedAt": "2015-08-13T02:03:25Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_AbFDbCDAHI",
@@ -2958,10 +2926,11 @@
       ],
       "videoTitle": "[보람씨야] 제주도 호캉스! (1부)🌴✈️ 먹고! 놀고! 쉬고! [제주도 여행 브이로그/VLOG]",
       "channel": "보람씨야",
-      "viewCount": 14451,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 14457,
       "durationSeconds": 907,
       "publishedAt": "2026-07-29T11:30:07Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_CGekO1IRGc",
@@ -2973,10 +2942,11 @@
       ],
       "videoTitle": "씨야 SEEYA - I Believe Official MV",
       "channel": "SEEYA Official",
-      "viewCount": 253185,
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
+      "viewCount": 253265,
       "durationSeconds": 261,
       "publishedAt": "2026-06-19T09:00:31Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_L-E3PSBJzw",
@@ -2988,10 +2958,11 @@
       ],
       "videoTitle": "이보람(Lee Boram)과 DK(디셈버)의 목소리로 전하는 진정한 사랑 메시지💌 '남과 여'♬｜비긴어게인 오픈마이크",
       "channel": "Beginagain 비긴어게인",
+      "channelId": "UC8WoHUeN-eLynnLKGkwajYQ",
       "viewCount": 80959,
       "durationSeconds": 401,
       "publishedAt": "2025-12-03T09:01:22Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_Vq6xCg4Vro",
@@ -3003,10 +2974,11 @@
       ],
       "videoTitle": "이럴거면 - 아이비 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 404351,
       "durationSeconds": 235,
       "publishedAt": "2025-06-30T09:00:52Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_esZucb02gs",
@@ -3018,10 +2990,11 @@
       ],
       "videoTitle": "MV | 씨야(SeeYa) - 그 놈 목소리 (His Voice) | Rebloom",
       "channel": "DanalEntertainment",
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
       "viewCount": 15275,
       "durationSeconds": 186,
       "publishedAt": "2021-04-01T03:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_ghnqdvLHVc",
@@ -3033,10 +3006,11 @@
       ],
       "videoTitle": "HAPPY - DAY6(데이식스) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 114688,
       "durationSeconds": 187,
       "publishedAt": "2024-10-25T09:00:42Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_qtM-1O_fpE",
@@ -3049,10 +3023,11 @@
       ],
       "videoTitle": "리즈 갱신 DK x 김연지 Live 미친사랑의노래 Songclip",
       "channel": "행복한대규",
+      "channelId": "UCHqX6CEItSlbplN2eOXyN1w",
       "viewCount": 29451,
       "durationSeconds": 232,
       "publishedAt": "2026-12-05T08:17:53Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_veObwyUQj8",
@@ -3064,10 +3039,11 @@
       ],
       "videoTitle": "[MV] 씨야(SeeYa) \"Lovely Sweet Heart\" - 얼음인형",
       "channel": "DanalEntertainment",
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
       "viewCount": 56002,
       "durationSeconds": 289,
       "publishedAt": "2015-08-13T01:36:29Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "_y5Pbme0BBo",
@@ -3079,10 +3055,11 @@
       ],
       "videoTitle": "한계라고 느껴질 때... 이보람(Lee Boram)이 전하는 마음 '형 (兄)'♬｜비긴어게인 오픈마이크",
       "channel": "Beginagain 비긴어게인",
+      "channelId": "UC8WoHUeN-eLynnLKGkwajYQ",
       "viewCount": 1859824,
       "durationSeconds": 402,
       "publishedAt": "2024-04-29T09:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "a2Q-Psdhi4I",
@@ -3095,10 +3072,11 @@
       ],
       "videoTitle": "데뷔 20년 만에 말 못하는 멤버를 처음 보는 씨야 보람이 반응",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 140315,
       "durationSeconds": 1289,
       "publishedAt": "2025-06-14T05:38:26Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "aECHa9GVJok",
@@ -3110,10 +3088,11 @@
       ],
       "videoTitle": "Please Don't",
       "channel": "SeeYa - Topic",
-      "viewCount": 1124914,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 1124916,
       "durationSeconds": 242,
       "publishedAt": "2026-05-14T09:00:05Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "aKETDAjvSJA",
@@ -3125,40 +3104,11 @@
       ],
       "videoTitle": "남규리의 파충류 돌보기★ 도마뱀에 이어 구렁이까지♨ [TV라떼는] | KBS 210211 방송",
       "channel": "KBS Entertain",
+      "channelId": "UCK1sVuXaDvJeNwl9noN5nOA",
       "viewCount": 1092,
       "durationSeconds": 151,
       "publishedAt": "2021-02-11T07:50:25Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "abEubYT2m4M",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261213-gyuri-kbs-gagconcert"
-      ],
-      "title": "남규리 근황 개그콘서트 출연 신곡 첫눈이 뭐길래 발표",
-      "category": "stage",
-      "videoTitle": "남규리 근황 개그콘서트 출연 신곡 첫눈이 뭐길래 발표",
-      "channel": "별별리뷰",
-      "viewCount": 1884,
-      "durationSeconds": 80,
-      "publishedAt": "2026-12-13T15:42:50Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
-    },
-    {
-      "youtubeId": "afKjPTLXcWI",
-      "title": "씨야 · Mnet 밥퍼스 1회",
-      "artist": "남규리 · 김연지 · 이보람",
-      "category": "content",
-      "sourceRefs": [
-        "archive:20080221-seeya-bobpers"
-      ],
-      "videoTitle": "씨야 밥퍼스",
-      "channel": "씨야박물관",
-      "viewCount": 1394,
-      "durationSeconds": 336,
-      "publishedAt": "2020-02-27T14:45:33Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "afk_AwDkE1Y",
@@ -3171,10 +3121,11 @@
       ],
       "videoTitle": "이걸 다시 부른다고요? 성대수술 후 ‘구두’ 로 돌아왔습니다!",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 28287,
       "durationSeconds": 911,
       "publishedAt": "2026-04-12T10:00:03Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "agF9scgEA5E",
@@ -3186,10 +3137,11 @@
       ],
       "videoTitle": "【클린버전】 김연지 & 은가은 - 사랑아 ❤미스트롯2 10화❤ TV CHOSUN 210218 방송",
       "channel": "미스&미스터트롯",
+      "channelId": "UCskIKQGpjI5sG2ZLtWLYSmw",
       "viewCount": 1134028,
       "durationSeconds": 212,
       "publishedAt": "2021-02-19T13:00:41Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "alI0-z40e1U",
@@ -3201,10 +3153,11 @@
       ],
       "videoTitle": "사랑이 간다",
       "channel": "SeeYa - Topic",
-      "viewCount": 501052,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 501150,
       "durationSeconds": 172,
       "publishedAt": "2016-11-05T00:49:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "arpS8-h1aA0",
@@ -3217,25 +3170,11 @@
       ],
       "videoTitle": "안 들은 사람은 있어도 한번만 들은 사람은 없다는 디셈버DK x 씨야 김연지 듀엣 video(song clip. 혼자 왔어요)",
       "channel": "행복한대규",
-      "viewCount": 106818,
+      "channelId": "UCHqX6CEItSlbplN2eOXyN1w",
+      "viewCount": 106972,
       "durationSeconds": 269,
       "publishedAt": "2026-11-29T07:22:59Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
-    },
-    {
-      "youtubeId": "as_R7XVQNow",
-      "artist": "남규리 · 김연지 · 이보람",
-      "sourceRefs": [
-        "archive:20200221-sugarman3-reunion"
-      ],
-      "title": "탑오브더싸이월드 BGM 씨야 - 사랑의 인사 #슈가맨 #싸이월드bgm #씨야 #남규리 #사랑의인사",
-      "category": "content",
-      "videoTitle": "탑오브더싸이월드 BGM 씨야 - 사랑의 인사 #슈가맨 #싸이월드bgm #씨야 #남규리 #사랑의인사",
-      "channel": "씨야는로또다",
-      "viewCount": 117,
-      "durationSeconds": 60,
-      "publishedAt": "2026-12-11T09:30:06Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "atp-TU4Xezs",
@@ -3247,10 +3186,11 @@
       ],
       "videoTitle": "[Live Clip] 가슴으로운다 - 김연지",
       "channel": "김연지 Official",
-      "viewCount": 1735786,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 1735787,
       "durationSeconds": 206,
       "publishedAt": "2023-01-12T05:50:05Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "auAYFYwlb3k",
@@ -3262,10 +3202,11 @@
       ],
       "videoTitle": "김연지의 '널 위한거야' 빠져드는 목소리! 끝까지 간다 26회",
       "channel": "JTBC Entertainment",
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
       "viewCount": 644068,
       "durationSeconds": 156,
       "publishedAt": "2015-04-28T14:32:43Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "b17N4UnAMts",
@@ -3277,10 +3218,11 @@
       ],
       "videoTitle": "[VLOG] 🏕연지의 가을 글램핑 VLOG - 매니저 1일 체험, 휴게소 간식 flex, 과자 asmr, 바닷가 라이브, 불멍까지🔥",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 35610,
       "durationSeconds": 577,
       "publishedAt": "2020-10-23T09:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "bA8F0v603OM",
@@ -3292,10 +3234,11 @@
       ],
       "videoTitle": "그냥",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 181178,
       "durationSeconds": 265,
       "publishedAt": "2016-11-11T00:52:51Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "bIAnW7s7Q94",
@@ -3307,10 +3250,11 @@
       "category": "music",
       "videoTitle": "[MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)",
       "channel": "1theK (원더케이)",
+      "channelId": "UCweOkPb1wVVH0Q0Tlj4a5Pw",
       "viewCount": 579325,
       "durationSeconds": 175,
       "publishedAt": "2026-12-09T09:00:04Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "bfIuA6LYbRQ",
@@ -3322,10 +3266,11 @@
       ],
       "videoTitle": "【클린버전】 김연지 - 꽃 ❤미스트롯2 토크 콘서트 2회❤ TV CHOSUN 210325 방송",
       "channel": "미스&미스터트롯",
+      "channelId": "UCskIKQGpjI5sG2ZLtWLYSmw",
       "viewCount": 223554,
       "durationSeconds": 149,
       "publishedAt": "2021-03-26T09:54:53Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "cFEE7KZZUy0",
@@ -3337,10 +3282,11 @@
       ],
       "videoTitle": "슬픈 발걸음 (구두 II)",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 2235970,
       "durationSeconds": 270,
       "publishedAt": "2014-07-25T13:27:55Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "cav_38-1kBU",
@@ -3352,10 +3298,11 @@
       ],
       "videoTitle": "Classic",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 341326,
       "durationSeconds": 201,
       "publishedAt": "2014-07-25T13:30:17Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "cb96dqwR6tM",
@@ -3367,10 +3314,11 @@
       ],
       "videoTitle": "OHAYO MY NIGHT - 디핵(D-Hack), PATEKO(파테코) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 435547,
       "durationSeconds": 193,
       "publishedAt": "2021-11-02T04:39:27Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "cjuv_qVAgRA",
@@ -3382,10 +3330,11 @@
       ],
       "videoTitle": "[MV] Nam Kyu Ri(남규리) _ HALO",
       "channel": "1theK (원더케이)",
-      "viewCount": 73894,
+      "channelId": "UCweOkPb1wVVH0Q0Tlj4a5Pw",
+      "viewCount": 73896,
       "durationSeconds": 187,
       "publishedAt": "2024-02-22T09:00:34Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "cojgPoISAf0",
@@ -3397,10 +3346,11 @@
       ],
       "videoTitle": "이보람x소연xHYNNx정지소 가야G, 가야G, 정상 가야G✨의 첫 번째 쇼케이스!🎉소연을 울린 어르신 청중의 한 마디😭  | 놀면뭐하니?  | TVPP | MBC 220716 방송",
       "channel": "TV-People",
+      "channelId": "UC1cWTErb7vw_UmmuB0dYgsQ",
       "viewCount": 1937,
       "durationSeconds": 538,
       "publishedAt": "2023-04-08T02:15:02Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "cwkQh77MmWQ",
@@ -3412,10 +3362,11 @@
       ],
       "videoTitle": "남규리 폭풍 식탐 공개😋 지배인님 몰래 먹을 생각뿐~🍴ㅣ투명인간 EP.11ㅣKBS 150325 방송",
       "channel": "KBS StarTV: 인물사전",
+      "channelId": "UCGsJRpGI3iFpf0lIUIgbsBw",
       "viewCount": 225491,
       "durationSeconds": 1572,
       "publishedAt": "2022-05-23T09:00:16Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "d-W2SfCnXLY",
@@ -3427,10 +3378,11 @@
       ],
       "videoTitle": "남규리 x SLAY - 디셈버드림 (December Dream) 녹음실 ver.",
       "channel": "남규리 Nam Gyu Ri",
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
       "viewCount": 5156,
       "durationSeconds": 232,
       "publishedAt": "2026-01-13T10:51:55Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "d25C3kMqdps",
@@ -3443,10 +3395,11 @@
       ],
       "videoTitle": "집으로 돌아오는길 (Feat. SG워너비 김진호)",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 108465,
       "durationSeconds": 214,
       "publishedAt": "2020-02-24T09:05:19Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "dW8vBqXwWGE",
@@ -3460,10 +3413,11 @@
       ],
       "videoTitle": "[보람씨야] 씨야 콘서트 '대구' VLOG 🎤 | 짧음 주의! 대구 콘서트 비하인드",
       "channel": "보람씨야",
-      "viewCount": 27155,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 27156,
       "durationSeconds": 176,
       "publishedAt": "2026-09-18T10:00:06Z",
-      "checkedAt": "2026-12-20T11:11:39+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "dmsw-tEenZ0",
@@ -3475,10 +3429,11 @@
       ],
       "videoTitle": "씨야 SEEYA - 그럼에도 우린 Official MV",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 818480,
       "durationSeconds": 223,
       "publishedAt": "2026-03-30T09:00:06Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "e1vREttKhAo",
@@ -3490,10 +3445,11 @@
       ],
       "videoTitle": "남규리, 씨야 극비 재결합 전모 대공개 ｜위클리상암 (26.12.14)",
       "channel": "스포티비뉴스#스포타임",
-      "viewCount": 2882,
+      "channelId": "UCNf7wBR7U_C8xAnbYNgu1sw",
+      "viewCount": 2887,
       "durationSeconds": 1492,
       "publishedAt": "2026-12-15T06:10:50Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "e2-TRuJUoVM",
@@ -3506,10 +3462,11 @@
       ],
       "videoTitle": "[보람씨야] 조카네 집에 놀러 왔어요! 👶🏻 | 일상 브이로그 VLOG",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 40128,
       "durationSeconds": 448,
       "publishedAt": "2026-10-28T11:00:11Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "e2h2Cl5ZDsg",
@@ -3521,10 +3478,11 @@
       ],
       "videoTitle": "남규리 VS 테이 VS 무릎. 채널 걸고 철권 빅매치 최.초.공.개  | 게임광규리 8화",
       "channel": "M드로메다 스튜디오",
-      "viewCount": 903003,
+      "channelId": "UCxQXvvaqwA2NzPXs5775ogw",
+      "viewCount": 903034,
       "durationSeconds": 1708,
       "publishedAt": "2023-08-08T09:30:18Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "eJcxC1f-YTM",
@@ -3537,10 +3495,11 @@
       ],
       "videoTitle": "[Live Clip] 사랑의인사 (씨야_SeeYa)  - 김연지 Official",
       "channel": "김연지 Official",
-      "viewCount": 830850,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 830842,
       "durationSeconds": 275,
       "publishedAt": "2020-03-11T15:00:16Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "eP4cvTgvRys",
@@ -3553,10 +3512,11 @@
       ],
       "videoTitle": "당신을 위하여 - 더크로스 김혁건x이보람 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 757172,
       "durationSeconds": 235,
       "publishedAt": "2025-11-18T11:01:16Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "eYHERpBoVC4",
@@ -3569,40 +3529,27 @@
       ],
       "videoTitle": "[Special Clip] 첫눈이 뭐길래 챌린지 비하인드 두번째 with 버거형, 윤박, 송하예, SLAY, 소란 고영배, 장재인",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 11611,
       "durationSeconds": 1441,
       "publishedAt": "2026-12-18T12:44:45Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "eZFIWWL2sQc",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261213-gyuri-kbs-gagconcert"
-      ],
-      "title": "남규리가 개그콘서트 가상 법정에 선 이유, 씨야 결혼할까요가 나온 공개재판",
-      "category": "stage",
-      "videoTitle": "남규리가 개그콘서트 가상 법정에 선 이유, 씨야 결혼할까요가 나온 공개재판",
-      "channel": "잇팁감성",
-      "viewCount": 1,
-      "durationSeconds": 146,
-      "publishedAt": "2026-12-14T05:30:10Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "ejISm8l0m0c",
+      "title": "귤 누나랑 (ft.남규리)",
       "artist": "남규리",
+      "category": "content",
       "sourceRefs": [
         "archive:20261211-gyuri-woody-ne"
       ],
-      "title": "귤 누나랑 (ft.남규리)",
-      "category": "content",
       "videoTitle": "귤 누나랑 (ft.남규리)",
       "channel": "우디네",
-      "viewCount": 9219,
+      "channelId": "UCbqN79IcKxsCiLS-NWSzdvg",
+      "viewCount": 9255,
       "durationSeconds": 2220,
       "publishedAt": "2026-12-11T10:00:22Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "erONHczFnGA",
@@ -3614,10 +3561,11 @@
       ],
       "videoTitle": "삭제 - 이승기 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 2645925,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 2645930,
       "durationSeconds": 236,
       "publishedAt": "2021-05-03T09:00:11Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "evYuFOqyJys",
@@ -3630,25 +3578,11 @@
       ],
       "videoTitle": "Ep.41 15년을 기다린 꿈같은 하루 ✨️ |  씨야 신곡 그럼에도 우린 뮤직비디오 촬영현장 브이로그 🎵",
       "channel": "남규리의 귤멍",
-      "viewCount": 49615,
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
+      "viewCount": 49616,
       "durationSeconds": 961,
       "publishedAt": "2026-04-05T01:00:40Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "fI8ESH_lGsA",
-      "title": "씨야 · 스쿨오브락 — 여수고 편",
-      "artist": "남규리 · 김연지 · 이보람",
-      "category": "content",
-      "sourceRefs": [
-        "archive:v487-history-019"
-      ],
-      "videoTitle": "씨야 스쿨오브락 여수고편 (2006)",
-      "channel": "씨야박물관",
-      "viewCount": 7933,
-      "durationSeconds": 1453,
-      "publishedAt": "2020-02-25T07:47:12Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "fWaIspmV3vY",
@@ -3660,25 +3594,11 @@
       "category": "content",
       "videoTitle": "서로를 늘 그리워했던 세 사람😭 15년 만에 다시 뭉친 씨야의 재결합 비하인드 | 남겨서뭐하게",
       "channel": "디글 클래식 :Diggle Classic",
+      "channelId": "UCRMA_Nb5VF-YoWApSVeXPVA",
       "viewCount": 3234,
       "durationSeconds": 610,
       "publishedAt": "2026-12-03T23:30:20Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
-    },
-    {
-      "youtubeId": "flGKOYKC1GQ",
-      "artist": "남규리 · 김연지",
-      "sourceRefs": [
-        "archive:20261128-gyuri-yeonji-sharing-awards-broadcast"
-      ],
-      "title": "[4K] 씨야(SEEYA) - 사랑의 인사ㅣ2026 대한민국 나눔국민대상 보건복지부 장관 표창 수상 시상 및 축하 무대 라이브 #씨야 #남규리 #김연지 #사랑의인사 #나눔국민대상",
-      "category": "stage",
-      "videoTitle": "[4K] 씨야(SEEYA) - 사랑의 인사ㅣ2026 대한민국 나눔국민대상 보건복지부 장관 표창 수상 시상 및 축하 무대 라이브 #씨야 #남규리 #김연지 #사랑의인사 #나눔국민대상",
-      "channel": "투카로그",
-      "viewCount": 124794,
-      "durationSeconds": 417,
-      "publishedAt": "2026-11-29T07:31:02Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "fo71F1c1Nqc",
@@ -3690,10 +3610,11 @@
       ],
       "videoTitle": "[#X맨] 엉뚱한 남규리 당연하지 ep.117",
       "channel": "SBS 옛날 예능 - 빽능",
-      "viewCount": 56506,
+      "channelId": "UCvRIeQeTZDHRcqVZRu0XBug",
+      "viewCount": 56501,
       "durationSeconds": 588,
       "publishedAt": "2024-11-22T08:00:37Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "fpwo3qTQxuY",
@@ -3705,25 +3626,11 @@
       ],
       "videoTitle": "[VLOG] 연지의 퍼스널 컬러는?",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 11977,
       "durationSeconds": 568,
       "publishedAt": "2021-07-02T09:00:30Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "fyIYvQkEPSs",
-      "artist": "이보람",
-      "sourceRefs": [
-        "archive:20261202-boram-btn-dream-schedule"
-      ],
-      "title": "한밤의 꿈 이보람입니다 유튜브매니한의 사연(20261202) #씨야 #이보람 #음식점이야기 #친구",
-      "category": "content",
-      "videoTitle": "한밤의 꿈 이보람입니다 유튜브매니한의 사연(20261202) #씨야 #이보람 #음식점이야기 #친구",
-      "channel": "유튜브매니한",
-      "viewCount": 897,
-      "durationSeconds": 100,
-      "publishedAt": "2026-12-04T10:17:09Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "g0E4acYX9f0",
@@ -3735,10 +3642,11 @@
       ],
       "videoTitle": "김연지 '추억의 발라드' ♪ 어깨춤이 들썩들썩~ 끝까지 간다 37회",
       "channel": "JTBC Entertainment",
-      "viewCount": 141147,
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
+      "viewCount": 141148,
       "durationSeconds": 114,
       "publishedAt": "2015-07-28T13:17:57Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "g2YE1HfEDv0",
@@ -3752,10 +3660,11 @@
       ],
       "videoTitle": "RETURN - DK(디셈버) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 35936,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 35949,
       "durationSeconds": 309,
       "publishedAt": "2026-01-18T15:01:11Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "g5ZJBeFQuGg",
@@ -3768,10 +3677,11 @@
       ],
       "videoTitle": "[Real live] 🔔Jingle Bell Rock 🔔- 캐롤송 🎶🎄",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 6675,
       "durationSeconds": 80,
       "publishedAt": "2023-12-24T14:06:49Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "gCc_mJwuZTs",
@@ -3783,10 +3693,11 @@
       ],
       "videoTitle": "TearsandFears",
       "channel": "SeeYa - Topic",
-      "viewCount": 45182,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 45187,
       "durationSeconds": 209,
       "publishedAt": "2016-11-11T00:53:00Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "gLoFe4TpFSA",
@@ -3799,10 +3710,11 @@
       ],
       "videoTitle": "[보람씨야] 갸보람 8년만에 시구하고 왔어요! 🐯⚾️ [일상 브이로그/VLOG]",
       "channel": "보람씨야",
-      "viewCount": 29535,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 29538,
       "durationSeconds": 550,
       "publishedAt": "2026-06-17T10:00:06Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "gr-3lz0y9kQ",
@@ -3814,10 +3726,11 @@
       ],
       "videoTitle": "그만... 그만....!! 끝도 없는 설거지 남규리 찐으로 일만 하다가 갑니다😱ㅣ투명인간 EP.12ㅣKBS 150325 방송",
       "channel": "KBS StarTV: 인물사전",
-      "viewCount": 30385,
+      "channelId": "UCGsJRpGI3iFpf0lIUIgbsBw",
+      "viewCount": 30384,
       "durationSeconds": 2147,
       "publishedAt": "2022-05-26T09:00:30Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "gwRkvYc59_s",
@@ -3829,10 +3742,11 @@
       ],
       "videoTitle": "[Live Clip] 사랑의인사 - 김연지",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 157986,
       "durationSeconds": 255,
       "publishedAt": "2023-03-15T10:00:25Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "haW2RdDxZJM",
@@ -3844,10 +3758,11 @@
       ],
       "videoTitle": "솜사탕",
       "channel": "SeeYa - Topic",
-      "viewCount": 77828,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 77834,
       "durationSeconds": 191,
       "publishedAt": "2020-02-24T09:05:20Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "hcaCPLuKsFg",
@@ -3859,10 +3774,11 @@
       ],
       "videoTitle": "바람기억 - 나얼 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 2655817,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 2655729,
       "durationSeconds": 295,
       "publishedAt": "2020-08-17T09:00:26Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "hpPNSxHK2Mw",
@@ -3874,10 +3790,11 @@
       ],
       "videoTitle": "씨야 그리고 다비치 - 다 컸잖아 (다 컸잖아)",
       "channel": "SeeYa - Topic",
-      "viewCount": 234430,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 234471,
       "durationSeconds": 219,
       "publishedAt": "2025-04-30T15:01:21Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "i0iVyaJVyc4",
@@ -3890,10 +3807,11 @@
       ],
       "videoTitle": "[Live Clip] Shallow(A Star Is Born OST) - 김연지  Official",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 24988,
       "durationSeconds": 218,
       "publishedAt": "2020-10-11T09:00:09Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "i1aFaLwsqvM",
@@ -3905,10 +3823,11 @@
       ],
       "videoTitle": "사계 (하루살이) - 엠씨더맥스 (M.C The Max) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 823534,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 823522,
       "durationSeconds": 166,
       "publishedAt": "2019-04-16T02:00:02Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "iIgUm9J3csg",
@@ -3920,10 +3839,11 @@
       ],
       "videoTitle": "사랑아",
       "channel": "SeeYa - Topic",
-      "viewCount": 567982,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 568003,
       "durationSeconds": 262,
       "publishedAt": "2016-11-05T00:48:31Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "iOQddZHdcLQ",
@@ -3935,25 +3855,27 @@
       ],
       "videoTitle": "The Unbroken",
       "channel": "SeeYa - Topic",
-      "viewCount": 363443,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 363524,
       "durationSeconds": 224,
       "publishedAt": "2026-05-14T09:00:09Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "iT97jSOCMxM",
+      "title": "[ALLIVE] 남규리 - 첫눈이 뭐길래 | #MBCRADIO #정오의희망곡 #남규리 #남규리라이브 #첫눈이뭐길래 #김윤주 | MBC 261215 방송",
       "artist": "남규리",
+      "category": "stage",
       "sourceRefs": [
         "archive:20261215-gyuri-mbc-noon"
       ],
-      "title": "[ALLIVE] 남규리 - 첫눈이 뭐길래 | #MBCRADIO #정오의희망곡 #남규리 #남규리라이브 #첫눈이뭐길래 #김윤주 | MBC 261215 방송",
-      "category": "stage",
       "videoTitle": "[ALLIVE] 남규리 - 첫눈이 뭐길래 | #MBCRADIO #정오의희망곡 #남규리 #남규리라이브 #첫눈이뭐길래 #김윤주 | MBC 261215 방송",
       "channel": "Mhz 므흐즈: MBC RADIO",
+      "channelId": "UCKNZsAeQXpvI-Mpoc0ZKhsA",
       "viewCount": 3028,
       "durationSeconds": 170,
       "publishedAt": "2026-12-15T05:22:13Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "j8NQs6eXdsU",
@@ -3965,10 +3887,11 @@
       ],
       "videoTitle": "이보람 ‘빛의 반대편에서’ Special Clip",
       "channel": "MAJOR9 메이저나인",
-      "viewCount": 41180,
+      "channelId": "UChnB1sRCJ3rXLp_8WkS14aA",
+      "viewCount": 41182,
       "durationSeconds": 210,
       "publishedAt": "2026-08-02T09:00:34Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "jIPUa3A9AA0",
@@ -3980,10 +3903,11 @@
       ],
       "videoTitle": "Seeya(씨야)  - Hot girl",
       "channel": "STONE MUSIC",
-      "viewCount": 216753,
+      "channelId": "UC_pwIXKXNm5KGhdEVzmY60A",
+      "viewCount": 216759,
       "durationSeconds": 221,
       "publishedAt": "2011-04-04T05:43:32Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "jnRBe9IktFs",
@@ -3995,10 +3919,11 @@
       ],
       "videoTitle": "감동을 주세요",
       "channel": "SeeYa - Topic",
-      "viewCount": 547741,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 547782,
       "durationSeconds": 247,
       "publishedAt": "2016-11-05T00:50:05Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "jsZqyfW7-7M",
@@ -4011,25 +3936,11 @@
       ],
       "videoTitle": "남규리 - 가슴앓이 (Love, Unspoken) LIVE Clip",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 6926,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 6929,
       "durationSeconds": 197,
       "publishedAt": "2025-11-18T02:05:02Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "ju9R5YEM4KE",
-      "artist": "남규리 · 김연지",
-      "sourceRefs": [
-        "archive:20261128-gyuri-yeonji-sharing-awards-broadcast"
-      ],
-      "title": "2026 대한민국 나눔국민대상 축하공연 ‘사랑의 인사’ 씨야(남규리,김연지)",
-      "category": "content",
-      "videoTitle": "2026 대한민국 나눔국민대상 축하공연 ‘사랑의 인사’ 씨야(남규리,김연지)",
-      "channel": "kyunphg",
-      "viewCount": 37524,
-      "durationSeconds": 267,
-      "publishedAt": "2026-11-28T13:01:53Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "k6vaIkGpuIY",
@@ -4041,10 +3952,11 @@
       "category": "content",
       "videoTitle": "그때는 말하지 못했던 이야기😢 씨야가 털어놓는 불화설과 해체 비하인드 | 남겨서뭐하게",
       "channel": "디글 클래식 :Diggle Classic",
+      "channelId": "UCRMA_Nb5VF-YoWApSVeXPVA",
       "viewCount": 3256,
       "durationSeconds": 775,
       "publishedAt": "2026-12-03T23:31:39Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "k9nKPduDfUg",
@@ -4056,10 +3968,11 @@
       ],
       "videoTitle": "얼음인형",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 753161,
       "durationSeconds": 218,
       "publishedAt": "2016-11-05T00:50:06Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "kU7HZHZ0AWg",
@@ -4072,10 +3985,11 @@
       ],
       "videoTitle": "Ep.74 첫눈이 뭐길래 챌린지 대잔치가 열렸을까?! with 황가람 & 조권 & 랄랄 & 이진성 & 최유정 & 케이 ☃️♥️",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 120437,
       "durationSeconds": 2088,
       "publishedAt": "2026-12-13T03:00:34Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "kfgEH8WBpsc",
@@ -4087,10 +4001,11 @@
       ],
       "videoTitle": "바람핀다 믿었니",
       "channel": "SeeYa - Topic",
-      "viewCount": 496555,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 496607,
       "durationSeconds": 194,
       "publishedAt": "2021-04-02T10:00:19Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "khHra8dCxUY",
@@ -4102,10 +4017,11 @@
       ],
       "videoTitle": "씨야(SeeYa) - 미워요(hateful)",
       "channel": "STONE MUSIC",
-      "viewCount": 418112,
+      "channelId": "UC_pwIXKXNm5KGhdEVzmY60A",
+      "viewCount": 418107,
       "durationSeconds": 616,
       "publishedAt": "2011-05-19T06:56:35Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "kkjuZvmpLFo",
@@ -4117,10 +4033,11 @@
       ],
       "videoTitle": "내겐 너무 멋진 그대",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 3470616,
       "durationSeconds": 230,
       "publishedAt": "2021-04-02T09:59:33Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "ku4ck1O9M1E",
@@ -4132,40 +4049,11 @@
       "category": "stage",
       "videoTitle": "쿨룩 LIVE ▷ 남규리  ‘첫눈이 뭐길래’ / [박명수의 라디오쇼] | KBS 261207 방송",
       "channel": "KBS CoolFM",
-      "viewCount": 7828,
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
+      "viewCount": 7824,
       "durationSeconds": 169,
       "publishedAt": "2026-12-07T06:39:38Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
-    },
-    {
-      "youtubeId": "l9gufGvwEFc",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261202-gyuri-first-snow-teaser"
-      ],
-      "title": "남규리, 새 싱글 ‘첫눈이 뭐길래’ 공개 임박…동화 속 주인공 같은 비주얼 화제",
-      "category": "content",
-      "videoTitle": "남규리, 새 싱글 ‘첫눈이 뭐길래’ 공개 임박…동화 속 주인공 같은 비주얼 화제",
-      "channel": "스타이슈",
-      "viewCount": 52,
-      "durationSeconds": 124,
-      "publishedAt": "2026-12-03T05:24:20Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
-    },
-    {
-      "youtubeId": "lBtciIofGYE",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261202-gyuri-first-snow-teaser"
-      ],
-      "title": "남규리 ‘첫눈이 뭐길래’ 오늘 오후 6시, 이무진 ‘파스텔’, 오늘 밤 FNS 가요제 | 12월 9일 까치팝",
-      "category": "content",
-      "videoTitle": "남규리 ‘첫눈이 뭐길래’ 오늘 오후 6시, 이무진 ‘파스텔’, 오늘 밤 FNS 가요제 | 12월 9일 까치팝",
-      "channel": "까치팝",
-      "viewCount": 592,
-      "durationSeconds": 88,
-      "publishedAt": "2026-12-09T03:14:46Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "lOvBRahMvtQ",
@@ -4180,25 +4068,11 @@
       ],
       "videoTitle": "김연지 - 바람이 불면 [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
       "channel": "KBS Kpop",
-      "viewCount": 236353,
+      "channelId": "UCeLPm9yH_a_QH8n6445G-Ow",
+      "viewCount": 236347,
       "durationSeconds": 252,
       "publishedAt": "2020-03-06T14:59:25Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "lWjoi2fcaDQ",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261209-gyuri-solo-release"
-      ],
-      "title": "남규리 인스타 라이브 261209",
-      "category": "stage",
-      "videoTitle": "남규리 인스타 라이브 261209",
-      "channel": "귤잼",
-      "viewCount": 8211,
-      "durationSeconds": 906,
-      "publishedAt": "2026-12-09T08:25:35Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "lu1kJ25OWfg",
@@ -4210,10 +4084,11 @@
       ],
       "videoTitle": "[MV] 씨야(SeeYa) \"Lovely Sweet Heart\" - 사랑의 인사",
       "channel": "DanalEntertainment",
-      "viewCount": 211255,
+      "channelId": "UCpmctTnUfbeoycGhieZQAmw",
+      "viewCount": 211250,
       "durationSeconds": 368,
       "publishedAt": "2015-08-12T08:17:26Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "mOerxaO_16I",
@@ -4225,10 +4100,11 @@
       ],
       "videoTitle": "갑작스럽게 끝난 씨야의 전성기💥 남규리 탈퇴 후 불화설 뒤에 숨겨진 씨야의 진짜 이야기🗯️ #남겨서뭐하게",
       "channel": "tvN STORY 티비엔 스토리",
+      "channelId": "UCR9gReM5VhQ_8brqQrBaVCA",
       "viewCount": 16238,
       "durationSeconds": 1157,
       "publishedAt": "2026-07-09T09:00:27Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "mWWdgoRRTYk",
@@ -4240,10 +4116,11 @@
       ],
       "videoTitle": "명품 듀엣 김태우&김연지의 '사랑보다 깊은 상처' ♪ 끝까지 간다 37회",
       "channel": "JTBC Entertainment",
-      "viewCount": 576792,
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
+      "viewCount": 576796,
       "durationSeconds": 171,
       "publishedAt": "2015-07-28T13:17:54Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "mhmDf1o1hw0",
@@ -4255,10 +4132,11 @@
       ],
       "videoTitle": "Personal Taste (Original Television Soundtrack) Pt. 2 - My heart is touched (개인의 취향...",
       "channel": "SeeYa - Topic",
-      "viewCount": 1272633,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 1272663,
       "durationSeconds": 231,
       "publishedAt": "2022-06-07T09:05:06Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "mlNsbQEm8Yw",
@@ -4270,10 +4148,11 @@
       ],
       "videoTitle": "20년 차 가수 생활.. 중단해야할까요?",
       "channel": "김연지 Official",
-      "viewCount": 46596,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 46595,
       "durationSeconds": 733,
       "publishedAt": "2025-05-06T09:01:12Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "mzUoZ-0sctQ",
@@ -4286,10 +4165,11 @@
       ],
       "videoTitle": "[MV] 김연지(Kim Yeon Ji) - 10년이나 버티니 (10 Years Without You)",
       "channel": "Most Works",
+      "channelId": "UCSyWDZC3GDZiugaop5cVkEA",
       "viewCount": 8821,
       "durationSeconds": 210,
       "publishedAt": "2019-03-08T09:00:04Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "nFo1grp3Bjw",
@@ -4301,10 +4181,11 @@
       ],
       "videoTitle": "Traces of You",
       "channel": "SeeYa - Topic",
-      "viewCount": 390564,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 390671,
       "durationSeconds": 236,
       "publishedAt": "2026-05-14T09:00:30Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "nnzrfxXrBkY",
@@ -4316,25 +4197,11 @@
       ],
       "videoTitle": "[선공개] ‘깜짝 고백’ 씨야 남규리, 다시 노래할 수 있게 해준 한 사람 공개!",
       "channel": "SBS Entertainment",
+      "channelId": "UCmjNKt6kITwaZTqvWuaSPLg",
       "viewCount": 30486,
       "durationSeconds": 127,
       "publishedAt": "2024-04-16T00:00:18Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "o45zM5qHIEQ",
-      "artist": "남규리",
-      "sourceRefs": [
-        "archive:20261202-gyuri-first-snow-teaser"
-      ],
-      "title": "남규리, 동화 속 소녀로 변신…새 싱글 ‘첫눈이 뭐길래’로 겨울 감성 예고",
-      "category": "content",
-      "videoTitle": "남규리, 동화 속 소녀로 변신…새 싱글 ‘첫눈이 뭐길래’로 겨울 감성 예고",
-      "channel": "K-Star Pulse",
-      "viewCount": 77,
-      "durationSeconds": 118,
-      "publishedAt": "2026-12-03T05:58:25Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "o7iYsuxWLz0",
@@ -4347,10 +4214,11 @@
       ],
       "videoTitle": "[VLOG] 막방 가야G ..",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 62348,
       "durationSeconds": 443,
       "publishedAt": "2023-04-13T14:25:50Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "oIWCLgFO0so",
@@ -4363,10 +4231,11 @@
       ],
       "videoTitle": "[김연지] 야생화 [유희열의 스케치북/You Heeyeol's Sketchbook] 20200306",
       "channel": "KBS Kpop",
-      "viewCount": 980442,
+      "channelId": "UCeLPm9yH_a_QH8n6445G-Ow",
+      "viewCount": 980457,
       "durationSeconds": 332,
       "publishedAt": "2020-03-06T14:57:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "opBqF2_3PdQ",
@@ -4378,10 +4247,11 @@
       ],
       "videoTitle": "[#하이라이트#] 스튜디오 역대급으로 웃겨버린 다혈질 남규리의 OFF! 새침 공주가 아니라 4차원이었음 ㅋㅋㅋㅋㅋ#온앤오프 EP.29 | tvN 201121 방송",
       "channel": "tvN Joy",
-      "viewCount": 2422678,
+      "channelId": "UC78PMQprrZTbU0IlMDsYZPw",
+      "viewCount": 2422648,
       "durationSeconds": 843,
       "publishedAt": "2020-11-24T14:47:00Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "p8vMZP9T1t4",
@@ -4393,10 +4263,11 @@
       ],
       "videoTitle": "정",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 4797788,
       "durationSeconds": 230,
       "publishedAt": "2014-07-25T13:29:06Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "p9M3n_ayuOw",
@@ -4408,10 +4279,11 @@
       ],
       "videoTitle": "[VLOG] 연지의 부산여행 - 해변요가ㅣ브런치ㅣ요트투어ㅣ친구집에서 수다 타임까지ㅣ힐링여행",
       "channel": "김연지 Official",
-      "viewCount": 13060,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 13061,
       "durationSeconds": 882,
       "publishedAt": "2023-11-12T04:00:16Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "pdtsjuq9cQQ",
@@ -4425,25 +4297,11 @@
       ],
       "videoTitle": "[보람씨야] 씨야 마지막 콘서트! 🎤 | 잊지 못할 마지막 무대 비하인드 VLOG",
       "channel": "보람씨야",
-      "viewCount": 30398,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 30417,
       "durationSeconds": 478,
       "publishedAt": "2026-11-11T11:00:10Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "pvwPEdvChds",
-      "title": "슬픈 발걸음",
-      "artist": "씨야",
-      "category": "music",
-      "sourceRefs": [
-        "worldcup:worldcup-mvs"
-      ],
-      "videoTitle": "[MV]SeeYa-Sad Footstep",
-      "channel": "pan2cute",
-      "viewCount": 1797,
-      "durationSeconds": 545,
-      "publishedAt": "2010-03-03T20:12:33Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "pzt5GLPsSyM",
@@ -4456,10 +4314,11 @@
       ],
       "videoTitle": "남규리 - 가슴앓이 (Love, Unspoken) Official Music Video",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 5002,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 5005,
       "durationSeconds": 225,
       "publishedAt": "2025-11-18T02:00:51Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qCCW4yrgD9Y",
@@ -4471,10 +4330,11 @@
       "category": "content",
       "videoTitle": "남규리의 '첫눈이 뭐길래' 심통난 가사 예쁘게 부르기 / [폴킴의 가요광장] I KBS 261210 방송",
       "channel": "KBS CoolFM",
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
       "viewCount": 3710,
       "durationSeconds": 65,
       "publishedAt": "2026-12-10T12:35:18Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "qH-VA8u8BVY",
@@ -4487,10 +4347,11 @@
       ],
       "videoTitle": "나트랑 브이로그 🥭🌿🪂🔥 주로 먹고 노는 여행🍽️ [일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 30006,
       "durationSeconds": 767,
       "publishedAt": "2023-12-05T09:41:35Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qJ-_JHI-TWI",
@@ -4503,10 +4364,11 @@
       ],
       "videoTitle": "김연지 - Memory [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 230422 방송",
       "channel": "KBS 레전드 케이팝",
-      "viewCount": 50513,
+      "channelId": "UCR5cyf8hncN_AaQPfmvmlgA",
+      "viewCount": 50515,
       "durationSeconds": 320,
       "publishedAt": "2023-04-22T10:47:17Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qJQQQi5Tdx8",
@@ -4518,10 +4380,11 @@
       ],
       "videoTitle": "Summer Dream",
       "channel": "SeeYa - Topic",
-      "viewCount": 80441,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 80433,
       "durationSeconds": 256,
       "publishedAt": "2016-11-05T00:52:49Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qMxYWkAXPXU",
@@ -4534,10 +4397,11 @@
       ],
       "videoTitle": "[스페셜 클립] 씨야 SEEYA 정규 4집 앨범 'First, Again' 랜선음감회 🎧 여러분의 최애곡은?! 🩷",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 28031,
       "durationSeconds": 692,
       "publishedAt": "2026-05-24T01:00:34Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qSUpPP7vHpc",
@@ -4549,10 +4413,11 @@
       ],
       "videoTitle": "[비하인드] ★ M/V 촬영 비하인드!!★\"비가오면 마음껏울어도되니까\" 뮤비 준비과정 &촬영현장 대.공.개!!",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 8382,
       "durationSeconds": 624,
       "publishedAt": "2023-07-07T11:15:04Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qZ6GCuD8CFU",
@@ -4565,10 +4430,11 @@
       ],
       "videoTitle": "김연지 - 제발 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 240413 방송",
       "channel": "KBS 레전드 케이팝",
-      "viewCount": 763670,
+      "channelId": "UCR5cyf8hncN_AaQPfmvmlgA",
+      "viewCount": 763699,
       "durationSeconds": 360,
       "publishedAt": "2024-04-13T09:51:47Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qqvOlrAx4p4",
@@ -4580,10 +4446,11 @@
       ],
       "videoTitle": "[비하인드 클립] Nice to See You Again!",
       "channel": "SEEYA Official",
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
       "viewCount": 16423,
       "durationSeconds": 162,
       "publishedAt": "2026-04-04T09:01:08Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "qrPmy0itA3c",
@@ -4595,10 +4462,11 @@
       ],
       "videoTitle": "[밥묵자] 보면 볼수록 빠져드는 알 수 없는 매력의 소유자 남규리와 함께 삼겹살 한 끼",
       "channel": "꼰대희",
-      "viewCount": 1154904,
+      "channelId": "UCSc2DcSzzjHgBn8Hg0KG7PA",
+      "viewCount": 1154941,
       "durationSeconds": 1788,
       "publishedAt": "2026-02-07T12:01:28Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "r99O8h-lY40",
@@ -4611,10 +4479,11 @@
       ],
       "videoTitle": "[VLOG] 김연지, 불후의 명곡 레전드 도전💛 | 왕중왕전 브이로그👑 (feat. DK 오빠) #잊지말아요",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 15979,
       "durationSeconds": 1837,
       "publishedAt": "2025-04-29T11:01:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "rGHp7liEyoI",
@@ -4626,25 +4495,11 @@
       ],
       "videoTitle": "[Duet song festival] 듀엣가요제 - Kim Yeonji & Ye Mini, 'Good person' 20170120",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 31662,
       "durationSeconds": 172,
       "publishedAt": "2017-01-20T14:18:15Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "rTIDmR0Zf04",
-      "title": "이별이 오지 못하게",
-      "artist": "씨야",
-      "category": "music",
-      "sourceRefs": [
-        "worldcup:worldcup-songs"
-      ],
-      "videoTitle": "이별이 오지 못하게 - 씨야(SeeYa)",
-      "channel": "귀머거리 촌딱",
-      "viewCount": 905,
-      "durationSeconds": 236,
-      "publishedAt": "2023-08-23T09:27:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "riu4J8y3ESg",
@@ -4656,10 +4511,11 @@
       ],
       "videoTitle": "[놀면 뭐하니?] 콘서트 연습을 위해 모인 가야G! ✨ 댄스 과부하 온 정지소를 위한 보람쌤의 개인 과외까지 💕, MBC 220813 방송",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 180287,
       "durationSeconds": 272,
       "publishedAt": "2022-08-13T10:26:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "rrMkSeKS4eM",
@@ -4672,10 +4528,11 @@
       ],
       "videoTitle": "[(주)씨야엔터] 괴성과 고함이 난무한 씨야엔터 굿즈 아이템 회의?! 🐷⏰️👕",
       "channel": "SEEYA Official",
-      "viewCount": 20349,
+      "channelId": "UCn6SB-9q1gNfGhx9_fFxIxg",
+      "viewCount": 20371,
       "durationSeconds": 113,
       "publishedAt": "2026-10-16T13:20:39Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "sIkd5n4Nppw",
@@ -4688,10 +4545,11 @@
       ],
       "videoTitle": "여인의 향기 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 1619598,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 1619603,
       "durationSeconds": 226,
       "publishedAt": "2020-02-27T09:00:10Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "sJ8O3BZPeNU",
@@ -4703,10 +4561,11 @@
       "category": "stage",
       "videoTitle": "쿨룩 LIVE ▷ 남규리 '첫눈이 뭐길래' / [폴킴의 가요광장] I KBS 261210 방송",
       "channel": "KBS CoolFM",
-      "viewCount": 3572,
+      "channelId": "UCbVRtqsTmYh1xhrDSTfSQLg",
+      "viewCount": 3564,
       "durationSeconds": 171,
       "publishedAt": "2026-12-10T09:08:18Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "sT377BTDQkk",
@@ -4718,10 +4577,11 @@
       ],
       "videoTitle": "[놀면 뭐하니? 후공개] WSG 워너비 블라인드 오디션 풀영상 [이성경 - 살다가] (Hangout with Yoo - WSG Wannabe YooPalBong)",
       "channel": "놀면 뭐하니?",
+      "channelId": "UCx6jsZ02B4K3SECUrkgPyzg",
       "viewCount": 1806784,
       "durationSeconds": 283,
       "publishedAt": "2022-04-16T10:49:37Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "sVRdHDy1i5c",
@@ -4735,10 +4595,11 @@
       ],
       "videoTitle": "물고기자리 -이안 / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 502464,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 502489,
       "durationSeconds": 249,
       "publishedAt": "2025-08-25T09:01:15Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "sgpSPvBDUlI",
@@ -4750,10 +4611,11 @@
       ],
       "videoTitle": "처음부터 또다시",
       "channel": "SeeYa - Topic",
-      "viewCount": 585744,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 585758,
       "durationSeconds": 265,
       "publishedAt": "2016-11-11T00:54:10Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "t-btii-76E0",
@@ -4765,10 +4627,11 @@
       ],
       "videoTitle": "행복하니 - 케이시(Kassy) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 631093,
       "durationSeconds": 224,
       "publishedAt": "2020-11-02T09:00:11Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "t9Z4V2EkATs",
@@ -4780,10 +4643,11 @@
       "category": "content",
       "videoTitle": "남규리(씨야) X 우디 - 그 남자 그 여자",
       "channel": "우디네",
+      "channelId": "UCbqN79IcKxsCiLS-NWSzdvg",
       "viewCount": 19476,
       "durationSeconds": 261,
       "publishedAt": "2026-12-15T09:00:19Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "tDFsPmjW3uc",
@@ -4795,10 +4659,11 @@
       ],
       "videoTitle": "연가",
       "channel": "SeeYa - Topic",
-      "viewCount": 237789,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 237786,
       "durationSeconds": 231,
       "publishedAt": "2014-07-25T13:36:40Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "tnIhUZr2H0c",
@@ -4810,10 +4675,11 @@
       ],
       "videoTitle": "철권신 '무릎'이 져줬다고요? 재대결합니다. | 게임광규리 1화",
       "channel": "M드로메다 스튜디오",
-      "viewCount": 1990080,
+      "channelId": "UCxQXvvaqwA2NzPXs5775ogw",
+      "viewCount": 1990072,
       "durationSeconds": 1422,
       "publishedAt": "2023-06-13T09:30:20Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "tnjV-wOYok8",
@@ -4825,10 +4691,11 @@
       ],
       "videoTitle": "미친 사랑의 노래",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 15865132,
       "durationSeconds": 240,
       "publishedAt": "2014-07-25T13:25:50Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "tr5cuKqaKYY",
@@ -4840,10 +4707,11 @@
       ],
       "videoTitle": "남규리 - 그래도 좋아해요 (Still, I Like You) Official Audio",
       "channel": "남규리 Nam Gyu Ri",
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
       "viewCount": 2479,
       "durationSeconds": 205,
       "publishedAt": "2025-11-19T03:13:45Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "uZ15Br_Zrvo",
@@ -4856,10 +4724,11 @@
       ],
       "videoTitle": "생일주간 브이로그🥳🎂 선물 언박싱 🎁｜애플워치SE 44mm｜커스텀에어팟｜브레오 눈마사지기｜브리츠 블루투스 스피커｜후원증서,고기,화장품,족욕기｜밀리 자동급식기😻",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 17788,
       "durationSeconds": 888,
       "publishedAt": "2022-09-20T13:55:21Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "upDaeZO1nx8",
@@ -4871,10 +4740,11 @@
       ],
       "videoTitle": "남규리, [데자뷰] 역할 몰입을 위해 이규한 외면! 방구석1열 4회",
       "channel": "JTBC Entertainment",
+      "channelId": "UCFL1sCAksD6_7JIZwwHcwjQ",
       "viewCount": 3645,
       "durationSeconds": 152,
       "publishedAt": "2018-05-25T10:40:47Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "v3UuHcS3Unk",
@@ -4887,10 +4757,11 @@
       ],
       "videoTitle": "DK 잡도리하는 씨야 김연지 😳Talk show 1부",
       "channel": "행복한대규",
-      "viewCount": 46428,
+      "channelId": "UCHqX6CEItSlbplN2eOXyN1w",
+      "viewCount": 46439,
       "durationSeconds": 1956,
       "publishedAt": "2026-11-28T10:38:01Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "vDnG9CcbLs4",
@@ -4902,10 +4773,11 @@
       ],
       "videoTitle": "이수근 채널에 남규리 등장?!  | 남규리의 인생 첫 당구 도전!🎱",
       "channel": "이수근채널",
+      "channelId": "UCxPtZG-Ou0v1hsUzXXu2Jsg",
       "viewCount": 1246814,
       "durationSeconds": 1378,
       "publishedAt": "2026-09-28T09:00:28Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "vEbiLplHd-M",
@@ -4917,10 +4789,11 @@
       ],
       "videoTitle": "Seeya(씨야) - 그 사람 (구두 Ⅲ)",
       "channel": "STONE MUSIC",
-      "viewCount": 1879658,
+      "channelId": "UC_pwIXKXNm5KGhdEVzmY60A",
+      "viewCount": 1879656,
       "durationSeconds": 697,
       "publishedAt": "2011-04-04T06:14:27Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "vScm0bPIGG8",
@@ -4932,10 +4805,11 @@
       ],
       "videoTitle": "난생 처음 성대 수술하는 20년 차 가수의 슬기로운 '수술' 브이로그 .!",
       "channel": "김연지 Official",
-      "viewCount": 19411,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 19412,
       "durationSeconds": 537,
       "publishedAt": "2025-05-13T09:40:00Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "veOpm8hExQU",
@@ -4947,10 +4821,11 @@
       ],
       "videoTitle": "[Duet song festival] 듀엣가요제- Kim Yeonji & Ye Mini, 'You know my pain' 20170210",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 10090,
       "durationSeconds": 159,
       "publishedAt": "2017-02-10T13:42:43Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "w4DHifb4nCE",
@@ -4963,10 +4838,11 @@
       ],
       "videoTitle": "9년 만에 부르는!! 내겐 너무 멋진 그대 - 씨야 (SeeYa) / 이보람 (Lee Boram) [보람씨야]",
       "channel": "보람씨야",
-      "viewCount": 648852,
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
+      "viewCount": 648856,
       "durationSeconds": 227,
       "publishedAt": "2020-08-10T09:00:13Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "wC3qIDX3xKk",
@@ -4978,10 +4854,11 @@
       ],
       "videoTitle": "남규리 x SLAY - 디셈버드림 (December Dream) Duet Ver.",
       "channel": "남규리 Nam Gyu Ri",
-      "viewCount": 37785,
+      "channelId": "UCNbU5_rEMwaqy6PSXS1wiBA",
+      "viewCount": 37788,
       "durationSeconds": 232,
       "publishedAt": "2026-01-10T09:01:08Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "wGRlWbfddJk",
@@ -4993,10 +4870,11 @@
       ],
       "videoTitle": "The last",
       "channel": "SeeYa - Topic",
-      "viewCount": 415317,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 415340,
       "durationSeconds": 204,
       "publishedAt": "2021-04-02T09:59:33Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "wRdNZKsh_a0",
@@ -5008,10 +4886,11 @@
       ],
       "videoTitle": "사랑의 인사",
       "channel": "SeeYa - Topic",
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
       "viewCount": 51368692,
       "durationSeconds": 276,
       "publishedAt": "2016-11-05T00:52:48Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "wRyD0sv1k8c",
@@ -5023,10 +4902,11 @@
       ],
       "videoTitle": "[MV] 바람이 불면 (When The Wind Blows) - 김연지 Official",
       "channel": "김연지 Official",
-      "viewCount": 47534,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 47539,
       "durationSeconds": 254,
       "publishedAt": "2020-02-21T09:00:14Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "wUBH9MJAO_w",
@@ -5039,10 +4919,11 @@
       ],
       "videoTitle": "[보람씨야] (1부) 15년만에 씨야 완전체 음방투어 브이로그!! [일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 24242,
       "durationSeconds": 671,
       "publishedAt": "2026-06-24T11:00:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "wq97rW4qkfM",
@@ -5054,10 +4935,11 @@
       ],
       "videoTitle": "[2round] 'Nightingale' - Goodbye for a moment  , '나이팅게일' - 잠시만 안녕    복면가왕 20190602",
       "channel": "MBCentertainment",
-      "viewCount": 3228955,
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
+      "viewCount": 3229007,
       "durationSeconds": 245,
       "publishedAt": "2019-06-03T02:03:13Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "xE783IWg60Q",
@@ -5069,10 +4951,11 @@
       "category": "content",
       "videoTitle": "남규리 X 강남아트 in 코엑스 7시",
       "channel": "남규리의 귤멍",
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
       "viewCount": 9617,
       "durationSeconds": 1566,
       "publishedAt": "2026-12-11T10:51:54Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "xNY3GJM-BeU",
@@ -5084,10 +4967,11 @@
       "category": "content",
       "videoTitle": "[하이라이트] 우리가 동갑이라고요?! 오늘도 열일하는 방부제 미모 남규리✨ (with 스페셜 DJ 김윤주) | #MBCRADIO #정오의희망곡 #남규리 | MBC 261215 방송",
       "channel": "Mhz 므흐즈: MBC RADIO",
-      "viewCount": 2636,
+      "channelId": "UCKNZsAeQXpvI-Mpoc0ZKhsA",
+      "viewCount": 2649,
       "durationSeconds": 2164,
       "publishedAt": "2026-12-15T10:00:32Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "xWVlz_ThGTk",
@@ -5099,25 +4983,11 @@
       ],
       "videoTitle": "Promise U",
       "channel": "SeeYa - Topic",
-      "viewCount": 1341030,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 1341156,
       "durationSeconds": 222,
       "publishedAt": "2016-11-11T00:54:33Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
-    },
-    {
-      "youtubeId": "xiHuOabOH9c",
-      "title": "미친 사랑의 노래",
-      "artist": "씨야",
-      "category": "music",
-      "sourceRefs": [
-        "worldcup:worldcup-mvs"
-      ],
-      "videoTitle": "MV 씨야SeeYa   미친사랑의노래",
-      "channel": "moggnik",
-      "viewCount": 169517,
-      "durationSeconds": 405,
-      "publishedAt": "2012-11-06T09:13:31Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "xpTUn8asbfc",
@@ -5129,25 +4999,27 @@
       ],
       "videoTitle": "[defensive stage] 'Nightingale' - Lie , '나이팅게일' - Lie 복면가왕 20190707",
       "channel": "MBCentertainment",
+      "channelId": "UCiBr0bK06imaMbLc8sAEz0A",
       "viewCount": 2688943,
       "durationSeconds": 266,
       "publishedAt": "2019-07-09T05:57:45Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "xuVQBRIZjPo",
+      "title": "[무삭제풀버전✂] 공개재판 43: 남규리 아직도 예쁜 죄! 정범균보다 누나라고? '공개 재판' [개그콘서트/Gag Concert Ep.1202] | KBS 261213 방송",
       "artist": "남규리",
+      "category": "stage",
       "sourceRefs": [
         "archive:20261213-gyuri-kbs-gagconcert"
       ],
-      "title": "[무삭제풀버전✂] 공개재판 43: 남규리 아직도 예쁜 죄! 정범균보다 누나라고? '공개 재판' [개그콘서트/Gag Concert Ep.1202] | KBS 261213 방송",
-      "category": "stage",
       "videoTitle": "[무삭제풀버전✂] 공개재판 43: 남규리 아직도 예쁜 죄! 정범균보다 누나라고? '공개 재판' [개그콘서트/Gag Concert Ep.1202] | KBS 261213 방송",
       "channel": " 개그콘서트",
+      "channelId": "UCzT7nHtzVqwiarTH8sqHaJA",
       "viewCount": 217048,
       "durationSeconds": 545,
       "publishedAt": "2026-12-14T03:00:01Z",
-      "checkedAt": "2026-12-20T11:11:41+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "yKevwM9DHk8",
@@ -5160,10 +5032,11 @@
       ],
       "videoTitle": "씨야 노래를... 다시 부를 수 있을까요? (성대 수술 후 첫 도전)",
       "channel": "김연지 Official",
-      "viewCount": 126258,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 126259,
       "durationSeconds": 861,
       "publishedAt": "2025-07-12T03:01:14Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "yRYZeoEBWDU",
@@ -5176,10 +5049,11 @@
       ],
       "videoTitle": "[보람씨야] 맛있는 것도 먹고! 우석대학교 씨야 행사🎤 | [일상 브이로그/VLOG]",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 33156,
       "durationSeconds": 381,
       "publishedAt": "2026-09-25T11:30:08Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "yXxUQU6V8XU",
@@ -5192,10 +5066,11 @@
       ],
       "videoTitle": "Ep.72 강원도 영월에서 힐링(?) 킬링(!) 촌캉스! 남규리의 우당탕탕 삼시한끼 🍚",
       "channel": "남규리의 귤멍",
-      "viewCount": 54662,
+      "channelId": "UC_naRJKw5Isgpv5nF8yNXLw",
+      "viewCount": 54644,
       "durationSeconds": 1555,
       "publishedAt": "2026-11-29T01:00:18Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "yhRSBlT-zq8",
@@ -5207,10 +5082,11 @@
       ],
       "videoTitle": "[Live Clip] 시간이 지나면 잊혀진다 누가 그랬어 (뷰티풀모먼트ost) - 김연지",
       "channel": "김연지 Official",
-      "viewCount": 67061,
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
+      "viewCount": 67060,
       "durationSeconds": 249,
       "publishedAt": "2022-10-04T02:00:13Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "ylpCN-CXWJQ",
@@ -5222,10 +5098,11 @@
       ],
       "videoTitle": "[Official Audio] 10년이나 버티니 - 김연지",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 6324,
       "durationSeconds": 211,
       "publishedAt": "2020-02-11T09:00:13Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "ypM4o_aSOvI",
@@ -5238,10 +5115,11 @@
       ],
       "videoTitle": "성대 치료 후 안 나오던 소리까지 나온다(ft. 씨야 김연지)",
       "channel": "행복한대규",
-      "viewCount": 28947,
+      "channelId": "UCHqX6CEItSlbplN2eOXyN1w",
+      "viewCount": 28952,
       "durationSeconds": 1405,
       "publishedAt": "2026-12-05T07:41:12Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "yu2GPWuI4oI",
@@ -5253,10 +5131,11 @@
       ],
       "videoTitle": "구두",
       "channel": "SeeYa - Topic",
-      "viewCount": 5575459,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 5575461,
       "durationSeconds": 251,
       "publishedAt": "2016-11-11T00:52:56Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "yyj8xNAfjUs",
@@ -5269,10 +5148,11 @@
       ],
       "videoTitle": "[보람씨야] 눈물광광🥹 테라리움 만들고 왔어요! 🌿 | 일상 브이로그 VLOG",
       "channel": "보람씨야",
+      "channelId": "UCz11CPccQ2AnizJrdp58Bog",
       "viewCount": 14205,
       "durationSeconds": 680,
       "publishedAt": "2026-08-26T11:00:07Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "zK-pL3A1MeM",
@@ -5284,10 +5164,11 @@
       ],
       "videoTitle": "순애보",
       "channel": "SeeYa - Topic",
-      "viewCount": 698123,
+      "channelId": "UCcZrxE5zk2zKYmMe9lg9xKA",
+      "viewCount": 698155,
       "durationSeconds": 296,
       "publishedAt": "2016-11-05T00:49:39Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "zTsje6_Qm8I",
@@ -5299,10 +5180,11 @@
       ],
       "videoTitle": "Ep.8-7 연지는 참지않긔!! 출구 없는 김연지의 '더는 참지 않아' 라이브  | 공연에 반하다 뮤지컬 ‘마리 앙투아네트' 편",
       "channel": "맢슐랭",
+      "channelId": "UCLpiTqqafG58qzZe2JUD75g",
       "viewCount": 5638,
       "durationSeconds": 237,
       "publishedAt": "2021-09-19T09:00:34Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:31+00:00"
     },
     {
       "youtubeId": "zcgC6NDD0tQ",
@@ -5314,10 +5196,11 @@
       ],
       "videoTitle": "[VLOG] ✨연지 노래방 OPEN✨ - 글램핑 브이로그 2탄",
       "channel": "김연지 Official",
+      "channelId": "UCjLZIdvRV7fQ3m_DA9NEkOg",
       "viewCount": 28601,
       "durationSeconds": 794,
       "publishedAt": "2020-11-14T09:00:22Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     },
     {
       "youtubeId": "zk5a2PqzDDo",
@@ -5329,10 +5212,11 @@
       ],
       "videoTitle": "[#X맨] 가요계의 송혜교 남규리 ep.119",
       "channel": "SBS 옛날 예능 - 빽능",
-      "viewCount": 43458,
+      "channelId": "UCvRIeQeTZDHRcqVZRu0XBug",
+      "viewCount": 43453,
       "durationSeconds": 514,
       "publishedAt": "2025-01-17T08:01:00Z",
-      "checkedAt": "2026-12-20T11:11:40+00:00"
+      "checkedAt": "2026-12-20T11:57:32+00:00"
     }
   ]
 }
