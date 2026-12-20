@@ -29,6 +29,7 @@ const versions=html=>html.replace(/\/assets\/renewal\/[\w.-]+\.(?:css|js)(?:\?v=
 const standalonePages={
  'archive/stats/index.html':{title:'숫자로 보는 씨야 | 씨야 아카이브',description:'연도별 아카이브와 멤버별 방송 출연, 라디오, 공연, 발매, 수상 기록을 살펴보세요.',color:'#8c4462'},
  ...require('../src/renewal/theme/meta.json'),
+ 'game/updown/index.html':{title:'씨야 조회수 업다운 · SEEYA PLAY',description:'씨야와 멤버들의 유튜브 영상 두 편을 보고 어느 쪽 조회수가 더 높은지 맞혀 보세요.',color:'#8c4462'},
  'game/christmas/index.html':{title:'씨야 크리스마스 트리 · SEEYA PLAY',description:'좋아하는 씨야 노래 한 소절을 더해 함께 크리스마스 트리와 글자 사진을 완성해요.',color:'#060b10'}
 };
 function metadata(old,title,url,theme){

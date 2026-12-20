@@ -106,6 +106,12 @@ writePage('renewal/test/play/christmas/index.html',render({
  key:'play',subpage:'씨야 크리스마스 트리',content:testLinks(require('../src/pages/christmas')()),
  script:'christmas-tree.js',extraHead:'<link rel="stylesheet" href="/renewal/test/assets/christmas-tree.css">'
 }));
+fs.writeFileSync(path.join(output,'assets/updown.js'),bundle('src/client/updown.js'));
+fs.copyFileSync(path.join(root,'src/styles/updown.css'),path.join(output,'assets/updown.css'));
+writePage('renewal/test/play/updown/index.html',render({
+ key:'play',subpage:'씨야 조회수 업다운',content:testLinks(require('../src/pages/updown')()),
+ script:'updown.js',extraHead:'<meta name="referrer" content="strict-origin-when-cross-origin"><link rel="stylesheet" href="/renewal/test/assets/updown.css">'
+}));
 for(const game of play.games){
  const base=`renewal/test/play/${game.id}/`;
  let entry=render({key:'play',content:play.entry(game),script:'play-client.js',featureCss:'play.css'});

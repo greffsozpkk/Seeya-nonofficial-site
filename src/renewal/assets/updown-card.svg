@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+ <defs>
+  <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#ffe1e8"/><stop offset="1" stop-color="#e7e1fb"/></linearGradient>
+  <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ff999e"/><stop offset="1" stop-color="#bf3a70"/></linearGradient>
+  <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#b698ef"/><stop offset="1" stop-color="#6853ac"/></linearGradient>
+  <path id="star" d="M0-15Q2-2 13 0Q2 2 0 15Q-2 2-13 0Q-2-2 0-15" fill="#fff"/>
+  <g id="card">
+   <rect width="172" height="142" y="8" rx="18" fill="#672451" opacity=".13"/>
+   <rect width="172" height="142" rx="18" fill="#fffafc"/>
+   <rect x="9" y="9" width="154" height="93" rx="11"/>
+   <path d="M76 38Q76 34 80 36L107 53Q111 55 107 58L80 75Q76 77 76 73Z" fill="white"/>
+   <g fill="#714560"><circle cx="25" cy="121" r="7"/><rect x="41" y="117" width="76" height="8" rx="4" opacity=".45"/><circle cx="145" cy="121" r="4"/><circle cx="155" cy="121" r="4"/></g>
+  </g>
+ </defs>
+ <rect width="480" height="300" fill="url(#sky)"/>
+ <use href="#star" x="54" y="99"/><use href="#star" x="263" y="46"/><use href="#star" x="431" y="198"/><use href="#star" x="225" y="257"/>
+ <use href="#card" transform="translate(57 109) rotate(-9)" fill="url(#pink)"/>
+ <use href="#card" transform="translate(264 51) rotate(9)" fill="url(#purple)"/>
+ <g stroke="#fff" stroke-width="6" stroke-linejoin="round">
+  <path d="M104 93V66H84L121 23L158 66H138V93Z" fill="url(#pink)"/>
+  <path d="M334 207V234H314L351 277L388 234H368V207Z" fill="url(#purple)"/>
+  <circle cx="240" cy="150" r="36" fill="#54253f"/>
+ </g>
+ <text x="240" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="900" fill="white">VS</text>
+</svg>
