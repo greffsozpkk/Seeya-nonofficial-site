@@ -6712,9 +6712,21 @@
         "label": "스테이지 로그♡ · #씨야#20주년#고양시 콘트♡",
         "url": "https://www.youtube.com/watch?v=zkFvx9cogv8",
         "publishedDate": "2026-10-05"
+      },
+      {
+        "label": "모건Morgan",
+        "url": "https://www.youtube.com/watch?v=ICHM0OYJhDw",
+        "publishedDate": "2026-12-18",
+        "autoDiscovery": true
+      },
+      {
+        "label": "모건Morgan",
+        "url": "https://www.youtube.com/watch?v=JL6KINpdBao",
+        "publishedDate": "2026-12-18",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-20T05:29:35.940900+00:00",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "calendar": {
@@ -60940,7 +60952,7 @@
     "id": "20261216-boram-six-2000",
     "date": "2026-12-16",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-20T05:29:35.940900+00:00",
     "title": "이보람 · 식스 더 뮤지컬 「시모어」 첫 공연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61056,6 +61068,12 @@
         "label": "팬 촬영 · @cup_soohans · 첫 공연 커튼콜",
         "url": "https://www.instagram.com/reel/DhH5RxkRBzq/",
         "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=kuax_UDiPGQ",
+        "publishedDate": "2026-12-19",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -66841,7 +66859,7 @@
     "id": "20230412-boram-military-orchestra",
     "date": "2023-04-12",
     "addedAt": "2026-10-31",
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-20T05:29:35.940900+00:00",
     "title": "이보람 · 국군교향악단 초청연주회",
     "program": "국군교향악단 초청연주회",
     "type": "event",
@@ -66860,7 +66878,14 @@
       "url": "https://www.youtube.com/watch?v=esRQCkpKxSE",
       "publishedDate": "2023-04-14"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "제리제이 Jerry.j",
+        "url": "https://www.youtube.com/watch?v=vGYEc3x858M",
+        "publishedDate": "2023-04-12",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -77616,7 +77641,7 @@
     "id": "20260522-gyuri-haeundae",
     "date": "2026-05-22",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-20T05:29:35.940900+00:00",
     "title": "남규리 · 부산 해운대해수욕장 버스킹",
     "program": "부산 해운대해수욕장 버스킹",
     "type": "event",
@@ -77731,6 +77756,12 @@
         "label": "현서캠 · 이걸 라이브로 보는날이 오다니🍑사랑의 인사",
         "url": "https://www.youtube.com/watch?v=aUf5eWMRDvA",
         "publishedDate": "2026-05-30"
+      },
+      {
+        "label": "DK엔터테인먼트 방송 대행사",
+        "url": "https://www.youtube.com/watch?v=_3EMGX6DoQ4",
+        "publishedDate": "2026-05-23",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
