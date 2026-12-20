@@ -152,6 +152,19 @@ html.oa-theater,html.oa-theater body{overflow:hidden;overscroll-behavior:none}
 
 #omGate #omPassword[data-mode=otp]{font-size:1.35rem;letter-spacing:.3em;font-variant-numeric:tabular-nums}
 #omGate #omPassword::placeholder{font-size:1rem;letter-spacing:normal}
-#omGate #omRecovery{justify-self:start;font-size:.92rem}
+#omReservation [hidden]{display:none!important}
+#omDurationHint{margin:0 0 16px;font-size:14px;line-height:1.6}
+#omReservation:has(#omMinutes:invalid) #omDurationHint{color:var(--wrong)}
+
+.om-queue li.om-sortable{position:relative;padding-left:54px}
+.om-grip{position:absolute;left:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:12px;display:grid;place-items:center;cursor:grab;color:var(--ink-muted);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.om-grip::before{content:"";width:16px;height:24px;background:radial-gradient(circle,currentColor 2px,transparent 2.3px) 0 0/8px 8px}
+.om-grip:hover,.om-drag-source .om-grip{color:var(--plum);background:var(--surface-tint)}
+.om-drag-source .om-grip{cursor:grabbing}
+.om-drag-source>div{opacity:.5}
+.om-drop-before::after,.om-drop-after::after{content:"";position:absolute;left:4px;right:4px;height:3px;background:var(--plum);border-radius:2px;z-index:1}
+.om-drop-before::after{top:-2px}
+.om-drop-after::after{bottom:-2px}
+.om-drag-preview{position:fixed;z-index:1000;pointer-events:none;box-sizing:border-box;width:min(330px,calc(100vw - 24px));padding:11px 16px;background:var(--plum-deep);color:white;border-radius:12px;box-shadow:0 5px 18px #39172930;font-size:14px;font-weight:700;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 #oaNotice{padding:10px 14px;background:#fff0f4;color:#72284c;border-radius:10px;overflow-wrap:anywhere} #omPin{margin:1rem 0} #omGate [hidden]{display:none!important}

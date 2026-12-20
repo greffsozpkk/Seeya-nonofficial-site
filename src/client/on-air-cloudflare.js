@@ -18,12 +18,15 @@ function identity(){
  }
  return clientId;
 }
-export async function loadEvent(config,offset){
+export async function loadEvent(config,offset,history){
  const start=Date.now();
  const r=await fetch(endpoint(config)+'/schedule',{cache:'no-store',signal:AbortSignal.timeout(8000)});
  if(!r.ok)throw Error('예약 조회 실패');
  const data=await r.json();
- offset?.(data.now-(start+Date.now())/2);
+ const server=Number.isFinite(data.now)?data.now:Date.parse(r.headers.get('Date'));
+ if(!Number.isFinite(server))throw Error('시각 확인 실패');
+ offset?.(server-(start+Date.now())/2);
+ history?.(data.last||null);
  return data.event;
 }
 function socket(config,admin,hello,packet,disconnect){
@@ -47,7 +50,7 @@ function socket(config,admin,hello,packet,disconnect){
    const entry=pending.get(p.req);
    if(!entry)return;
    clearTimeout(entry.timeout);pending.delete(p.req);
-   if(p.type==='error')entry.reject(Object.assign(Error(p.message),{feedback:p.message}));
+   if(p.type==='error')entry.reject(Object.assign(Error(p.message),{feedback:p.message,code:p.code,retryAfter:p.retryAfter}));
    else entry.resolve(p);
   }else packet(p);
  };
@@ -73,7 +76,8 @@ function socket(config,admin,hello,packet,disconnect){
 let watch,chat,session,room,backoff=0,retry,blocked=false;
 function notice(text){
  const box=$('oaNotice');
- box.hidden=!text;box.textContent=text?'공지 · '+text:'';
+ if(!box)return;
+ box.hidden=!text;(box.querySelector('span')||box).textContent=text?'공지 · '+text:'';
 }
 function syncChat(){
  if(!chat?.active()||!room)return;
@@ -91,7 +95,8 @@ function changeMessages(state,p){
 function receive(p){
  if(p.type==='full'||p.type==='outside'){
   blocked=true;
-  if(p.type==='outside')watch?.event(p.event);
+  if(watch?.unavailable)watch.unavailable(p);
+  else if(p.type==='outside')watch?.event(p.event);
   else $('oaSendError').textContent='접속 한도에 도달했습니다. 영상은 계속 볼 수 있습니다.';
   return;
  }
@@ -165,21 +170,15 @@ export function setupGate(config,current){
  $('omStep').textContent='Cloudflare · 방송 관리';
  $('omEmail').disabled=true;$('omEmail').parentElement.hidden=true;
  const input=$('omPassword');
- const toggle=$('omRecovery'),help=$('omCredentials').querySelector('p');
+ const help=$('omCredentials').querySelector('p');
  input.disabled=local;input.parentElement.hidden=local;
  if(local)help.textContent='이 컴퓨터의 테스트 방송만 관리합니다.';
  else{
-  function mode(backup){
-   input.value='';input.type='password';input.dataset.mode=backup?'recovery':'otp';
-   input.parentElement.firstChild.textContent=backup?'일회용 복구 코드':'Google OTP 인증번호';
-   input.autocomplete='one-time-code';input.inputMode=backup?'text':'numeric';input.maxLength=backup?48:6;
-   if(backup)input.removeAttribute('pattern');else input.pattern='[0-9]{6}';
-   input.placeholder=backup?'등록할 때 받은 코드 한 개':'6자리';
-   toggle.textContent=backup?'Google OTP 사용':'복구 코드 사용';
-   help.textContent=backup?'각 복구 코드는 한 번만 사용할 수 있습니다.':'이 탭에서 최대 6시간 로그인됩니다. 5회 연속 오류 시 10분간 로그인이 제한됩니다.';
-   toggle.onclick=()=>{mode(!backup);$('omStatus').textContent='';input.focus();};
-  }
-  mode(false);
+  input.value='';input.type='password';input.dataset.mode='otp';
+  input.parentElement.firstChild.textContent='Google OTP 인증번호';
+  input.autocomplete='one-time-code';input.inputMode='numeric';input.maxLength=6;
+  input.pattern='[0-9]{6}';input.placeholder='6자리';
+  help.textContent='이 탭에서 최대 6시간 로그인됩니다. 5회 연속 오류 시 10분간 로그인이 제한됩니다.';
  }
  $('omLogin').textContent=local?'로컬 관리자 열기':'로그인';
  $('omPin').onsubmit=async e=>{
@@ -192,7 +191,7 @@ export async function logoutAdmin(){remember(null);}
 export function openManager(config,cb,code){
  return new Promise((resolve,reject)=>{
   let state,active=true,expiry;
-  const credentials=code===undefined?{session:savedSession()}:{[$('omPassword').dataset.mode||'otp']:code};
+  const credentials=code===undefined?{session:savedSession()}:{otp:code};
   const conn=socket(config,true,credentials,p=>{
    if(!active)return;
    if(p.type==='welcome'){

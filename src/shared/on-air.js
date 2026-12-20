@@ -1,5 +1,6 @@
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.SeeyaOnAir=factory();})(typeof globalThis!=='undefined'?globalThis:this,()=>{
  'use strict';
+ const maxMinutes=24*60;
  const VIDEO=/^[A-Za-z0-9_-]{11}$/;
  function validate(config){
   if(!config||!Array.isArray(config.playlist)||!config.playlist.length)throw Error('편성표가 비어 있어요.');
@@ -49,7 +50,7 @@
  }
  function validEvent(e){
   if(!e)return null;
-  if(typeof e.title!=='string'||!e.title.trim()||e.title.length>100||!Number.isFinite(e.startsAt)||!Number.isFinite(e.endsAt)||e.endsAt<=e.startsAt||e.endsAt-e.startsAt>21600000)throw Error('방송 제목과 예약 시간을 확인해 주세요.');
+  if(typeof e.title!=='string'||!e.title.trim()||e.title.length>100||!Number.isFinite(e.startsAt)||!Number.isFinite(e.endsAt)||e.endsAt<=e.startsAt||e.endsAt-e.startsAt>maxMinutes*60000)throw Error('방송 제목과 예약 시간을 확인해 주세요.');
   if(e.description!=null&&(typeof e.description!=='string'||e.description.length>400))throw Error('설명은 400자 이내로 입력해 주세요.');
   if(e.playlist){validate(e);if(e.playlist.length>100||new Set(e.playlist.map(v=>v.id)).size!==e.playlist.length||e.playlist.some(v=>!/^[-\w]{1,80}$/.test(v.id)||v.title.length>200||!Number.isInteger(v.duration)||v.duration>43200))throw Error('재생 목록 형식을 확인해 주세요.');
    if(e.playback&&(!e.playlist.some(v=>v.id===e.playback.itemId)||!Number.isFinite(e.playback.startedAt)))throw Error('현재 영상 정보가 목록과 일치하지 않습니다.');
@@ -62,6 +63,16 @@
   const e=JSON.parse(JSON.stringify(current||{title:config.title,description:config.description,startsAt:time+600000,endsAt:time+11400000,playlistVersion:config.playlistVersion}));
   e.playlist=e.playlist||fallback;
   const p=position(e,e.playlist,time);
+  // Editing the end time never rebases the running playlist or starts a new room.
+  if(command.type==='duration'){
+   if(p.phase!=='live')throw Error('방송 중에만 진행 시간을 바꿀 수 있어요.');
+   const minutes=command.minutes;
+   if(!Number.isInteger(minutes)||minutes<1||minutes>maxMinutes)throw Error('총 진행 시간은 1~1,440분으로 입력해 주세요.');
+   e.endsAt=e.startsAt+minutes*60000;
+   if(e.endsAt<=time)throw Error('이미 지난 시간이에요. 지금 끝내려면 방송 종료를 눌러 주세요.');
+   e.revision=(Number(current.revision)||0)+1;
+   return validEvent(e);
+  }
   if(p.phase==='live')e.playback={itemId:e.playlist[p.index].id,startedAt:p.slotStart};
   else e.playback=e.playback||{itemId:e.playlist[0].id,startedAt:e.startsAt};
   const find=id=>{const i=e.playlist.findIndex(v=>v.id===id);if(i<0)throw Error('목록이 변경되었습니다. 다시 선택해 주세요.');return i;};
@@ -76,11 +87,19 @@
    case 'play':
     if(p.phase!=='live')throw Error('방송 시작 후 지금 재생을 사용할 수 있습니다.');
     find(command.id);e.playback={itemId:command.id,startedAt:time};break;
-   case 'move':{const i=find(command.id),to=i+command.direction;if(![-1,1].includes(command.direction)||to<0||to>=e.playlist.length)throw Error('이동할 수 없는 위치입니다.');[e.playlist[i],e.playlist[to]]=[e.playlist[to],e.playlist[i]];break;}
+   case 'move':case 'reorder':{
+    const from=find(command.id);
+    if(command.type==='move'&&![-1,1].includes(command.direction))throw Error('이동할 수 없는 위치입니다.');
+    const to=command.type==='move'?from+command.direction:command.to;
+    if(!Number.isInteger(to)||to<0||to>=e.playlist.length)throw Error('이동할 수 없는 위치입니다.');
+    const [video]=e.playlist.splice(from,1);
+    e.playlist.splice(to,0,video);
+    break;
+   }
    case 'remove':{const i=find(command.id);if(e.playlist.length===1)throw Error('영상은 최소 1편이 필요합니다.');if(p.phase==='live'&&i===p.index)throw Error('다른 영상을 재생한 뒤 현재 영상을 삭제해 주세요.');e.playlist.splice(i,1);break;}
    case 'start':case 'schedule':{
     const start=command.type==='start'?time:command.startsAt,minutes=Number(command.minutes);
-    if(!Number.isFinite(start)||!Number.isInteger(minutes)||minutes<1||minutes>360||command.type==='schedule'&&start<=time)throw Error('미래 시작 시간과 1~360분의 진행 시간을 입력해 주세요.');
+    if(!Number.isFinite(start)||!Number.isInteger(minutes)||minutes<1||minutes>maxMinutes||command.type==='schedule'&&start<=time)throw Error('미래 시작 시간과 1~1,440분의 진행 시간을 입력해 주세요.');
     e.startsAt=start;e.endsAt=start+minutes*60000;e.playback={itemId:e.playlist[0].id,startedAt:start};break;
    }
    case 'stop':e.startsAt=Math.min(e.startsAt,time-1);e.endsAt=time;break;
@@ -90,12 +109,12 @@
   e.revision=(Number(current?.revision)||0)+1;e.playlistVersion='dynamic-v1';return validEvent(e);
  }
  function inWindow(event,time){
-  return !!event && time>=event.startsAt-600000 && time<event.endsAt+300000;
+  return !!event && time>=event.startsAt-600000 && time<event.endsAt;
  }
  function chatUsage(presence,counts){
   const viewers=Object.values(presence||{}).filter(v=>v&&Object.keys(v).length);
   const total=Object.values(counts||{}).reduce((n,v)=>n+v,0);
   return {people:viewers.length,tabs:viewers.reduce((n,v)=>n+Object.keys(v).length,0),total,estimatedKB:total*30};
  }
- return {playableEvent,inWindow,chatUsage,sendInterval:3000,validate,position,upcoming,clock,messageError,youtubeId,validEvent,editEvent};
+ return {maxMinutes,playableEvent,inWindow,chatUsage,sendInterval:3000,validate,position,upcoming,clock,messageError,youtubeId,validEvent,editEvent};
 });

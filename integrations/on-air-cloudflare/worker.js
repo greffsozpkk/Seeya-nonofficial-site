@@ -17,9 +17,20 @@ export default {
   const url=new URL(request.url),origin=request.headers.get('Origin');
   const allowed=isLocal(url,env) ? /^http:\/\/(?:localhost|127\.0\.0\.1):\d+$/.test(origin) : origin==='https://seeya-fanpage.com';
   if(!allowed) return new Response('Forbidden',{status:403});
-  if(request.method!=='GET'||!['/schedule','/socket','/manage'].includes(url.pathname))return new Response(null,{status:404});
-  if(url.pathname!=='/schedule' && request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:426});
+  if(request.method!=='GET'||!['/schedule','/socket','/manage','/summary'].includes(url.pathname))return new Response(null,{status:404});
+  if(!['/schedule','/summary'].includes(url.pathname) && request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:426});
   const room=env.CHAT_ROOM.get(env.CHAT_ROOM.idFromName('seeya-on-air'));
+  if(url.pathname==='/summary'){
+   const start=url.searchParams.get('start');
+   if(!/^\d{13}$/.test(start||''))return new Response(null,{status:400});
+   const key=new Request(url.origin+'/summary?start='+start);
+   const cache=isLocal(url,env)?null:caches.default;
+   const cached=await cache?.match(key);
+   if(cached)return cached;
+   const result=await room.fetch(request);
+   if(cache&&result.ok)await cache.put(key,result.clone()).catch(()=>{});
+   return result;
+  }
   return room.fetch(request);
  }
 };
@@ -76,17 +87,26 @@ export class ChatRoom extends DurableObject {
  }
  presence(){
   const viewers=this.viewers.filter(c=>c.ready);
-  this.broadcast({type:'online',count:new Set(viewers.map(c=>c.uid)).size,tabs:viewers.length});
+  const count=new Set(viewers.map(c=>c.uid)).size;
+  if(this.live&&count>(this.state.peak||0)){this.state.peak=count;this.save();}
+  this.broadcast({type:'online',count,tabs:viewers.length});
  }
  snapshot(ws,c,ticket){
   const admin=c.role==='admin';
   send(ws,{type:'welcome',event:this.event,now:Date.now(),uid:c.uid,muted:this.blocks.has(c.uid),
-   closed:!!this.state.closed,notice:this.state.notice||'',messages:admin||this.live?this.visible:[],
+   closed:!!this.state.closed,notice:this.state.notice||'',messages:admin||Core.inWindow(this.event,Date.now())?this.visible:[],
    ...(admin?{ticket,until:c.until,blocks:Object.fromEntries([...this.blocks].map(id=>[id,true])),reports:this.reports,total:this.total}:{})});
  }
  fetch(request){
   const url=new URL(request.url);
-  if(url.pathname==='/schedule')return Response.json({event:this.event,now:Date.now()},{headers:{
+  const last=this.state.last&&Date.now()<this.state.last.endsAt+week?this.state.last:null;
+  if(url.pathname==='/summary'){
+   const start=Number(url.searchParams.get('start')),e=this.event?.startsAt===start?this.event:last;
+   const found=e?.startsAt===start&&Date.now()>=e.endsAt&&Date.now()<e.endsAt+week;
+   return Response.json({peak:found?(e===this.event?this.state.peak:this.state.lastPeak)||null:null},
+    {status:found?200:404,headers:{'Cache-Control':found?'public, max-age=600':'no-store','Access-Control-Allow-Origin':request.headers.get('Origin')}});
+  }
+  if(url.pathname==='/schedule')return Response.json({event:this.event,last,now:Date.now()},{headers:{
    'Cache-Control':'no-store','Access-Control-Allow-Origin':request.headers.get('Origin'),'Vary':'Origin'
   }});
   this.prune();
@@ -141,7 +161,7 @@ export class ChatRoom extends DurableObject {
  }
  chat(ws,c,p){
   const now=Date.now();
-  if(!this.live||p.start!==this.event.startsAt||this.state.closed||this.blocks.has(c.uid))
+  if(!Core.inWindow(this.event,now)||p.start!==this.event.startsAt||this.state.closed||this.blocks.has(c.uid))
    reject('closed','현재 채팅에 참여할 수 없습니다.');
   if(p.type==='report'){
    const m=this.visible.find(v=>v.id===p.id),id=c.uid+'-'+p.id;
@@ -192,13 +212,15 @@ export class ChatRoom extends DurableObject {
  async alarm(){
   const now=Date.now(),end=this.event?.endsAt;
   if(!end)return;
+  // Include viewers already connected when the show begins.
+  if(this.live)this.presence();
   if(now>=end+week){
    this.resetChat(true);this.save();this.sync();return;
   }
-  if(now>=end+300000){
+  if(now>=end){
    for(const [ws,c] of this.clients)if(c.role==='viewer')ws.close(4004,'ended');
    await this.ctx.storage.setAlarm(end+week);
-  }else await this.ctx.storage.setAlarm(end+300000);
+  }else await this.ctx.storage.setAlarm(now<this.event.startsAt?this.event.startsAt:end);
  }
  async manage(p){
   switch(p.type){
@@ -210,11 +232,16 @@ export class ChatRoom extends DurableObject {
     if(next.endsAt>Date.now()+366*86400000)reject('invalid','1년 이내에 예약해 주세요.');
     const reset=['start','schedule'].includes(p.command.type),previousEnd=this.event?.endsAt;
     this.ctx.storage.transactionSync(()=>{
-     if(reset)this.resetChat(true);
+     if(reset){
+      if(this.event&&this.event.endsAt<=Date.now()&&this.event.endsAt+week>Date.now()){
+       this.state.last=this.event;this.state.lastPeak=this.state.peak||null;
+      }
+      this.state.peak=0;this.resetChat(true);
+     }
      this.state.event=next;this.save();
     });
-    if(previousEnd!==next.endsAt){
-     await this.ctx.storage.setAlarm(next.endsAt+300000);
+    if(reset||previousEnd!==next.endsAt){
+     await this.ctx.storage.setAlarm(next.startsAt>Date.now()?next.startsAt:next.endsAt);
     }
     if(reset||!Core.inWindow(next,Date.now()))this.sync();
     else this.broadcast({type:'schedule',event:next,now:Date.now()});

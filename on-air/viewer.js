@@ -1,453 +1,502 @@
-import * as transport from './socket.js?v=bd82c3a5aa5c';
-const {loadEvent,watchEvent}=transport;
-const localTest=document.body.dataset.screen==='on-air-test';
-const Core=window.SeeyaOnAir,$=id=>document.getElementById(id),root=$('onAir');
-let config,event,backend=null,phase='',slot='',player=null,playerReady=false,started=false,userPaused=false,playerGeneration=0;
-let demo=true,broken=false,chatClosed=false,admin=false,muted=false,connecting=false,connectionGeneration=0,offset=0;
-let sending=false,nickname='',messages=[],lastSent=0,lastText='',reportTarget=null,newUnread=false;
-let eventUnsubscribe=null,preview=null,fallback=[];
-let uid='local-me',timer,disposed=false,apiPromise=null,internalUntil=0,liveNotice='';
-const params=new URLSearchParams(location.search),offline=localTest&&params.get('offline')==='1';
-const personal=!localTest&&params.get('demo')==='1';
-let sendInterval=Core.sendInterval;
-let waiting=false,watchGeneration=0,watchFailed=false,checking=false,solo=false,failed=false,refreshAfter=0;
-const cacheKey=()=> 'seeya-oa-schedule:'+(config.worker||config.firebase.databaseURL)+':'+config.eventId;
+import {loadEvent,watchEvent,connectChat} from './socket.js?v=76838eeaaadd';
+import {phase,delay,remaining,opens,nicknameError,errors,week} from './state.js?v=da4e56b8d012';
+
+const core=window.SeeyaOnAir,$=id=>document.getElementById(id),root=$('air'),sheet=$('airSheet');
+const text=(id,s)=>{if($(id)&&$(id).textContent!==s)$(id).textContent=s;};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paths={share:'M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2',back:'M15 5l-7 7 7 7',people:'M16 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8M16 3a4 4 0 0 1 0 8m2 4q4 1 4 6',send:'M21 3 3 10l8 3 3 8 7-18Zm-10 10L21 3',calendar:'M3 5h18v16H3zM7 3v5m10-5v5M3 11h18',bell:'M6 10a6 6 0 0 1 12 0q0 5 3 7H3q3-2 3-7m4 10q2 2 4 0M12 2v2',check:'M4 12l5 5L20 6',close:'M5 5l14 14M19 5 5 19',external:'M14 3h7v7m0-7L11 13m-2-8H4v15h15v-5',full:'M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6',pin:'M9 3h12v12l-4-2-4 4-6-6 4-4zM10 14l-7 7',list:'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11'};
+const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`;
+const btn=(action,label,cl='',attrs='')=>`<button type="button" data-do="${action}" class="${cl}" ${attrs}>${label}</button>`;
+const fmt=(t,opt)=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',...opt}).format(t);
+const day=(t,weekday=false)=>fmt(t,{month:'long',day:'numeric',...(weekday?{weekday:'long'}:{})});
+const time=t=>fmt(t,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const endTime=e=>(day(e.startsAt)===day(e.endsAt)?'':'다음 날 ')+time(e.endsAt);
+const duration=n=>[n>=3600?Math.floor(n/3600)+'시간':'',n>=60?Math.floor(n%3600/60)+'분':'',n%60+'초'].filter(Boolean).join(' ');
+const track=(name,data={})=>window.gtag?.('event','onair_'+name,data);
+function stored(k,v,session=false){
+ try{const s=session?sessionStorage:localStorage;if(v!==undefined)s.setItem(k,v);return s.getItem(k)||'';}catch{return '';}
+}
+const nickKey='seeya-on-air-name',enteredKey='seeya-air-enter';
+let nick=stored(nickKey)||stored('seeya-on-air-test-nickname',undefined,true);
+if(nicknameError(nick))nick='';
+let config,event,last,state,offset=0,view='',watching=false,silent=false;
+let videos={records:{},chants:[]},timer,poll,fetching=false,serial=0;
 const now=()=>Date.now()+offset;
-const fmtDate=t=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',weekday:'short'}).format(t);
-const fmtTime=t=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(t);
-const setText=(id,v)=>{if($(id).textContent!==String(v))$(id).textContent=v;};
-const say=t=>setText('oaPlayerNotice',t);
-// Scheduled Cloudflare room only. Leave personal playback and admin previews unrestricted.
-const sound=root.querySelector('[data-oa-audio]'),mute=sound.querySelector('button'),volume=sound.querySelector('input');
-const broadcast=()=>!!config?.worker&&!solo;
-let level=null,mutedHere=false,volumeCheck=0,lastNonzero=100,correctAfter=0,checkStartAfter=0;
-function displayVolume(n,silent){
- mute.setAttribute('aria-pressed',String(silent));
- mute.title=silent?'음소거 해제':'음소거';
- mute.setAttribute('aria-label',mute.title);
- volume.value=n;
- volume.setAttribute('aria-valuetext',silent?'음소거, 설정 음량 '+n+'%':n+'%');
- sound.querySelector('span').textContent=silent?'음소거':n+'%';
+const updateOffset=ms=>{offset=ms;};
+const list=e=>e?.playlist?.length?e.playlist:config.playlist;
+const position=()=>core.position(event,list(event),now());
+const json=async path=>{const r=await fetch(path,{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error();return r.json();};
+function apply(e){
+ serial++;
+ event=core.playableEvent(core.validEvent(e),config.playlist);
+ tick();
 }
-function reflectVolume(){
- if(!playerReady||!broadcast())return;
- const actual=player.getVolume?.();
- const n=Number.isFinite(actual)?Math.round(actual):level??100;
- if(n>0)lastNonzero=n;
- displayVolume(n,(player.isMuted?.()??mutedHere)||n===0);
-}
-function applyVolume(){
- if(!playerReady||!broadcast())return;
- if(level===null){reflectVolume();return;}
- player.setVolume?.(level);
- if(mutedHere||level===0)player.mute?.();else player.unMute?.();
- displayVolume(level,mutedHere||level===0);
- clearTimeout(volumeCheck);
- const expected=level;
- volumeCheck=setTimeout(()=>{
-  if(!playerReady||!broadcast())return;
-  const actual=player.getVolume?.();
-  // Some mobile players only allow hardware volume adjustments.
-  if(expected>0&&Number.isFinite(actual)&&Math.abs(expected-actual)>1){
-   sound.querySelector('label').hidden=true;
-   sound.querySelector('span').hidden=true;
-   sound.querySelector('small').hidden=false;
-  }
-  reflectVolume();
- },650);
-}
-volume.oninput=()=>{
- level=volume.valueAsNumber;mutedHere=level===0;
- if(level>0)lastNonzero=level;
- applyVolume();
-};
-mute.onclick=()=>{
- const silent=mute.getAttribute('aria-pressed')==='true';
- level=volume.valueAsNumber||lastNonzero;mutedHere=!silent;
- applyVolume();
-};
-function checkPlayback(p){
- if(!broadcast()||!playerReady||userPaused||document.hidden||p.phase!=='live')return;
- const state=player.getPlayerState?.();
- // Some embeds remain unstarted without reporting onAutoplayBlocked.
- if(checkStartAfter&&Date.now()>=checkStartAfter&&(state===-1||state===5)){
-  resumePrompt('재생 대기 중입니다. ‘현재 방송에 합류’를 눌러 영상을 다시 불러오세요.');
- }else if(state===1)alignPlayback(p);
-}
-function alignPlayback(p,immediate=false){
- if(!broadcast()||!playerReady||userPaused||p.phase!=='live'||document.hidden||player.getPlayerState?.()!==1)return;
- if(!immediate&&Date.now()<correctAfter)return;
- const target=config.playlist[p.index];
- const playing=Core.youtubeId(player.getVideoUrl?.()||'');
- if(playing!==target.videoId)return;
- const currentTime=player.getCurrentTime?.();
- if(!Number.isFinite(currentTime)||p.slotEnd-now()<1500)return;
- if(player.getPlaybackRate?.()&&player.getPlaybackRate()!==1)player.setPlaybackRate?.(1);
- if(Math.abs(currentTime-p.offset)>(immediate?0.75:3)){
-  correctAfter=Date.now()+5000;
-  player.seekTo(p.offset,true);
- }
-}
-function stopPlayer(){
- clearTimeout(volumeCheck);sound.hidden=true;
- playerGeneration++;try{player?.destroy();}catch{}
- player=null;playerReady=false;started=false;userPaused=false;
- $('oaPlayer').replaceChildren();$('oaCover').hidden=false;
-}
-function getApi(){
- if(window.YT?.Player)return Promise.resolve(window.YT);
- if(apiPromise)return apiPromise;
- apiPromise=new Promise((resolve,reject)=>{
-  const previous=window.onYouTubeIframeAPIReady,script=document.createElement('script');let settled=false;
-  const done=ok=>{if(settled)return;settled=true;clearTimeout(timeout);if(window.onYouTubeIframeAPIReady===ready)window.onYouTubeIframeAPIReady=previous;if(ok)resolve(window.YT);else{apiPromise=null;script.remove();reject(Error('YouTube 플레이어를 불러오지 못했어요. 다시 시작하거나 원본 링크를 이용해 주세요.'));}};
-  const ready=()=>{try{previous?.();}finally{done(!!window.YT?.Player);}};
-  window.onYouTubeIframeAPIReady=ready;script.src='https://www.youtube.com/iframe_api';script.onerror=()=>done(false);const timeout=setTimeout(()=>done(false),20000);document.head.append(script);
- });return apiPromise;
-}
-function current(){return Core.position(event,config.playlist,now());}
-function loadSlot(force=false){
- const p=current();if(p.phase!=='live'||!playerReady)return;
- const video=config.playlist[p.index];internalUntil=Date.now()+1500;
+async function refresh(){
+ if(fetching)return;
+ fetching=true;
+ const id=serial;
  try{
-  if(force||!userPaused)player.loadVideoById({videoId:video.videoId,startSeconds:p.offset});
-  else player.cueVideoById({videoId:video.videoId,startSeconds:p.offset});
-  checkStartAfter=correctAfter=Date.now()+3500;
-  applyVolume();
-  say(userPaused&&!force?'일시정지 중이에요. 재생하면 현재 방송 위치에서 함께 볼 수 있어요.':'공통 편성 위치에 맞춰 재생합니다. 광고·연결 상태에 따라 차이가 생길 수 있어요.');
- }catch{say('영상 제어가 연결되지 않았어요. 원본 링크를 이용해 주세요.');}
+  config??=core.validate(await json('./config.json'));
+  const e=await loadEvent(config,ms=>{if(id===serial)updateOffset(ms);},v=>{if(id===serial)last=v;});
+  if(id===serial)apply(e);
+ }catch{
+  if(!watching){clearTimeout(timer);document.querySelectorAll('.air-dot').forEach(el=>el.hidden=true);view='';root.innerHTML=heading()+`<div class="box soft" role="status">단관 정보를 불러오지 못했어요${btn('retry','다시 시도')}</div>`;}
+ }finally{fetching=false;queuePoll();}
 }
-function resumePrompt(message){
- checkStartAfter=0;userPaused=true;
- $('oaSync').hidden=false;say(message);
-}
-function handlePlayerState(state){
- if(state===1){
-  checkStartAfter=0;
-  const resumed=userPaused;
-  userPaused=false;
-  if(broadcast()){
-   $('oaSync').hidden=true;
-   alignPlayback(current(),resumed);
-   say('현재 방송에 맞춰 재생 중입니다. 음량은 내 기기에서만 바뀝니다.');
-  }else say(solo?'개인 시청 중입니다. 채팅과 접속 집계에는 연결하지 않습니다.':'함께 시청 중입니다. 영상 안의 버튼으로 음량과 재생을 조절할 수 있어요.');
- }else if(state===2&&(broadcast()||Date.now()>internalUntil)){
-  resumePrompt(broadcast()?'일시정지했습니다. 다시 재생하면 현재 방송 위치로 이동합니다.':'일시정지 중이에요. 다른 분들의 편성 시간은 계속 흐릅니다.');
- }else if(state===0)say('이 영상이 끝났어요. 공통 편성의 다음 무대 시간에 이어집니다.');
-}
-async function start(){
- if(current().phase!=='live')return;
- if(playerReady){
-  if(broadcast()&&userPaused&&[2,5].includes(player.getPlayerState?.())){
-   // Resume on this user gesture. Align on PLAYING instead of reloading the iframe.
-   player.playVideo();
-   return;
-  }
-  userPaused=false;loadSlot(true);return;
- }
- if(started)return;
- started=true;const generation=++playerGeneration;$('oaStart').disabled=true;say('YouTube 플레이어를 연결하고 있어요.');
- try{
-  const YT=await getApi();if(generation!==playerGeneration||current().phase!=='live')return;
-  const mount=document.createElement('div');$('oaPlayer').replaceChildren(mount);
-  $('oaCover').hidden=true;
-  const initial=current(),videoId=config.playlist[initial.index].videoId;
-  const vars=broadcast()?{controls:0,disablekb:1,fs:0,autoplay:1,start:Math.floor(initial.offset)}:{controls:1};
-  player=new YT.Player(mount,{width:'100%',height:'100%',...(broadcast()?{videoId}:{}),playerVars:{playsinline:1,...vars,rel:0,origin:location.origin},events:{
-   onReady(){
-    if(generation!==playerGeneration)return;
-    playerReady=true;$('oaStart').disabled=false;sound.hidden=!broadcast();
-    if(!broadcast()||current().slotKey!==initial.slotKey)loadSlot(true);
-    else{
-     checkStartAfter=correctAfter=Date.now()+3500;
-     applyVolume();
-     if(!userPaused)say('현재 방송에 연결하고 있습니다.');
-     if(player.getPlayerState?.()===1)handlePlayerState(1);
-    }
-   },
-   onStateChange(e){if(generation===playerGeneration)handlePlayerState(e.data);},
-   onAutoplayBlocked(){if(generation===playerGeneration)resumePrompt('자동 재생이 차단되었습니다. 영상의 재생 버튼을 눌러 방송에 합류하세요.');},
-   onError(e){
-    if(generation!==playerGeneration)return;
-    checkStartAfter=0; $('oaSync').hidden=false;
-    say('이 영상은 현재 재생할 수 없어요'+([100,101,150].includes(e.data)?' (삭제·비공개·삽입 제한 가능)':'')+'. 원본 링크를 확인해 주세요. 다음 무대는 정해진 편성 시간에 시작됩니다.');
-   }
-  }});
- }catch(e){if(generation!==playerGeneration)return;stopPlayer();$('oaStart').disabled=false;say(e.message);}
-}
-function renderSchedule(){
- const list=$('oaSchedule');list.replaceChildren();const p=current();
- let rows=Core.upcoming(event,config.playlist,now(),5);
- if(!rows.length)rows=config.playlist.map((video,index)=>({video,index,startsAt:null}));
- for(const row of rows){const li=document.createElement('li'),time=document.createElement('time'),body=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('p'),tag=document.createElement('span');
-  const isCurrent=p.phase==='live'&&row.slotKey===p.slotKey;
-  li.classList.toggle('oa-current',isCurrent);time.textContent=row.startsAt?fmtTime(row.startsAt):String(row.index+1).padStart(2,'0');title.textContent=row.video.title;meta.textContent=[row.video.program,row.video.channel].filter(Boolean).join(' · ');tag.textContent=isCurrent?'ON AIR':Core.clock(row.video.duration);body.append(title,meta);li.append(time,body,tag);list.append(li);
- }
- setText('oaListMeta',config.playlist.length+'편 · '+Core.clock(config.playlist.reduce((s,v)=>s+v.duration,0))+' 순환');
-}
-function chatAvailable(){return phase==='live'&&!solo&&!broken&&!chatClosed&&!muted&&(demo||!!backend?.ready);}
-function updateChat(){
- const available=chatAvailable();$('oaNickname').disabled=!available;$('oaJoin').querySelector('button').disabled=!available;$('oaMessage').disabled=!available;$('oaSend').disabled=!available||sending||now()-lastSent<sendInterval;
- $('oaJoin').hidden=!!nickname;$('oaCompose').hidden=!nickname;
- const status=solo?'개인 시청 중에는 채팅이 연결되지 않습니다.':phase==='live'&&broken?'채팅 연결이 끊겼어요. 영상은 계속 볼 수 있습니다.':phase==='ended'?'오늘의 단관이 끝났어요. 새로운 메시지는 보낼 수 없어요.':phase!=='live'?'시작 시간이 되면 채팅도 함께 열립니다.':muted?'운영자가 채팅 참여를 제한했습니다. 영상은 계속 볼 수 있어요.':chatClosed?'운영자가 채팅을 잠시 닫았어요.':!demo&&!backend?.ready?'채팅에 연결하고 있어요. 영상은 먼저 시청할 수 있습니다.':'';
- setText('oaChatStatus',status||liveNotice);setText('oaMe',nickname);
- $('oaSimulate').hidden=!demo||phase!=='live';
- if(demo){setText('oaSimulate',broken?'채팅 다시 연결':'채팅 장애 체험');setText('oaPresence',broken?'채팅 미연결':'로컬 체험');}
- else if(solo||phase!=='live')setText('oaPresence','채팅 미연결');
+function queuePoll(){
+ clearTimeout(poll);
+ if(!connected&&!document.hidden)poll=setTimeout(refresh,60000);
 }
 function tick(){
- if(!config||disposed)return;const p=current(),changed=p.phase!==phase;
- manageWatch();
- if(changed){phase=p.phase;
-  $('oaSync').hidden=broadcast();
-  if(config.worker){
-   $('oaSync').textContent=broadcast()?'현재 방송에 합류':'현재 방송 위치로 이동';
-   root.querySelector('[data-oa-tip]').textContent=broadcast()?'재생을 다시 시작하면 현재 방송 위치로 돌아옵니다.':'차이가 느껴지면 ‘현재 방송 위치로 이동’을 눌러주세요.';
-  }
-  $('oaStart').disabled=false;
-  setText('oaStatus',{before:'방송 대기',live:'방송 중',ended:'방송 종료',unscheduled:'예약 없음'}[phase]);$('oaStatus').dataset.phase=phase;
-  $('oaStart').hidden=phase!=='live';$('oaSync').disabled=phase!=='live';
-  if(phase!=='live'){stopPlayer();closeBackend();broken=false;preview?.pause(false);
-   messages=[];renderMessages();setText('oaCoverTitle',phase==='ended'?'방송이 종료되었습니다':phase==='unscheduled'?'예정된 방송이 없습니다':'방송 시작 대기');setText('oaCoverText',phase==='ended'?'다음 무대에서 다시 만나요.':phase==='unscheduled'?'관리자가 방송을 예약하면 시간이 표시됩니다.':'예약 시간에 방송과 채팅이 시작됩니다.');say(phase==='ended'?'단관이 종료되어 영상과 채팅 연결을 마쳤습니다.':'영상 재생은 시작 버튼을 누른 뒤 연결됩니다.');}
-  else{setText('oaCoverTitle','방송 중');setText('oaCoverText','시청하기를 누르면 현재 방송 위치에서 재생됩니다.');if(!demo&&!solo&&!offline)openBackend();}
- }
- if(solo&&phase==='live'){
-  setText('oaStatus','개인 시청');setText('oaCoverTitle','개인 미리보기');
-  setText('oaCoverText','시청하기를 누르면 이 기기에서만 재생됩니다.');
- }
- const connected=Core.inWindow(event,now())&&!solo;
- $('oaRefresh').hidden=demo||offline||personal||connected&&!watchFailed&&!failed&&!broken;
- $('oaRefresh').disabled=checking||Date.now()<refreshAfter;
- $('oaSolo').hidden=!!event||!failed;
- setText('oaConnection',solo?'개인 시청 · 채팅 미연결':checking?'예약 확인 중…':liveNotice||(demo?'로컬 체험 · Firebase 미연결':connected?'실시간 편성 연결 시간입니다.':'시작 10분 전부터 종료 5분 후까지 실시간 편성을 연결합니다.'));
- setText('oaDate',solo?'개인 재생 목록':event?fmtDate(event.startsAt)+' · '+fmtTime(event.startsAt)+'–'+fmtTime(event.endsAt)+' (한국 시간)':'예약 시간 미정');
- setText('oaCountdown',solo?'':phase==='before'?'시작까지 '+Core.clock(p.remaining):phase==='live'?'종료까지 '+Core.clock(Math.ceil((event.endsAt-now())/1000)):phase==='ended'?'예약된 방송 시간이 종료되었습니다.':'');
- const index=p.phase==='live'?p.index:0,v=config.playlist[index];
- setText('oaNowLabel',phase==='live'?'NOW PLAYING · 현재 편성':phase==='ended'?'재생 목록':'첫 번째 영상');setText('oaNowTitle',v.title);setText('oaNowMeta',[v.artist,v.program,v.channel].filter(Boolean).join(' · '));$('oaOriginal').href='https://www.youtube.com/watch?v='+v.videoId;
- setText('oaElapsed',Core.clock(p.offset||0));setText('oaDuration',Core.clock(v.duration));$('oaProgress').max=v.duration;$('oaProgress').value=p.offset||0;
- const next=p.phase==='live'?p.next:phase==='before'?0:null;
- setText('oaNext',next===null?'다음 영상 없음':config.playlist[next].title);setText('oaNextTime',next===null?'':fmtTime(p.phase==='live'?p.slotEnd:event.startsAt));
- const nextSlot=p.slotKey||phase;if(slot!==nextSlot||changed){slot=nextSlot;renderSchedule();if(phase==='live'&&started)loadSlot();}
- else if(started)checkPlayback(p);
- updateChat();
-}
-// Keep the iframe and both forms mounted. Moving the iframe can reset YouTube.
-const expand=root.querySelector('.oa-expand'),layout=root.querySelector('.oa-layout');
-const chatLog=$('oaMessages');
-let wide=false,restoreScroll=0;
-const obscured=[];
-let followingChat=true;
-chatLog.addEventListener('scroll',()=>{
- followingChat=chatLog.scrollHeight-chatLog.clientHeight-chatLog.scrollTop<32;
- if(followingChat&&newUnread){newUnread=false;$('oaNewMessages').hidden=true;}
-});
-new ResizeObserver(()=>{
- if(followingChat)chatLog.scrollTop=chatLog.scrollHeight;
-}).observe(chatLog);
-function fitViewport(){
- const view=window.visualViewport;
- if(!wide||!view)return;
- layout.style.setProperty('--oa-height',view.height+'px');
- layout.style.setProperty('--oa-top',view.offsetTop+'px');
-}
-function toggleView(){
- const atEnd=chatLog.scrollHeight-chatLog.clientHeight-chatLog.scrollTop<32;
- const logTop=chatLog.getBoundingClientRect().top;
- const anchor=atEnd?null:[...chatLog.children].find(row=>row.getBoundingClientRect().bottom>logTop);
- const before=anchor&&anchor.getBoundingClientRect().top-logTop;
- wide=!wide;
- if(wide){
-  restoreScroll=window.scrollY;
-  for(let node=root;node!==document.body;node=node.parentElement){
-   for(const sibling of node.parentElement.children){
-    if(sibling!==node&&!sibling.inert&&sibling instanceof HTMLElement&&!['SCRIPT','STYLE','LINK'].includes(sibling.tagName)){
-     sibling.inert=true;obscured.push(sibling);
-    }
+ clearTimeout(timer);
+ state=phase(event,now());
+ document.querySelectorAll('.air-dot').forEach(el=>el.hidden=!['open','live'].includes(state));
+ if(watching){
+  if(state==='ended'){
+   if(!ending){
+    stopVideo();sheet.close();closeChat();
+    $('message').disabled=true;$('sendButton').disabled=true;
+    $('message').closest('.compose').hidden=true;
+    text('connection','채팅이 종료됐어요.');$('airToast').hidden=false;
+    ending=setTimeout(()=>{leave();refresh();},3000);
    }
+   return;
   }
+  if(!core.inWindow(event,now())||event.startsAt!==enteredStart){leave();return;}
+  updateWatch();
  }else{
-  for(const el of obscured.splice(0))el.inert=false;
+  const key=JSON.stringify([state,state==='live'?position().index:null,event,last,core.inWindow(event,now()),!!last&&now()<last.endsAt+week]);
+  if(key!==view){
+   view=key;
+   if(sheet.open&&!core.inWindow(event,now()))sheet.close();
+   renderLobby();
+  }
+  text('airTimer',state==='live'?'방송 중':event?remaining(event.startsAt-now())+' 남았어요':'');
  }
- document.documentElement.classList.toggle('oa-theater',wide);
+ const wait=delay(event,now());
+ const slotLeft=!watching&&state==='live'?position().slotEnd-now():Infinity;
+ timer=setTimeout(tick,watching?Math.min(1000,wait):Math.min(wait,slotLeft));
+}
+const heading=(extra='')=>`<header class="air-head"><div><p class="kicker">WATCH TOGETHER</p><h1>SEEYA <span>ON AIR</span></h1>${extra||state==='live'?'':'<p>정해진 시간에 같은 영상을 함께 보며 이야기해요.</p>'}</div>${extra}</header>`;
+const share=()=>btn('share',icon('share')+'링크 공유');
+function reminder(){
+ return btn('alert',icon('bell')+(state==='scheduled'?'시작하면 알림 받기':'단관 알림 받기'),'primary','id="alertToggle" disabled');
+}
+function nextCard(){
+ if(!event||['ended','none'].includes(state))return `<section class="box soft"><p class="kicker">NEXT ON AIR</p><h2>다음 단관을 준비 중이에요</h2><p>일정이 정해지면 여기에서 확인할 수 있어요.</p>${reminder()}</section>`;
+ if(state==='live'){
+  const v=list(event)[position().index];
+  return `<section class="box soft"><div class="row"><span class="badge">ON AIR</span>${time(event.startsAt)} – ${endTime(event)}</div>
+   <h2>${esc(v?.title)}</h2><p>${esc(program(v))}</p>${btn('enter','입장하기','primary')}${share()}</section>`;
+ }
+ const ready=state!=='scheduled';
+ return `<section class="box soft next"><div><p class="kicker">NEXT ON AIR</p><h2>${day(event.startsAt,true)}</h2>
+ <p class="times"><b>${time(event.startsAt)}</b> – ${endTime(event)}</p>
+ <div class="row"><span class="tag" id="airTimer" role="timer"></span>${state==='live'?'':ready?'지금 입장할 수 있어요':time(opens(event))+'부터 입장해서 채팅할 수 있어요'}</div></div>
+ <div>${ready?btn('enter','입장하기','primary'):reminder()}
+ <div class="actions">${btn('calendar',icon('calendar')+'캘린더에 추가','','disabled')}${share()}</div></div></section>`;
+}
+function nicknameForm(entry=false,inSheet=false){
+ const help=inSheet?'sheetHelp':'nickHelp';
+ return `<form id="${inSheet?'sheetName':'airName'}"><div class="actions"><input aria-label="닉네임" name="nickname" placeholder="닉네임 1~12자" autocomplete="nickname" value="${esc(nick)}" aria-describedby="${help}"><button class="primary">${entry?'입장하기':'저장'}</button></div>
+ <p id="${help}" role="status"></p>
+ <details><summary>다른 기기에서 쓰던 닉네임 불러오기</summary>
+ <p>닉네임만 옮겨요. 다른 기기에서 이 메뉴를 열어 닉네임 코드를 복사해 주세요.</p>
+ ${nick?btn('copyName','내 닉네임 코드 복사'):''}
+ <div class="actions"><input name="code" aria-label="닉네임 코드" placeholder="닉네임 코드">${btn('import','불러오기')}</div></details>
+ ${entry?btn('silent','채팅 없이 보기','wide'):''}</form>`;
+}
+function program(v={}){
+ const date=videos.records[v.videoId]?.[1]?.replaceAll('-','.');
+ return [v.program,date&&!v.program?.includes(date)?date:''].filter(Boolean).join(' · ');
+}
+function playlist(e,title='오늘의 편성',index=-1){
+ const rows=list(e),past=title==='함께 본 영상';
+ return `<section class="box lineup"><div class="row"><h2>${title}</h2>${past?'':`<span>${rows.length}편 · ${duration(rows.reduce((s,v)=>s+v.duration,0))} · ${index>=0?endTime(e)+'까지':'끝날 때까지'} 반복해요</span>`}</div><ol>${rows.map((v,i)=>{
+  const id=videos.records[v.videoId]?.[0];
+  return `<li ${index===i?'aria-current="true"':''}><${id?'a href="/archive/record/'+encodeURIComponent(id)+'/"':'div'}><b>${String(i+1).padStart(2,'0')}</b><span><strong>${esc(v.title)}</strong><small>${esc(program(v)||v.channel)}</small></span>${index===i?'<span class="tag">재생 중</span>':''}<time>${core.clock(v.duration)}</time>${id?'<span class="record">기록 보기</span>':''}</${id?'a':'div'}></li>`;
+ }).join('')}</ol></section>`;
+}
+const guide=`<details class="box guide"><summary>단관 이용 안내</summary><p>최근 채팅 100개를 보여줘요. 3초마다 한 번, 같은 내용은 30초 뒤에 보낼 수 있어요. 메시지를 누르면 신고할 수 있어요.</p>
+ <p>YouTube 광고와 연결 상태에 따라 재생 위치가 달라질 수 있어요. 재생을 다시 시작하면 현재 방송 위치로 돌아와요. 방송 중에도 편성이 바뀔 수 있어요.</p>
+ <p>닉네임, 채팅, 신고 내용과 브라우저 식별값은 방송이 끝나고 최대 7일 동안 보관해요.</p></details>`;
+function renderLobby(){
+ const ready=['scheduled','open','live'].includes(state);
+ const past=state==='ended'?event:last;
+ const showLast=past&&now()>=past.endsAt&&now()<past.endsAt+week&&state!=='live'&&state!=='open';
+ const keep=$('airName'),focused=keep?.contains(document.activeElement)?document.activeElement:null;
+ root.innerHTML=heading()+`<div class="lobby">${showLast?endedCard(past)+playlist(past,'함께 본 영상'):''}${nextCard()}
+ <p id="airFeedback" role="status"></p>
+ ${ready?`<section class="box"><h2>미리 닉네임 정하기</h2>${nicknameForm()}</section>${playlist(event)}${guide}`:''}</div>`;
+ if(keep&&$('airName')){$('airName').replaceWith(keep);focused?.focus({preventScroll:true});}
+ if(showLast)loadPeak(past);
+ if(['open','live'].includes(state))prepareVideo();
+}
+let restore;
+function modal(title,html){
+ restore=document.activeElement;
+ sheet.innerHTML=`<div class="row"><h2 id="airSheetTitle">${title}</h2>${btn('dismiss',icon('close'),'plain','aria-label="닫기"')}</div>`+html;
+ sheet.showModal();
+}
+sheet.addEventListener('close',()=>{
+ if(sheet.open)return;
+ sheet.replaceChildren();
+ if(restore?.isConnected)restore.focus({preventScroll:true});
+});
+const nameCode=()=> 'SA-'+btoa(encodeURIComponent(nick));
+async function copy(value){
+ try{await navigator.clipboard.writeText(value);return true;}catch{prompt('복사해 주세요.',value);return false;}
+}
+async function shareRoom(){
+ const url='https://seeya-fanpage.com/on-air/?utm_source=fan_share&utm_medium=onair';
+ if(navigator.share)try{await navigator.share({title:'SEEYA ON AIR',url});track('share',{state,method:'share'});return;}catch(e){if(e.name==='AbortError')return;}
+ if(await copy(url)){track('share',{state,method:'copy'});feedback('단관 링크를 복사했어요.');}
+}
+
+const brand=`SEEYA <span>ON AIR</span>`;
+const count=()=>`<span class="audience">${icon('people')}<span data-count>–</span></span>`;
+function watchBar(){
+ return `<header class="watchbar">${btn('exit',icon('back'),'plain','aria-label="ON AIR 나가기"')}<div><b>${brand}</b><span class="badge" data-live></span></div><div>${count()}${btn('share',icon('share'),'plain','aria-label="함께 볼 사람 부르기"')}</div></header>`;
+}
+function playerPanel(){
+ return `<div class="stage" id="stage"><div id="player"></div><div id="waiting"></div>
+ ${btn('play','재생하기','','id="resume" hidden')}${btn('sound','소리 켜기','','id="sound" hidden')}
+ <a id="videoFail" target="_blank" rel="noopener" hidden>YouTube에서 열기 ${icon('external')}</a></div>
+ <section class="now box" id="playing"><div class="row"><div class="track"><p class="kicker" id="counter"></p>
+ <h2><span id="song"></span><small id="program"></small></h2></div>${btn('list',icon('list')+'편성표','mobile')}${desktopControls()}</div>
+ <div class="progress"><span id="elapsed"></span><progress aria-label="방송 진행" id="progress"></progress><span id="length"></span></div>
+ <div class="drift" role="status" id="drift" hidden><span></span>${btn('sync','맞추기','plain')}</div>
+ <div class="row following"><span id="upNext"></span><a id="chant" hidden href="/music/fanchant/">이 곡 응원법 보기</a></div></section>`;
+}
+let player,slot,ready=false,apiLoading=false,starting,checks,frame=0;
+function prepareVideo(){
+ if(apiLoading||window.YT?.Player)return;
+ apiLoading=true;
+ const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
+ window.onYouTubeIframeAPIReady=()=>{if(watching&&state==='live')startVideo();};
+ s.onerror=()=>{apiLoading=false;if($('resume'))$('resume').hidden=false;};
+ document.head.append(s);
+}
+function stopVideo(){
+ frame++;clearTimeout(starting);clearInterval(checks);
+ player?.destroy?.();player=null;ready=false;slot=null;
+}
+function startVideo(){
+ if(!watching||state!=='live'||player)return;
+ if(!window.YT?.Player){
+  prepareVideo();
+  clearTimeout(starting);
+  starting=setTimeout(()=>{if(!player&&$('videoFail'))$('videoFail').hidden=false;},8000);
+  return;
+ }
+ const p=position(),v=list(event)[p.index],gen=++frame;
+ slot=p.slotKey;
+ const valid=()=>gen===frame;
+ player=new YT.Player('player',{width:'100%',height:'100%',videoId:v.videoId,
+  playerVars:{controls:0,playsinline:1,disablekb:1,autoplay:1,rel:0,origin:location.origin,start:Math.floor(p.offset)},
+  events:{
+   onReady:({target})=>{if(!valid())return;ready=true;target.playVideo();soundState();},
+   onAutoplayBlocked:({target})=>{if(!valid())return;if(!target.isMuted()){target.mute();target.playVideo();$('sound').hidden=false;}else $('resume').hidden=false;},
+   onStateChange:({data,target})=>{
+    if(!valid())return;
+    if(data===1){clearTimeout(starting);$('resume').hidden=true;$('sound').hidden=!target.isMuted();$('videoFail').hidden=true;}
+    if(data===2)$('resume').hidden=false;
+   },
+   onError:()=>{if(valid()){clearTimeout(starting);$('videoFail').hidden=false;$('resume').hidden=true;}}
+  }});
+ starting=setTimeout(()=>{if(valid()&&player?.getPlayerState?.()!==1)$('resume').hidden=false;},7000);
+ checks=setInterval(compare,2000);
+}
+function compare(){
+ if(!ready||state!=='live'||player.getPlayerState()!==1)return;
+ const p=position(),v=list(event)[p.index];
+ // The iframe API has no public ad event. Ignore mismatched IDs, durations and transitions.
+ if(!v||slot!==p.slotKey||player.getVideoData?.().video_id!==v.videoId||!player.getDuration()||Math.abs(player.getDuration()-v.duration)>3)return;
+ const delta=player.getCurrentTime()-p.offset,d=Math.abs(delta);
+ if(d<=2)$('drift').hidden=true;
+ if(d>=5||!$('drift').hidden){
+  $('drift').hidden=false;
+  $('drift').querySelector('span').textContent=`방송보다 ${Math.round(d)}초 ${delta<0?'늦어요':'빨라요'}`;
+ }
+}
+let displayKey;
+function soundState(){
+ if(!ready)return;
+ const muted=player.isMuted()||player.getVolume?.()===0;
+ $('sound').hidden=!muted;
+ $('volume').value=muted?0:player.getVolume?.()??100;
+}
+
+function updateWatch(){
+ const p=position(),live=p.phase==='live',rows=list(event);
+ document.querySelectorAll('[data-live]').forEach(b=>b.textContent=live?(b.closest('.watchbar')?'LIVE':'ON AIR'):state==='open'?'곧 시작':'종료');
+ text('windowTime',time(event.startsAt)+' – '+endTime(event));
+ $('waiting').hidden=live;$('playing').hidden=!live;
+ if(!live)text('waiting',state==='open'?time(event.startsAt)+'에 시작해요 · '+remaining(event.startsAt-now())+' 남았어요':'오늘 단관이 끝났어요');
+ const key=JSON.stringify([event.revision,p.slotKey,rows.length]);
+ if(key!==displayKey){
+  displayKey=key;
+  $('watchList').innerHTML=playlist(event,'오늘의 편성',live?p.index:-1);
+  if(sheet.open&&$('sheetList'))$('sheetList').innerHTML=$('watchList').innerHTML;
+  if(live){
+   const v=rows[p.index];
+   text('counter',`NOW PLAYING · ${p.index+1} / ${rows.length}`);text('song',v.title);
+   text('program',[program(v),v.channel].filter(Boolean).join(' · '));
+   $('chant').hidden=!videos.chants.includes(v.title);
+   $('youtube').href=$('videoFail').href='https://www.youtube.com/watch?v='+v.videoId;
+   if(slot!==p.slotKey)$('drift').hidden=$('resume').hidden=$('videoFail').hidden=true;
+   $('progress').max=v.duration;text('length',core.clock(v.duration));
+   if(ready&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:v.videoId,startSeconds:p.offset});}
+   else startVideo();
+  }
+ }
+ if(!live)return;
+ if(ready&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:rows[p.index].videoId,startSeconds:p.offset});}
+ $('progress').value=p.offset;text('elapsed',core.clock(p.offset));
+ text('upNext',p.next===null?'마지막 영상이에요':`다음 「${rows[p.next].title}」 · ${duration(Math.ceil((p.slotEnd-now())/1000))} 뒤`);
+}
+function chatPanel(){
+ return `<section class="chat" aria-label="실시간 채팅"><header class="row"><h2>실시간 채팅</h2>${count()}</header>
+ ${btn('notice',icon('pin')+'<span></span>','','id="oaNotice" hidden aria-expanded="false"')}
+ <p id="connection" role="status"></p><div class="scroll"><div id="log" role="log" aria-live="off" tabindex="0" aria-label="채팅 목록"></div>
+ <div class="unread" aria-live="polite">${btn('unread','','','id="unread" hidden')}</div></div>
+ <div class="compose"><p id="sendError" role="status"></p>
+ ${btn('nick','','primary','id="join"')}
+ <div id="participating" hidden><p><strong id="me"></strong>으로 참여 중 · ${btn('nick','닉네임 바꾸기','plain')}</p>
+ <form id="send">${btn('nick','','','id="chip" aria-label="닉네임 바꾸기"')}
+ <input id="message" placeholder="메시지를 입력해 주세요" aria-label="메시지" autocomplete="off" enterkeyhint="send">
+ <small id="left"></small><button class="primary" id="sendButton" aria-label="보내기">${icon('send')}</button></form></div></div></section>`;
+}
+let chat,disconnect,connected=false,locked=false,full=false,uid,messages=[],unread=0,sending=false,cool=0,sent=0;
+let errorTimer,coolTimer,ending,enteredStart;
+const bottom=()=>{const l=$('log');return l.scrollHeight-l.clientHeight-l.scrollTop<=80;};
+function latest(){
+ $('log').scrollTop=$('log').scrollHeight;unread=0;$('unread').hidden=true;
+}
+function showMessages(rows){
+ const l=$('log'),follow=bottom(),old=new Set(messages.map(m=>m.id));
+ const added=rows.filter(m=>!old.has(m.id));
+ messages=rows;
+ const ids=new Set(rows.map(m=>m.id));
+ for(const el of [...l.children])if(!ids.has(el.dataset.id))el.remove();
+ for(const m of added){
+  const mine=m.uid===uid,node=document.createElement(mine?'div':'button');
+  node.dataset.id=m.id;node.className='msg'+(mine?' mine':'');
+  if(!mine){node.dataset.do='report';node.title='메시지 신고';}
+  node.innerHTML=`<b dir="auto">${esc(m.nickname)}${mine?' · 나':''}</b> <span dir="auto">${esc(m.text)}</span>`;l.append(node);
+ }
+ if(follow)latest();
+ else if(added.length){unread+=added.length;text('unread','새 메시지 '+unread+'개');$('unread').hidden=false;}
+}
+function feedback(msg){
+ const id=watching?'sendError':'airFeedback';text(id,msg);
+ clearTimeout(errorTimer);errorTimer=setTimeout(()=>text(id,''),4000);
+}
+function buttons(){
+ if(!watching)return;
+ const sec=Math.max(0,Math.ceil((cool-Date.now())/1000)),b=$('sendButton');
+ b.disabled=!!sec||sending||!connected||locked;
+ if(sec)text('sendButton',String(sec));else if(!b.querySelector('svg'))b.innerHTML=icon('send');
+ clearTimeout(coolTimer);if(sec)coolTimer=setTimeout(buttons,Math.max(20,cool-Date.now()-(sec-1)*1000));
+}
+function controls(){
+ if(!watching)return;
+ $('participating').hidden=silent;$('join').hidden=!silent;
+ text('join',nick?'채팅 참여하기':'닉네임 정하고 참여하기');
+ text('chip',nick);text('me',nick);
+ text('connection',full?errors.full:!connected?'다시 연결하는 중이에요':locked?errors.closed:'');
+ buttons();
+}
+async function join(){
+ if(!connected||locked||silent)return;
+ const current=chat;
+ try{
+  const assigned=await current.join(nick);
+  if(current===chat&&assigned){nick=assigned;controls();}
+ }catch(e){if(current===chat)feedback(errors[e.code]||'닉네임을 확인해 주세요.');}
+}
+function connect(){
+ disconnect=watchEvent(config,{offset:updateOffset,event:apply,error(){},unavailable(p){
+  if(Number.isFinite(p.now))updateOffset(p.now-Date.now());
+  full=p.type==='full';controls();apply(p.event);queuePoll();
+ }});
+ chat=connectChat(config,{start:enteredStart,interval(){},active:()=>watching,
+  state(s){
+   const was=connected&&!locked;
+   connected=s.connected;locked=s.closed||s.muted;uid=s.uid;
+   controls();queuePoll();if(!was)join();
+  },messages:showMessages,count(n){document.querySelectorAll('[data-count]').forEach(el=>el.textContent=n);},
+  error(){connected=false;controls();queuePoll();}
+ });
+}
+async function send(){
+ if(sending||!watching||!core.inWindow(event,now()))return;
+ const input=$('message'),value=input.value.trim(),session=chat;
+ if(!value)return;
+ if(cool>Date.now())return feedback(errors.rate_limited);
+ if(!connected||locked)return feedback(errors.closed);
+ if([...value].length>200)return feedback(errors.invalid);
+ sending=true;cool=Date.now()+3000;buttons();
+ try{
+  const result=await session.send(nick,value);sent++;
+  if(session!==chat)return;
+  if(input.value.trim()===value){input.value='';text('left','');}
+  if(result.nickname){nick=result.nickname;controls();}
+ }catch(e){
+  if(session!==chat)return;
+  cool=e.retryAfter?Date.now()+e.retryAfter*1000:0;
+  feedback(errors[e.code]||'전송하지 못했어요. 다시 시도해 주세요.');
+ }finally{if(session===chat){sending=false;buttons();}}
+}
+function flushChat(){if(sent){track('chat_send',{count:sent});sent=0;}}
+setInterval(flushChat,60000);
+function viewport(){
+ const v=window.visualViewport;
+ if(!watching||!v)return;
+ root.classList.toggle('short-view',v.height<560);root.style.setProperty('--view',v.height+'px');root.style.setProperty('--top',v.offsetTop+'px');
+}
+window.visualViewport?.addEventListener('resize',viewport);
+window.visualViewport?.addEventListener('scroll',viewport);
+function enter(noChat=false){
+ if(!core.inWindow(event,now())){sheet.close();return refresh();}
+ if(!noChat&&!nick){modal('닉네임 정하기',nicknameForm(true,true));return;}
+ sheet.close();watching=true;silent=noChat;enteredStart=event.startsAt;
+ stored(enteredKey,JSON.stringify([enteredStart,silent]),true);
+ document.body.classList.add('air-watching');
+ root.innerHTML=watchBar()+desktopHeading()+`<div class="watch-grid"><div class="screen">${playerPanel()}</div>${chatPanel()}<div id="watchList"></div></div><div id="airToast" role="status" hidden>오늘 단관이 끝났어요</div>`;
+ $('log').onscroll=()=>{if(bottom()&&unread){unread=0;$('unread').hidden=true;}};
+ $('message').oninput=e=>{
+  const chars=[...e.target.value];if(chars.length>200){e.target.value=chars.slice(0,200).join('');feedback(errors.invalid);}
+  text('left',chars.length>170?String(Math.max(0,200-chars.length)):'');
+ };
+ $('message').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();send();}};
+ viewport();scrollTo(0,0);controls();tick();connect();track('enter',{withChat:!silent});
+}
+function closeChat(){
+ clearTimeout(coolTimer);connected=false;
+ chat?.close();disconnect?.();chat=disconnect=null;
+}
+function leave(){
+ setTheater(false);
+ clearTimeout(ending);ending=null;stopVideo();sheet.close();watching=false;
+ closeChat();
+ view='';displayKey=undefined;messages=[];unread=cool=0;connected=locked=full=sending=false;
+ document.body.classList.remove('air-watching');tick();queuePoll();
+}
+
+function desktopHeading(){
+ return heading(`<div class="row status"><span class="badge" data-live></span><span><b data-count>–</b>명 함께 보는 중</span><span id="windowTime"></span>${btn('share',icon('share')+'함께 볼 사람 부르기')}</div>`);
+}
+// Keep both the YouTube iframe and the live log mounted across layout changes.
+let wide=false,previousScroll=0;
+function setTheater(next){
+ if(!watching||next===wide)return;
+ const log=$('log'),atEnd=bottom(),top=log.getBoundingClientRect().top;
+ const anchor=!atEnd&&[...log.children].find(row=>row.getBoundingClientRect().bottom>top);
+ const before=anchor&&anchor.getBoundingClientRect().top-top;
+ if(next)previousScroll=scrollY;
+ wide=next;
+ document.documentElement.classList.toggle('air-wide',wide);
+ const expand=$('expand');
  expand.setAttribute('aria-pressed',String(wide));
  expand.querySelector('span').textContent=wide?'작게 보기':'크게 보기';
- fitViewport();
- if(!wide)window.scrollTo({top:restoreScroll,behavior:'instant'});
- if(atEnd)chatLog.scrollTop=chatLog.scrollHeight;
- else if(anchor)chatLog.scrollTop+=anchor.getBoundingClientRect().top-chatLog.getBoundingClientRect().top-before;
+ viewport();
+ if(!wide)window.scrollTo({top:previousScroll,behavior:'instant'});
+ if(atEnd)latest();
+ else if(anchor)log.scrollTop+=anchor.getBoundingClientRect().top-log.getBoundingClientRect().top-before;
+ expand.focus({preventScroll:true});
 }
-expand.onclick=toggleView;
-window.visualViewport?.addEventListener('resize',fitViewport);
-window.visualViewport?.addEventListener('scroll',fitViewport);
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&wide&&!e.isComposing&&!e.defaultPrevented&&!$('oaReportDialog').open){
-  e.preventDefault();toggleView();expand.focus({preventScroll:true});
+ if(wide&&e.key==='Escape'&&!sheet.open&&!e.isComposing&&!e.defaultPrevented){
+  e.preventDefault();setTheater(false);
  }
 });
-function renderMessages(){
- const log=$('oaMessages'),near=log.scrollHeight-log.scrollTop-log.clientHeight<65,old=log.scrollTop;log.replaceChildren();
- if(!messages.length){const p=document.createElement('p');p.className='oa-muted';p.textContent='아직 메시지가 없습니다.';log.append(p);}
- for(const m of messages.slice(-100)){
-  const article=document.createElement('article');
-  article.className='oa-message'+(m.uid===uid?' oa-mine':'');
-  const line=document.createElement('p'),name=document.createElement('strong'),body=document.createElement('span');
-  const sentAt=fmtTime(m.at);
-  name.textContent=m.nickname;name.dir='auto';
-  body.textContent=m.text.replace(/\s*\n\s*/g,' ');
-  line.title=sentAt;
-  line.append(name,' : ',body);
-  if(m.example)line.prepend('예시 · ');
-  const report=document.createElement('button');
-  report.type='button';report.className='oa-report';report.title=sentAt+' · 신고';
-  report.setAttribute('aria-label',m.nickname+'님의 메시지 신고');
-  report.onclick=()=>openReport(m);
-  article.append(line,report);log.append(article);
- }
- if(near){log.scrollTop=log.scrollHeight;newUnread=false;}else{log.scrollTop=old;newUnread=true;}$('oaNewMessages').hidden=!newUnread;
-
+function desktopControls(){
+ return `<div class="tools"><input id="volume" type="range" min="0" max="100" aria-label="내 음량" title="내 음량">${btn('full',icon('full')+'<span>크게 보기</span>','','id="expand" aria-pressed="false"')}<a target="_blank" rel="noopener" id="youtube">YouTube에서 열기 ${icon('external')}</a></div>`;
 }
-function openReport(m){if(!chatAvailable()){$('oaSendError').textContent='채팅이 열려 있을 때 신고할 수 있어요.';return;}reportTarget=m;setText('oaReportPreview',fmtTime(m.at)+' · '+m.nickname+' : '+m.text);$('oaReportDialog').showModal();}
-function closeBackend(){connectionGeneration++;connecting=false;backend?.close();backend=null;if(!demo)setText('oaPresence','접속 집계 종료');}
-async function openBackend(){
- if(demo||offline||solo||connecting||backend||phase!=='live'||disposed)return;
- connecting=true;const generation=++connectionGeneration;
+function endedCard(e){
+ const date=day(e.startsAt);
+ return `<section class="box ended"><div class="row"><span class="tag">끝난 단관</span>${date} · ${time(e.startsAt)} – ${endTime(e)}</div>
+ <h2>${day(now())===date?'오늘':date} 단관이 끝났어요</h2>
+ <p>함께해 주셔서 고마워요.<span id="peak"></span></p><p>채팅 기록은 7일 뒤 지워져요.</p>
+</section>`;
+}
+async function loadPeak(e){
+ const key='air-peak-'+e.startsAt;
  try{
-  const connected=await (transport.connectChat||transport.connectFirebase)(config,{
-   interval:v=>{
-    if(generation!==connectionGeneration)return;
-    sendInterval=v;setText('oaChatInfo','최근 100개 표시 · '+v/1000+'초마다 1회 전송 · 같은 내용은 30초 후 전송');
-   },
-   start:event.startsAt,active:()=>generation===connectionGeneration&&!disposed&&current().phase==='live',
-   messages:v=>{if(generation!==connectionGeneration)return;messages=v;renderMessages();},
-   count:n=>{if(generation===connectionGeneration)setText('oaPresence',n+'명 함께 접속 중');},
-   offset:v=>{if(generation===connectionGeneration){offset=v;setText('oaSyncState','서버 시각으로 편성 보정');}},
-   state:s=>{if(generation!==connectionGeneration)return;broken=!s.connected;muted=s.muted;chatClosed=s.closed;uid=s.uid;renderMessages();updateChat();},
-   error:()=>{if(generation!==connectionGeneration)return;broken=true;setText('oaPresence','접속 인원 확인 불가');updateChat();}
-  });
-  if(generation!==connectionGeneration||phase!=='live'){connected.close();return;}
-  backend=connected;connecting=false;updateChat();
- }catch{if(generation!==connectionGeneration)return;connecting=false;broken=true;setText('oaPresence','접속 인원 확인 불가');updateChat();}
-}
-function stopWatch(){
- watchGeneration++;waiting=false;eventUnsubscribe?.();eventUnsubscribe=null;
-}
-async function manageWatch(){
- if(demo||solo||disposed||offline||personal)return;
- if(!Core.inWindow(event,now())){
-  if(waiting||eventUnsubscribe)stopWatch();
-  watchFailed=false;return;
- }
- if(waiting||eventUnsubscribe||watchFailed)return;
- waiting=true;
- const generation=++watchGeneration;
- const active=()=>!disposed&&generation===watchGeneration;
- function failure(){
-  if(!active())return;
-  stopWatch();watchFailed=true;liveNotice='편성 변경을 받지 못했습니다. 마지막 편성을 유지합니다.';
- }
- try{
-  const stop=await watchEvent(config,{active,event:v=>{if(active())receiveEvent(v);},
-   offset:v=>{if(active())offset=v;},offline:()=>{if(active())liveNotice='편성 연결을 복구하고 있습니다. 마지막 편성을 유지합니다.';},error:failure});
-  if(!active()){stop();return;}
-  eventUnsubscribe=stop;waiting=false;
- }catch{failure();}
-}
-function receiveEvent(value,source='server'){
- try{
-  const e=Core.validEvent(Core.playableEvent(value,fallback));
-  if(e&&!e.playlist&&e.playlistVersion!==config.playlistVersion)throw Error('편성표 버전을 확인해 주세요.');
-  if(event?.startsAt!==e?.startsAt||solo){
-   if(!demo)closeBackend();
-   if(event?.startsAt!==e?.startsAt){lastSent=0;lastText='';preview?.pause(false);}
-   messages=[];renderMessages();broken=muted=chatClosed=false;
-   if(solo)stopPlayer();
-   phase='';slot='';
+  let value=JSON.parse(stored(key,undefined,true)||'null');
+  if(!value||value.until<now()){
+   const r=await json(config.worker+'/summary?start='+e.startsAt);
+   value={peak:r.peak,until:now()+600000};stored(key,JSON.stringify(value),true);
   }
-  solo=source==='solo';event=e;config.playlist=e?.playlist||fallback;
-  if(source==='server'){
-   liveNotice='';failed=false;
-   if(!demo)try{if(e)localStorage.setItem(cacheKey(),JSON.stringify(e));else localStorage.removeItem(cacheKey());}catch{}
+  if(value.peak>0&&[last,event].some(x=>x?.startsAt===e.startsAt))text('peak',` 최대 ${Number(value.peak)}명이 함께 봤어요.`);
+ }catch{/* Earlier Workers may not serve summaries yet. */}
+}
+function entry(){
+ if(stored(enteredKey,undefined,true)===JSON.stringify([event?.startsAt,true]))enter(true);
+ else enter();
+}
+document.addEventListener('input',e=>{
+ if(e.target.id==='volume'&&ready){
+  const n=Number(e.target.value);
+  if(n)player.unMute();else player.mute();
+  player.setVolume(n);$('sound').hidden=!!n;
+ }
+ if(e.target.name==='nickname')text(sheet.open?'sheetHelp':'nickHelp',nicknameError(e.target.value));
+});
+document.addEventListener('submit',e=>{
+ if(e.target.id==='send'){e.preventDefault();send();return;}
+ if(!['airName','sheetName'].includes(e.target.id))return;
+ e.preventDefault();
+ const input=e.target.elements.nickname,err=nicknameError(input.value);
+ if(err){text(sheet.open?'sheetHelp':'nickHelp',err);input.focus();return;}
+ nick=input.value.trim().normalize('NFC');stored(nickKey,nick);
+ if(!sheet.open){renderLobby();$('airName').elements.nickname.value=nick;text(sheet.open?'sheetHelp':'nickHelp','닉네임을 저장했어요.');return;}
+ sheet.close();
+ if(!watching){enter();return;}
+ silent=false;stored(enteredKey,JSON.stringify([enteredStart,false]),true);controls();join();
+});
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-do]');if(!b||(!root.contains(b)&&!sheet.contains(b)))return;
+ switch(b.dataset.do){
+  case 'retry':view='';root.innerHTML='<div class="sa-skeleton air-loading"></div>';refresh();break;
+  case 'share':shareRoom();break;
+  case 'enter':entry();break;
+  case 'silent':enter(true);break;
+  case 'nick':modal('닉네임 정하기',nicknameForm(false,true));break;
+  case 'dismiss':sheet.close();break;
+  case 'copyName':if(await copy(nameCode()))text(sheet.open?'sheetHelp':'nickHelp','닉네임 코드를 복사했어요.');break;
+  case 'import':{
+   const f=b.form.elements;
+   try{
+    const code=f.code.value.trim();
+    if(!code.startsWith('SA-')||code.length>256)throw Error();
+    const name=decodeURIComponent(atob(code.slice(3)));
+    if(nicknameError(name))throw Error();
+    f.nickname.value=name;text(sheet.open?'sheetHelp':'nickHelp','닉네임을 불러왔어요.');f.nickname.focus();
+   }catch{text(sheet.open?'sheetHelp':'nickHelp','닉네임 코드를 확인해 주세요.');}
+   break;
   }
-  setText('oaEventTitle',solo?'개인 시청':e?.title&&e.title!=='다시 만난 우리의 목소리'?e.title:config.title);
-  setText('oaDescription',solo?'단관에 연결하지 않고 기본 목록을 재생합니다.':e?.description??config.description);tick();renderSchedule();
- }catch(e){liveNotice='편성 정보를 적용하지 못했습니다. '+e.message;failed=true;updateChat();}
-}
-async function refreshEvent(){
- if(demo||personal||disposed||checking||Date.now()<refreshAfter)return;
- checking=true;refreshAfter=Date.now()+3000;
- const known=event;
- try{
-  if(offline)throw Error();
-  const e=await loadEvent(config,v=>{if(event===known&&!disposed)offset=v;});
-  if(disposed||event!==known)return;
-  watchFailed=false;receiveEvent(e);
-  if(broken&&phase==='live'){closeBackend();openBackend();}
- }catch{
-  if(disposed||event!==known)return;
-  failed=true;
-  if(!event&&!offline)try{
-   const cached=Core.validEvent(JSON.parse(localStorage.getItem(cacheKey())));
-   if(cached&&cached.endsAt>now())receiveEvent(cached,'cache');
-  }catch{}
-  liveNotice=event?'예약 조회 실패 · 마지막 편성을 유지합니다.':'예약 조회 실패 · 기본 영상을 개인 시청할 수 있습니다.';
- }finally{checking=false;if(!disposed)tick();}
-}
-$('oaSimulate').onclick=()=>{
- if(!demo||phase!=='live')return;
- broken=!broken;preview.pause(broken);updateChat();
-};
-$('oaRefresh').onclick=refreshEvent;
-$('oaSolo').onclick=()=>{
- if(!failed||event)return;
- const startsAt=now(),length=Math.min(21600,fallback.reduce((n,v)=>n+v.duration,0));
- receiveEvent({title:config.title,playlistVersion:config.playlistVersion,startsAt,endsAt:startsAt+length*1000},'solo');
- start();
-};
-async function init(){
- try{const response=await fetch('./config.json',{cache:'no-store'});if(!response.ok)throw Error();config=Core.validate(await response.json());}
- catch{setText('oaEventTitle','편성표를 불러오지 못했어요');say('페이지를 새로고침해 주세요.');$('oaJoin').querySelector('button').disabled=true;return;}
- demo=localTest&&!offline&&(params.get('demo')==='1'||config.mode!=='firebase');fallback=config.playlist;document.querySelector('.oa-preview').textContent=personal?'개인 미리보기':demo?'로컬 체험':localTest?'테스트 채널':'예약 단관';
- setText('oaEventTitle',config.title);setText('oaDescription',config.description);
- if(config.worker&&config.preview)document.querySelector('.oa-preview').textContent=personal?'개인 미리보기':'Cloudflare 테스트';
- try{nickname=sessionStorage.getItem('seeya-on-air-test-nickname')||'';}catch{}$('oaNickname').value=nickname;
- messages=[];renderMessages();tick();
- if(personal){
-  // This link selects a track from the public list only, without any Firebase calls.
-  const selected=fallback.findIndex(v=>v.videoId===params.get('video'));
-  if(selected>0)fallback=[...fallback.slice(selected),...fallback.slice(0,selected)];
-  const startsAt=now();
-  receiveEvent({title:config.title,playlistVersion:config.playlistVersion,startsAt,endsAt:startsAt+config.durationMinutes*60000},'solo');
- }else if(demo){
-  const {previewStore}=await import('./on-air-preview.js');
-  preview=previewStore(config,{event:receiveEvent,messages:v=>{messages=phase==='live'?v:[];renderMessages();}},false);}
- else refreshEvent();
- timer=setInterval(tick,1000);tick();
-}
-$('oaStart').onclick=start;$('oaSync').onclick=start;
-$('oaJoin').onsubmit=async e=>{e.preventDefault();if(!chatAvailable())return;const n=$('oaNickname').value.trim();const error=Core.messageError(n,'확인');if(error){setText('oaSendError',error);return;}try{nickname=backend?.join?await backend.join(n):n;}catch(e){setText('oaSendError',e.message);return;}try{sessionStorage.setItem('seeya-on-air-test-nickname',nickname);}catch{}setText('oaSendError','');updateChat();$('oaMessage').focus();};
-$('oaRename').onclick=()=>{nickname='';try{sessionStorage.removeItem('seeya-on-air-test-nickname');}catch{}updateChat();$('oaNickname').focus();};
-$('oaMessage').oninput=()=>setText('oaChars',Array.from($('oaMessage').value).length+' / 200');
-$('oaMessage').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('oaCompose').requestSubmit();}};
-$('oaCompose').onsubmit=async e=>{
- e.preventDefault();if(sending||!chatAvailable())return;const text=$('oaMessage').value.trim();let error=Core.messageError(nickname,text);
- if(config.worker&&text.split(/\r\n?|\n/).length>3)error='메시지는 세 줄까지 입력해 주세요.';
- if(now()-lastSent<sendInterval)error='잠시만요. 메시지는 '+sendInterval/1000+'초 간격으로 보낼 수 있어요.';if(text===lastText&&now()-lastSent<30000)error='같은 메시지는 잠시 뒤에 보내주세요.';
- if(error){setText('oaSendError',error);return;}
- sending=true;$('oaSend').disabled=true;const prior=lastSent;lastSent=now();
- try{if(demo){preview.send({id:crypto.randomUUID(),uid,nickname,text,at:Date.now()});}else {const reply=await backend.send(nickname,text);if(reply?.nickname)nickname=reply.nickname;}lastText=text;if($('oaMessage').value.trim()===text)$('oaMessage').value='';setText('oaChars',Array.from($('oaMessage').value).length+' / 200');setText('oaSendError','');}
- catch(e){lastSent=prior;setText('oaSendError',e?.feedback||'전송하지 못했어요. 연결·전송 간격·채팅 종료 여부를 확인해 주세요. 입력한 내용은 남겨두었습니다.');}sending=false;updateChat();
- setTimeout(()=>{if(!disposed)updateChat();},Math.max(0,lastSent+sendInterval-now()));
-};
-$('oaNewMessages').onclick=()=>{$('oaMessages').scrollTop=$('oaMessages').scrollHeight;$('oaNewMessages').hidden=true;newUnread=false;};
-$('oaReportCancel').onclick=()=>$('oaReportDialog').close();
-$('oaReportForm').onsubmit=async e=>{e.preventDefault();if(!reportTarget||!chatAvailable())return;try{if(!demo)await backend.report(reportTarget.id,$('oaReason').value);setText('oaSendError',demo?'로컬 체험에서는 신고가 전송되지 않습니다.':'신고가 접수되었습니다.');}catch{setText('oaSendError','이미 신고했거나 신고를 전송하지 못했어요.');}$('oaReportDialog').close();};
-function resume(){
- if(disposed)return;
- tick();
- if(phase==='live'&&started&&!userPaused){if(broadcast())checkPlayback(current());else loadSlot();}
- if(!demo&&!offline&&!solo&&((!waiting&&!eventUnsubscribe)||broken||failed))refreshEvent();
-}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)resume();});
-window.addEventListener('online',resume);
-window.addEventListener('pagehide',()=>{disposed=true;clearInterval(timer);closeBackend();stopWatch();preview?.close();stopPlayer();});
-window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
-init();
+  case 'exit':
+   if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1)history.back();else location.replace('/');
+   break;
+  case 'notice':b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));break;
+  case 'list':modal('오늘의 편성','<div id="sheetList">'+$('watchList').innerHTML+'</div>');break;
+  case 'unread':latest();break;
+  case 'report':{
+   const item=messages.find(m=>m.id===b.dataset.id);
+   if(item)modal('메시지 신고',`<p>${esc(item.nickname)} · ${esc(item.text)}</p><div class="actions">${Object.entries({spam:'도배',abuse:'욕설',privacy:'개인정보',other:'기타'}).map(([reason,title])=>btn('reason',title,'',`data-reason="${reason}" data-id="${esc(item.id)}"`)).join('')}</div>`);
+   break;
+  }
+  case 'reason':sheet.close();try{await chat.report(b.dataset.id,b.dataset.reason);feedback('신고를 접수했어요.');}catch{feedback(errors.report);}break;
+  case 'sound':if(ready){if(!player.getVolume?.())player.setVolume?.(80);player.unMute();$('volume').value=player.getVolume?.()||80;b.hidden=true;}break;
+  case 'play':if(ready)player.playVideo();else startVideo();break;
+  case 'sync':if(ready){player.seekTo(position().offset,true);player.playVideo();track('sync');}break;
+  case 'full':setTheater(!wide);break;
+ }
+});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();if(!connected)refresh();}});
+addEventListener('pagehide',()=>{flushChat();if(watching)leave();});
+addEventListener('pageshow',e=>{if(e.persisted)refresh();});
+json('./videos.json?v=09aa86e32a20').then(v=>{videos=v;view='';displayKey=undefined;if(config&&state)tick();}).catch(()=>{});
+refresh();

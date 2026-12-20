@@ -218,7 +218,7 @@ function tick(){
  $('oaRefresh').hidden=demo||offline||personal||connected&&!watchFailed&&!failed&&!broken;
  $('oaRefresh').disabled=checking||Date.now()<refreshAfter;
  $('oaSolo').hidden=!!event||!failed;
- setText('oaConnection',solo?'개인 시청 · 채팅 미연결':checking?'예약 확인 중…':liveNotice||(demo?'로컬 체험 · Firebase 미연결':connected?'실시간 편성 연결 시간입니다.':'시작 10분 전부터 종료 5분 후까지 실시간 편성을 연결합니다.'));
+ setText('oaConnection',solo?'개인 시청 · 채팅 미연결':checking?'예약 확인 중…':liveNotice||(demo?'로컬 체험 · Firebase 미연결':connected?'실시간 편성 연결 시간입니다.':'시작 10분 전부터 방송 종료 시각까지 실시간 편성을 연결합니다.'));
  setText('oaDate',solo?'개인 재생 목록':event?fmtDate(event.startsAt)+' · '+fmtTime(event.startsAt)+'–'+fmtTime(event.endsAt)+' (한국 시간)':'예약 시간 미정');
  setText('oaCountdown',solo?'':phase==='before'?'시작까지 '+Core.clock(p.remaining):phase==='live'?'종료까지 '+Core.clock(Math.ceil((event.endsAt-now())/1000)):phase==='ended'?'예약된 방송 시간이 종료되었습니다.':'');
  const index=p.phase==='live'?p.index:0,v=config.playlist[index];

@@ -78,10 +78,22 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  const again=await socket('/socket',{client});assert.equal((await again.next('welcome')).muted,true);
  await m.call('delete',{id:message.id});await again.next('delete');
  await m.call('lock',{closed:true});await b.next('lock');
- await m.call('edit',{revision:1,command:{type:'stop'}});const end=(await b.next('schedule')).event.endsAt;
+ await m.call('edit',{revision:1,command:{type:'stop'}});const end=(await b.next('welcome')).event.endsAt;
+ assert.equal((await m.next('welcome')).event.endsAt,end);
+ const summary=await mf.dispatchFetch(base+'/summary?start='+start,{headers:{Origin:origin}});
+ assert.equal(summary.status,200);assert.equal((await summary.json()).peak,2);
+ await m.call('lock',{closed:false});
+ assert.equal((await b.next('closed')).code,4004);
+ const outside=await socket('/socket');await outside.next('outside');
  assert.equal((await m.call('clear',{end})).type,'ack');
  const empty=await m.next('welcome');assert.equal(empty.total,0);assert.deepEqual(empty.reports,{});
- for(const s of [a,b,again,m])s.ws.close();
+ const upcoming=Date.now()+550000;
+ assert.equal((await m.call('edit',{revision:2,command:{type:'schedule',startsAt:upcoming,minutes:10}})).type,'ack');
+ const room=await (await request('/schedule')).json();
+ assert.equal(room.last.startsAt,start);
+ const lobby=await socket('/socket',{client:randomUUID()});await lobby.next('welcome');
+ assert.equal((await lobby.call('chat',{start:upcoming,nickname:'봄',text:'안녕하세요'})).type,'ack');
+ for(const s of [a,b,again,m,lobby])s.ws.close();
 });
 
 test('RFC 6238 six digits, timed lockout and absolute session lifetime',async()=>{

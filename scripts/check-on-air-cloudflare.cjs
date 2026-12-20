@@ -1,22 +1,23 @@
 // Run only with a disposable, loopback-only local room started via npm run dev.
 const {chromium}=require('playwright'),assert=require('node:assert/strict');
-const url='http://127.0.0.1:8207/on-air/cloudflare-test/';
+const port=Number(process.env.AIR_PORT)||8207,url='http://127.0.0.1:'+port+'/on-air/cloudflare-test/';
 const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(id)?.textContent.includes(value),[id,value]);
 (async()=>{
  const browser=await chromium.launch({channel:'chrome',headless:true});
  const errors=[],pages=[];
  async function page(admin=false,width=1300){
-  const p=await browser.newPage({viewport:{width,height:850}});
+  const p=await browser.newPage({hasTouch:admin,viewport:{width,height:850}});
   pages.push(p);p.setDefaultTimeout(6000);
   p.on('pageerror',e=>errors.push(e.stack));
   p.on('console',msg=>{if(msg.type()==='error'&&!msg.text().includes('Failed to load resource'))console.log(msg.text().slice(0,140));});
-  await p.route('**/*',r=>/^http:\/\/127\.0\.0\.1:(8207|8794)\//.test(r.request().url())?r.continue():r.abort());
+  await p.route('**/*',r=>['http://127.0.0.1:'+port,'http://127.0.0.1:'+(Number(process.env.AIR_WORKER_PORT)||8794)].includes(new URL(r.request().url()).origin)?r.continue():r.abort());
   await p.addInitScript(()=>{
    const WS=WebSocket;
    window.WebSocket=class extends WS {constructor(...args){super(...args);window.socket=this;}};
    window.YT={Player:class {
-    constructor(el,opt){this.opt=opt;setTimeout(()=>{opt.events.onReady();if(opt.videoId)this.loadVideoById({videoId:opt.videoId,startSeconds:opt.playerVars.start});},10);}
-    loadVideoById(v){window.playing=v.videoId;this.opt.events.onStateChange({data:1});}
+    constructor(el,opt){this.opt=opt;setTimeout(()=>{opt.events.onReady({target:this});if(opt.videoId)this.loadVideoById({videoId:opt.videoId,startSeconds:opt.playerVars.start});},10);}
+    loadVideoById(v){window.playing=v.videoId;this.opt.events.onStateChange({data:1,target:this});}
+    playVideo(){} isMuted(){return false;} getPlayerState(){return 0;}
     destroy(){window.playing=null;}
    }};
   });
@@ -33,32 +34,82 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   assert.equal(await m.inputValue('#omMinutes'),'180');
   await confirm('#omStart');await wait(m,'#omPhase','방송 중');
   const a=await page(),b=await page(false,390);
-  await wait(a,'#oaPresence','2명');
-  const join=async(p,n)=>{await p.fill('#oaNickname',n);await p.click('#oaJoin button');};
-  await join(a,'씨 야!');await wait(a,'#oaSendError','다른 닉네임');
-  await join(a,'단관팬');await wait(a,'#oaMe','단관팬');
-  await join(b,'단관팬');await wait(b,'#oaMe','단관팬2');
-  await a.click('#oaStart');await a.waitForFunction(()=>window.playing);
+
+  const join=async(p,n)=>{await p.fill('#airName input[name=nickname]',n);await p.click('#airName button.primary');await p.click('[data-do=enter]');};
+  await a.fill('#airName input[name=nickname]','씨 야!');await wait(a,'#nickHelp','멤버명');
+  await join(a,'단관팬');await wait(a,'#me','단관팬');
+  await join(b,'단관팬');await wait(b,'#me','단관팬2');
+  await wait(a,'[data-count]','2');await a.waitForFunction(()=>window.playing);
   const current=await a.evaluate(()=>playing);
-  await a.fill('#oaMessage','<b>첫 무대</b>');await a.click('#oaSend');
-  await wait(b,'#oaMessages','<b>첫 무대</b>');assert.equal(await b.locator('#oaMessages p b').count(),0);
-  await b.click('#oaMessages button');await b.click('#oaReportForm button[type="submit"]');
+  await a.fill('#message','<b>첫 무대</b>');await a.click('#sendButton');
+  await wait(b,'#log','<b>첫 무대</b>');assert.equal(await b.locator('#log span b').count(),0);
+  for(const viewer of [a,b]){
+   await viewer.click('#expand');
+   assert.equal(await viewer.getAttribute('#expand','aria-pressed'),'true');
+   const [stage,chat,send]=await Promise.all(['#stage','.chat','#message'].map(selector=>viewer.locator(selector).boundingBox()));
+   assert(stage.width>200&&chat.height>120&&send.y+send.height<=851);
+   assert(stage.x+stage.width<=chat.x+1||stage.y+stage.height<=chat.y+1);
+   assert.equal(await viewer.isVisible('#watchList'),false);
+  }
+  await m.fill('#omMinutes','1440');await confirm('#omSaveSchedule');
+  await wait(m,'#omStatus','저장했습니다');
+  await wait(a,'#windowTime','다음 날');await wait(b,'#windowTime','다음 날');
+  assert.equal(await a.evaluate(()=>playing),current);
+  assert.equal(await a.getAttribute('#expand','aria-pressed'),'true');
+  await m.fill('#omMinutes','25');await confirm('#omSaveSchedule');
+  await wait(m,'#omStatus','저장했습니다');
+  await wait(b,'#log','첫 무대');
+  await a.keyboard.press('Escape');await b.click('#expand');
+  assert.equal(await a.getAttribute('#expand','aria-pressed'),'false');
+  assert.equal(await b.getAttribute('#expand','aria-pressed'),'false');
+  console.log('PASS theater on desktop/mobile, 24h extension, live shortening and chat retention');
+  const queue=m.locator('#omQueue');
+  const point=async selector=>{
+   const box=await queue.locator(selector).boundingBox();
+   return {x:box.x+box.width/2,y:box.y+box.height/2};
+  };
+  await queue.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+  const grip=await point('li:first-child .om-grip'),end=await point('li:last-child');
+  for(const cancel of [true,false]){
+   await m.mouse.move(grip.x,grip.y);await m.mouse.down();
+   await m.mouse.move(end.x,end.y,{steps:6});
+   await wait(m,'.om-drag-preview','4번째');
+   if(cancel)await m.keyboard.press('Escape');
+   await m.mouse.up();
+   assert.equal(await m.locator('.om-drag-preview').count(),0);
+   if(cancel)assert.equal(await queue.locator('li:first-child.om-current').count(),1);
+  }
+  await wait(m,'#omStatus','저장했습니다');await wait(a,'#counter','4 / 4');
+  assert.equal(await a.evaluate(()=>playing),current);
+  await m.setViewportSize({width:390,height:850});
+  await queue.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+  const cdp=await m.context().newCDPSession(m);
+  const touch=(type,point)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:point?[point]:[]});
+  await touch('touchStart',await point('li:last-child .om-grip'));
+  await touch('touchMove',await point('li:first-child'));
+  await wait(m,'.om-drag-preview','1번째');
+  await touch('touchEnd');
+  await wait(m,'#omStatus','저장했습니다');await wait(b,'#counter','1 / 4');await wait(a,'#counter','1 / 4');
+  assert.equal(await b.evaluate(()=>playing),current);
+  await m.setViewportSize({width:1300,height:850});
+  console.log('PASS desktop drag, Escape, mobile touch and live queue sync');
+  await b.click('#log button');await b.click('[data-reason=spam]');
   await wait(m,'#omReports','첫 무대');
   await m.fill('#omNotice','공지입니다');await m.click('#omPin button');
   await wait(b,'#oaNotice','공지입니다');
-  await m.click('#omChatClosed');await wait(b,'#oaChatStatus','잠시 닫았어요');
+  await m.click('#omChatClosed');await wait(b,'#connection','닫혔어요');
   await m.click('#omChatClosed');await wait(m,'#omChatClosed','잠그기');
-  await m.click('#omMessages button:text-is("차단")');await wait(a,'#oaChatStatus','제한');
-  await a.evaluate(()=>window.socket.close());await wait(a,'#oaChatStatus','끊겼어요');
+  await m.click('#omMessages button:text-is("차단")');await wait(a,'#connection','닫혔어요');
+  await a.evaluate(()=>window.socket.close());await wait(a,'#connection','다시 연결');
   assert.equal(await a.evaluate(()=>playing),current);
-  await wait(a,'#oaChatStatus','제한');
-  await m.click('#omBlocks button');await a.waitForFunction(()=>!document.querySelector('#oaChatStatus').textContent);
-  await confirm('#omMessages button:text-is("삭제")');await wait(b,'#oaMessages','아직 메시지');
+  await wait(a,'#connection','닫혔어요');
+  await m.click('#omBlocks button');await a.waitForFunction(()=>!document.querySelector('#connection').textContent);
+  await confirm('#omMessages button:text-is("삭제")');await b.waitForSelector('#log .msg',{state:'detached'});
   await confirm('#omQueue li:nth-child(2) button:text-is("지금 재생")');
   await a.waitForFunction(v=>window.playing&&window.playing!==v,current);
   console.log('PASS admin, start, 2 viewers, reserved + duplicate names, literal text, report, notice, lock, block, reconnect, player mock, delete, switch');
   assert.equal(await b.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);
-  await confirm('#omStop');await wait(b,'#oaStatus','방송 종료');
+  await confirm('#omStop');await wait(b,'.ended','끝났어요');assert.equal(await b.locator('[data-do=backChat],#send').count(),0);
   await wait(m,'#omPhase','방송 종료');
   assert.equal(await m.inputValue('#omMinutes'),'180');
   await m.reload();await m.click('#omLogin');await m.waitForSelector('#omWorkspace');
@@ -69,7 +120,7 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   assert.deepEqual(errors,[]);console.log('PASS end and clear');
  }catch(e){
   console.error(e.message,errors);
-  for(const p of pages)console.log(await p.locator('#omStatus,#omPhase,#oaStatus,#oaPresence,#oaChatStatus,#oaSendError').allTextContents());
+  for(const p of pages)console.log(await p.locator('#omStatus,#omPhase,#airFeedback,[data-count],#connection,#sendError').allTextContents());
   process.exitCode=1;
  }finally{await browser.close();}
 })();

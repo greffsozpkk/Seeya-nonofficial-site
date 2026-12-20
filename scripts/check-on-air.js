@@ -9,8 +9,8 @@ assert.equal(C.messageError('봄','좋아요'), '');assert(C.messageError('','hi
 assert(!C.inWindow(null,0));
 assert(!C.inWindow(event,event.startsAt-600001));
 assert(C.inWindow(event,event.startsAt-600000));
-assert(C.inWindow(event,event.endsAt+299999));
-assert(!C.inWindow(event,event.endsAt+300000));
+assert(C.inWindow(event,event.endsAt-1));
+assert(!C.inWindow(event,event.endsAt));
 assert.deepEqual(C.chatUsage({a:{t1:true,t2:true},b:{t3:true}},{a:98,b:16}),{people:2,tabs:3,total:114,estimatedKB:3420});
 const saved=C.playableEvent({playlist:[{id:'initial-1',videoId:'L0plLJw2v-I',duration:216}]},config.playlist);
 assert.equal(saved.playlist[0].id,'initial-1');assert.equal(saved.playlist[0].videoId,'I6yE2PFlSaU');assert.equal(saved.playlist[0].duration,214);

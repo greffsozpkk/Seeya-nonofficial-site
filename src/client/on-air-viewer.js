@@ -1,0 +1,502 @@
+import {loadEvent,watchEvent,connectChat} from './socket.js';
+import {phase,delay,remaining,opens,nicknameError,errors,week} from './state.js';
+
+const core=window.SeeyaOnAir,$=id=>document.getElementById(id),root=$('air'),sheet=$('airSheet');
+const text=(id,s)=>{if($(id)&&$(id).textContent!==s)$(id).textContent=s;};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paths={share:'M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2',back:'M15 5l-7 7 7 7',people:'M16 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8M16 3a4 4 0 0 1 0 8m2 4q4 1 4 6',send:'M21 3 3 10l8 3 3 8 7-18Zm-10 10L21 3',calendar:'M3 5h18v16H3zM7 3v5m10-5v5M3 11h18',bell:'M6 10a6 6 0 0 1 12 0q0 5 3 7H3q3-2 3-7m4 10q2 2 4 0M12 2v2',check:'M4 12l5 5L20 6',close:'M5 5l14 14M19 5 5 19',external:'M14 3h7v7m0-7L11 13m-2-8H4v15h15v-5',full:'M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6',pin:'M9 3h12v12l-4-2-4 4-6-6 4-4zM10 14l-7 7',list:'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11'};
+const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`;
+const btn=(action,label,cl='',attrs='')=>`<button type="button" data-do="${action}" class="${cl}" ${attrs}>${label}</button>`;
+const fmt=(t,opt)=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',...opt}).format(t);
+const day=(t,weekday=false)=>fmt(t,{month:'long',day:'numeric',...(weekday?{weekday:'long'}:{})});
+const time=t=>fmt(t,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const endTime=e=>(day(e.startsAt)===day(e.endsAt)?'':'다음 날 ')+time(e.endsAt);
+const duration=n=>[n>=3600?Math.floor(n/3600)+'시간':'',n>=60?Math.floor(n%3600/60)+'분':'',n%60+'초'].filter(Boolean).join(' ');
+const track=(name,data={})=>window.gtag?.('event','onair_'+name,data);
+function stored(k,v,session=false){
+ try{const s=session?sessionStorage:localStorage;if(v!==undefined)s.setItem(k,v);return s.getItem(k)||'';}catch{return '';}
+}
+const nickKey='seeya-on-air-name',enteredKey='seeya-air-enter';
+let nick=stored(nickKey)||stored('seeya-on-air-test-nickname',undefined,true);
+if(nicknameError(nick))nick='';
+let config,event,last,state,offset=0,view='',watching=false,silent=false;
+let videos={records:{},chants:[]},timer,poll,fetching=false,serial=0;
+const now=()=>Date.now()+offset;
+const updateOffset=ms=>{offset=ms;};
+const list=e=>e?.playlist?.length?e.playlist:config.playlist;
+const position=()=>core.position(event,list(event),now());
+const json=async path=>{const r=await fetch(path,{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error();return r.json();};
+function apply(e){
+ serial++;
+ event=core.playableEvent(core.validEvent(e),config.playlist);
+ tick();
+}
+async function refresh(){
+ if(fetching)return;
+ fetching=true;
+ const id=serial;
+ try{
+  config??=core.validate(await json('./config.json'));
+  const e=await loadEvent(config,ms=>{if(id===serial)updateOffset(ms);},v=>{if(id===serial)last=v;});
+  if(id===serial)apply(e);
+ }catch{
+  if(!watching){clearTimeout(timer);document.querySelectorAll('.air-dot').forEach(el=>el.hidden=true);view='';root.innerHTML=heading()+`<div class="box soft" role="status">단관 정보를 불러오지 못했어요${btn('retry','다시 시도')}</div>`;}
+ }finally{fetching=false;queuePoll();}
+}
+function queuePoll(){
+ clearTimeout(poll);
+ if(!connected&&!document.hidden)poll=setTimeout(refresh,60000);
+}
+function tick(){
+ clearTimeout(timer);
+ state=phase(event,now());
+ document.querySelectorAll('.air-dot').forEach(el=>el.hidden=!['open','live'].includes(state));
+ if(watching){
+  if(state==='ended'){
+   if(!ending){
+    stopVideo();sheet.close();closeChat();
+    $('message').disabled=true;$('sendButton').disabled=true;
+    $('message').closest('.compose').hidden=true;
+    text('connection','채팅이 종료됐어요.');$('airToast').hidden=false;
+    ending=setTimeout(()=>{leave();refresh();},3000);
+   }
+   return;
+  }
+  if(!core.inWindow(event,now())||event.startsAt!==enteredStart){leave();return;}
+  updateWatch();
+ }else{
+  const key=JSON.stringify([state,state==='live'?position().index:null,event,last,core.inWindow(event,now()),!!last&&now()<last.endsAt+week]);
+  if(key!==view){
+   view=key;
+   if(sheet.open&&!core.inWindow(event,now()))sheet.close();
+   renderLobby();
+  }
+  text('airTimer',state==='live'?'방송 중':event?remaining(event.startsAt-now())+' 남았어요':'');
+ }
+ const wait=delay(event,now());
+ const slotLeft=!watching&&state==='live'?position().slotEnd-now():Infinity;
+ timer=setTimeout(tick,watching?Math.min(1000,wait):Math.min(wait,slotLeft));
+}
+const heading=(extra='')=>`<header class="air-head"><div><p class="kicker">WATCH TOGETHER</p><h1>SEEYA <span>ON AIR</span></h1>${extra||state==='live'?'':'<p>정해진 시간에 같은 영상을 함께 보며 이야기해요.</p>'}</div>${extra}</header>`;
+const share=()=>btn('share',icon('share')+'링크 공유');
+function reminder(){
+ return btn('alert',icon('bell')+(state==='scheduled'?'시작하면 알림 받기':'단관 알림 받기'),'primary','id="alertToggle" disabled');
+}
+function nextCard(){
+ if(!event||['ended','none'].includes(state))return `<section class="box soft"><p class="kicker">NEXT ON AIR</p><h2>다음 단관을 준비 중이에요</h2><p>일정이 정해지면 여기에서 확인할 수 있어요.</p>${reminder()}</section>`;
+ if(state==='live'){
+  const v=list(event)[position().index];
+  return `<section class="box soft"><div class="row"><span class="badge">ON AIR</span>${time(event.startsAt)} – ${endTime(event)}</div>
+   <h2>${esc(v?.title)}</h2><p>${esc(program(v))}</p>${btn('enter','입장하기','primary')}${share()}</section>`;
+ }
+ const ready=state!=='scheduled';
+ return `<section class="box soft next"><div><p class="kicker">NEXT ON AIR</p><h2>${day(event.startsAt,true)}</h2>
+ <p class="times"><b>${time(event.startsAt)}</b> – ${endTime(event)}</p>
+ <div class="row"><span class="tag" id="airTimer" role="timer"></span>${state==='live'?'':ready?'지금 입장할 수 있어요':time(opens(event))+'부터 입장해서 채팅할 수 있어요'}</div></div>
+ <div>${ready?btn('enter','입장하기','primary'):reminder()}
+ <div class="actions">${btn('calendar',icon('calendar')+'캘린더에 추가','','disabled')}${share()}</div></div></section>`;
+}
+function nicknameForm(entry=false,inSheet=false){
+ const help=inSheet?'sheetHelp':'nickHelp';
+ return `<form id="${inSheet?'sheetName':'airName'}"><div class="actions"><input aria-label="닉네임" name="nickname" placeholder="닉네임 1~12자" autocomplete="nickname" value="${esc(nick)}" aria-describedby="${help}"><button class="primary">${entry?'입장하기':'저장'}</button></div>
+ <p id="${help}" role="status"></p>
+ <details><summary>다른 기기에서 쓰던 닉네임 불러오기</summary>
+ <p>닉네임만 옮겨요. 다른 기기에서 이 메뉴를 열어 닉네임 코드를 복사해 주세요.</p>
+ ${nick?btn('copyName','내 닉네임 코드 복사'):''}
+ <div class="actions"><input name="code" aria-label="닉네임 코드" placeholder="닉네임 코드">${btn('import','불러오기')}</div></details>
+ ${entry?btn('silent','채팅 없이 보기','wide'):''}</form>`;
+}
+function program(v={}){
+ const date=videos.records[v.videoId]?.[1]?.replaceAll('-','.');
+ return [v.program,date&&!v.program?.includes(date)?date:''].filter(Boolean).join(' · ');
+}
+function playlist(e,title='오늘의 편성',index=-1){
+ const rows=list(e),past=title==='함께 본 영상';
+ return `<section class="box lineup"><div class="row"><h2>${title}</h2>${past?'':`<span>${rows.length}편 · ${duration(rows.reduce((s,v)=>s+v.duration,0))} · ${index>=0?endTime(e)+'까지':'끝날 때까지'} 반복해요</span>`}</div><ol>${rows.map((v,i)=>{
+  const id=videos.records[v.videoId]?.[0];
+  return `<li ${index===i?'aria-current="true"':''}><${id?'a href="/archive/record/'+encodeURIComponent(id)+'/"':'div'}><b>${String(i+1).padStart(2,'0')}</b><span><strong>${esc(v.title)}</strong><small>${esc(program(v)||v.channel)}</small></span>${index===i?'<span class="tag">재생 중</span>':''}<time>${core.clock(v.duration)}</time>${id?'<span class="record">기록 보기</span>':''}</${id?'a':'div'}></li>`;
+ }).join('')}</ol></section>`;
+}
+const guide=`<details class="box guide"><summary>단관 이용 안내</summary><p>최근 채팅 100개를 보여줘요. 3초마다 한 번, 같은 내용은 30초 뒤에 보낼 수 있어요. 메시지를 누르면 신고할 수 있어요.</p>
+ <p>YouTube 광고와 연결 상태에 따라 재생 위치가 달라질 수 있어요. 재생을 다시 시작하면 현재 방송 위치로 돌아와요. 방송 중에도 편성이 바뀔 수 있어요.</p>
+ <p>닉네임, 채팅, 신고 내용과 브라우저 식별값은 방송이 끝나고 최대 7일 동안 보관해요.</p></details>`;
+function renderLobby(){
+ const ready=['scheduled','open','live'].includes(state);
+ const past=state==='ended'?event:last;
+ const showLast=past&&now()>=past.endsAt&&now()<past.endsAt+week&&state!=='live'&&state!=='open';
+ const keep=$('airName'),focused=keep?.contains(document.activeElement)?document.activeElement:null;
+ root.innerHTML=heading()+`<div class="lobby">${showLast?endedCard(past)+playlist(past,'함께 본 영상'):''}${nextCard()}
+ <p id="airFeedback" role="status"></p>
+ ${ready?`<section class="box"><h2>미리 닉네임 정하기</h2>${nicknameForm()}</section>${playlist(event)}${guide}`:''}</div>`;
+ if(keep&&$('airName')){$('airName').replaceWith(keep);focused?.focus({preventScroll:true});}
+ if(showLast)loadPeak(past);
+ if(['open','live'].includes(state))prepareVideo();
+}
+let restore;
+function modal(title,html){
+ restore=document.activeElement;
+ sheet.innerHTML=`<div class="row"><h2 id="airSheetTitle">${title}</h2>${btn('dismiss',icon('close'),'plain','aria-label="닫기"')}</div>`+html;
+ sheet.showModal();
+}
+sheet.addEventListener('close',()=>{
+ if(sheet.open)return;
+ sheet.replaceChildren();
+ if(restore?.isConnected)restore.focus({preventScroll:true});
+});
+const nameCode=()=> 'SA-'+btoa(encodeURIComponent(nick));
+async function copy(value){
+ try{await navigator.clipboard.writeText(value);return true;}catch{prompt('복사해 주세요.',value);return false;}
+}
+async function shareRoom(){
+ const url='https://seeya-fanpage.com/on-air/?utm_source=fan_share&utm_medium=onair';
+ if(navigator.share)try{await navigator.share({title:'SEEYA ON AIR',url});track('share',{state,method:'share'});return;}catch(e){if(e.name==='AbortError')return;}
+ if(await copy(url)){track('share',{state,method:'copy'});feedback('단관 링크를 복사했어요.');}
+}
+
+const brand=`SEEYA <span>ON AIR</span>`;
+const count=()=>`<span class="audience">${icon('people')}<span data-count>–</span></span>`;
+function watchBar(){
+ return `<header class="watchbar">${btn('exit',icon('back'),'plain','aria-label="ON AIR 나가기"')}<div><b>${brand}</b><span class="badge" data-live></span></div><div>${count()}${btn('share',icon('share'),'plain','aria-label="함께 볼 사람 부르기"')}</div></header>`;
+}
+function playerPanel(){
+ return `<div class="stage" id="stage"><div id="player"></div><div id="waiting"></div>
+ ${btn('play','재생하기','','id="resume" hidden')}${btn('sound','소리 켜기','','id="sound" hidden')}
+ <a id="videoFail" target="_blank" rel="noopener" hidden>YouTube에서 열기 ${icon('external')}</a></div>
+ <section class="now box" id="playing"><div class="row"><div class="track"><p class="kicker" id="counter"></p>
+ <h2><span id="song"></span><small id="program"></small></h2></div>${btn('list',icon('list')+'편성표','mobile')}${desktopControls()}</div>
+ <div class="progress"><span id="elapsed"></span><progress aria-label="방송 진행" id="progress"></progress><span id="length"></span></div>
+ <div class="drift" role="status" id="drift" hidden><span></span>${btn('sync','맞추기','plain')}</div>
+ <div class="row following"><span id="upNext"></span><a id="chant" hidden href="/music/fanchant/">이 곡 응원법 보기</a></div></section>`;
+}
+let player,slot,ready=false,apiLoading=false,starting,checks,frame=0;
+function prepareVideo(){
+ if(apiLoading||window.YT?.Player)return;
+ apiLoading=true;
+ const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
+ window.onYouTubeIframeAPIReady=()=>{if(watching&&state==='live')startVideo();};
+ s.onerror=()=>{apiLoading=false;if($('resume'))$('resume').hidden=false;};
+ document.head.append(s);
+}
+function stopVideo(){
+ frame++;clearTimeout(starting);clearInterval(checks);
+ player?.destroy?.();player=null;ready=false;slot=null;
+}
+function startVideo(){
+ if(!watching||state!=='live'||player)return;
+ if(!window.YT?.Player){
+  prepareVideo();
+  clearTimeout(starting);
+  starting=setTimeout(()=>{if(!player&&$('videoFail'))$('videoFail').hidden=false;},8000);
+  return;
+ }
+ const p=position(),v=list(event)[p.index],gen=++frame;
+ slot=p.slotKey;
+ const valid=()=>gen===frame;
+ player=new YT.Player('player',{width:'100%',height:'100%',videoId:v.videoId,
+  playerVars:{controls:0,playsinline:1,disablekb:1,autoplay:1,rel:0,origin:location.origin,start:Math.floor(p.offset)},
+  events:{
+   onReady:({target})=>{if(!valid())return;ready=true;target.playVideo();soundState();},
+   onAutoplayBlocked:({target})=>{if(!valid())return;if(!target.isMuted()){target.mute();target.playVideo();$('sound').hidden=false;}else $('resume').hidden=false;},
+   onStateChange:({data,target})=>{
+    if(!valid())return;
+    if(data===1){clearTimeout(starting);$('resume').hidden=true;$('sound').hidden=!target.isMuted();$('videoFail').hidden=true;}
+    if(data===2)$('resume').hidden=false;
+   },
+   onError:()=>{if(valid()){clearTimeout(starting);$('videoFail').hidden=false;$('resume').hidden=true;}}
+  }});
+ starting=setTimeout(()=>{if(valid()&&player?.getPlayerState?.()!==1)$('resume').hidden=false;},7000);
+ checks=setInterval(compare,2000);
+}
+function compare(){
+ if(!ready||state!=='live'||player.getPlayerState()!==1)return;
+ const p=position(),v=list(event)[p.index];
+ // The iframe API has no public ad event. Ignore mismatched IDs, durations and transitions.
+ if(!v||slot!==p.slotKey||player.getVideoData?.().video_id!==v.videoId||!player.getDuration()||Math.abs(player.getDuration()-v.duration)>3)return;
+ const delta=player.getCurrentTime()-p.offset,d=Math.abs(delta);
+ if(d<=2)$('drift').hidden=true;
+ if(d>=5||!$('drift').hidden){
+  $('drift').hidden=false;
+  $('drift').querySelector('span').textContent=`방송보다 ${Math.round(d)}초 ${delta<0?'늦어요':'빨라요'}`;
+ }
+}
+let displayKey;
+function soundState(){
+ if(!ready)return;
+ const muted=player.isMuted()||player.getVolume?.()===0;
+ $('sound').hidden=!muted;
+ $('volume').value=muted?0:player.getVolume?.()??100;
+}
+
+function updateWatch(){
+ const p=position(),live=p.phase==='live',rows=list(event);
+ document.querySelectorAll('[data-live]').forEach(b=>b.textContent=live?(b.closest('.watchbar')?'LIVE':'ON AIR'):state==='open'?'곧 시작':'종료');
+ text('windowTime',time(event.startsAt)+' – '+endTime(event));
+ $('waiting').hidden=live;$('playing').hidden=!live;
+ if(!live)text('waiting',state==='open'?time(event.startsAt)+'에 시작해요 · '+remaining(event.startsAt-now())+' 남았어요':'오늘 단관이 끝났어요');
+ const key=JSON.stringify([event.revision,p.slotKey,rows.length]);
+ if(key!==displayKey){
+  displayKey=key;
+  $('watchList').innerHTML=playlist(event,'오늘의 편성',live?p.index:-1);
+  if(sheet.open&&$('sheetList'))$('sheetList').innerHTML=$('watchList').innerHTML;
+  if(live){
+   const v=rows[p.index];
+   text('counter',`NOW PLAYING · ${p.index+1} / ${rows.length}`);text('song',v.title);
+   text('program',[program(v),v.channel].filter(Boolean).join(' · '));
+   $('chant').hidden=!videos.chants.includes(v.title);
+   $('youtube').href=$('videoFail').href='https://www.youtube.com/watch?v='+v.videoId;
+   if(slot!==p.slotKey)$('drift').hidden=$('resume').hidden=$('videoFail').hidden=true;
+   $('progress').max=v.duration;text('length',core.clock(v.duration));
+   if(ready&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:v.videoId,startSeconds:p.offset});}
+   else startVideo();
+  }
+ }
+ if(!live)return;
+ if(ready&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:rows[p.index].videoId,startSeconds:p.offset});}
+ $('progress').value=p.offset;text('elapsed',core.clock(p.offset));
+ text('upNext',p.next===null?'마지막 영상이에요':`다음 「${rows[p.next].title}」 · ${duration(Math.ceil((p.slotEnd-now())/1000))} 뒤`);
+}
+function chatPanel(){
+ return `<section class="chat" aria-label="실시간 채팅"><header class="row"><h2>실시간 채팅</h2>${count()}</header>
+ ${btn('notice',icon('pin')+'<span></span>','','id="oaNotice" hidden aria-expanded="false"')}
+ <p id="connection" role="status"></p><div class="scroll"><div id="log" role="log" aria-live="off" tabindex="0" aria-label="채팅 목록"></div>
+ <div class="unread" aria-live="polite">${btn('unread','','','id="unread" hidden')}</div></div>
+ <div class="compose"><p id="sendError" role="status"></p>
+ ${btn('nick','','primary','id="join"')}
+ <div id="participating" hidden><p><strong id="me"></strong>으로 참여 중 · ${btn('nick','닉네임 바꾸기','plain')}</p>
+ <form id="send">${btn('nick','','','id="chip" aria-label="닉네임 바꾸기"')}
+ <input id="message" placeholder="메시지를 입력해 주세요" aria-label="메시지" autocomplete="off" enterkeyhint="send">
+ <small id="left"></small><button class="primary" id="sendButton" aria-label="보내기">${icon('send')}</button></form></div></div></section>`;
+}
+let chat,disconnect,connected=false,locked=false,full=false,uid,messages=[],unread=0,sending=false,cool=0,sent=0;
+let errorTimer,coolTimer,ending,enteredStart;
+const bottom=()=>{const l=$('log');return l.scrollHeight-l.clientHeight-l.scrollTop<=80;};
+function latest(){
+ $('log').scrollTop=$('log').scrollHeight;unread=0;$('unread').hidden=true;
+}
+function showMessages(rows){
+ const l=$('log'),follow=bottom(),old=new Set(messages.map(m=>m.id));
+ const added=rows.filter(m=>!old.has(m.id));
+ messages=rows;
+ const ids=new Set(rows.map(m=>m.id));
+ for(const el of [...l.children])if(!ids.has(el.dataset.id))el.remove();
+ for(const m of added){
+  const mine=m.uid===uid,node=document.createElement(mine?'div':'button');
+  node.dataset.id=m.id;node.className='msg'+(mine?' mine':'');
+  if(!mine){node.dataset.do='report';node.title='메시지 신고';}
+  node.innerHTML=`<b dir="auto">${esc(m.nickname)}${mine?' · 나':''}</b> <span dir="auto">${esc(m.text)}</span>`;l.append(node);
+ }
+ if(follow)latest();
+ else if(added.length){unread+=added.length;text('unread','새 메시지 '+unread+'개');$('unread').hidden=false;}
+}
+function feedback(msg){
+ const id=watching?'sendError':'airFeedback';text(id,msg);
+ clearTimeout(errorTimer);errorTimer=setTimeout(()=>text(id,''),4000);
+}
+function buttons(){
+ if(!watching)return;
+ const sec=Math.max(0,Math.ceil((cool-Date.now())/1000)),b=$('sendButton');
+ b.disabled=!!sec||sending||!connected||locked;
+ if(sec)text('sendButton',String(sec));else if(!b.querySelector('svg'))b.innerHTML=icon('send');
+ clearTimeout(coolTimer);if(sec)coolTimer=setTimeout(buttons,Math.max(20,cool-Date.now()-(sec-1)*1000));
+}
+function controls(){
+ if(!watching)return;
+ $('participating').hidden=silent;$('join').hidden=!silent;
+ text('join',nick?'채팅 참여하기':'닉네임 정하고 참여하기');
+ text('chip',nick);text('me',nick);
+ text('connection',full?errors.full:!connected?'다시 연결하는 중이에요':locked?errors.closed:'');
+ buttons();
+}
+async function join(){
+ if(!connected||locked||silent)return;
+ const current=chat;
+ try{
+  const assigned=await current.join(nick);
+  if(current===chat&&assigned){nick=assigned;controls();}
+ }catch(e){if(current===chat)feedback(errors[e.code]||'닉네임을 확인해 주세요.');}
+}
+function connect(){
+ disconnect=watchEvent(config,{offset:updateOffset,event:apply,error(){},unavailable(p){
+  if(Number.isFinite(p.now))updateOffset(p.now-Date.now());
+  full=p.type==='full';controls();apply(p.event);queuePoll();
+ }});
+ chat=connectChat(config,{start:enteredStart,interval(){},active:()=>watching,
+  state(s){
+   const was=connected&&!locked;
+   connected=s.connected;locked=s.closed||s.muted;uid=s.uid;
+   controls();queuePoll();if(!was)join();
+  },messages:showMessages,count(n){document.querySelectorAll('[data-count]').forEach(el=>el.textContent=n);},
+  error(){connected=false;controls();queuePoll();}
+ });
+}
+async function send(){
+ if(sending||!watching||!core.inWindow(event,now()))return;
+ const input=$('message'),value=input.value.trim(),session=chat;
+ if(!value)return;
+ if(cool>Date.now())return feedback(errors.rate_limited);
+ if(!connected||locked)return feedback(errors.closed);
+ if([...value].length>200)return feedback(errors.invalid);
+ sending=true;cool=Date.now()+3000;buttons();
+ try{
+  const result=await session.send(nick,value);sent++;
+  if(session!==chat)return;
+  if(input.value.trim()===value){input.value='';text('left','');}
+  if(result.nickname){nick=result.nickname;controls();}
+ }catch(e){
+  if(session!==chat)return;
+  cool=e.retryAfter?Date.now()+e.retryAfter*1000:0;
+  feedback(errors[e.code]||'전송하지 못했어요. 다시 시도해 주세요.');
+ }finally{if(session===chat){sending=false;buttons();}}
+}
+function flushChat(){if(sent){track('chat_send',{count:sent});sent=0;}}
+setInterval(flushChat,60000);
+function viewport(){
+ const v=window.visualViewport;
+ if(!watching||!v)return;
+ root.classList.toggle('short-view',v.height<560);root.style.setProperty('--view',v.height+'px');root.style.setProperty('--top',v.offsetTop+'px');
+}
+window.visualViewport?.addEventListener('resize',viewport);
+window.visualViewport?.addEventListener('scroll',viewport);
+function enter(noChat=false){
+ if(!core.inWindow(event,now())){sheet.close();return refresh();}
+ if(!noChat&&!nick){modal('닉네임 정하기',nicknameForm(true,true));return;}
+ sheet.close();watching=true;silent=noChat;enteredStart=event.startsAt;
+ stored(enteredKey,JSON.stringify([enteredStart,silent]),true);
+ document.body.classList.add('air-watching');
+ root.innerHTML=watchBar()+desktopHeading()+`<div class="watch-grid"><div class="screen">${playerPanel()}</div>${chatPanel()}<div id="watchList"></div></div><div id="airToast" role="status" hidden>오늘 단관이 끝났어요</div>`;
+ $('log').onscroll=()=>{if(bottom()&&unread){unread=0;$('unread').hidden=true;}};
+ $('message').oninput=e=>{
+  const chars=[...e.target.value];if(chars.length>200){e.target.value=chars.slice(0,200).join('');feedback(errors.invalid);}
+  text('left',chars.length>170?String(Math.max(0,200-chars.length)):'');
+ };
+ $('message').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();send();}};
+ viewport();scrollTo(0,0);controls();tick();connect();track('enter',{withChat:!silent});
+}
+function closeChat(){
+ clearTimeout(coolTimer);connected=false;
+ chat?.close();disconnect?.();chat=disconnect=null;
+}
+function leave(){
+ setTheater(false);
+ clearTimeout(ending);ending=null;stopVideo();sheet.close();watching=false;
+ closeChat();
+ view='';displayKey=undefined;messages=[];unread=cool=0;connected=locked=full=sending=false;
+ document.body.classList.remove('air-watching');tick();queuePoll();
+}
+
+function desktopHeading(){
+ return heading(`<div class="row status"><span class="badge" data-live></span><span><b data-count>–</b>명 함께 보는 중</span><span id="windowTime"></span>${btn('share',icon('share')+'함께 볼 사람 부르기')}</div>`);
+}
+// Keep both the YouTube iframe and the live log mounted across layout changes.
+let wide=false,previousScroll=0;
+function setTheater(next){
+ if(!watching||next===wide)return;
+ const log=$('log'),atEnd=bottom(),top=log.getBoundingClientRect().top;
+ const anchor=!atEnd&&[...log.children].find(row=>row.getBoundingClientRect().bottom>top);
+ const before=anchor&&anchor.getBoundingClientRect().top-top;
+ if(next)previousScroll=scrollY;
+ wide=next;
+ document.documentElement.classList.toggle('air-wide',wide);
+ const expand=$('expand');
+ expand.setAttribute('aria-pressed',String(wide));
+ expand.querySelector('span').textContent=wide?'작게 보기':'크게 보기';
+ viewport();
+ if(!wide)window.scrollTo({top:previousScroll,behavior:'instant'});
+ if(atEnd)latest();
+ else if(anchor)log.scrollTop+=anchor.getBoundingClientRect().top-log.getBoundingClientRect().top-before;
+ expand.focus({preventScroll:true});
+}
+document.addEventListener('keydown',e=>{
+ if(wide&&e.key==='Escape'&&!sheet.open&&!e.isComposing&&!e.defaultPrevented){
+  e.preventDefault();setTheater(false);
+ }
+});
+function desktopControls(){
+ return `<div class="tools"><input id="volume" type="range" min="0" max="100" aria-label="내 음량" title="내 음량">${btn('full',icon('full')+'<span>크게 보기</span>','','id="expand" aria-pressed="false"')}<a target="_blank" rel="noopener" id="youtube">YouTube에서 열기 ${icon('external')}</a></div>`;
+}
+function endedCard(e){
+ const date=day(e.startsAt);
+ return `<section class="box ended"><div class="row"><span class="tag">끝난 단관</span>${date} · ${time(e.startsAt)} – ${endTime(e)}</div>
+ <h2>${day(now())===date?'오늘':date} 단관이 끝났어요</h2>
+ <p>함께해 주셔서 고마워요.<span id="peak"></span></p><p>채팅 기록은 7일 뒤 지워져요.</p>
+</section>`;
+}
+async function loadPeak(e){
+ const key='air-peak-'+e.startsAt;
+ try{
+  let value=JSON.parse(stored(key,undefined,true)||'null');
+  if(!value||value.until<now()){
+   const r=await json(config.worker+'/summary?start='+e.startsAt);
+   value={peak:r.peak,until:now()+600000};stored(key,JSON.stringify(value),true);
+  }
+  if(value.peak>0&&[last,event].some(x=>x?.startsAt===e.startsAt))text('peak',` 최대 ${Number(value.peak)}명이 함께 봤어요.`);
+ }catch{/* Earlier Workers may not serve summaries yet. */}
+}
+function entry(){
+ if(stored(enteredKey,undefined,true)===JSON.stringify([event?.startsAt,true]))enter(true);
+ else enter();
+}
+document.addEventListener('input',e=>{
+ if(e.target.id==='volume'&&ready){
+  const n=Number(e.target.value);
+  if(n)player.unMute();else player.mute();
+  player.setVolume(n);$('sound').hidden=!!n;
+ }
+ if(e.target.name==='nickname')text(sheet.open?'sheetHelp':'nickHelp',nicknameError(e.target.value));
+});
+document.addEventListener('submit',e=>{
+ if(e.target.id==='send'){e.preventDefault();send();return;}
+ if(!['airName','sheetName'].includes(e.target.id))return;
+ e.preventDefault();
+ const input=e.target.elements.nickname,err=nicknameError(input.value);
+ if(err){text(sheet.open?'sheetHelp':'nickHelp',err);input.focus();return;}
+ nick=input.value.trim().normalize('NFC');stored(nickKey,nick);
+ if(!sheet.open){renderLobby();$('airName').elements.nickname.value=nick;text(sheet.open?'sheetHelp':'nickHelp','닉네임을 저장했어요.');return;}
+ sheet.close();
+ if(!watching){enter();return;}
+ silent=false;stored(enteredKey,JSON.stringify([enteredStart,false]),true);controls();join();
+});
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-do]');if(!b||(!root.contains(b)&&!sheet.contains(b)))return;
+ switch(b.dataset.do){
+  case 'retry':view='';root.innerHTML='<div class="sa-skeleton air-loading"></div>';refresh();break;
+  case 'share':shareRoom();break;
+  case 'enter':entry();break;
+  case 'silent':enter(true);break;
+  case 'nick':modal('닉네임 정하기',nicknameForm(false,true));break;
+  case 'dismiss':sheet.close();break;
+  case 'copyName':if(await copy(nameCode()))text(sheet.open?'sheetHelp':'nickHelp','닉네임 코드를 복사했어요.');break;
+  case 'import':{
+   const f=b.form.elements;
+   try{
+    const code=f.code.value.trim();
+    if(!code.startsWith('SA-')||code.length>256)throw Error();
+    const name=decodeURIComponent(atob(code.slice(3)));
+    if(nicknameError(name))throw Error();
+    f.nickname.value=name;text(sheet.open?'sheetHelp':'nickHelp','닉네임을 불러왔어요.');f.nickname.focus();
+   }catch{text(sheet.open?'sheetHelp':'nickHelp','닉네임 코드를 확인해 주세요.');}
+   break;
+  }
+  case 'exit':
+   if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1)history.back();else location.replace('/');
+   break;
+  case 'notice':b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));break;
+  case 'list':modal('오늘의 편성','<div id="sheetList">'+$('watchList').innerHTML+'</div>');break;
+  case 'unread':latest();break;
+  case 'report':{
+   const item=messages.find(m=>m.id===b.dataset.id);
+   if(item)modal('메시지 신고',`<p>${esc(item.nickname)} · ${esc(item.text)}</p><div class="actions">${Object.entries({spam:'도배',abuse:'욕설',privacy:'개인정보',other:'기타'}).map(([reason,title])=>btn('reason',title,'',`data-reason="${reason}" data-id="${esc(item.id)}"`)).join('')}</div>`);
+   break;
+  }
+  case 'reason':sheet.close();try{await chat.report(b.dataset.id,b.dataset.reason);feedback('신고를 접수했어요.');}catch{feedback(errors.report);}break;
+  case 'sound':if(ready){if(!player.getVolume?.())player.setVolume?.(80);player.unMute();$('volume').value=player.getVolume?.()||80;b.hidden=true;}break;
+  case 'play':if(ready)player.playVideo();else startVideo();break;
+  case 'sync':if(ready){player.seekTo(position().offset,true);player.playVideo();track('sync');}break;
+  case 'full':setTheater(!wide);break;
+ }
+});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();if(!connected)refresh();}});
+addEventListener('pagehide',()=>{flushChat();if(watching)leave();});
+addEventListener('pageshow',e=>{if(e.persisted)refresh();});
+json('./videos.json').then(v=>{videos=v;view='';displayKey=undefined;if(config&&state)tick();}).catch(()=>{});
+refresh();
