@@ -1,0 +1,151 @@
+'use strict';
+const $ = id => document.getElementById(id);
+const pad = n => String(n).padStart(2,'0');
+const safe = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const link = (href,text) => `<a href="${safe(href)}" target="_blank" rel="noopener">${safe(text)} ↗</a>`;
+const yt = v => 'https://www.youtube.com/watch?v=' + v.video;
+const still = (v, frame = v.frame) => `https://i.ytimg.com/vi/${v.video}/maxres${frame || 'default'}.jpg`;
+const art = a => `<img src="${a.image}" alt="${safe(a.title)}">`;
+const duration = n => (n>=3600 ? Math.floor(n/3600)+':' : '') + pad(Math.floor(n/60)%60) + ':' + pad(n%60);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const behavior = () => reduce.matches ? 'instant' : 'smooth';
+let data, month, issue, images, picture;
+
+// Keep the original archive and video links available even when thumbnails fail.
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.src.startsWith('https://i.ytimg.com/')) return;
+  if (img.src.includes('/maxres')) img.src = img.src.replace('/maxres','/hq');
+  else if (!img.src.endsWith('/hqdefault.jpg')) img.src = img.src.replace(/\/[^/]+$/, '/hqdefault.jpg');
+  else img.hidden = true;
+},true);
+
+function showVideo(index, play = false) {
+  const v = issue.videos[index];
+  const title = safe(v.title);
+  const screen = $('screen');
+  if (play) {
+    screen.innerHTML = `<iframe title="${title}" src="https://www.youtube.com/embed/${v.video}?autoplay=1&amp;playsinline=1&amp;rel=0"
+      allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+  } else {
+    screen.innerHTML = `<button aria-label="${title} 재생"><img src="${still(v)}" alt="" fetchpriority="high">
+      <span class="play"></span><span class="time">${duration(v.seconds)}</span></button>`;
+    screen.firstElementChild.onclick = () => showVideo(index,true);
+  }
+  $('credit').innerHTML = `<div><strong>${title}</strong><small>${safe(v.channel)} · ${link(yt(v),'YouTube')}</small></div>
+    ${link('/archive/record/'+encodeURIComponent(v.id)+'/','기록 보기')}`;
+  [...$('list').children].forEach((el,i) => el.setAttribute('aria-pressed',i===index));
+}
+
+function select(index) {
+  if (issue.videos[index].external) {
+    window.open(yt(issue.videos[index]),'_blank','noopener');
+    return;
+  }
+  showVideo(index,true);
+  const rect = $('screen').getBoundingClientRect();
+  if (rect.top < 0 || rect.bottom > innerHeight) $('screen').scrollIntoView({behavior:behavior(),block:'start'});
+}
+
+function drawAlbum() {
+  images = [...issue.photos];
+  for (const [i,v] of issue.videos.entries()) {
+    if (!v.frame) continue;
+    images.push({image:still(v),title:v.title,index:i});
+  }
+  $('amount').textContent = images.length+'장';
+  $('strip').innerHTML = images.map((a,i) =>
+    `<button data-open="${i}" aria-label="${safe(a.title)} 크게 보기">${art(a)}<span>${a.index == null ? 'PHOTO' : 'STILL'} &nbsp; ${pad(i+1)}</span></button>`
+  ).join('');
+  $('peek').innerHTML = '<span>'+images.slice(0,3).map(art).join('')+'</span>'+month+'월 '+(issue.photos.length?'사진과 스틸':'영상 스틸')+' '+images.length+'장 보기 →';
+  $('strip').scrollLeft = 0;
+  $('posts').innerHTML = issue.posts.length ? '<b>인스타그램 사진</b>'+issue.posts.map(p=>link(p.url,p.title)).join('') : '';
+  requestAnimationFrame(updateStrip);
+}
+
+function updateStrip() {
+  const el = $('strip');
+  document.querySelector('[data-scroll="-1"]').disabled = el.scrollLeft <= 1;
+  document.querySelector('[data-scroll="1"]').disabled = el.scrollWidth - el.clientWidth - el.scrollLeft < 2;
+}
+
+function openImage(index) {
+  picture = (index+images.length)%images.length;
+  const a = images[picture];
+  $('position').textContent = month+'월  /  '+pad(picture+1)+' of '+pad(images.length);
+  $('photo').innerHTML = art(a);
+  $('caption').innerHTML = `<b>${safe(a.title)}</b>` + (a.index == null
+    ? link(a.image,'원본 이미지') : `<button id="source">영상 스틸 · ${issue.videos[a.index].external ? 'YouTube에서 보기 ↗' : '영상 보기 ▶'}</button>`);
+  if ($('source')) $('source').onclick = () => {
+    $('lightbox').close();
+    select(a.index);
+  };
+  if (!$('lightbox').open) $('lightbox').showModal();
+}
+
+function render() {
+  $('lightbox').close();
+  month = /^#(0?[1-9]|1[0-2])$/.test(location.hash) ? Number(location.hash.slice(1)) : 1;
+  issue = data.months[month-1];
+  $('issue').hidden = false;
+  const mm = pad(month);
+  const last = month===12 ? data.until : `2026-${mm}-${new Date(2026,month,0).getDate()}`;
+  $('records').href = `/archive/?from=2026-${mm}-01&to=${last}`;
+  $('records').textContent = month+'월 기록 '+issue.count+'건 ↗';
+  [...$('months').children].forEach((a,i)=>a.setAttribute('aria-current',month===i+1?'date':'false'));
+  $('number').textContent = mm;
+  $('english').textContent = new Date(2026,month-1,1).toLocaleString('en-US',{month:'long'});
+  $('title').textContent = issue.title;
+  $('story').textContent = issue.story;
+  document.title = `${month}월 · ${issue.title} | 씨야 리캡 2026`;
+  $('total').textContent = issue.videos.length+'편';
+  $('list').innerHTML = issue.videos.map((v,i) => `<button data-video="${i}">
+    <time datetime="2026-${mm}-${pad(v.day)}">${mm}.${pad(v.day)}</time>
+    <span class="thumb"><img alt="" src="https://i.ytimg.com/vi/${v.video}/mqdefault.jpg"></span>
+    <span class="label">${safe(v.title)}<small>${duration(v.seconds)}${v.external?' · YouTube에서 보기 ↗':''}</small></span></button>`).join('');
+  showVideo(issue.lead);
+  drawAlbum();
+  const next = month%12+1;
+  $('pager').innerHTML = `<a href="#${pad(month===1?12:month-1)}">← ${month===1?12:month-1}월</a>
+    <a href="#${pad(next)}"><small>${month===12?'처음으로':'다음 이야기'}</small>${next}월 · ${safe(data.months[next-1].title)} →</a>`;
+  window.scrollTo({top:0,behavior:'instant'});
+}
+
+const step = delta => { location.hash = pad((month-1+delta+12)%12+1); };
+document.addEventListener('click',e=>{
+  const button=e.target.closest('button');
+  if (!button || !issue) return;
+  const d=button.dataset;
+  if (d.step) step(+d.step);
+  if (d.video) select(+d.video);
+  if (d.open) openImage(+d.open);
+  if (d.photo) openImage(picture + Number(d.photo));
+  if (d.scroll) $('strip').scrollBy({left:Number(d.scroll)*($('strip').firstElementChild.offsetWidth+14)*2,behavior:behavior()});
+});
+$('close').onclick = ()=>$('lightbox').close();
+$('lightbox').onclick = e=>{ if(e.target===$('lightbox')) $('lightbox').close(); };
+let touch;
+$('photo').ontouchstart=e=>{touch=e.touches[0].clientX;};
+$('photo').ontouchend=e=>{
+  const dx=e.changedTouches[0].clientX-touch;
+  if(Math.abs(dx)>45) openImage(picture-Math.sign(dx));
+};
+$('strip').onscroll=updateStrip;
+window.addEventListener('resize',updateStrip);
+window.addEventListener('keydown',e=>{
+  if (!issue || e.altKey || e.ctrlKey || e.metaKey || !['ArrowLeft','ArrowRight'].includes(e.key)) return;
+  const delta=e.key==='ArrowRight'?1:-1;
+  if ($('lightbox').open) openImage(picture+delta);
+  else if (!e.target.closest('#strip')) step(delta);
+});
+fetch('./months.json').then(resp=>resp.json()).then(json=>{
+  data=json;
+  $('months').innerHTML=data.months.map((m,i)=>`<a href="#${pad(i+1)}" aria-label="${i+1}월 ${safe(m.title)}">${i+1}월</a>`).join('');
+  $('basis').textContent = data.until.replaceAll('-','.')+'까지 공개된 아카이브 기록 기준';
+  render();
+  window.addEventListener('hashchange',render);
+  $('notice').hidden=true;
+}).catch(err=>{
+  console.error(err);
+  $('notice').textContent='월별 기록을 불러오지 못했어요. 잠시 후 새로고침해 주세요.';
+});
