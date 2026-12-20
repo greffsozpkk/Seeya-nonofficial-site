@@ -22,7 +22,8 @@ function resolvePlaces(config,archive){
 }
 function filterPlaces(rows,{query='',member='전체',region='전체',category='전체',relation='전체',bounds=null,sort='tour'}={}){
  const words=query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
- return rows.filter(p=>words.every(w=>[p.name,p.city,p.locality,p.address,p.title,p.story,...(p.records||[]).flatMap(r=>[r.title,r.venue]),...p.members,...p.relations].join(' ').toLocaleLowerCase().includes(w))&&(member==='전체'||(member==='씨야'?p.group==='씨야':p.members.includes(member)))&&(region==='전체'||p.region===region)&&(category==='전체'||p.category===category)&&(relation==='전체'||p.relations.includes(relation))&&(!bounds||(p.coordinates[0]>=bounds.south&&p.coordinates[0]<=bounds.north&&p.coordinates[1]>=bounds.west&&p.coordinates[1]<=bounds.east))).sort((a,b)=>sort==='name'?a.name.localeCompare(b.name,'ko'):sort==='newest'?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
+ return rows.filter(p=>words.every(w=>[p.name,p.city,p.locality,p.address,p.title,p.story,...(p.records||[]).flatMap(r=>[r.title,r.venue]),...p.members,...p.relations].join(' ').toLocaleLowerCase().includes(w))&&(member==='전체'||(member==='씨야'?p.group==='씨야':p.members.includes(member)))&&(region==='전체'||p.region===region)&&(category==='전체'||p.category===category)&&(relation==='전체'||p.relations.includes(relation))
+  &&(relation!=='멤버 추천'||member==='전체'||!p.recommendedBy||p.recommendedBy.includes(member))&&(!bounds||(p.coordinates[0]>=bounds.south&&p.coordinates[0]<=bounds.north&&p.coordinates[1]>=bounds.west&&p.coordinates[1]<=bounds.east))).sort((a,b)=>sort==='name'?a.name.localeCompare(b.name,'ko'):sort==='newest'?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
 }
 function promoStatus(p,now=p.checkedAt+'T12:00:00+09:00'){
  if(!p.promotion)return '';

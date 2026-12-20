@@ -114,11 +114,12 @@
       ],
       "group": "씨야",
       "relations": [
-        "방송 방문"
+        "방송 방문",
+        "멤버 추천"
       ],
       "date": "2026-05-31",
       "dateBasis": "방송일",
-      "story": "씨야 세 멤버가 「식객 허영만의 백반기행」 350회 성남 편에서 방문한 식당입니다.\n방송에 소개된 메뉴는 묵무침·묵사발·된장찌개입니다.",
+      "story": "씨야 세 멤버가 「식객 허영만의 백반기행」 350회 성남 편에서 방문한 식당입니다.\n방송에 소개된 메뉴는 묵무침·묵사발·된장찌개입니다.\n이보람은 「한밤의 꿈」 6회에서 성남 편 맛집 세 곳을 모두 추천했어요. 도토리묵은 덜 맵게 주문해도 매콤하다며 나물과 찌개에 밥을 꼭 비벼 먹어 보라고 했어요.",
       "source": {
         "label": "TV CHOSUN · 350회 식당 안내",
         "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/713792.cstv"
@@ -138,7 +139,16 @@
         "status": "workbook-timestamp",
         "note": "원본 영상에 연결된 추가 탐색 시점. 자동 방문일 보정에 사용하지 않음."
       },
-      "recordId": "20260531-seeya-baekban"
+      "recordId": "20260531-seeya-baekban",
+      "recommendedBy": [
+        "이보람"
+      ],
+      "evidence": [
+        {
+          "label": "이보람 · 한밤의 꿈 6회 추천 26:09",
+          "url": "https://www.youtube.com/watch?v=e2NuE5q4pRw&t=1569s"
+        }
+      ]
     },
     {
       "id": "baekhap",
@@ -154,11 +164,12 @@
       ],
       "group": "씨야",
       "relations": [
-        "방송 방문"
+        "방송 방문",
+        "멤버 추천"
       ],
       "date": "2026-05-31",
       "dateBasis": "방송일",
-      "story": "씨야 세 멤버가 「식객 허영만의 백반기행」 350회 성남 편에서 방문한 식당입니다.\n방송에 소개된 메뉴는 백합찜·갑오징어 샤부샤부입니다.",
+      "story": "씨야 세 멤버가 「식객 허영만의 백반기행」 350회 성남 편에서 방문한 식당입니다.\n방송에 소개된 메뉴는 백합찜·갑오징어 샤부샤부입니다.\n이보람은 「한밤의 꿈」 6회에서 성남 편 맛집 세 곳을 모두 추천했어요. 13회에서도 백합찜의 맛을 잊을 수 없다고 회상했어요.",
       "source": {
         "label": "TV CHOSUN · 350회 식당 안내",
         "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/713792.cstv"
@@ -177,7 +188,20 @@
         "status": "workbook-timestamp",
         "note": "원본 영상에 연결된 추가 탐색 시점. 자동 방문일 보정에 사용하지 않음."
       },
-      "recordId": "20260531-seeya-baekban"
+      "recordId": "20260531-seeya-baekban",
+      "recommendedBy": [
+        "이보람"
+      ],
+      "evidence": [
+        {
+          "label": "이보람 · 한밤의 꿈 6회 추천 26:09",
+          "url": "https://www.youtube.com/watch?v=e2NuE5q4pRw&t=1569s"
+        },
+        {
+          "label": "한밤의 꿈 13회 · 백합찜 이야기 14:37",
+          "url": "https://www.youtube.com/watch?v=0uTrSsWueec&t=877s"
+        }
+      ]
     },
     {
       "id": "chowon",
@@ -193,11 +217,12 @@
       ],
       "group": "씨야",
       "relations": [
-        "방송 방문"
+        "방송 방문",
+        "멤버 추천"
       ],
       "date": "2026-05-31",
       "dateBasis": "방송일",
-      "story": "씨야 세 멤버가 「식객 허영만의 백반기행」 350회 성남 편에서 방문한 식당입니다.\n방송에 소개된 메뉴는 생갈매기살·양념갈매기살입니다.",
+      "story": "씨야 세 멤버가 「식객 허영만의 백반기행」 350회 성남 편에서 방문한 식당입니다.\n방송에 소개된 메뉴는 생갈매기살·양념갈매기살입니다.\n이보람은 「한밤의 꿈」 6회에서 성남 편 맛집 세 곳을 모두 추천했어요. 갈매기살을 먹으러 갈 예정이라는 청취자에게 들려준 이야기예요.",
       "source": {
         "label": "TV CHOSUN · 350회 식당 안내",
         "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/713792.cstv"
@@ -216,7 +241,16 @@
         "status": "workbook-timestamp",
         "note": "원본 영상에 연결된 추가 탐색 시점. 자동 방문일 보정에 사용하지 않음."
       },
-      "recordId": "20260531-seeya-baekban"
+      "recordId": "20260531-seeya-baekban",
+      "recommendedBy": [
+        "이보람"
+      ],
+      "evidence": [
+        {
+          "label": "이보람 · 한밤의 꿈 6회 추천 26:09",
+          "url": "https://www.youtube.com/watch?v=e2NuE5q4pRw&t=1569s"
+        }
+      ]
     },
     {
       "id": "byeongang",
@@ -3833,6 +3867,186 @@
       "coordinateNote": "같은 도로명주소 건물의 좌표. 현재 다른 업장을 유하제과로 표기하지 않음."
     },
     {
+      "id": "seongsu-jokbal",
+      "name": "성수족발",
+      "city": "서울",
+      "region": "서울",
+      "locality": "서울 성동구 · 성수동",
+      "address": "서울특별시 성동구 아차산로7길 7 동진빌딩 1층",
+      "coordinates": [
+        37.5459872,
+        127.0542707
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "date": "2026-06-10",
+      "dateBasis": "방송일",
+      "story": "이보람이 「한밤의 꿈」에서 청취자와 족발 이야기를 나누다 추천한 서울 맛집이에요. 이사한 뒤로는 자주 못 먹지만 가족들과도 이야기를 나눌 만큼 좋아한다며, 성수동에 갈 일이 있으면 꼭 먹어 보라고 했어요.",
+      "source": {
+        "label": "한밤의 꿈 7회 · 성수족발 추천 29:09",
+        "url": "https://www.youtube.com/watch?v=S7YEZpgWZlg&t=1749s"
+      },
+      "addressSource": "https://korean.visitseoul.net/restaurants/Seongsu-Jokbal/KOPv7s8vc",
+      "coordinateSource": "https://korean.visitseoul.net/restaurants/Seongsu-Jokbal/KOPv7s8vc",
+      "recordId": "v475-sheet2-row10"
+    },
+    {
+      "id": "maekmundong-gwangju",
+      "name": "맥문동",
+      "city": "광주",
+      "region": "광주",
+      "locality": "광주 서구 · 마륵동",
+      "address": "전남광주통합특별시 서구 마륵로 24 1층",
+      "coordinates": [
+        35.1426395,
+        126.8352345
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "date": "2026-11-04",
+      "dateBasis": "방송일",
+      "story": "어머니와 광주에 간다는 청취자에게 이보람이 추천한 맛집이에요. 가족들과 갔을 때 반응이 좋았다며 포테이토 피자와 양송이 수프를 권했어요. 피자 주문 때 꿀도 함께 부탁해 보라는 팁을 덧붙였습니다.",
+      "source": {
+        "label": "한밤의 꿈 28회 · 맥문동 추천 21:15",
+        "url": "https://www.youtube.com/watch?v=_xRhzu5-5ec&t=1275s"
+      },
+      "addressSource": "https://www.tabling.co.kr/restaurant/3459",
+      "coordinateSource": "https://place.hongsi.io/p/2b4af9d7-18f5-4370-90e7-7b3402326bb1",
+      "recordId": "20261104-boram-btn-dream-schedule"
+    },
+    {
+      "id": "sungsimdang-daejeon",
+      "name": "성심당 본점",
+      "city": "대전",
+      "region": "대전",
+      "locality": "대전 중구 · 대표 위치",
+      "address": "대전광역시 중구 대종로480번길 15",
+      "coordinates": [
+        36.3276906,
+        127.4273419
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "date": "2026-08-05",
+      "dateBasis": "방송일",
+      "story": "대전 성심당에 간다는 청취자가 좋아하는 빵을 묻자 이보람은 여러 가지를 먹어 봐도 튀김소보로가 제일 맛있다고 답했어요.",
+      "source": {
+        "label": "한밤의 꿈 15회 · 좋아하는 빵 31:51",
+        "url": "https://www.youtube.com/watch?v=2ouMNMLh0nw&t=1911s"
+      },
+      "addressSource": "https://sungsimdang.co.kr/31/15?sca=%EC%A0%9C%EA%B3%BC%EC%82%AC%EC%97%85%EB%B6%80",
+      "coordinateSource": "https://www.tabling.co.kr/place/6762812966de5f0698ee08da",
+      "recordId": "v488-audit-009",
+      "note": "방송에서는 좋아하는 빵을 소개했어요. 특정 지점을 언급하지 않아 본점을 대표 위치로 표시합니다.",
+      "locationPrecision": "area"
+    },
+    {
+      "id": "shilla-jeju-parkview",
+      "name": "제주신라호텔 더 파크뷰",
+      "city": "서귀포",
+      "region": "제주",
+      "locality": "제주 서귀포시 · 중문",
+      "address": "제주특별자치도 서귀포시 중문관광로72번길 75 제주신라호텔 3층",
+      "coordinates": [
+        33.247407,
+        126.4079922
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "영상 방문",
+        "멤버 추천"
+      ],
+      "date": "2026-07-29",
+      "dateBasis": "영상 게시일",
+      "story": "이보람이 어머니와 함께한 제주 여행 첫날 저녁에 찾은 뷔페예요. 양갈비를 한 번 더 가져오고, 양식·일식·중식 모두 간이 잘 맞아 맛있었다며 저녁 뷔페를 추천했어요.",
+      "source": {
+        "label": "보람씨야 · 저녁 뷔페 추천 04:21",
+        "url": "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=261s"
+      },
+      "addressSource": "https://www.shillahotels.com/ko/theshilla/jeju/dining/restaurant/theParkview.do",
+      "coordinateSource": "https://polle.com/place/2w3dZw/%EB%8D%94%20%ED%8C%8C%ED%81%AC%EB%B7%B0",
+      "recordId": "v4145-_AbFDbCDAHI",
+      "evidence": [
+        {
+          "label": "제주신라호텔 도착 01:10",
+          "url": "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=70s"
+        },
+        {
+          "label": "저녁 메뉴 03:41",
+          "url": "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=221s"
+        },
+        {
+          "label": "제주 여행 2편 · 점심 뷔페 01:22",
+          "url": "https://www.youtube.com/watch?v=05rfQa2tRYw&t=82s"
+        }
+      ],
+      "researchRefs": [
+        "N14"
+      ]
+    },
+    {
+      "id": "sukseongdo-jungmun",
+      "name": "숙성도 중문점",
+      "city": "서귀포",
+      "region": "제주",
+      "locality": "제주 서귀포시 · 중문",
+      "address": "제주특별자치도 서귀포시 일주서로 1101",
+      "coordinates": [
+        33.2628113,
+        126.395379
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "영상 방문",
+        "멤버 추천"
+      ],
+      "date": "2026-07-29",
+      "dateBasis": "영상 게시일",
+      "story": "이보람이 지난번에는 대기가 길어 못 갔다가 이번 제주 여행에서는 예약하고 찾은 흑돼지집이에요. 뼈등심과 뼈목살을 맛본 뒤, 한정 메뉴를 먹으려면 일찍 가는 게 좋다고 추천했어요.",
+      "source": {
+        "label": "보람씨야 · 한정 메뉴 추천 14:25",
+        "url": "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=865s"
+      },
+      "addressSource": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=61955065-7747-4fcf-9f48-245f83dd980b",
+      "coordinateSource": "https://www.tabling.co.kr/place/677cce7466de5f069882e5ef",
+      "recordId": "v4145-_AbFDbCDAHI",
+      "evidence": [
+        {
+          "label": "숙성도 간판과 주문 장면 13:47",
+          "url": "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=827s"
+        }
+      ],
+      "researchRefs": [
+        "C03"
+      ]
+    },
+    {
       "id": "misukine-unnam",
       "name": "미숙이네",
       "city": "인천",
@@ -5302,19 +5516,6 @@
       ]
     },
     {
-      "name": "제주신라호텔",
-      "member": "이보람",
-      "reason": "공식 호캉스 영상은 확인했으나 숙소 상호를 직접 대조하지 못해 호텔 위치는 보류. 영상 속 중문별장·천지연폭포는 별도로 반영.",
-      "checkedAt": "2026-10-07",
-      "researchRefs": [
-        "N14"
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=_AbFDbCDAHI",
-        "https://www.youtube.com/watch?v=05rfQa2tRYw"
-      ]
-    },
-    {
       "name": "광주한옥마을(정확한 촬영 공간 미상)",
       "member": "씨야",
       "reason": "광주광역시 아님. 특정 건물·개방 조건 확인 전 핀 금지",
@@ -5505,18 +5706,6 @@
       ],
       "sources": [
         "https://www.youtube.com/watch?v=EWxFYLtGRXc"
-      ]
-    },
-    {
-      "name": "제주 · 이름 미상 고깃집",
-      "member": "이보람",
-      "reason": "상호·지점 미확인",
-      "checkedAt": "2026-10-07",
-      "researchRefs": [
-        "C03"
-      ],
-      "sources": [
-        "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=828s"
       ]
     },
     {
@@ -6215,8 +6404,9 @@
           "https://www.youtube.com/watch?v=_AbFDbCDAHI",
           "https://www.youtube.com/watch?v=05rfQa2tRYw"
         ],
-        "status": "pending",
-        "reason": "공식 호캉스 영상은 확인했으나 숙소 상호를 직접 대조하지 못해 호텔 위치는 보류. 영상 속 중문별장·천지연폭포는 별도로 반영."
+        "status": "confirmed",
+        "reason": "영상 01:10 제주신라호텔 도착, 03:41 석식, 04:21 추천. 호텔 공식 안내의 뷔페와 대조.",
+        "placeId": "shilla-jeju-parkview"
       },
       {
         "id": "N15",
@@ -6510,8 +6700,9 @@
         "sources": [
           "https://www.youtube.com/watch?v=_AbFDbCDAHI&t=828s"
         ],
-        "status": "pending",
-        "reason": "상호·지점 미확인"
+        "status": "confirmed",
+        "reason": "13:47 숙성도 간판과 중문점 외관, 한정 뼈등심·뼈목살 주문, 14:50 상호 언급 확인.",
+        "placeId": "sukseongdo-jungmun"
       },
       {
         "id": "C04",
@@ -7593,6 +7784,31 @@
       {
         "placeId": "dokkaebi-hotteok-yeongjong",
         "recordId": "20261014-boram-btn-dream-25",
+        "status": "existing"
+      },
+      {
+        "placeId": "seongsu-jokbal",
+        "recordId": "v475-sheet2-row10",
+        "status": "existing"
+      },
+      {
+        "placeId": "maekmundong-gwangju",
+        "recordId": "20261104-boram-btn-dream-schedule",
+        "status": "existing"
+      },
+      {
+        "placeId": "sungsimdang-daejeon",
+        "recordId": "v488-audit-009",
+        "status": "existing"
+      },
+      {
+        "placeId": "shilla-jeju-parkview",
+        "recordId": "v4145-_AbFDbCDAHI",
+        "status": "existing"
+      },
+      {
+        "placeId": "sukseongdo-jungmun",
+        "recordId": "v4145-_AbFDbCDAHI",
         "status": "existing"
       }
     ]
