@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-20",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   "places": [
     {
@@ -3852,7 +3852,7 @@
       ],
       "date": "2026-10-14",
       "dateBasis": "방송일",
-      "story": "이보람이 「한밤의 꿈」 25회에서 인천 맛집으로 소개한 생갈비 식당입니다.\n방송을 들은 팬의 제보를 바탕으로 연결했습니다.",
+      "story": "「한밤의 꿈」 25회를 들은 팬이 이보람의 인천 맛집 추천으로 제보한 곳입니다. 운남동에서 생갈비를 내는 식당이에요.",
       "source": {
         "label": "BTN라디오 공식 · 한밤의 꿈 25회",
         "url": "https://www.youtube.com/watch?v=2UrtOOGIWLw"
@@ -3868,7 +3868,274 @@
         "broadcastDate": "2026-10-14",
         "episode": 25,
         "independentlyVerified": false
+      },
+      "locality": "인천 영종도 · 운남동"
+    },
+    {
+      "id": "donghae-makguksu-yeongjong",
+      "name": "동해막국수",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 을왕동",
+      "address": "인천광역시 영종구 용유서로479번길 16",
+      "coordinates": [
+        37.4616017,
+        126.3704449
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://www.yeongjong.go.kr/tour/gastro_tour/view.do?meal_plc_sn=289",
+      "coordinateSource": "https://www.yeongjong.go.kr/tour/gastro_tour/view.do?meal_plc_sn=289",
+      "evidence": [],
+      "date": "2026-12-20",
+      "dateBasis": "제보일 · 추천일 미상",
+      "story": "왕산해수욕장 근처에서 막국수와 메밀전을 함께 맛볼 수 있는 곳이에요.\n팬이 여러 자리에서 들은 이보람의 인천 맛집 추천을 모아 보내준 곳입니다.",
+      "source": {
+        "label": "영종구청 · 동해막국수",
+        "url": "https://www.yeongjong.go.kr/tour/gastro_tour/view.do?meal_plc_sn=289"
+      },
+      "note": "추천 시점은 확인되지 않았습니다. 아래 출처는 매장 정보입니다.",
+      "recommendationEvidence": {
+        "type": "fan-report",
+        "reportedAt": "2026-12-20",
+        "independentlyVerified": false
+      },
+      "archiveExclusion": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+    },
+    {
+      "id": "hwanghae-kalguksu-yeongjong",
+      "name": "황해해물칼국수 본점",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 마시란해변",
+      "address": "인천광역시 영종구 마시란로 50",
+      "coordinates": [
+        37.4272308,
+        126.420358
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://www.daangn.com/kr/local-profile/%ED%99%A9%ED%95%B4%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98-%EB%B3%B8%EC%A0%90-2kz7byhbfpt7/",
+      "coordinateSource": "https://www.daangn.com/kr/local-profile/%ED%99%A9%ED%95%B4%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98-%EB%B3%B8%EC%A0%90-2kz7byhbfpt7/",
+      "evidence": [],
+      "date": "2026-12-20",
+      "dateBasis": "제보일 · 추천일 미상",
+      "story": "‘황해칼국수’로 알려주신 해물칼국수집이에요. 추천 지점은 따로 확인되지 않아 마시란로 본점을 표시했습니다.\n팬이 여러 자리에서 들은 이보람의 인천 맛집 추천을 모아 보내준 곳입니다.",
+      "source": {
+        "label": "당근 · 황해해물칼국수 본점",
+        "url": "https://www.daangn.com/kr/local-profile/%ED%99%A9%ED%95%B4%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98-%EB%B3%B8%EC%A0%90-2kz7byhbfpt7/"
+      },
+      "note": "추천 시점은 확인되지 않았습니다. 아래 출처는 매장 정보입니다.",
+      "recommendationEvidence": {
+        "type": "fan-report",
+        "reportedAt": "2026-12-20",
+        "independentlyVerified": false
+      },
+      "archiveExclusion": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+    },
+    {
+      "id": "97c-kalguksu-yeongjong",
+      "name": "97도씨해물칼국수 영종본점",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 구읍뱃터",
+      "address": "인천광역시 영종구 영종진광장로 39 오션테라스 1층",
+      "coordinates": [
+        37.495086,
+        126.5786095
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://www.yeongjong.go.kr/tour/gastro_tour/view.do?meal_plc_sn=319",
+      "coordinateSource": "https://www.yeongjong.go.kr/tour/gastro_tour/view.do?meal_plc_sn=319",
+      "evidence": [],
+      "date": "2026-12-20",
+      "dateBasis": "제보일 · 추천일 미상",
+      "story": "구읍뱃터의 97도씨 해물칼국수입니다. 지도에는 영종본점을 표시했어요.\n팬이 여러 자리에서 들은 이보람의 인천 맛집 추천을 모아 보내준 곳입니다.",
+      "source": {
+        "label": "영종구청 · 97도씨해물칼국수",
+        "url": "https://www.yeongjong.go.kr/tour/gastro_tour/view.do?meal_plc_sn=319"
+      },
+      "note": "추천 시점은 확인되지 않았습니다. 아래 출처는 매장 정보입니다.",
+      "recommendationEvidence": {
+        "type": "fan-report",
+        "reportedAt": "2026-12-20",
+        "independentlyVerified": false
+      },
+      "archiveExclusion": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+    },
+    {
+      "id": "yeongjong-ssambap",
+      "name": "영종쌈밥",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 구읍뱃터",
+      "address": "인천광역시 영종구 영종진광장로 46 마린파크 3층",
+      "coordinates": [
+        37.4955774,
+        126.5790838
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://isum.incheon.go.kr/spot/view.do?key=2407020020&spotSn=2508090065",
+      "coordinateSource": "https://polle.com/place/1P2d79/%EC%98%81%EC%A2%85%EC%8C%88%EB%B0%A5",
+      "evidence": [],
+      "date": "2026-12-20",
+      "dateBasis": "제보일 · 추천일 미상",
+      "story": "구읍뱃터 마린파크 3층에 있는 쌈밥집이에요. 공항서로의 해송쌈밥과는 다른 곳입니다.\n팬이 여러 자리에서 들은 이보람의 인천 맛집 추천을 모아 보내준 곳입니다.",
+      "source": {
+        "label": "인천 섬포털 · 영종쌈밥",
+        "url": "https://isum.incheon.go.kr/spot/view.do?key=2407020020&spotSn=2508090065"
+      },
+      "note": "추천 시점은 확인되지 않았습니다. 아래 출처는 매장 정보입니다.",
+      "recommendationEvidence": {
+        "type": "fan-report",
+        "reportedAt": "2026-12-20",
+        "independentlyVerified": false
+      },
+      "archiveExclusion": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+    },
+    {
+      "id": "haesong-ssambap",
+      "name": "해송쌈밥",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 공항서로",
+      "address": "인천광역시 영종구 공항서로 177",
+      "coordinates": [
+        37.4427134,
+        126.4304396
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112609143808184",
+      "coordinateSource": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112609143808184",
+      "evidence": [],
+      "date": "2026-12-20",
+      "dateBasis": "제보일 · 추천일 미상",
+      "story": "인천공항 근처 공항서로에 자리한 우렁쌈밥집이에요.\n팬이 여러 자리에서 들은 이보람의 인천 맛집 추천을 모아 보내준 곳입니다.",
+      "source": {
+        "label": "인천투어 · 해송쌈밥",
+        "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112609143808184"
+      },
+      "note": "추천 시점은 확인되지 않았습니다. 아래 출처는 매장 정보입니다.",
+      "recommendationEvidence": {
+        "type": "fan-report",
+        "reportedAt": "2026-12-20",
+        "independentlyVerified": false
+      },
+      "archiveExclusion": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+    },
+    {
+      "id": "sushibora-unseo",
+      "name": "스시보라",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 운서역",
+      "address": "인천광역시 영종구 영종대로196번길 15-25 운서역 반도유보라 퍼스티지 지하 1층 B132호",
+      "coordinates": [
+        37.4890276,
+        126.4984371
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://polle.com/place/4NGmTK/%EC%8A%A4%EC%8B%9C%20%EB%B3%B4%EB%9D%BC",
+      "coordinateSource": "https://polle.com/place/4NGmTK/%EC%8A%A4%EC%8B%9C%20%EB%B3%B4%EB%9D%BC",
+      "evidence": [],
+      "date": "2026-10-14",
+      "dateBasis": "방송일",
+      "story": "「한밤의 꿈」 25회 청취자가 이보람의 인천 맛집 추천으로 알려준 스시 오마카세 식당이에요. 후속 제보에서 상호를 스시보라로 알려주셨어요.",
+      "source": {
+        "label": "BTN라디오 공식 · 한밤의 꿈 25회",
+        "url": "https://www.youtube.com/watch?v=2UrtOOGIWLw"
+      },
+      "recordId": "20261014-boram-btn-dream-25",
+      "note": "날짜는 방문일이 아닌 추천 방송일입니다. 추천 내용은 청취자 제보 기준입니다.",
+      "recommendationEvidence": {
+        "type": "listener-report",
+        "reportedAt": "2026-10-14",
+        "broadcastDate": "2026-10-14",
+        "episode": 25,
+        "independentlyVerified": false,
+        "listUpdatedAt": "2026-12-20"
       }
+    },
+    {
+      "id": "dokkaebi-hotteok-yeongjong",
+      "name": "도깨비호떡 (영종도 후보)",
+      "city": "인천",
+      "region": "인천",
+      "locality": "인천 영종도 · 하늘도시",
+      "address": "인천광역시 영종구 하늘별빛로 75 1층 104호",
+      "coordinates": [
+        37.4898111,
+        126.562803
+      ],
+      "category": "식당",
+      "members": [
+        "이보람"
+      ],
+      "group": "",
+      "relations": [
+        "멤버 추천"
+      ],
+      "addressSource": "https://www.diningcode.com/profile.php?rid=mK3UStbJGeyg",
+      "coordinateSource": "https://findby.co.kr/details/23303-281553149097-st-6a4c25f667acb17848b181ca",
+      "evidence": [],
+      "date": "2026-10-14",
+      "dateBasis": "방송일",
+      "story": "「한밤의 꿈」 25회 청취자가 이보람의 인천 맛집 추천으로 제보한 도깨비호떡입니다. 영종도 외에도 논현과 검단에 같은 이름의 매장이 있어요.",
+      "source": {
+        "label": "BTN라디오 공식 · 한밤의 꿈 25회",
+        "url": "https://www.youtube.com/watch?v=2UrtOOGIWLw"
+      },
+      "recordId": "20261014-boram-btn-dream-25",
+      "note": "추천 지점 미확인 · 인천에 같은 이름의 매장이 여럿 있어 영종도 매장을 참고용으로 표시했습니다.",
+      "recommendationEvidence": {
+        "type": "listener-report",
+        "reportedAt": "2026-10-14",
+        "broadcastDate": "2026-10-14",
+        "episode": 25,
+        "independentlyVerified": false,
+        "listUpdatedAt": "2026-12-20"
+      },
+      "locationPrecision": "area"
     },
     {
       "id": "pzpz-hongdae",
@@ -5501,48 +5768,6 @@
       "checkedAt": "2026-10-14"
     },
     {
-      "name": "스시보",
-      "reason": "청취자 제보: 2026-10-14 한밤의 꿈 25회에서 인천 오마카세 식당으로 소개. 스시보라는 상호·업종이 유사한 후보이나 제보자가 정확한 상호를 기억하지 못해 동일 매장으로 확정하지 않음.",
-      "candidates": [
-        {
-          "name": "스시보라",
-          "address": "인천광역시 영종구 영종대로196번길 15-25 지하1층 B132호",
-          "url": "https://www.diningcode.com/profile.php?rid=UUggoNa9L4TC"
-        }
-      ],
-      "member": "이보람",
-      "url": "https://www.youtube.com/watch?v=2UrtOOGIWLw",
-      "recordId": "20261014-boram-btn-dream-25",
-      "checkedAt": "2026-10-14",
-      "leadSource": "한밤의 꿈 25회 청취자 제보"
-    },
-    {
-      "name": "도깨비호떡",
-      "reason": "청취자 제보: 2026-10-14 한밤의 꿈 25회에서 인천 맛집으로 소개. 영종·논현·검단 등 동명 매장이 있어 지점 확인 전 지도 핀 보류. 방송에서 영종도를 말했다는 근거는 없음.",
-      "candidates": [
-        {
-          "name": "도깨비호떡 영종",
-          "address": "인천광역시 영종구 하늘별빛로 75 1층 104호",
-          "url": "https://www.diningcode.com/profile.php?rid=mK3UStbJGeyg"
-        },
-        {
-          "name": "도깨비호떡 논현",
-          "address": "인천광역시 남동구 논고개로 118 1층 106호",
-          "url": "https://cafe.ayo.pe.kr/snack/dcfbedbc4b21413c6f4de0999505be76"
-        },
-        {
-          "name": "도깨비호떡 검단",
-          "address": "인천광역시 검단구 이음1로 154 715동 102호",
-          "url": "https://onkorea.co.kr/igeomdan/yrZTF2a4uJRx"
-        }
-      ],
-      "member": "이보람",
-      "url": "https://www.youtube.com/watch?v=2UrtOOGIWLw",
-      "recordId": "20261014-boram-btn-dream-25",
-      "checkedAt": "2026-10-14",
-      "leadSource": "한밤의 꿈 25회 청취자 제보"
-    },
-    {
       "name": "귤멍 EP.72 영월 숙소·커피 가게·별 감상 장소",
       "reason": "영상에서 방문은 확인했으나 상호·주소를 확정하지 못함. 산골초가펜션은 유사 외관 후보이며 동일 장소로 확정하지 않음. 별을 본 장소를 별마로천문대로 추정하지 않음.",
       "member": "남규리",
@@ -6554,7 +6779,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -7329,6 +7554,46 @@
         "placeId": "gangnam-square",
         "recordId": "20261218-gyuri-gangnam-art-gangnam-square-1700",
         "status": "linked"
+      },
+      {
+        "placeId": "donghae-makguksu-yeongjong",
+        "recordId": null,
+        "status": "map-only",
+        "reason": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+      },
+      {
+        "placeId": "hwanghae-kalguksu-yeongjong",
+        "recordId": null,
+        "status": "map-only",
+        "reason": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+      },
+      {
+        "placeId": "97c-kalguksu-yeongjong",
+        "recordId": null,
+        "status": "map-only",
+        "reason": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+      },
+      {
+        "placeId": "yeongjong-ssambap",
+        "recordId": null,
+        "status": "map-only",
+        "reason": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+      },
+      {
+        "placeId": "haesong-ssambap",
+        "recordId": null,
+        "status": "map-only",
+        "reason": "여러 자리에서 추천한 인천 맛집을 모은 팬 제보로, 개별 추천일과 원본을 특정할 수 없어 지도에만 등록."
+      },
+      {
+        "placeId": "sushibora-unseo",
+        "recordId": "20261014-boram-btn-dream-25",
+        "status": "existing"
+      },
+      {
+        "placeId": "dokkaebi-hotteok-yeongjong",
+        "recordId": "20261014-boram-btn-dream-25",
+        "status": "existing"
       }
     ]
   }

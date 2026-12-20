@@ -34,7 +34,7 @@ assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{relation:'사진·�
 assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{category:'카페'}).length,26);
 assert(filterPlaces(allRows,{category:'카페',member:'남규리',region:'서울'}).some(p=>p.id==='unkind-home-hannam'&&p.recordId==='20261217-gyuri-unkind-home'));
 assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{member:'씨야'}).length,29);
-assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{member:'이보람'}).length,44);
+assert.equal(filterPlaces(allRows.filter(p=>!p.archiveOnly),{member:'이보람'}).length,51);
 assert(!filterPlaces(allRows,{member:'씨야'}).some(p=>p.id==='maboklim'));
 const ohji=allRows.find(p=>p.id==='ohji'),thai=allRows.find(p=>p.id==='thailicious');
 assert.equal(promoStatus(thai,'2026-10-05T00:00:00+09:00'),'혜택 종료');
@@ -88,7 +88,18 @@ for(const p of config.places){
  if(id) assert(archive.some(r=>r.id===id),'Unresolved archive record: '+p.id);
  else assert(p.archiveExclusion&&audit.status==='map-only','Unexplained archive omission: '+p.id);
 }
-assert.equal(config.archiveAudit.rows.filter(r=>r.status==='map-only').length,1);
+const mapOnlyIncheon=['donghae-makguksu-yeongjong','hwanghae-kalguksu-yeongjong','97c-kalguksu-yeongjong','yeongjong-ssambap','haesong-ssambap'];
+assert.deepEqual(config.archiveAudit.rows.filter(r=>r.status==='map-only').map(r=>r.placeId).sort(),['seohae',...mapOnlyIncheon].sort());
+const incheon=filterPlaces(allRows,{query:'인천 맛집',member:'이보람',region:'인천',relation:'멤버 추천'});
+assert.equal(incheon.length,8);
+assert.equal(filterPlaces(incheon,{query:'황해칼국수'})[0].id,'hwanghae-kalguksu-yeongjong');
+for(const p of incheon){
+ const fromRadio=!mapOnlyIncheon.includes(p.id);
+ assert.equal(p.recordId,fromRadio?'20261014-boram-btn-dream-25':null);
+ assert.equal(p.records.some(r=>r.id==='20261014-boram-btn-dream-25'),fromRadio);
+}
+const hotteok=filterPlaces(incheon,{query:'도깨비호떡'})[0];
+assert(detail(hotteok).includes('추천 지점 미확인'));assert(!detail(hotteok).includes('link/to/'));
 const station=allRows.find(p=>p.id==='old-kim-you-jeong-station'),lake=allRows.find(p=>p.id==='uiam-lake');
 assert.equal(station.recordId,lake.recordId);
 const trip=archive.find(r=>r.id===station.recordId);
