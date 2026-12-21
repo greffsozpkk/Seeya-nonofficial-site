@@ -17,8 +17,15 @@ const record=(id,text,cls)=>link('/archive/record/'+id+'/',text,cls);
 const row=(date,title,id)=>record(id,`<time>${date}</time><strong>${title}</strong> ›`,'record');
 const video=id=>`<span class="video"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt=""><i>▶</i></span>`;
 const head=(tag,title,sub='')=>`<div class="tag">${tag}</div><h1 tabindex="-1">${title}</h1>${sub?'<p>'+sub+'</p>':''}`;
-const covers=JSON.parse($('#covers').textContent);
-let data,y,index=0,month=3,picked='room',picture,startPoint;
+let data,y,index=0,month=3,picked='room',startPoint;
+function releaseRow(r){
+ const label=`<span class="cover"><img src="./media/${r.cover}.webp" alt=""></span>
+  <strong>${r.title}<small>${r.date.slice(5).replace('-','.')} · ${r.kind}</small></strong>`;
+ const artist=`<small class="${r.artist==='씨야'?'group':''}">${r.artist}</small>`;
+ if(!r.parts)return record(r.id,label+artist,'release');
+ return `<div class="split-release">${record(r.id,label+artist,'release')}
+  <div class="parts">${r.parts.map(part=>record(part.id,part.name+' ›','')).join('')}</div></div>`;
+}
 function selection(){
  const m=data.months[month-1],mm=pad(month);
  const to=month===12?y.until:'2026-'+mm+'-'+new Date(2026,month,0).getDate();
@@ -43,11 +50,12 @@ function pages(){
  ${row('03.30','첫 팬미팅 RE:BLOOM','20260330-rebloom-fanmeeting')}
  <div class="actions">${link(yt('dmsw-tEenZ0'),'▶ 뮤직비디오','pill primary')}${link(yt('QKNH-IrU78U'),'그래도 좋아 직캠 ›','')}</div>`,
  releases:()=>`${head('NEW RELEASES','올해 나온 노래',`정규 4집과 싱글 ${y.releases-1}장이 나왔어요.`)}
- ${data.releases.map(r=>record(r.id,`<span class="cover">${covers[r.title]?`<img loading="lazy" src="${covers[r.title]}" alt="">`:''}</span><strong>${r.title}<small>${r.date.slice(5).replace('-','.')} · ${r.kind}</small></strong><small class="${r.artist==='씨야'?'group':''}">${r.artist}</small>`,'release')).join('')}
+ ${data.releases.map(releaseRow).join('')}
  <small class="end">씨야 ${y.group}장, 솔로 ${y.releases-y.group}장이에요.</small>${basis}`,
  album:()=>`${head('4TH ALBUM · 2026.05.14','First, Again','15년 만의 정규앨범 · 11곡')}
- <div class="album"><img src="${thumb(art.album)}" alt=""><div><small>타이틀곡</small><strong>Stay · 봄처럼 그댄</strong><small>선공개곡</small><strong>그럼에도, 우린</strong></div></div>
- ${link(yt('I1zhkwIuZ0A'),video('I1zhkwIuZ0A')+'<div class="row"><strong>Stay 공식 뮤직비디오</strong><small>YouTube ↗</small></div>','mv')}
+ <div class="album"><div class="sleeve"><img src="${thumb(art.album)}" alt="First, Again 앨범 커버"></div><div><small>타이틀곡</small><strong>Stay · 봄처럼 그댄</strong><small>선공개곡</small><strong>그럼에도, 우린</strong></div></div>
+ <div class="mv"><iframe src="https://www.youtube.com/embed/I1zhkwIuZ0A?rel=0&amp;playsinline=1" title="Stay 공식 뮤직비디오" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+ <div class="row"><strong>Stay 공식 뮤직비디오</strong>${link(yt('I1zhkwIuZ0A'),'YouTube ↗','')}</div></div>
  <div class="actions">${record('20260514-first-again','앨범 기록')}${link('/archive/magazine/first-again/','4집 매거진')}</div>`,
  stage:()=>`${head('LIVE · MAY — NOVEMBER','다시 보고 싶은 <br>올해의 무대')}
  ${[['0w_viJPsbOk','사랑의 인사','05.29 · 더 시즌즈'],['DzVxR_ALqV0','Stay','06.18 · 엠카운트다운'],['X6AllgM6ix4','사랑하고 싶어','11.14 · 불후의 명곡']].map(([id,title,date])=>link(yt(id),video(id)+`<strong>${title}<small>${date}</small></strong>›`,'live')).join('')}
@@ -59,7 +67,7 @@ function pages(){
  `<div class="winner">1 ${s.name==='Stay'?link(yt('I1zhkwIuZ0A'),video('I1zhkwIuZ0A'),''):''}<strong>${s.name}<small>${s.album}</small></strong><b>${s.count}건</b></div>`).join('')}
  <small>곡별 무대에 연결된 기록 기준이에요. 한 무대의 여러 영상은 한 번만 세요.</small>${basis}
  <div class="actions">${link('/music/stages/','곡별 무대 보기 ›')}</div>`,
- tour:()=>`<img class="hero" src="${art.tour}" alt=""><div class="panel">
+ tour:()=>`<div class="poster"><img src="${art.tour}" alt="씨야 20주년 전국 투어 THE FAN 포스터"></div><div class="panel">
  ${head('20TH ANNIVERSARY TOUR','THE FAN',`${y.cities}개 도시, ${y.stops.length}회 공연`)}
  <div class="cities">${[...cities].map(([name,dates])=>`<div class="row"><strong>${name}</strong><time>${dates.join(' · ')}</time></div>`).join('')}</div>
  <small>확정 예매</small><b class="big">${fmt(y.tickets)}<small>건</small></b>
@@ -69,26 +77,118 @@ function pages(){
  ${data.members.map(m=>`<div class="member"><img src="${thumb(m.image)}" alt=""><div><div class="row"><h2>${m.name}</h2><span class="tag">${m.english}</span></div>
  ${m.scenes.map(([date,title,id,vid])=>`<div class="scene-row">${record(id,`<time>${date}</time> ${title}`,'')}${vid?link(yt(vid),`<span aria-label="${title} YouTube에서 열기">▶</span>`,'watch'):''}</div>`).join('')}</div></div>`).join('')}
  <small class="end">멤버별로 올해의 장면을 2개씩 골랐어요. 누르면 기록이나 영상으로 이동해요.</small>`,
- months:()=>`${head('JAN — DEC','월별 리캡','달을 고르면 그달의 영상과 사진을 볼 수 있어요.')}
- <div class="tiles">${data.months.map((m,i)=>{const v=m.videos[m.lead];return `<button data-month="${i+1}" aria-pressed="${month===i+1}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.video}/hq${v.frame||'default'}.jpg"><span>${i+1}월</span></button>`}).join('')}</div>
+ months:()=>`${head('JAN — DEC','월별 리캡','달을 고르면 그달의 주요 영상과 스틸컷을 볼 수 있어요.')}
+ <div class="tiles">${data.months.map((m,i)=>{const v=m.videos[m.lead];return `<button data-month="${i+1}" aria-pressed="${month===i+1}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.video}/hqdefault.jpg"><span>${i+1}월</span></button>`}).join('')}</div>
  <section id="selected" aria-live="polite">${selection()}${basis}</section>`,
  card:()=>`${head('ENCORE','내가 고른 올해의 한 장')}<canvas width="1080" height="1350"></canvas>
- <div class="picks">${Object.entries(data.memories).map(([k,[,,song]])=>`<button data-pick="${k}" aria-pressed="${picked===k}">${song}</button>`).join('')}</div>
+ <div class="picks"><button data-pick="custom" aria-pressed="${picked==='custom'}">＋ 내 사진</button>${Object.entries(data.memories).map(([k,[,,song]])=>`<button data-pick="${k}" aria-pressed="${picked===k}">${song}</button>`).join('')}</div>
+ <div id="custom" hidden>
+  <div class="photo-options"><button type="button" id="presets">기본 사진으로</button><button type="button" id="choose-photo">사진 선택</button></div>
+  <input type="file" accept="image/*" id="upload" hidden>
+  <div class="fields">
+   <label>제목<input id="custom-title" placeholder="올해의 한 장" maxlength="24"></label>
+   <label>날짜<input id="custom-date" type="date"></label>
+  </div>
+  <label>문구<input id="custom-note" placeholder="사진에 담고 싶은 한마디" maxlength="50"></label>
+ </div>
  <small id="notice" role="status"></small>${basis}<button id="download" class="primary" disabled>이미지 저장</button><button id="restart">처음부터 다시 보기</button>`
  };
 }
-async function drawCard(){
- const canvas=$('canvas'), chosen=picked, notice=$('#notice'), save=$('#download');
- save.disabled=true;
- notice.textContent='';
- const img=new Image();
- img.src=art[chosen];
+// Drafts stay in this tab. Never put personal text or photo data in the URL.
+const draft={photo:null,title:'',date:'',note:''};
+let lastPreset='room',uploadVersion=0,paintVersion=0,reading=false;
+async function readPhoto(file){
+ if(!file)return;
+ const version=++uploadVersion;
+ reading=true;
+ drawCard();
+ const url=URL.createObjectURL(file);
+ let error='';
  try{
-  await Promise.all([img.decode(),document.fonts.load('48px "Noto Sans KR"',data.memories[chosen].join('')+'발매건공연회기록'),document.fonts.load('800 86px "Noto Sans KR"',data.memories[chosen][2]),document.fonts.load('56px Outfit','SEEYA 0123456789')]);
-  if(canvas!==$('canvas') || chosen!==picked)return;
+  const image=new Image();
+  image.src=url;
+  await image.decode();
+  if(version!==uploadVersion)return;
+  // Retain only a print-sized copy even for large phone photos.
+  const scale=Math.min(1,1600/Math.max(image.naturalWidth,image.naturalHeight));
+  const reduced=document.createElement('canvas');
+  reduced.width=Math.max(1,Math.round(image.naturalWidth*scale));
+  reduced.height=Math.max(1,Math.round(image.naturalHeight*scale));
+  const g=reduced.getContext('2d');
+  g.imageSmoothingQuality='high';
+  g.drawImage(image,0,0,reduced.width,reduced.height);
+  draft.photo=reduced;
+ }catch{
+  error='사진을 읽지 못했어요. 다른 사진을 선택해 주세요.';
+ }finally{
+  URL.revokeObjectURL(url);
+  if(version===uploadVersion){
+   reading=false;
+   if(index===9&&picked==='custom'){
+    prepareCard();
+    if(error)$('#notice').textContent=error;
+   }
+  }
+ }
+}
+function prepareCard(){
+ const custom=picked==='custom';
+ $('#custom').hidden=!custom;
+ if(custom){
+  $('#presets').onclick=()=>scene.querySelector('[data-pick="'+lastPreset+'"]').click();
+  $('#choose-photo').textContent=draft.photo?'사진 바꾸기':'사진 선택';
+  $('#choose-photo').onclick=()=>$('#upload').click();
+  $('#upload').onchange=e=>{
+   const file=e.target.files[0];
+   e.target.value='';
+   readPhoto(file);
+  };
+  for(const key of ['title','date','note']){
+   const input=$('#custom-'+key);
+   input.value=draft[key];
+   input.oninput=()=>{draft[key]=input.value;drawCard()};
+  }
+ }
+ drawCard();
+}
+function printCaption(ctx,caption,color){
+ const chars=Array.from(caption);
+ ctx.textAlign='center';ctx.fillStyle=color;
+ ctx.font='48px "Noto Sans KR", sans-serif';
+ if(ctx.measureText(caption).width<=942){
+  ctx.fillText(caption,540,1126);
+  return;
+ }
+ const mid=Math.ceil(chars.length/2);
+ let split=mid;
+ for(let i=0;i<5;i++){
+  const space=[mid+i,mid-i].find(n=>chars[n]===' ');
+  if(space!==undefined){split=space;break}
+ }
+ const lines=[chars.slice(0,split).join('').trim(),chars.slice(split).join('').trim()];
+ const width=Math.max(...lines.map(l=>ctx.measureText(l).width));
+ ctx.font=Math.min(44,Math.floor(48*942/width))+'px "Noto Sans KR", sans-serif';
+ lines.forEach((line,i)=>ctx.fillText(line,540,1101+i*51,942));
+}
+async function drawCard(){
+ const version=++paintVersion;
+ const canvas=$('canvas'), chosen=picked, notice=$('#notice'), save=$('#download');
+ const custom=chosen==='custom';
+ const [title,when,song]=custom?[draft.note.trim(),draft.date.replaceAll('-','.'),draft.title.trim()]:data.memories[chosen];
+ const img=custom?draft.photo:new Image();
+ if(!custom)img.src=art[chosen];
+ save.disabled=true;
+ notice.textContent=custom&&reading?'사진을 불러오고 있어요.':'';
+ try{
+  await Promise.all([
+   custom?null:img.decode(),
+   document.fonts.load('48px "Noto Sans KR"',title+'발매건공연회기록사진을 선택해 주세요'),
+   document.fonts.load('800 86px "Noto Sans KR"',song||'씨야'),
+   document.fonts.load('56px Outfit','SEEYA 0123456789')
+  ]);
+  if(canvas!==$('canvas')||version!==paintVersion)return;
   const ctx=canvas.getContext('2d');
-  ctx.fillStyle='#ffffff';ctx.fillRect(0,0,1080,1350);
-  const [title,when,song]=data.memories[chosen];
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,1080,1350);
   const ink='#2a2025', red='#8c4462';
   const text=(str,x,y,font,color=ink,align='left')=>{
    ctx.fillStyle=color;ctx.textAlign=align;ctx.font=font;ctx.fillText(str,x,y,942);
@@ -96,22 +196,31 @@ async function drawCard(){
   text('SEEYA',62,104,'66px Outfit, sans-serif');
   text('2026   /   20th Anniversary',1018,96,'38px Outfit, sans-serif',red,'right');
   ctx.fillStyle=red;ctx.fillRect(62,138,956,4);
-  const ratio=Math.min(952/img.width,700/img.height);
-  const w=img.width*ratio,h=img.height*ratio;
-  ctx.drawImage(img,540-w/2,512-h/2,w,h);
+  if(img){
+   const ratio=Math.min(952/img.width,700/img.height);
+   const w=img.width*ratio,h=img.height*ratio;
+   ctx.imageSmoothingQuality='high';
+   ctx.drawImage(img,540-w/2,512-h/2,w,h);
+  }else{
+   ctx.fillStyle='#fcf5f8';ctx.fillRect(64,162,952,700);
+   text('사진을 선택해 주세요',540,535,'48px "Noto Sans KR", sans-serif',red,'center');
+  }
   text(when,540,934,'42px Outfit, sans-serif',red,'center');
-  text(song,540,1040,'800 86px "Noto Sans KR", sans-serif',ink,'center');
-  text(title,540,1126,'48px "Noto Sans KR", sans-serif',red,'center');
+  ctx.font='800 86px "Noto Sans KR", sans-serif';
+  const size=Math.min(86,Math.floor(86*942/Math.max(1,ctx.measureText(song).width)));
+  text(song,540,1040,'800 '+size+'px "Noto Sans KR", sans-serif',ink,'center');
+  printCaption(ctx,title,red);
   ctx.fillStyle=red;ctx.fillRect(62,1203,956,4);
   text(`발매 ${y.releases}건 · 공연 ${y.stops.length}회 · 기록 ${fmt(y.total)}건`,62,1290,'32px "Noto Sans KR", sans-serif',red);
   text('seeya-fanpage.com',1018,1282,'35px Outfit, sans-serif',ink,'right');
-  canvas.setAttribute('aria-label',title+' · '+song);
-  picture=canvas.toDataURL('image/png');
-  save.disabled=false;
- }catch{notice.textContent='카드를 그리지 못했어요. 다른 장면을 선택해 주세요.'}
+  canvas.setAttribute('aria-label',[song,title].filter(Boolean).join(' · ')||'내 사진');
+  save.disabled=custom&&(!img||reading);
+ }catch{
+  if(version===paintVersion)notice.textContent='카드를 그리지 못했어요. 다른 장면을 선택해 주세요.';
+ }
 }
 scene.addEventListener('touchstart',e=>{
-   startPoint=e.touches.length===1?e.touches[0]:null;
+   startPoint=!e.target.closest('#custom')&&e.touches.length===1?e.touches[0]:null;
  },{passive:true});
  scene.addEventListener('touchend',e=>{
   if(!startPoint||dialog.open||window.visualViewport?.scale>1)return;
@@ -133,7 +242,7 @@ function go(i){
  $('#counter').innerHTML=`${i+1} / ${slugs.length}<span> · ${titles[i]}</span>`;
  scene.scrollTop=0;
  $('h1').focus({preventScroll:true});
- if(slug==='card')drawCard();
+ if(slug==='card')prepareCard();
 }
 function fromHash(){
  go(Math.max(0,slugs.indexOf(location.hash==='#year'?'months':location.hash.slice(1))));
@@ -166,17 +275,18 @@ Promise.all(['months','year'].map(key=>fetch('./'+key+'.json').then(res=>res.jso
   }
   if(button.dataset.pick){
    picked=button.dataset.pick;
+   if(picked!=='custom')lastPreset=picked;
    for(const el of scene.querySelectorAll('[data-pick]'))el.setAttribute('aria-pressed',el===button);
-   drawCard();
+   prepareCard();
   }
   if(button.id==='restart')go(0);
   if(button.id==='download'){
    const a=document.createElement('a');
-   a.href=picture;a.download='seeya-2026-'+picked+'.png';a.click();
+   a.href=$('canvas').toDataURL('image/png');a.download='seeya-2026-'+picked+'.png';a.click();
   }
  };
  window.addEventListener('keydown',e=>{
-  if(dialog.open||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(e.target.closest?.('input,textarea,select')||dialog.open||e.ctrlKey||e.altKey||e.metaKey)return;
   if(e.key==='ArrowRight')go(index+1);
   if(e.key==='ArrowLeft')go(index-1);
  });

@@ -1,10 +1,11 @@
-async function draw({image,title,subtitle}){
+async function draw({image,title,subtitle,width=480}){
  const pic=new Image();
  pic.src=image;
  await pic.decode();
  const c=document.createElement('canvas');
- c.width=title?1200:480;
- c.height=title?630:Math.round(480*pic.height/pic.width);
+ width=Math.min(width,pic.naturalWidth);
+ c.width=title?1200:width;
+ c.height=title?630:Math.round(width*pic.height/pic.width);
  const g=c.getContext('2d');
  if(title){
   g.fillStyle='#4e2238';

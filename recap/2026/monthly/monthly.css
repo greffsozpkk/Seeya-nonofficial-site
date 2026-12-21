@@ -6,7 +6,7 @@
 .monthly :is(h1,h2,h3,p){margin:0}.monthly h3{font-size:1.25rem}
 .monthly h3 span,.monthly small,.monthly footer{font-size:.75rem;color:var(--ink-muted);font-weight:400}
 .monthly h3 span{color:var(--plum)}
-.monthly .line,.monthly .arrows,#credit,#pager,#posts,#lightbox .bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.monthly .line,.monthly .arrows,#credit,#pager,#lightbox .bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
 .monthly .description,#story{color:var(--ink-muted)}
 #months{display:grid;grid-template-columns:repeat(12,1fr);gap:.375rem;margin:1.5rem 0}
 #months a{padding:.25rem}
@@ -34,6 +34,13 @@
 #peek span{display:flex;flex:none}
 #peek img{width:2.75rem;height:2rem;border:1px solid white;margin-right:-.375rem;border-radius:.4rem}
 .monthly .playlist{background:var(--surface-soft)}
+.playlist-title{flex-wrap:wrap}
+.playlist-title>div{display:flex;align-items:center}
+#criteria-toggle{padding:0;width:2.75rem;border:0;background:transparent;color:var(--plum)}
+#criteria-toggle:hover,#criteria-toggle[aria-expanded=true]{background:var(--surface-tint)}
+#criteria{padding:.875rem 1rem;margin:.5rem 0 .875rem;background:var(--surface);border:1px solid var(--line);border-radius:.875rem;font-size:.875rem}
+#criteria p+p{margin-top:.5rem}
+#records{margin-left:auto;white-space:nowrap}
 #list{margin-top:.5rem;display:grid;gap:.375rem}
 #list button{justify-content:flex-start;background:transparent;border:1px solid var(--line);border-radius:.875rem;padding:.5rem;gap:.65rem;text-align:left;min-width:0}
 #list button[aria-pressed=true],#list button:hover{border-color:var(--plum);background:white}
@@ -47,13 +54,12 @@
 #strip button:focus-visible{outline-offset:-3px}
 #strip img{position:absolute;inset:0}
 #strip span{position:absolute;left:.5rem;bottom:.5rem;background:white;padding:.25rem .625rem;border-radius:2rem;letter-spacing:.06em}
-#posts{flex-wrap:wrap;justify-content:start;font-size:.8125rem}#posts a{font-size:.8125rem}
 #pager a:last-child{margin-left:auto;border-radius:1.25rem;justify-content:space-between;gap:1rem;min-width:36%;padding:1rem;font-size:1rem}
 #pager small{display:block;color:var(--plum)}
 #lightbox{background:rgba(42,32,37,.92);color:white;position:fixed;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;inset:0;border:0;padding:1rem;border-radius:0}
 #lightbox[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:.5rem}
 #lightbox button,#lightbox a{background:none;border:1px solid white;color:white}
-#caption{text-align:center}#caption :is(button,a){color:var(--on-plum-muted);border:none}
+#caption{text-align:center;min-width:0}#caption b{display:block}#caption :is(button,a){color:var(--on-plum-muted);border:none}
 #photo{min-height:0}#photo img{object-fit:contain;background:none}
 @media(max-width:1150px){.monthly .screening{grid-template-columns:minmax(0,1fr)}#list button{width:100%}}
 @media(max-width:767px){

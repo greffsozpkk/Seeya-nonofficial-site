@@ -57,7 +57,7 @@ async function run(tasks,draw,renderer=path.join(__dirname,'draw.js')){
    await evaluate(`(async()=>{const face=await new FontFace('${family}',Uint8Array.from(atob('${bytes.toString('base64')}'),v=>v.charCodeAt(0)),{weight:'100 900'}).load();document.fonts.add(face);await document.fonts.ready})()`);
   }
   const cache=new Map();
-  const allowed=new Set(['img.youtube.com','image.bugsm.co.kr','www.bntnews.co.kr','i.scdn.co','coverartarchive.org','image.genie.co.kr','is1-ssl.mzstatic.com']);
+  const allowed=new Set(['img.youtube.com','cdnimg.melon.co.kr','image.bugsm.co.kr','www.bntnews.co.kr','i.scdn.co','coverartarchive.org','image.genie.co.kr','is1-ssl.mzstatic.com']);
   async function source(file){
    if(!file)return '';
    if(!cache.has(file))cache.set(file,(async()=>{

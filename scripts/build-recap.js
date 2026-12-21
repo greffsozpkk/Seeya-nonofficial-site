@@ -32,6 +32,10 @@ function numbers({rows,today,statsData},editorial){
  }
  for(const release of editorial.releases){
   const r=index.get(release.id);
+  for(const part of release.parts||[]){
+   const item=index.get(part.id);
+   if(!item||item.date!==release.date||!item.title.includes(part.name))throw Error('Check release part '+part.id);
+  }
   if(!r||r.date!==release.date||!r.title.includes(release.title)||release.artist!=='씨야'&&!r.members.includes(release.artist))throw Error('Check release '+release.id);
  }
  const active=new Set(statsData.years['2026']);

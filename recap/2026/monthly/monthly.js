@@ -7,12 +7,14 @@ const link = (href,text) => href.startsWith('/archive/')
  ? `<a href="${safe(href)}">${safe(text)}</a>`
  : `<a href="${safe(href)}" target="_blank" rel="noopener">${safe(text)} ↗</a>`;
 const yt = v => 'https://www.youtube.com/watch?v=' + v.video;
-const still = (v, frame = v.frame) => `https://i.ytimg.com/vi/${v.video}/maxres${frame || 'default'}.jpg`;
-const art = (a,original=false) => {
-  const src=original ? a.image : a.index==null
-    ? '../media/'+a.image.split('/').pop().replace(/\.\w+$/,'.webp')
-    : a.image.replace('/maxres','/hq');
-  return `<img loading="lazy" decoding="async" src="${src}"  alt="${safe(a.title)}">`;
+const thumbnail = v => `https://i.ytimg.com/vi/${v.video}/maxresdefault.jpg`;
+// frame 1–3 selects a YouTube still. 0 keeps the uploader's thumbnail.
+const art = (v,large=false,preview=false) => {
+  const zoom=preview && Number.isFinite(v.stillZoom) ? v.stillZoom : 1;
+  const src=v.stillImage || `https://i.ytimg.com/vi/${v.video}/${large||zoom>1?'maxres':'hq'}${v.frame||'default'}.jpg`;
+  const focus=zoom>1 ? ` style="transform:scale(${zoom});transform-origin:50% 30%"`
+    : !large && Number.isFinite(v.stillY) ? ` style="object-position:50% ${v.stillY}%"` : '';
+  return `<img loading="lazy" decoding="async" src="${safe(src)}" alt="${safe(v.stillCredit || v.title)}"${focus}>`;
 };
 const duration = n => (n>=3600 ? Math.floor(n/3600)+':' : '') + pad(Math.floor(n/60)%60) + ':' + pad(n%60);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -36,7 +38,7 @@ function showVideo(index, play = false) {
     screen.innerHTML = `<iframe title="${title}" src="https://www.youtube.com/embed/${v.video}?autoplay=1&amp;playsinline=1&amp;rel=0"
       allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
   } else {
-    screen.innerHTML = `<button aria-label="${title} 재생"><img src="${still(v)}" alt="" fetchpriority="high">
+    screen.innerHTML = `<button aria-label="${title} 재생"><img src="${thumbnail(v)}" alt="" fetchpriority="high">
       <span class="play"></span><span class="time">${duration(v.seconds)}</span></button>`;
     screen.firstElementChild.onclick = () => showVideo(index,true);
   }
@@ -57,17 +59,14 @@ function select(index) {
 }
 
 function drawAlbum() {
-  images = [...issue.photos];
-  for (const [i,v] of issue.videos.entries()) {
-    images.push({image:still(v),title:v.title,index:i});
-  }
+  images = issue.videos.filter(v => v.showStill !== false);
   $('amount').textContent = images.length+'장';
   $('strip').innerHTML = images.map((a,i) =>
-    `<button data-open="${i}" aria-label="${safe(a.title)} 크게 보기">${art(a)}<span>${a.index == null ? 'PHOTO' : 'STILL'} &nbsp; ${pad(i+1)}</span></button>`
+    `<button data-open="${i}" aria-label="${safe(a.title)} 크게 보기">${art(a,false,true)}<span>STILL &nbsp; ${pad(i+1)}</span></button>`
   ).join('');
-  $('peek').innerHTML = '<span>'+images.slice(0,3).map(a=>art(a)).join('')+'</span>'+month+'월 '+(issue.photos.length?'사진과 스틸':'영상 스틸')+' '+images.length+'장 보기 →';
   $('strip').scrollLeft = 0;
-  $('posts').innerHTML = issue.posts.length ? '<b>인스타그램 사진</b>'+issue.posts.map(p=>link(p.url,p.title)).join('') : '';
+  const peek = $('peek');
+  peek.innerHTML = '<span>'+images.slice(0,3).map(a=>art(a)).join('')+'</span>'+month+'월 스틸컷 '+images.length+'장 보기 →';
   requestAnimationFrame(updateStrip);
 }
 
@@ -82,14 +81,19 @@ function openImage(index) {
   const a = images[picture];
   $('position').textContent = month+'월  /  '+pad(picture+1)+' of '+pad(images.length);
   $('photo').innerHTML = art(a,true);
-  $('caption').innerHTML = `<b>${safe(a.title)}</b>` + (a.index == null
-    ? link(a.image,'원본 이미지') : `<button id="source">영상 스틸 · ${issue.videos[a.index].external ? 'YouTube에서 보기 ↗' : '영상 보기 ▶'}</button>`);
-  if ($('source')) $('source').onclick = () => {
+  $('caption').innerHTML = `<b>${safe(a.stillCredit || a.title)}</b><button id="source">${a.external ? 'YouTube에서 보기 ↗' : safe(a.stillAction || '영상 보기 ▶')}</button>`;
+  $('source').onclick = () => {
     $('lightbox').close();
-    select(a.index);
+    select(issue.videos.indexOf(a));
   };
   if (!$('lightbox').open) $('lightbox').showModal();
 }
+
+$('criteria-toggle').onclick = () => {
+  const panel = $('criteria');
+  panel.hidden = !panel.hidden;
+  $('criteria-toggle').setAttribute('aria-expanded',String(!panel.hidden));
+};
 
 function render() {
   $('lightbox').close();
@@ -109,7 +113,7 @@ function render() {
   $('total').textContent = issue.videos.length+'편';
   $('list').innerHTML = issue.videos.map((v,i) => `<button data-video="${i}">
     <time datetime="2026-${mm}-${pad(v.day)}">${mm}.${pad(v.day)}</time>
-    <span class="thumb"><img alt="" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/${v.video}/mqdefault.jpg"></span>
+    ${v.showStill === false ? '' : `<span class="thumb"><img alt="" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/${v.video}/mqdefault.jpg"></span>`}
     <span class="label">${safe(v.title)}<small>${duration(v.seconds)}${v.external?' · YouTube에서 보기 ↗':''}</small></span><span class="playing">재생 중</span></button>`).join('');
   showVideo(issue.lead);
   drawAlbum();
@@ -131,9 +135,9 @@ document.querySelector('.monthly').addEventListener('click',e=>{
   const d=button.dataset;
   if (d.step) step(+d.step);
   if (d.video) select(+d.video);
-  if (d.open) openImage(+d.open);
+  if (d.open && images.length) openImage(+d.open);
   if (d.photo) openImage(picture + Number(d.photo));
-  if (d.scroll) $('strip').scrollBy({left:Number(d.scroll)*($('strip').firstElementChild.offsetWidth+14)*2,behavior:behavior()});
+  if (d.scroll && images.length) $('strip').scrollBy({left:Number(d.scroll)*($('strip').firstElementChild.offsetWidth+14)*2,behavior:behavior()});
 });
 $('close').onclick = ()=>$('lightbox').close();
 $('lightbox').onclick = e=>{ if(e.target===$('lightbox')) $('lightbox').close(); };
