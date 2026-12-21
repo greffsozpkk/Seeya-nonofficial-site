@@ -16,7 +16,7 @@ function update(adapter, id, letter) {
   const now = new Date().toISOString();
   entries.push(P.entry({
    ...previous, entryId, kind:'story', status:'done', date:letter.date,
-   title:letter.recipient+'에게 보낸 은하수 편지', members:[members[letter.recipient]],
+   title:letter.recipient+'에게 보낸 밤하늘 편지', members:[members[letter.recipient]],
    note:letter.body, snapshot:{title:letter.nickname},
    createdAt:previous?.createdAt || now, updatedAt:now
   }));

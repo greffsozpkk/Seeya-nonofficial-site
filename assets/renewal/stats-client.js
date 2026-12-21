@@ -219,7 +219,7 @@
       const items=list.slice(page*size,(page+1)*size);
       el('activity').innerHTML=`
         <div class="ed-kpis" role="group" aria-label="활동 종류">${groups.map(([key,title,unit])=>`<button data-kind="${key}" aria-pressed="${key===selected}"><span>${title}</span><strong>${index.get(key).size}</strong>${unit}</button>`).join('')}</div>
-        <p class="ed-note">방송은 같은 날 같은 프로그램을 한 번, 공연과 발매는 날짜별로 한 번 셉니다. 수상은 시상식과 음악방송 1위를 포함합니다.</p>
+        <p class="ed-note">방송은 같은 날 같은 프로그램을 한 번, 공연과 발매는 날짜별로 한 번 세요. 수상은 시상식과 음악방송 1위를 포함해요.</p>
         <details class="ed-method"><summary>집계 범위와 제외 기준</summary>방송일·공연일·발매일이 확인된 자료와 기존 방송명·음반 목록으로 날짜를 구분할 수 있는 기록을 사용했어요. 날짜가 불확실한 기록, 영상 게시일만 있는 자료, 회차를 특정하기 어려운 기간 공연은 제외했어요. 한 기록에 담긴 서울 투어 이틀은 따로 반영했어요. 멤버 선택 시 그룹 활동도 포함해요. 실제 활동 전체를 보장하는 수치는 아니에요.</details>
         <div class="ed-split">
           <section class="ed-log">${part('01',label+' · '+list.length+unit)}

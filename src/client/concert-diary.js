@@ -12,7 +12,7 @@ async function mount(host,value,download){
  try{
   const recipe=C.clean(value),canvas=document.createElement('canvas');await Poster.render(canvas,recipe.draft,recipe.songs);if(!host.isConnected)return;
   canvas.setAttribute('role','img');canvas.setAttribute('aria-label',recipe.draft.title+' 콘서트 셋리스트 포스터');canvas.style.cssText='width:100%;height:auto;display:block;border-radius:12px';
-  host.querySelector('p').textContent='저장 당시의 셋리스트와 디자인입니다. 다이어리 백업에도 함께 포함돼요.';host.append(canvas);
+  host.querySelector('p').textContent='저장 당시의 셋리스트와 디자인이에요. 다이어리 백업에도 함께 포함돼요.';host.append(canvas);
   const button=document.createElement('button');button.type='button';button.textContent='콘서트 포스터 저장';host.append(button);
   button.onclick=async()=>{button.disabled=true;try{download(await Poster.png(canvas),'seeya-diary-concert.png');}catch(e){host.querySelector('p').textContent=e.message;}finally{button.disabled=false;}};
  }catch(e){if(host.isConnected)host.querySelector('p').textContent='포스터를 불러오지 못했어요. '+e.message;}

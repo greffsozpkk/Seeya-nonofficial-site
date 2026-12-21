@@ -89,6 +89,8 @@ function page(file){
    return 'href="'+recordPath(record)+'"';
   });
  }
+ // These pages have dedicated search and sharing descriptions in routes.json.
+ if(['/guide/','/calendar/','/gallery/fans/','/archive/concerts/','/game/worldcup/','/about/install/','/map/'].includes(url)||/^\/music\/stages\/[^/]+\/$/.test(url))desc=description;
  const theme=require('../../src/renewal/theme/meta.json')[file];
  if(theme){
   title=theme.shareTitle;desc=theme.description;alt=theme.alt;

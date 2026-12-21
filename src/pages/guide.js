@@ -11,7 +11,7 @@ function guide(){
   </section>
   <div class="guide-wrap">
     <section class="guide-step">
-      <div class="guide-step-head"><div class="guide-no">01</div><div><div class="eye">WHO IS SEEYA?</div><h2>세 목소리로 시작된 씨야</h2><div class="guide-lines"><span>2006년 데뷔한 씨야는 남규리, 김연지, 이보람 세 멤버의 목소리로 많은 발라드와 미디엄 템포 곡을 남겼습니다.</span><span>긴 시간을 지나 2026년, 세 사람은 다시 씨야의 이름으로 이야기를 이어가고 있습니다.</span></div></div></div>
+      <div class="guide-step-head"><div class="guide-no">01</div><div><div class="eye">WHO IS SEEYA?</div><h2>씨야는 어떤 그룹인가요?</h2><div class="guide-lines"><span>2006년 데뷔한 씨야는 남규리, 김연지, 이보람 세 멤버의 목소리로 많은 발라드와 미디엄 템포 곡을 남겼습니다.</span><span>긴 시간을 지나 2026년, 세 사람은 다시 씨야의 이름으로 이야기를 이어가고 있습니다.</span></div></div></div>
       <div class="guide-intro-card"><b>SEEYA · 씨야</b><br><div class="guide-lines"><span>2006년 <i>The First Mind</i>로 시작해 2011년 마지막 인사를 건넸습니다.</span><span>2020년 다시 한 무대에 선 뒤, 2026년 <i>First, Again</i>으로 돌아왔습니다.</span></div><div class="guide-actions"><a class="guide-link" href="/history/">전체 이야기 보기 →</a><a class="guide-link" href="/members/">멤버 프로필 보기 →</a></div></div>
     </section>
     <section class="guide-step">

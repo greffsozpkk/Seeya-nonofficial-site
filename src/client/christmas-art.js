@@ -93,7 +93,7 @@ function scene(canvas,entries,songs,{exporting=false,highlight=null,angle=0,time
   if(p.front>.45&&l.id&&l.ch.trim())hits.push({id:l.id,x:p.x,y:p.y,r:Math.max(9,tw/2)});
  }
  c.textAlign='center';c.textBaseline='alphabetic';c.font='italic 30px Georgia';c.fillStyle='#e8dbbf';c.fillText('Our songs, our little Christmas.',500,925);
- if(!entries.length){c.font='19px "Malgun Gothic", sans-serif';c.fillStyle='#c8d6d0';c.fillText('가사를 추가하면 트리가 채워집니다.',500,650);}
+ if(!entries.length){c.font='19px "Malgun Gothic", sans-serif';c.fillStyle='#c8d6d0';c.fillText('가사를 추가하면 트리가 채워져요.',500,650);}
  if(exporting){c.font='24px "Malgun Gothic", sans-serif';c.fillStyle='#eee7d9';c.fillText('씨야 크리스마스 트리',500,64);c.font='15px "Malgun Gothic", sans-serif';c.fillStyle='#a6b8ad';c.fillText(`2026 · 가사 ${entries.length}소절`,500,971);}
  points.hits=hits;return points;
 }

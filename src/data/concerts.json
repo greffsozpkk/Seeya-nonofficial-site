@@ -5,7 +5,7 @@
     "subtitle": "씨야 20주년 전국 투어",
     "category": "seeya",
     "theme": "rose",
-    "description": "다시 함께하는 세 사람, 그리고 오랫동안 기다린 팬들의 만남. 지역별 공연 기록을 한곳에 모았습니다.",
+    "description": "씨야 데뷔 20주년 전국 투어의 지역별 공연 기록을 모았어요.",
     "events": [
       {
         "id": "20260829-the-fan-seoul",
@@ -47,7 +47,7 @@
     "subtitle": "씨야 첫 단독 콘서트",
     "category": "seeya",
     "theme": "plum",
-    "description": "씨야의 첫 단독 콘서트. 서울·대구·부산에서 이어진 첫 만남의 기록입니다.",
+    "description": "서울·대구·부산에서 열린 씨야 첫 단독 콘서트의 기록이에요.",
     "events": [
       {
         "id": "20071123-first-concert-seoul",
@@ -69,7 +69,7 @@
     "subtitle": "이보람 단독 콘서트",
     "category": "member",
     "theme": "peach",
-    "description": "이보람의 목소리로 채운 공연. 등록된 부산 공연 정보를 만나보세요.",
+    "description": "이보람 단독 콘서트의 부산 공연 정보를 볼 수 있어요.",
     "events": [
       {
         "id": "20260502-boram-sparkle-busan",
@@ -83,7 +83,7 @@
     "subtitle": "이보람 단독 콘서트",
     "category": "member",
     "theme": "rose",
-    "description": "이보람의 노래와 함께한 이틀. 게스트와 현장 영상의 기록을 모았습니다.",
+    "description": "이틀간 열린 이보람 단독 콘서트의 게스트와 현장 영상을 모았어요.",
     "events": [
       {
         "id": "v491-still-singing",
@@ -97,7 +97,7 @@
     "subtitle": "김연지 단독 콘서트",
     "category": "member",
     "theme": "plum",
-    "description": "김연지의 목소리로 전한 연말의 인사. 공연 일정과 남아 있는 영상을 함께 봅니다.",
+    "description": "김연지 연말 단독 콘서트의 공연 일정과 남아 있는 영상을 볼 수 있어요.",
     "events": [
       {
         "id": "v490-hug2019",
@@ -111,7 +111,7 @@
     "subtitle": "이보람 첫 단독 콘서트",
     "category": "member",
     "theme": "peach",
-    "description": "첫 단독 콘서트에서 만난 이보람. 남규리와 함께한 무대 기록도 담았습니다.",
+    "description": "이보람 첫 단독 콘서트의 기록이에요. 남규리와 함께한 무대도 볼 수 있어요.",
     "events": [
       {
         "id": "v490-boramhada",
@@ -125,7 +125,7 @@
     "subtitle": "단독 콘서트 in 대구",
     "category": "member",
     "theme": "rose",
-    "description": "대구에서 열린 김연지 첫 단독 콘서트의 공연 정보와 현장 자료입니다.",
+    "description": "대구에서 열린 김연지 첫 단독 콘서트의 공연 정보와 현장 자료예요.",
     "events": [
       {
         "id": "v490-daegu2017",
@@ -139,7 +139,7 @@
     "subtitle": "씨야 재결합 기념 첫 팬미팅",
     "category": "fanmeeting",
     "theme": "peach",
-    "description": "다시 피어나는 씨야. 재결합을 기념해 팬들과 마주한 첫 팬미팅의 기록입니다.",
+    "description": "재결합을 기념해 연 첫 팬미팅의 기록이에요.",
     "events": [
       {
         "id": "20260330-rebloom-fanmeeting",
@@ -153,7 +153,7 @@
     "subtitle": "남규리 첫 팬미팅",
     "category": "fanmeeting",
     "theme": "plum",
-    "description": "남규리와 팬들이 함께한 첫 팬미팅. 등록된 공연 정보와 관련 자료를 모았습니다.",
+    "description": "남규리 첫 팬미팅의 공연 정보와 관련 자료를 모았어요.",
     "events": [
       {
         "id": "v491-lux",

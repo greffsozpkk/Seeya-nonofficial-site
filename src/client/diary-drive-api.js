@@ -10,7 +10,7 @@ function create(clientId,env){
  const disconnect=()=>{serial++;token='';expires=0;user=null;};
  const requireToken=()=>{if(!connected()){disconnect();throw Error('연결 시간이 지났어요. Google 계정을 다시 연결해 주세요.');}return token;};
  async function request(url,options={}){
-  const u=new URL(url);if(u.origin!=='https://www.googleapis.com'||!/^\/(?:upload\/)?drive\/v3\//.test(u.pathname))throw Error('지원하지 않는 백업 주소입니다.');
+  const u=new URL(url);if(u.origin!=='https://www.googleapis.com'||!/^\/(?:upload\/)?drive\/v3\//.test(u.pathname))throw Error('지원하지 않는 백업 주소예요.');
   const usedToken=requireToken(),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),45000);
   try{
    const response=await env.fetch(u.href,{...options,headers:{...options.headers,Authorization:'Bearer '+usedToken},credentials:'omit',cache:'no-store',redirect:'error',signal:controller.signal});
@@ -28,7 +28,7 @@ function create(clientId,env){
   }catch(e){if(e.name==='AbortError'||e instanceof TypeError)throw Error('인터넷 연결이 끊겼거나 응답이 늦어요. 완료 여부를 목록에서 확인한 뒤 다시 시도해 주세요.');throw e;}finally{clearTimeout(timer);}
  }
  function prepare(google){
-  if(!validClientId(clientId))throw Error('Google Drive 연결을 준비 중입니다. 파일 백업을 이용해 주세요.');
+  if(!validClientId(clientId))throw Error('Google Drive 연결을 준비하고 있어요. 파일 백업을 이용해 주세요.');
   oauth=google.accounts.oauth2;
  }
  function connect(){
@@ -57,7 +57,7 @@ function create(clientId,env){
   if(Number(file.size)>MAX_BYTES)throw Error('8MB 이하의 백업만 가져올 수 있어요.');
   const response=await request('https://www.googleapis.com/drive/v3/files/'+encodeURIComponent(file.id)+'?alt=media');
   const blob=await response.blob();if(blob.size>MAX_BYTES)throw Error('8MB 이하의 백업만 가져올 수 있어요.');
-  try{return P.validate(JSON.parse(await blob.text()));}catch(e){throw Error('백업 내용을 읽지 못했어요. '+(e instanceof SyntaxError?'파일 형식이 올바르지 않습니다.':e.message));}
+  try{return P.validate(JSON.parse(await blob.text()));}catch(e){throw Error('백업 내용을 읽지 못했어요. '+(e instanceof SyntaxError?'파일 형식이 올바르지 않아요.':e.message));}
  }
  async function backup(state){
   const value=P.validate(state),exportedAt=new Date(now()).toISOString(),data=JSON.stringify({...value,exportedAt},null,2),body=new Blob([data],{type:'application/json'});
@@ -68,7 +68,7 @@ function create(clientId,env){
   const url=started.headers.get('Location');if(!url)throw Error('백업 저장을 시작하지 못했어요.');
   const file=await (await request(url,{method:'PUT',headers:{'Content-Type':'application/json'},body})).json();
   if(!file.id)throw Error('백업 완료를 확인하지 못했어요. 목록에서 확인해 주세요.');
-  try{const checked=await read(file);if(JSON.stringify(checked)!==JSON.stringify(value))throw Error('저장된 내용이 다릅니다.');}catch{throw Error('백업 파일은 전송했지만 내용 확인을 마치지 못했어요. 백업 목록에서 다시 확인해 주세요.');}
+  try{const checked=await read(file);if(JSON.stringify(checked)!==JSON.stringify(value))throw Error('저장된 내용이 달라요.');}catch{throw Error('백업 파일은 전송했지만 내용 확인을 마치지 못했어요. 백업 목록에서 다시 확인해 주세요.');}
   return {file,exportedAt,count:value.entries.length};
  }
  return {prepare,connect,disconnect,connected,account:()=>connected()?user:null,list,read,backup};

@@ -51,10 +51,10 @@
   $('glCompose').disabled=true;
   $('glForm').querySelector('.gl-form-note').textContent='작성한 편지는 이 브라우저의 씨야 다이어리에도 저장돼요.';
   $('glFind').querySelector('.gl-form-note').textContent='닉네임으로 편지를 찾을 수 있어요. 예전에 쓴 편지는 ‘편지 수정’에서 비밀번호를 입력하고 저장하면 이 기기의 다이어리에도 담겨요.';
-  $('glConnection').textContent=service?'공유 편지를 불러오고 있어요.':'공유 은하수는 구글 시트 연결을 기다리고 있어요.';
+  $('glConnection').textContent=service?'공유 편지를 불러오고 있어요.':'편지를 불러올 준비를 하고 있어요.';
  }else{
-  $('glForm').querySelector('.gl-form-note').textContent='예시 화면에 작성한 편지는 이 브라우저에서만 보입니다.';
-  $('glConnection').textContent='예시 은하수 · 여기서 직접 쓴 편지는 이 브라우저에만 저장됩니다.';
+  $('glForm').querySelector('.gl-form-note').textContent='예시 화면에 작성한 편지는 이 브라우저에서만 보여요.';
+  $('glConnection').textContent='예시 밤하늘 · 여기서 직접 쓴 편지는 이 브라우저에만 저장돼요.';
  }
  const demo=Array.from({length:1000},(_,i)=>{const base=samples[i%samples.length];return i<samples.length?base:{...base,id:'demo-'+i,nickname:'예시 팬 '+(i+1),body:'은하수가 커진 모습을 보여주는 예시 편지입니다.\n\n'+base.body};});
  const all=()=>shared?letters:[...demo.slice(0,Number(density.value)),...mine];const filtered=()=>all().filter(x=>filter==='전체'||x.recipient===filter);const size=()=>view==='sky'?Math.max(1,all().length):8;
@@ -66,11 +66,11 @@
   try{
    const entryId=navigator.locks?await navigator.locks.request('seeya-passport-save',task):task();
    if(letter){
-    notice('은하수와 이 기기의 다이어리에 편지를 저장했어요.');
+    notice('밤하늘과 이 기기의 다이어리에 편지를 저장했어요.');
     const link=$('glDiaryLink');link.href='/diary/#entry='+encodeURIComponent(entryId);link.hidden=false;
    }
   }catch{
-   notice(letter?'은하수에 편지를 저장했지만 이 기기의 다이어리에 담지 못했어요. 저장 공간을 확인한 뒤 편지 수정에서 다시 저장해 주세요.':'은하수에서 삭제했지만 이 기기의 다이어리 기록은 지우지 못했어요. 다이어리에서 삭제해 주세요.');
+   notice(letter?'밤하늘에 편지를 저장했지만 이 기기의 다이어리에 담지 못했어요. 저장 공간을 확인한 뒤 편지 수정에서 다시 저장해 주세요.':'밤하늘에서 삭제했지만 이 기기의 다이어리 기록은 지우지 못했어요. 다이어리에서 삭제해 주세요.');
   }
  }
  function open(dialog){lastFocus=document.activeElement;dialog.showModal();}
@@ -78,7 +78,7 @@
  function close(dialog){if(!saving(dialog))dialog.close();}
  for(const dialog of root.querySelectorAll('dialog'))dialog.addEventListener('cancel',e=>{if(saving(dialog))e.preventDefault();});
  root.querySelectorAll('dialog').forEach(dialog=>{dialog.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>close(dialog)));dialog.addEventListener('close',()=>{if(lastFocus&&lastFocus.isConnected)lastFocus.focus();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close(dialog);}});});
- function read(id){current=all().find(x=>x.id===id);if(!current)return;$('glLetterTitle').textContent='To. '+current.recipient;$('glLetterBody').textContent=current.body;$('glAuthor').textContent='From. '+current.nickname;$('glDate').textContent=current.date.replaceAll('-','. ');$('glDate').dateTime=current.date;$('glLetterKind').textContent=current.sample?'SAMPLE LETTER · 예시 편지':shared?'LETTER · 팬이 남긴 별':'MY LITTLE STAR · 나의 별';$('glLetterNote').textContent=current.sample?'화면을 살펴보기 위해 만든 예시 편지입니다.':shared?'작성할 때 정한 비밀번호로 수정하거나 삭제할 수 있어요.':'이 브라우저에만 남아 있는 나의 테스트 편지입니다.';const protectedLetter=!current.sample&&(shared||validLock(current.lock));$('glEdit').hidden=$('glDelete').hidden=!protectedLetter;
+ function read(id){current=all().find(x=>x.id===id);if(!current)return;$('glLetterTitle').textContent='To. '+current.recipient;$('glLetterBody').textContent=current.body;$('glAuthor').textContent='From. '+current.nickname;$('glDate').textContent=current.date.replaceAll('-','. ');$('glDate').dateTime=current.date;$('glLetterKind').textContent=current.sample?'SAMPLE LETTER · 예시 편지':shared?'LETTER · 팬이 남긴 별':'MY LITTLE STAR · 나의 별';$('glLetterNote').textContent=current.sample?'화면을 살펴보기 위해 만든 예시 편지예요.':shared?'작성할 때 정한 비밀번호로 수정하거나 삭제할 수 있어요.':'이 브라우저에만 남아 있는 나의 테스트 편지입니다.';const protectedLetter=!current.sample&&(shared||validLock(current.lock));$('glEdit').hidden=$('glDelete').hidden=!protectedLetter;
  if(!current.sample&&!protectedLetter)$('glLetterNote').textContent='비밀번호 기능을 넣기 전에 쓴 편지라 읽기만 가능해요.';if(!$('glLetter').open)open($('glLetter'));}
  let skyEntries=[], activeHighlight=null, lastBand=-1;
  const skyCaption=root.querySelector('.gl-sky-caption');
@@ -108,7 +108,7 @@
   lastBand=band;
   const stars=$('glStars'),fragment=document.createDocumentFragment();
   stars.classList.toggle('gl-dense',dense);
-  skyCaption.textContent=band?'별무리를 누르면 가까이 모인 편지들이 펼쳐져요.':'작은 빛 하나에도 씨야를 향한 진심이 담겨있어요.';
+  skyCaption.textContent=band?'별무리를 누르면 가까이 모인 편지들이 펼쳐져요.':'작은 빛 하나에도 씨야를 향한 진심이 담겨 있어요.';
   const cloud=$('glLetterCloud');
   cloud.hidden=!band;
   const rect=$('glSky').getBoundingClientRect(),ratio=Math.min(devicePixelRatio||1,2);
@@ -198,7 +198,7 @@
  function persist(next){const old=mine;mine=next;if(save())return true;mine=old;return false;}
  const form=$('glForm'),removeForm=$('glRemoveForm'),editor=starEditor(form);let editing=null,removing=null;
  let draftId,draftPlace,writeRequest,deleteRequest;
- function compose(letter=null){draftId=letter?.id||newLetterId();writeRequest=crypto.randomUUID();editing=letter;form.reset();form.elements.body.setCustomValidity('');$('glError').textContent='';$('glWriteTitle').textContent=letter?'별에 담은 마음 고치기':'당신의 마음을 별로 남겨요.';
+ function compose(letter=null){draftId=letter?.id||newLetterId();writeRequest=crypto.randomUUID();editing=letter;form.reset();form.elements.body.setCustomValidity('');$('glError').textContent='';$('glWriteTitle').textContent=letter?'편지 수정':'당신의 마음을 별로 남겨요.';
   $('glSubmit').textContent=letter?'비밀번호 확인 후 수정':'밤하늘에 내 별 띄우기';form.elements.password.autocomplete=letter?'current-password':'new-password';
   if(letter){form.elements.recipient.value=letter.recipient;form.elements.nickname.value=letter.nickname;form.elements.body.value=letter.body;}
   // Keep one coordinate for this draft, including retries and edits.
@@ -237,7 +237,7 @@
   try{if(shared){
     const proof=await verifier(removeForm.elements.password.value,target.id.replaceAll('-',''));
     await service.change({action:'delete',id:target.id,requestId:deleteRequest,revision:target.revision,proof});
-    applyShared(target.id,null);$('glRemove').close();render();notice('공유 은하수에서 편지를 삭제했어요.');await updateDiary(target.id,null);return;
+    applyShared(target.id,null);$('glRemove').close();render();notice('밤하늘에서 편지를 삭제했어요.');await updateDiary(target.id,null);return;
    }
    if(!await accepts(target,removeForm.elements.password.value)){$('glRemoveError').textContent='편지 비밀번호가 맞지 않아요.';return;}if(!$('glRemove').open||target!==removing)return;
    if(!persist(mine.filter(x=>x.id!==target.id))){$('glRemoveError').textContent='삭제 내용을 저장할 수 없어요.';return;}close($('glRemove'));render();notice('편지와 별을 삭제했어요.');
@@ -279,7 +279,7 @@
    if(version!==generation)return;
    letters=next.filter(letter=>letter.id.startsWith(publicPrefix)===publicPage);connected=true;lastRead=Date.now();
    $('glCompose').disabled=false;
-   $('glConnection').textContent=letters.length?'':'아직 별이 없어요. 첫 편지를 남겨 함께 보는 은하수를 시작해 주세요.';
+   $('glConnection').textContent=letters.length?'':'아직 별이 없어요. 첫 편지를 남겨 함께 보는 밤하늘을 시작해 주세요.';
    render();
    $('glSkyStatus').hidden=true;
    if($('glFind').open)search();
@@ -298,5 +298,5 @@
   document.addEventListener('visibilitychange',whenVisible);window.addEventListener('focus',whenVisible);
   setInterval(whenVisible,60000);refresh();
  }
- let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{if(view==='sky')camera.reset();render();},150);});render();if(!shared&&!storageOK)notice('브라우저 저장 공간을 읽지 못했어요. 새 편지를 저장할 때 다시 확인합니다.');
+ let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{if(view==='sky')camera.reset();render();},150);});render();if(!shared&&!storageOK)notice('브라우저 저장 공간을 읽지 못했어요. 새 편지를 저장할 때 다시 확인해요.');
 })();

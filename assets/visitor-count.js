@@ -32,7 +32,7 @@
       const stamp = new Date(data.updatedAt);
       const time = stamp.toLocaleString('ko-KR', {timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
       const stale = now-stamp.getTime()>2*3600000 || !current;
-      detail = `${failed?'연결 실패 · ':stale?'갱신 지연 · ':''}${time} 가져온 수치. Google 집계 지연으로 나중에 보정될 수 있습니다.${data.limited?' Google 집계 제한 있음.':''}`;
+      detail = `${failed?'연결 실패 · ':stale?'갱신 지연 · ':''}${time} 가져온 수치. Google 집계 지연으로 나중에 보정될 수 있어요.${data.limited?' Google 집계 제한 있음.':''}`;
     }
     count.parentElement.setAttribute('title', detail);
   }

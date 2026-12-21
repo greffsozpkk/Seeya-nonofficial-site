@@ -275,7 +275,7 @@ async function loadPreview(){
  selected=null;$('Title').textContent='선택한 알림을 확인하고 있어요.';$('Body').textContent='';$('PreviewNote').textContent='';
  const r=await fetch(API+'config?types='+types(),{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('알림 서버에 연결하지 못했어요. 잠시 뒤 다시 확인해 주세요.');config=await r.json();
  selected=config.previews.find(p=>p.key==='today'&&p.payload)||config.previews.find(p=>p.payload);
- $('Title').textContent=selected?.payload?.title||'선택한 종류에 해당하는 오늘 일정이 없어요.';$('Body').textContent=selected?.payload?.body||'';$('PreviewNote').textContent=selected?.key==='today'?'선택한 종류에 해당하는 오늘 일정과 기념일입니다.':selected?'오늘은 선택한 알림이 없어 '+selected.date+'의 실제 일정을 예시로 보여드려요.':'선택한 종류에 해당하는 내용이 없는 날에는 알림을 보내지 않아요.';$('Link').href=selected?.payload?.url||'/calendar/';
+ $('Title').textContent=selected?.payload?.title||'선택한 종류에 해당하는 오늘 일정이 없어요.';$('Body').textContent=selected?.payload?.body||'';$('PreviewNote').textContent=selected?.key==='today'?'선택한 종류에 해당하는 오늘 일정과 기념일이에요.':selected?'오늘은 선택한 알림이 없어 '+selected.date+'의 실제 일정을 예시로 보여드려요.':'선택한 종류에 해당하는 내용이 없는 날에는 알림을 보내지 않아요.';$('Link').href=selected?.payload?.url||'/calendar/';
 
 }
 async function refresh(){
@@ -304,7 +304,7 @@ function preference(toggle){
  });
 }
 $('Time').onchange=()=>preference(false);$('Daily').onchange=()=>preference(true);$('Types').onchange=()=>preference(false);
-$('Test').onclick=()=>action(async()=>{await api('test',{kind:'preview',ticket:selected.ticket});say('약 15초 뒤 위 미리보기 내용으로 발송합니다. 화면을 닫거나 잠가보세요.');});
+$('Test').onclick=()=>action(async()=>{await api('test',{kind:'preview',ticket:selected.ticket});say('약 15초 뒤 위 미리보기 내용으로 보내요. 화면을 닫거나 잠가보세요.');});
 $('Refresh').onclick=()=>action(refresh);window.addEventListener('pageshow',()=>{if(config&&!busy)action(refresh);});action(refresh);
 
 }};const cache={};function __require(id){if(cache[id])return cache[id].exports;const m=cache[id]={exports:{}};modules[id](m,m.exports,__require);return m.exports;}__require("src/renewal/extra-client.js");})();
