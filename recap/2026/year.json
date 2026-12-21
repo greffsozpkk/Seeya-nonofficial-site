@@ -1,0 +1,96 @@
+{
+  "until": "2026-12-20",
+  "yearEnd": "2026-12-31",
+  "counts": [
+    14,
+    12,
+    20,
+    23,
+    30,
+    32,
+    22,
+    35,
+    68,
+    59,
+    36,
+    69
+  ],
+  "total": 420,
+  "reunion": 295,
+  "debut": 7600,
+  "tv": 24,
+  "radio": 61,
+  "top": [
+    {
+      "name": "Stay",
+      "album": "First, Again",
+      "count": 27
+    },
+    {
+      "name": "사랑의 인사",
+      "album": "Lovely Sweet Heart",
+      "count": 23
+    },
+    {
+      "name": "미친 사랑의 노래",
+      "album": "투명인간 최장수 (KBS 수목드라마)",
+      "count": 20
+    },
+    {
+      "name": "결혼할까요",
+      "album": "Lovely Sweet Heart",
+      "count": 13
+    },
+    {
+      "name": "봄처럼 그댄",
+      "album": "First, Again",
+      "count": 12
+    }
+  ],
+  "stops": [
+    {
+      "date": "2026-08-29",
+      "city": "서울",
+      "tickets": 3039
+    },
+    {
+      "date": "2026-08-30",
+      "city": "서울",
+      "tickets": 2647
+    },
+    {
+      "date": "2026-09-05",
+      "city": "부산",
+      "tickets": 2312
+    },
+    {
+      "date": "2026-09-12",
+      "city": "대구",
+      "tickets": 2559
+    },
+    {
+      "date": "2026-10-04",
+      "city": "고양",
+      "tickets": 1290
+    },
+    {
+      "date": "2026-10-10",
+      "city": "청주",
+      "tickets": 1907
+    },
+    {
+      "date": "2026-10-17",
+      "city": "수원",
+      "tickets": 2071
+    },
+    {
+      "date": "2026-10-31",
+      "city": "인천",
+      "tickets": 2267
+    }
+  ],
+  "tickets": 18092,
+  "cities": 7,
+  "releases": 10,
+  "group": 2
+}

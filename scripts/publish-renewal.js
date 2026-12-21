@@ -80,4 +80,5 @@ let sitemap=read('sitemap.xml');for(const p of publicFiles){const url='https://s
 console.log(`Published renewal: ${publicFiles.length} pages, ${assets.size} assets, 6 original game runtimes; public storage and data retained.`);
 // Metadata must be present in the GitHub Pages response, even for non-JS crawlers.
 require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'share/build.js')],{stdio:'inherit'});
+require('./publish-recap')();
 require('./prepare-pages-assets').prepare();

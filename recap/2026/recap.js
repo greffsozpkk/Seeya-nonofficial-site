@@ -1,0 +1,185 @@
+'use strict';
+const $=s=>document.querySelector(s);
+const scene=$('#scene'), dialog=$('dialog');
+const slugs=['cover','reunion','releases','album','stage','songs','tour','members','months','card'];
+const titles=['프롤로그','다시 만난 씨야','올해 나온 노래','First, Again','올해의 무대','가장 많이 부른 노래','THE FAN','세 사람의 시간','월별 리캡','나의 한 장'];
+const art={room:'group-room',red:'group-02',black:'group-01',blue:'blue',tour:'tour',album:'cover'};
+for(const [key,val] of Object.entries(art)){
+ art[key]=key==='blue'?'/images/gallery/2026-still-here-still-us.jpg':key==='tour'?'/images/music/the-fan-official-poster.jpg':
+ '/images/gallery/2026-first-again-'+val+(key==='album'?'.webp':'.jpg');
+}
+const pad=n=>String(n).padStart(2,'0');
+const fmt=n=>n.toLocaleString('ko-KR');
+const thumb=path=>'./media/'+path.split('/').pop().replace(/\.\w+$/,'.webp');
+const yt=id=>'https://www.youtube.com/watch?v='+id;
+const link=(url,label,cls='pill')=>`<a class="${cls}" href="${url}"${url.startsWith('https:')?' target="_blank" rel="noopener"':''}>${label}</a>`;
+const record=(id,text,cls)=>link('/archive/record/'+id+'/',text,cls);
+const row=(date,title,id)=>record(id,`<time>${date}</time><strong>${title}</strong> ›`,'record');
+const video=id=>`<span class="video"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt=""><i>▶</i></span>`;
+const head=(tag,title,sub='')=>`<div class="tag">${tag}</div><h1 tabindex="-1">${title}</h1>${sub?'<p>'+sub+'</p>':''}`;
+const covers=JSON.parse($('#covers').textContent);
+let data,y,index=0,month=3,picked='room',picture,startPoint;
+function selection(){
+ const m=data.months[month-1],mm=pad(month);
+ const to=month===12?y.until:'2026-'+mm+'-'+new Date(2026,month,0).getDate();
+ const name=new Date(2026,month-1,1).toLocaleString('en-US',{month:'long'});
+ return `<div class="tag">${name}</div><h2>${m.title}</h2><p>${m.story.split(/(?<=\.)\s+/).slice(0,2).join(' ')}</p>
+ <div class="actions">${link('./monthly/#'+mm,`▶ ${month}월 영상 ${m.videos.length}편`,'pill primary')}
+ ${link('/archive/?from=2026-'+mm+'-01&amp;to='+to,'기록 '+y.counts[month-1]+'건 ›','')}</div>`;
+}
+function pages(){
+ const basis=`<small class="basis">${y.until.replaceAll('-','.')} 기준</small>`;
+ const cities=new Map();
+ for(const stop of y.stops)cities.set(stop.city,[...(cities.get(stop.city)||[]),stop.date.slice(5).replace('-','.')]);
+ return {
+ cover:()=>`<img class="hero" src="${art.room}" alt=""><div class="panel">
+ ${head('SEEYA · 20TH ANNIVERSARY','2026 씨야 리캡','데뷔 20주년, 다시 모인 씨야의 한 해')}
+ <div class="numbers"><div>다시 함께<b>${fmt(y.reunion)}<small>일째</small></b></div><div>데뷔<b>${fmt(y.debut)}<small>일째</small></b></div></div>
+ <div class="row"><small>${y.yearEnd.replaceAll('-','.')} 기준</small><small>옆으로 넘겨 보세요 ›</small></div></div>`,
+ reunion:()=>`${head('MARCH · THE REUNION','15년 만에, <br>다시 씨야')}
+ <div class="photo"><img src="${art.blue}" alt=""><span>STILL HERE, STILL US</span></div>
+ ${row('03.12','완전체 재결합 발표','20260312-reunion-announced')}
+ ${row('03.30','「그럼에도, 우린」 발매','20260330-nevertheless-we')}
+ ${row('03.30','첫 팬미팅 RE:BLOOM','20260330-rebloom-fanmeeting')}
+ <div class="actions">${link(yt('dmsw-tEenZ0'),'▶ 뮤직비디오','pill primary')}${link(yt('QKNH-IrU78U'),'그래도 좋아 직캠 ›','')}</div>`,
+ releases:()=>`${head('NEW RELEASES','올해 나온 노래',`정규 4집과 싱글 ${y.releases-1}장이 나왔어요.`)}
+ ${data.releases.map(r=>record(r.id,`<span class="cover">${covers[r.title]?`<img loading="lazy" src="${covers[r.title]}" alt="">`:''}</span><strong>${r.title}<small>${r.date.slice(5).replace('-','.')} · ${r.kind}</small></strong><small class="${r.artist==='씨야'?'group':''}">${r.artist}</small>`,'release')).join('')}
+ <small class="end">씨야 ${y.group}장, 솔로 ${y.releases-y.group}장이에요.</small>${basis}`,
+ album:()=>`${head('4TH ALBUM · 2026.05.14','First, Again','15년 만의 정규앨범 · 11곡')}
+ <div class="album"><img src="${thumb(art.album)}" alt=""><div><small>타이틀곡</small><strong>Stay · 봄처럼 그댄</strong><small>선공개곡</small><strong>그럼에도, 우린</strong></div></div>
+ ${link(yt('I1zhkwIuZ0A'),video('I1zhkwIuZ0A')+'<div class="row"><strong>Stay 공식 뮤직비디오</strong><small>YouTube ↗</small></div>','mv')}
+ <div class="actions">${record('20260514-first-again','앨범 기록')}${link('/archive/magazine/first-again/','4집 매거진')}</div>`,
+ stage:()=>`${head('LIVE · MAY — NOVEMBER','다시 보고 싶은 <br>올해의 무대')}
+ ${[['0w_viJPsbOk','사랑의 인사','05.29 · 더 시즌즈'],['DzVxR_ALqV0','Stay','06.18 · 엠카운트다운'],['X6AllgM6ix4','사랑하고 싶어','11.14 · 불후의 명곡']].map(([id,title,date])=>link(yt(id),video(id)+`<strong>${title}<small>${date}</small></strong>›`,'live')).join('')}
+ <div class="numbers"><div>음악·예능 방송<b>${y.tv}<small>회</small></b></div><div>라디오<b>${y.radio}<small>회</small></b></div></div>
+ ${row('08.27','리스너 초이스상<small>K-WORLD DREAM AWARDS</small>','20260827-kwda-listener-choice')}
+ <small class="end">방송과 라디오 횟수에는 멤버 개인 출연도 포함돼요.</small>${basis}`,
+ songs:()=>`${head('ON STAGE','무대에서 가장 <br>많이 부른 노래')}
+ ${y.top.map((s,i)=>i?`<div class="rank">${i+1}<strong>${s.name}</strong><b>${s.count}건</b><span><i style="width:${s.count/y.top[0].count*100}%"></i></span></div>`:
+ `<div class="winner">1 ${s.name==='Stay'?link(yt('I1zhkwIuZ0A'),video('I1zhkwIuZ0A'),''):''}<strong>${s.name}<small>${s.album}</small></strong><b>${s.count}건</b></div>`).join('')}
+ <small>곡별 무대에 연결된 기록 기준이에요. 한 무대의 여러 영상은 한 번만 세요.</small>${basis}
+ <div class="actions">${link('/music/stages/','곡별 무대 보기 ›')}</div>`,
+ tour:()=>`<img class="hero" src="${art.tour}" alt=""><div class="panel">
+ ${head('20TH ANNIVERSARY TOUR','THE FAN',`${y.cities}개 도시, ${y.stops.length}회 공연`)}
+ <div class="cities">${[...cities].map(([name,dates])=>`<div class="row"><strong>${name}</strong><time>${dates.join(' · ')}</time></div>`).join('')}</div>
+ <small>확정 예매</small><b class="big">${fmt(y.tickets)}<small>건</small></b>
+ <small>회차별 예매 합계로, 실제 입장 인원과 다를 수 있어요.</small>${basis}
+ <div class="actions">${link(yt('Sqfu6BzSj-k'),'▶ 투어 VCR','pill primary')}${link('/archive/concerts/the-fan-2026/','공연 기록')}</div></div>`,
+ members:()=>`${head('THREE VOICES','세 사람의 시간')}
+ ${data.members.map(m=>`<div class="member"><img src="${thumb(m.image)}" alt=""><div><div class="row"><h2>${m.name}</h2><span class="tag">${m.english}</span></div>
+ ${m.scenes.map(([date,title,id,vid])=>`<div class="scene-row">${record(id,`<time>${date}</time> ${title}`,'')}${vid?link(yt(vid),`<span aria-label="${title} YouTube에서 열기">▶</span>`,'watch'):''}</div>`).join('')}</div></div>`).join('')}
+ <small class="end">멤버별로 올해의 장면을 2개씩 골랐어요. 누르면 기록이나 영상으로 이동해요.</small>`,
+ months:()=>`${head('JAN — DEC','월별 리캡','달을 고르면 그달의 영상과 사진을 볼 수 있어요.')}
+ <div class="tiles">${data.months.map((m,i)=>{const v=m.videos[m.lead];return `<button data-month="${i+1}" aria-pressed="${month===i+1}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.video}/hq${v.frame||'default'}.jpg"><span>${i+1}월</span></button>`}).join('')}</div>
+ <section id="selected" aria-live="polite">${selection()}${basis}</section>`,
+ card:()=>`${head('ENCORE','내가 고른 올해의 한 장')}<canvas width="1080" height="1350"></canvas>
+ <div class="picks">${Object.entries(data.memories).map(([k,[,,song]])=>`<button data-pick="${k}" aria-pressed="${picked===k}">${song}</button>`).join('')}</div>
+ <small id="notice" role="status"></small>${basis}<button id="download" class="primary" disabled>이미지 저장</button><button id="restart">처음부터 다시 보기</button>`
+ };
+}
+async function drawCard(){
+ const canvas=$('canvas'), chosen=picked, notice=$('#notice'), save=$('#download');
+ save.disabled=true;
+ notice.textContent='';
+ const img=new Image();
+ img.src=art[chosen];
+ try{
+  await Promise.all([img.decode(),document.fonts.load('48px "Noto Sans KR"',data.memories[chosen].join('')+'발매건공연회기록'),document.fonts.load('800 86px "Noto Sans KR"',data.memories[chosen][2]),document.fonts.load('56px Outfit','SEEYA 0123456789')]);
+  if(canvas!==$('canvas') || chosen!==picked)return;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle='#ffffff';ctx.fillRect(0,0,1080,1350);
+  const [title,when,song]=data.memories[chosen];
+  const ink='#2a2025', red='#8c4462';
+  const text=(str,x,y,font,color=ink,align='left')=>{
+   ctx.fillStyle=color;ctx.textAlign=align;ctx.font=font;ctx.fillText(str,x,y,942);
+  };
+  text('SEEYA',62,104,'66px Outfit, sans-serif');
+  text('2026   /   20th Anniversary',1018,96,'38px Outfit, sans-serif',red,'right');
+  ctx.fillStyle=red;ctx.fillRect(62,138,956,4);
+  const ratio=Math.min(952/img.width,700/img.height);
+  const w=img.width*ratio,h=img.height*ratio;
+  ctx.drawImage(img,540-w/2,512-h/2,w,h);
+  text(when,540,934,'42px Outfit, sans-serif',red,'center');
+  text(song,540,1040,'800 86px "Noto Sans KR", sans-serif',ink,'center');
+  text(title,540,1126,'48px "Noto Sans KR", sans-serif',red,'center');
+  ctx.fillStyle=red;ctx.fillRect(62,1203,956,4);
+  text(`발매 ${y.releases}건 · 공연 ${y.stops.length}회 · 기록 ${fmt(y.total)}건`,62,1290,'32px "Noto Sans KR", sans-serif',red);
+  text('seeya-fanpage.com',1018,1282,'35px Outfit, sans-serif',ink,'right');
+  canvas.setAttribute('aria-label',title+' · '+song);
+  picture=canvas.toDataURL('image/png');
+  save.disabled=false;
+ }catch{notice.textContent='카드를 그리지 못했어요. 다른 장면을 선택해 주세요.'}
+}
+scene.addEventListener('touchstart',e=>{
+   startPoint=e.touches.length===1?e.touches[0]:null;
+ },{passive:true});
+ scene.addEventListener('touchend',e=>{
+  if(!startPoint||dialog.open||window.visualViewport?.scale>1)return;
+  const end=e.changedTouches[0],dx=end.clientX-startPoint.clientX;
+  if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(end.clientY-startPoint.clientY)*1.6)go(index+(dx<0?1:-1));
+  startPoint=null;
+ },{passive:true});
+
+function go(i){
+ if(i<0||i>=slugs.length)return;
+ index=i;
+ const slug=slugs[i];
+ history.replaceState(null,'','#'+slug);
+ document.title=(i?titles[i]+' · ':'')+'2026 씨야 리캡 | 씨야 아카이브';
+ scene.className=slug+' '+([0,6,9].includes(i)?'dark':[2,4,7].includes(i)?'soft':'');
+ scene.innerHTML=`<div class="progress" aria-hidden="true">${slugs.map((_,j)=>`<i class="${j<=i?'done':''}"></i>`).join('')}</div>`+pages()[slug]();
+ $('#prev').disabled=i===0;
+ $('#next').disabled=i===slugs.length-1;
+ $('#counter').innerHTML=`${i+1} / ${slugs.length}<span> · ${titles[i]}</span>`;
+ scene.scrollTop=0;
+ $('h1').focus({preventScroll:true});
+ if(slug==='card')drawCard();
+}
+function fromHash(){
+ go(Math.max(0,slugs.indexOf(location.hash==='#year'?'months':location.hash.slice(1))));
+}
+try{ document.documentElement.classList.toggle('sa-large-type',localStorage.getItem('seeya-renewal-font-size')==='large'); }catch{}
+document.addEventListener('error',e=>{
+ const img=e.target;
+ if(img instanceof HTMLImageElement){
+  if(img.src.includes('i.ytimg.com')&&!img.src.endsWith('/hqdefault.jpg'))img.src=img.src.replace(/\/[^/]+$/,'/hqdefault.jpg');
+  else img.hidden=true;
+ }
+},true);
+Promise.all(['months','year'].map(key=>fetch('./'+key+'.json').then(res=>res.json()))).then(values=>{
+ [data,y]=values;
+ $('#contents').onclick=()=>dialog.showModal();
+ $('#dismiss').onclick=()=>dialog.close();
+ $('nav').innerHTML=titles.map((t,i)=>`<button data-go="${i}">${pad(i+1)}　${t}</button>`).join('');
+ $('nav').onclick=e=>{
+  if(e.target.dataset.go!=null){dialog.close();go(+e.target.dataset.go)}
+ };
+ $('#prev').onclick=()=>go(index-1);
+ $('#next').onclick=()=>go(index+1);
+ scene.onclick=e=>{
+  const button=e.target.closest('button');
+  if(!button)return;
+  if(button.dataset.month){
+   month=Number(button.dataset.month);
+   for(const el of scene.querySelectorAll('[data-month]'))el.setAttribute('aria-pressed',el===button);
+   $('#selected').innerHTML=selection()+$('.basis').outerHTML;
+  }
+  if(button.dataset.pick){
+   picked=button.dataset.pick;
+   for(const el of scene.querySelectorAll('[data-pick]'))el.setAttribute('aria-pressed',el===button);
+   drawCard();
+  }
+  if(button.id==='restart')go(0);
+  if(button.id==='download'){
+   const a=document.createElement('a');
+   a.href=picture;a.download='seeya-2026-'+picked+'.png';a.click();
+  }
+ };
+ window.addEventListener('keydown',e=>{
+  if(dialog.open||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(e.key==='ArrowRight')go(index+1);
+  if(e.key==='ArrowLeft')go(index-1);
+ });
+ window.addEventListener('hashchange',fromHash);
+ fromHash();
+}).catch(err=>{console.error(err);scene.textContent='월별 기록을 불러오지 못했어요. 잠시 후 새로고침해 주세요.'});
