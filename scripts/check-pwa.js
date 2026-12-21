@@ -71,7 +71,7 @@ async function check(){
  await t.clicks.click();assert(t.button.hidden);assert(t.status.textContent.includes('나중에'));assert.equal(prompted,1);
  await t.clicks.click();assert.equal(prompted,1,'Consumed prompt must not be reused');
  t.handlers.beforeinstallprompt(event('accepted'));await t.clicks.click();assert(t.status.textContent.includes('설치 요청'));
- t.handlers.appinstalled();assert(t.button.hidden);assert(t.status.textContent.includes('추가되었습니다'));
+ t.handlers.appinstalled();assert(t.button.hidden);assert(t.status.textContent.includes('추가했어요'));
  for(const config of [{standalone:true},{ios:true}]){t=setup(config);assert(t.button.hidden);const before=prevented;t.handlers.beforeinstallprompt(event('accepted'));assert.equal(prevented,before);}
  t=setup({guide:false});const before=prevented;t.handlers.beforeinstallprompt(event('accepted'));assert.equal(prevented,before,'Keep browser promotion on pages without install button');
  t=setup();t.handlers.beforeinstallprompt({preventDefault(){},async prompt(){throw Error('unavailable');}});await t.clicks.click();assert(t.button.hidden);assert(!t.button.disabled);assert(t.status.textContent.includes('브라우저'));
