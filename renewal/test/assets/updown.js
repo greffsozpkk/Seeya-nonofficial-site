@@ -13,7 +13,7 @@ try{const saved=JSON.parse(localStorage.getItem(KEY)||'{}');for(const k of Objec
 function saveBest(){if(game.score>(best[mode]||0)){best[mode]=game.score;try{localStorage.setItem(KEY,JSON.stringify(best));}catch(_){storageOK=false;}}}
 function pool(){return G.poolFor(data.videos,mode);}
 function expired(){return Date.now()>Date.parse(data.expiresAt);}
-function stamp(){return `${data.offline?'<p class="ud-warning" role="status">최신 목록을 가져오지 못해 저장된 조회수로 진행합니다.</p>':''}<p class="ud-stamp">조회수 확인 ${E(date(data.snapshotAt))} KST · 한 판 동안 같은 기준으로 비교해요.</p>`;}
+function stamp(){return `${data.offline?'<p class="ud-warning" role="status">최신 목록을 가져오지 못해 저장된 조회수로 진행해요.</p>':''}<p class="ud-stamp">조회수 확인 ${E(date(data.snapshotAt))} KST · 한 판 동안 같은 기준으로 비교해요.</p>`;}
 function render(html,focus){app.innerHTML=html;app.setAttribute('aria-busy','false');if(focus){const el=app.querySelector(focus);if(el)el.focus({preventScroll:true});}app.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.hidden=true;img.parentElement.classList.add('ud-no-image');},{once:true}));}
 function thumb(v){return `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`;}
 function welcome(){
@@ -21,7 +21,7 @@ function welcome(){
  const featured=data.videos.filter(v=>v.category==='music').slice(0,3);
  render(`<header class="ud-heading"><p class="eye">SEEYA · UP & DOWN</p><h1>씨야 조회수 업다운</h1><p>어느 영상이 더 많이 재생됐을까요?<br>익숙한 노래도, 의외의 무대도. 나의 감으로 골라보세요.</p></header>
  <div class="ud-welcome"><div class="ud-art" aria-hidden="true"><div class="ud-art-label">MORE <span>OR</span> LESS</div><div class="ud-filmstrip">${featured.map(v=>`<figure><img src="${thumb(v)}" alt=""><figcaption>${E(v.title)}</figcaption></figure>`).join('')}</div><p>얼마나 많이 봤을까,<br><strong>얼마나 오래 기억할까.</strong></p></div>
- <div class="ud-start"><span class="ud-pill">조회수로 만나는 씨야</span><h2>나의 감은 몇 번까지<br>맞을까요?</h2><p>비교 영상의 조회수가 기준보다 많은지, 적은지 골라주세요.<br>맞히면 다음 영상으로 이어집니다.</p><fieldset><legend>영상 범위</legend><div class="ud-modes">${choices}</div></fieldset><div class="ud-best">이 범위의 내 최고 기록 <strong>${best[mode]||0} 연속 정답</strong></div><button class="ud-primary ud-start-button" data-action="start" ${expired()?'disabled':''}>${expired()?'조회수 갱신이 필요해요':'도전 시작하기'}</button><p class="ud-small">매번 새로운 순서 · 새 후보는 중복 없이 등장<br>조회수가 같으면 어느 쪽을 골라도 정답이에요.</p></div></div>${stamp()}${expired()?'<p class="ud-warning" role="status">확인한 지 30일이 지난 데이터입니다. 새 조회수로 갱신한 뒤 플레이할 수 있어요.</p>':''}${!storageOK?'<p class="ud-warning">브라우저 저장소를 사용할 수 없어 최고 기록은 이번 접속 동안만 유지됩니다.</p>':''}<details class="ud-diary"><summary>다이어리 자동 저장</summary><div data-ud-diary></div></details>`);
+ <div class="ud-start"><span class="ud-pill">조회수로 보는 씨야</span><h2>나의 감은 몇 번까지<br>맞을까요?</h2><p>비교 영상의 조회수가 기준보다 많은지, 적은지 골라주세요.<br>맞히면 다음 영상으로 이어져요.</p><fieldset><legend>영상 범위</legend><div class="ud-modes">${choices}</div></fieldset><div class="ud-best">이 범위의 내 최고 기록 <strong>${best[mode]||0} 연속 정답</strong></div><button class="ud-primary ud-start-button" data-action="start" ${expired()?'disabled':''}>${expired()?'조회수 갱신이 필요해요':'도전 시작하기'}</button><p class="ud-small">매번 새로운 순서 · 새 후보는 중복 없이 등장<br>조회수가 같으면 어느 쪽을 골라도 정답이에요.</p></div></div>${stamp()}${expired()?'<p class="ud-warning" role="status">확인한 지 30일이 지난 데이터예요. 새 조회수로 갱신한 뒤 플레이할 수 있어요.</p>':''}${!storageOK?'<p class="ud-warning">브라우저 저장소를 사용할 수 없어 최고 기록은 이번 접속 동안만 유지돼요.</p>':''}<details class="ud-diary"><summary>다이어리 자동 저장</summary><div data-ud-diary></div></details>`);
  Passport.mount(app.querySelector('[data-ud-diary]'),null,{game:'updown',mode});
 }
 function playVideo(button){
@@ -65,7 +65,7 @@ function round(focus){
 function titleForScore(){return game.score>=20?'조회수 감별사':game.score>=10?'무대 탐정':game.score>=5?'씨야 감각 충전 완료':'다음엔 더 멀리!';}
 function result(){
  saveBest();const complete=game.score===game.deck.length-1;
- render(`<section class="ud-result"><p class="eye">SEEYA · UP & DOWN</p><h1 tabindex="-1">${complete?'모든 영상을 맞혔어요!':titleForScore()}</h1><p class="ud-result-caption">나의 연속 정답 기록</p><div class="ud-result-score">${game.score}<span>개</span></div><p>${G.MODES[mode]} · 내 최고 기록 ${best[mode]||0}개</p><div class="ud-actions"><button class="ud-primary" data-action="start">다시 도전하기</button><button data-action="export">결과 이미지 저장</button><button data-action="home">영상 범위 바꾸기</button></div><div data-ud-diary></div>${!storageOK?'<p class="ud-warning">최고 기록을 브라우저에 저장하지 못했어요. 결과 이미지로 남겨 주세요.</p>':''}<details><summary>이번에 만난 영상 ${game.history.length}쌍</summary><ol class="ud-history">${game.history.map(h=>{const a=data.videos.find(v=>v.youtubeId===h.left),b=data.videos.find(v=>v.youtubeId===h.right);return `<li><span class="${h.correct?'ud-correct':'ud-wrong'}">${h.correct?'정답':'오답'}</span><div><a href="https://www.youtube.com/watch?v=${a.youtubeId}" target="_blank" rel="noopener noreferrer">${E(a.videoTitle)}</a><small>${E(a.channel)} · ${number(a.viewCount)}회</small><span class="ud-history-vs">VS</span><a href="https://www.youtube.com/watch?v=${b.youtubeId}" target="_blank" rel="noopener noreferrer">${E(b.videoTitle)}</a><small>${E(b.channel)} · ${number(b.viewCount)}회</small></div></li>`;}).join('')}</ol></details>${stamp()}</section>`,'h1');
+ render(`<section class="ud-result"><p class="eye">SEEYA · UP & DOWN</p><h1 tabindex="-1">${complete?'모든 영상을 맞혔어요!':titleForScore()}</h1><p class="ud-result-caption">나의 연속 정답 기록</p><div class="ud-result-score">${game.score}<span>개</span></div><p>${G.MODES[mode]} · 내 최고 기록 ${best[mode]||0}개</p><div class="ud-actions"><button class="ud-primary" data-action="start">다시 도전하기</button><button data-action="export">결과 이미지 저장</button><button data-action="home">영상 범위 바꾸기</button></div><div data-ud-diary></div>${!storageOK?'<p class="ud-warning">최고 기록을 브라우저에 저장하지 못했어요. 결과 이미지로 남겨 주세요.</p>':''}<details><summary>이번에 비교한 영상 ${game.history.length}쌍</summary><ol class="ud-history">${game.history.map(h=>{const a=data.videos.find(v=>v.youtubeId===h.left),b=data.videos.find(v=>v.youtubeId===h.right);return `<li><span class="${h.correct?'ud-correct':'ud-wrong'}">${h.correct?'정답':'오답'}</span><div><a href="https://www.youtube.com/watch?v=${a.youtubeId}" target="_blank" rel="noopener noreferrer">${E(a.videoTitle)}</a><small>${E(a.channel)} · ${number(a.viewCount)}회</small><span class="ud-history-vs">VS</span><a href="https://www.youtube.com/watch?v=${b.youtubeId}" target="_blank" rel="noopener noreferrer">${E(b.videoTitle)}</a><small>${E(b.channel)} · ${number(b.viewCount)}회</small></div></li>`;}).join('')}</ol></details>${stamp()}</section>`,'h1');
  const entry=G.diaryResult(game,mode);
  if(entry)Passport.mount(app.querySelector('[data-ud-diary]'),Passport.result(playId,entry.details),{manualOnly:entry.manualOnly});
 }
@@ -137,7 +137,7 @@ function poolFor(videos, mode) {
  return videos.filter(v=>validVideo(v)&&(!seen.has(v.youtubeId))&&(mode==='all'||v.category===mode)&&(seen.add(v.youtubeId),true));
 }
 function createGame(videos, random=Math.random) {
- if(videos.length<2)throw Error('비교할 영상이 두 편 이상 필요합니다.');
+ if(videos.length<2)throw Error('비교할 영상이 두 편 이상 필요해요.');
  const deck=[...videos];
  for(let i=deck.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]];}
  return {deck,index:1,score:0,phase:'question',history:[],correct:null};
@@ -180,12 +180,12 @@ function mount(host,record=null,{manualOnly=false,game='',mode=''}={}){
   if(!record||busy)return;busy=true;if(button)button.disabled=true;
   try{
    const task=()=>S.save(localStorage,record),saved=navigator.locks?await navigator.locks.request('seeya-passport-save',task):task();
-   status.textContent=saved.already?'이미 저장한 결과입니다.':'다이어리에 결과를 저장했어요.';
+   status.textContent=saved.already?'이미 저장한 결과예요.':'다이어리에 결과를 저장했어요.';
    const a=host.querySelector('a');a.href='/renewal/test/diary/#entry='+encodeURIComponent(saved.id);a.textContent='저장한 기록 보기 →';
    if(button)button.textContent='저장 완료';
   }catch(e){status.textContent='저장하지 못했어요. '+e.message;if(button)button.disabled=false;}finally{busy=false;}
  }
- check?.addEventListener('change',()=>{try{S.preference(localStorage,check.checked);status.textContent=check.checked?'완료 결과 자동 저장을 켰어요.':'앞으로의 자동 저장을 껐어요. 기존 기록은 유지됩니다.';if(check.checked&&record)save();}catch{check.checked=false;status.textContent='설정을 저장하지 못했어요. 브라우저의 사이트 저장 허용 여부를 확인해 주세요.';}});
+ check?.addEventListener('change',()=>{try{S.preference(localStorage,check.checked);status.textContent=check.checked?'완료 결과 자동 저장을 켰어요.':'앞으로의 자동 저장을 껐어요. 기존 기록은 유지돼요.';if(check.checked&&record)save();}catch{check.checked=false;status.textContent='설정을 저장하지 못했어요. 브라우저의 사이트 저장 허용 여부를 확인해 주세요.';}});
  button?.addEventListener('click',save);
  if(record&&check?.checked)save();
 }
@@ -223,7 +223,7 @@ const MEMBERS={seeya:'씨야 완전체',gyuri:'남규리',yeonji:'김연지',bor
 const COLORS={rose:'#ac365f',violet:'#6856af',teal:'#267866',ink:'#29242d'};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
-function text(x,max=200){if(typeof x!=='string'||x.length>max)throw Error('글자 수나 입력 형식이 맞지 않습니다.');return x.trim();}
+function text(x,max=200){if(typeof x!=='string'||x.length>max)throw Error('글자 수나 입력 형식이 맞지 않아요.');return x.trim();}
 function date(value){
  if(value==='')return '';
  if(typeof value!=='string'||!/^\d{4}(-\d{2}){0,2}$/.test(value))throw Error('날짜 형식을 확인해 주세요.');
@@ -231,14 +231,14 @@ function date(value){
 }
 const precision=d=>['none','year','month','day'][d?d.split('-').length:0];
 const dateLabel=d=>d?d.split('-').map((x,i)=>Number(x)+['년','월','일'][i]).join(' '):'날짜 미상';
-function profile(p={},allowLegacy=false){if(!p||typeof p!=='object'||Array.isArray(p))throw Error('신분 카드 형식이 올바르지 않습니다.');const since=date(p.since||'');if(!allowLegacy&&beforeDebut(since))throw Error('처음 좋아한 날은 데뷔일인 2006년 3월 12일부터 입력할 수 있어요.');if(since>today().slice(0,since.length))throw Error('입덕일은 오늘 이전으로 입력해 주세요.');return {nickname:text(p.nickname||'',30),since,motto:text(p.motto||'',120),favMember:Object.hasOwn(MEMBERS,p.favMember)?p.favMember:'seeya',favSong:text(p.favSong||'',160),color:Object.hasOwn(COLORS,p.color)?p.color:'rose'};}
+function profile(p={},allowLegacy=false){if(!p||typeof p!=='object'||Array.isArray(p))throw Error('신분 카드 형식이 올바르지 않아요.');const since=date(p.since||'');if(!allowLegacy&&beforeDebut(since))throw Error('처음 좋아한 날은 데뷔일인 2006년 3월 12일부터 입력할 수 있어요.');if(since>today().slice(0,since.length))throw Error('입덕일은 오늘 이전으로 입력해 주세요.');return {nickname:text(p.nickname||'',30),since,motto:text(p.motto||'',120),favMember:Object.hasOwn(MEMBERS,p.favMember)?p.favMember:'seeya',favSong:text(p.favSong||'',160),color:Object.hasOwn(COLORS,p.color)?p.color:'rose'};}
 function entry(e){
- if(!e||typeof e!=='object'||!Object.hasOwn(KINDS,e.kind)||!['planned','done'].includes(e.status)||typeof e.entryId!=='string'||!/^[-a-zA-Z0-9]{8,80}$/.test(e.entryId))throw Error('기록 형식이 올바르지 않습니다.');
+ if(!e||typeof e!=='object'||!Object.hasOwn(KINDS,e.kind)||!['planned','done'].includes(e.status)||typeof e.entryId!=='string'||!/^[-a-zA-Z0-9]{8,80}$/.test(e.entryId))throw Error('기록 형식이 올바르지 않아요.');
  const title=text(e.title,160);if(!title)throw Error('제목을 입력해 주세요.');
- const dt=date(e.date||'');if(!Array.isArray(e.members)||e.members.length>4||e.members.some(m=>!Object.hasOwn(MEMBERS,m)))throw Error('멤버 정보가 올바르지 않습니다.');
+ const dt=date(e.date||'');if(!Array.isArray(e.members)||e.members.length>4||e.members.some(m=>!Object.hasOwn(MEMBERS,m)))throw Error('멤버 정보가 올바르지 않아요.');
  if(e.status==='done'&&dt>today().slice(0,dt.length))throw Error('미래 날짜는 예정 상태로 저장해 주세요.');
  const time=text(e.time||'',5);if(time&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(time))throw Error('시간을 확인해 주세요.');
- for(const k of ['createdAt','updatedAt'])if(typeof e[k]!=='string'||!/^\d{4}-/.test(e[k])||!Number.isFinite(Date.parse(e[k])))throw Error('기록 저장 시각이 올바르지 않습니다.');
+ for(const k of ['createdAt','updatedAt'])if(typeof e[k]!=='string'||!/^\d{4}-/.test(e[k])||!Number.isFinite(Date.parse(e[k])))throw Error('기록 저장 시각이 올바르지 않아요.');
  const snap=e.snapshot||{};
  const songs=e.songs||[],links=e.links||[];
  if(!Array.isArray(songs)||songs.length>400||songs.some(s=>typeof s!=='string'||s.length>180))throw Error('곡 목록을 확인해 주세요.');
@@ -247,8 +247,8 @@ function entry(e){
  return {entryId:e.entryId,kind:e.kind,status:e.status,title,date:dt,datePrecision:precision(dt),time,members:[...new Set(e.members)],eventId:text(e.eventId||'',160),placeId:text(e.placeId||'',160),archiveId:text(e.archiveId||'',160),songs:e.kind==='concert'?[...new Set(songs)]:[],links:checkedLinks,seat:text(e.seat||'',100),companions:text(e.companions||'',120),note:text(e.note||'',4000),...(e.kind==='goods'?{goods:G.clean(e.goods)}:{}),...(e.kind==='play'?{play:Play.clean(e.play),...(e.concertPoster?{concertPoster:Concert.clean(e.concertPoster)}:{})}:{}),snapshot:{title:text(snap.title||'',300),place:text(snap.place||'',300),address:text(snap.address||'',400)},createdAt:e.createdAt,updatedAt:e.updatedAt};
 }
 function validate(input,allowLegacyProfile=false){
- if(!input||input.schemaVersion!==1||!Array.isArray(input.entries)||input.entries.length>2000)throw Error('지원하지 않는 백업이거나 기록이 2,000건을 넘습니다.');
- const entries=input.entries.map(entry);if(new Set(entries.map(e=>e.entryId)).size!==entries.length)throw Error('파일 안에 동일한 기록 ID가 반복됩니다.');
+ if(!input||input.schemaVersion!==1||!Array.isArray(input.entries)||input.entries.length>2000)throw Error('지원하지 않는 백업이거나 기록이 2,000건을 넘어요.');
+ const entries=input.entries.map(entry);if(new Set(entries.map(e=>e.entryId)).size!==entries.length)throw Error('파일 안에 동일한 기록 ID가 반복돼요.');
  return {schemaVersion:1,profile:profile(input.profile,allowLegacyProfile),entries};
 }
 const empty=()=>({schemaVersion:1,profile:profile(),entries:[]});
@@ -257,7 +257,7 @@ function review(current,incoming){return {added:incoming.entries.filter(e=>!curr
 function merge(current,incoming,replace=false,replaceProfile=false){const rows=new Map(current.entries.map(e=>[e.entryId,e]));for(const e of incoming.entries)if(replace||!rows.has(e.entryId))rows.set(e.entryId,e);return validate({schemaVersion:1,profile:replaceProfile?incoming.profile:current.profile,entries:[...rows.values()]});}
 function completed(e,day=today()){return e.status==='done'&&(!e.date||e.date<=day.slice(0,e.date.length));}
 function summary(entries,day=today()){const done=entries.filter(e=>completed(e,day));return {concert:done.filter(e=>e.kind==='concert').length,visit:done.filter(e=>e.kind==='visit').length,event:done.filter(e=>e.kind==='event').length,story:done.filter(e=>e.kind==='story').length,goods:done.filter(e=>e.kind==='goods').length,play:done.filter(e=>e.kind==='play').length};}
-function storage(adapter){let raw=adapter.getItem(KEY),state=raw?validate(JSON.parse(raw),true):empty();return {get:()=>state,raw:()=>raw,save(next){const checked=validate(next);if(adapter.getItem(KEY)!==raw)throw Error('다른 창에서 수첩이 변경됐습니다. 입력 내용을 복사한 뒤 새로고침해 주세요.');const value=JSON.stringify(checked);adapter.setItem(KEY,value);raw=value;state=checked;return state;}};}
+function storage(adapter){let raw=adapter.getItem(KEY),state=raw?validate(JSON.parse(raw),true):empty();return {get:()=>state,raw:()=>raw,save(next){const checked=validate(next);if(adapter.getItem(KEY)!==raw)throw Error('다른 창에서 수첩이 변경됐어요. 입력 내용을 복사한 뒤 새로고침해 주세요.');const value=JSON.stringify(checked);adapter.setItem(KEY,value);raw=value;state=checked;return state;}};}
 module.exports={KEY,DEBUT,defaultStatus,beforeDebut,KINDS,MEMBERS,COLORS,esc,today,date,precision,dateLabel,profile,entry,validate,empty,duplicate,review,merge,completed,summary,storage};
 
 },

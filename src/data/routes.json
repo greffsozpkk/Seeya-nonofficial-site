@@ -3,7 +3,7 @@
     "key": "home",
     "path": "/",
     "title": "씨야 SeeYa 팬페이지 · 팬 아카이브 | SEEYA ARCHIVE",
-    "description": "씨야(SeeYa) 팬 아카이브. 남규리, 김연지, 이보람의 음악과 활동 기록, 사진, 역사를 만나보세요."
+    "description": "씨야(SeeYa) 팬 아카이브. 남규리, 김연지, 이보람의 음악과 활동 기록, 사진, 역사를 볼 수 있어요."
   },
   {
     "key": "members",
@@ -34,98 +34,98 @@
     "songId": "scent-of-a-woman",
     "path": "/music/stages/scent-of-a-woman/",
     "title": "여인의 향기 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 여인의 향기의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 여인의 향기의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "shoes",
     "path": "/music/stages/shoes/",
     "title": "구두 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 구두의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 구두의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "crazy-love-song",
     "path": "/music/stages/crazy-love-song/",
     "title": "미친 사랑의 노래 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 미친 사랑의 노래의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 미친 사랑의 노래의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "love-greeting",
     "path": "/music/stages/love-greeting/",
     "title": "사랑의 인사 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 사랑의 인사의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 사랑의 인사의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "marry-me",
     "path": "/music/stages/marry-me/",
     "title": "결혼할까요 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 결혼할까요의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 결혼할까요의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "ice-doll",
     "path": "/music/stages/ice-doll/",
     "title": "얼음인형 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 얼음인형의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 얼음인형의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "sad-footsteps",
     "path": "/music/stages/sad-footsteps/",
     "title": "슬픈 발걸음 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 슬픈 발걸음의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 슬픈 발걸음의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "still-like-you",
     "path": "/music/stages/still-like-you/",
     "title": "그래도 좋아 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 그래도 좋아의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 그래도 좋아의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "hot-girl",
     "path": "/music/stages/hot-girl/",
     "title": "Hot Girl · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 Hot Girl의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 Hot Girl의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "his-voice",
     "path": "/music/stages/his-voice/",
     "title": "그 놈 목소리 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 그 놈 목소리의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 그 놈 목소리의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "wonderful-you",
     "path": "/music/stages/wonderful-you/",
     "title": "내겐 너무 멋진 그대 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 내겐 너무 멋진 그대의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 내겐 너무 멋진 그대의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "nevertheless-us",
     "path": "/music/stages/nevertheless-us/",
     "title": "그럼에도, 우린 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 그럼에도, 우린의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 그럼에도, 우린의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "stay",
     "path": "/music/stages/stay/",
     "title": "Stay · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 Stay의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 Stay의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "song",
     "songId": "like-spring",
     "path": "/music/stages/like-spring/",
     "title": "봄처럼 그댄 · 씨야 무대 모아보기 | SEEYA ARCHIVE",
-    "description": "씨야 봄처럼 그댄의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 만나보세요."
+    "description": "씨야 봄처럼 그댄의 음악방송, 공연과 라이브 기록을 날짜와 멤버별로 볼 수 있어요."
   },
   {
     "key": "fanchant",
@@ -155,7 +155,7 @@
     "key": "fans",
     "path": "/gallery/fans/",
     "title": "팬이 담은 씨야 · 팬 사진 갤러리 | SEEYA ARCHIVE",
-    "description": "팬의 시선으로 간직한 씨야의 무대와 일상. 팬들이 공개한 Instagram 사진 게시물과 원본 링크를 만나보세요."
+    "description": "팬들이 Instagram에 공개한 씨야 사진 게시물과 원본 링크를 모았어요."
   },
   {
     "key": "first-again-magazine",
@@ -173,76 +173,76 @@
     "key": "concerts",
     "path": "/archive/concerts/",
     "title": "씨야 콘서트 기록관 · 공연과 팬미팅 | SEEYA ARCHIVE",
-    "description": "THE FAN, 첫 단독 콘서트 女神과 멤버들의 단독 공연·팬미팅을 지역별 일정과 영상으로 만나보세요."
+    "description": "THE FAN, 첫 단독 콘서트 女神과 멤버들의 단독 공연·팬미팅을 지역별 일정과 영상으로 볼 수 있어요."
   },
   {
     "key": "concert",
     "concertId": "the-fan-2026",
     "path": "/archive/concerts/the-fan-2026/",
     "title": "THE FAN · 씨야 20주년 전국 투어 | SEEYA ARCHIVE",
-    "description": "다시 함께하는 세 사람, 그리고 오랫동안 기다린 팬들의 만남. 지역별 공연 기록을 한곳에 모았습니다."
+    "description": "씨야 데뷔 20주년 전국 투어의 지역별 공연 기록을 모았어요."
   },
   {
     "key": "concert",
     "concertId": "first-concert-2007",
     "path": "/archive/concerts/first-concert-2007/",
     "title": "女神 · 씨야 첫 단독 콘서트 | SEEYA ARCHIVE",
-    "description": "씨야의 첫 단독 콘서트. 서울·대구·부산에서 이어진 첫 만남의 기록입니다."
+    "description": "서울·대구·부산에서 열린 씨야 첫 단독 콘서트의 기록이에요."
   },
   {
     "key": "concert",
     "concertId": "boram-sparkle-2026",
     "path": "/archive/concerts/boram-sparkle-2026/",
     "title": "SPARKLE · 이보람 단독 콘서트 | SEEYA ARCHIVE",
-    "description": "이보람의 목소리로 채운 공연. 등록된 부산 공연 정보를 만나보세요."
+    "description": "이보람 단독 콘서트의 부산 공연 정보를 볼 수 있어요."
   },
   {
     "key": "concert",
     "concertId": "boram-still-singing-2025",
     "path": "/archive/concerts/boram-still-singing-2025/",
     "title": "Still Singing · 이보람 단독 콘서트 | SEEYA ARCHIVE",
-    "description": "이보람의 노래와 함께한 이틀. 게스트와 현장 영상의 기록을 모았습니다."
+    "description": "이틀간 열린 이보람 단독 콘서트의 게스트와 현장 영상을 모았어요."
   },
   {
     "key": "concert",
     "concertId": "yeonji-hug-2019",
     "path": "/archive/concerts/yeonji-hug-2019/",
     "title": "HUG · 김연지 단독 콘서트 | SEEYA ARCHIVE",
-    "description": "김연지의 목소리로 전한 연말의 인사. 공연 일정과 남아 있는 영상을 함께 봅니다."
+    "description": "김연지 연말 단독 콘서트의 공연 일정과 남아 있는 영상을 볼 수 있어요."
   },
   {
     "key": "concert",
     "concertId": "boram-boramhada-2019",
     "path": "/archive/concerts/boram-boramhada-2019/",
     "title": "보람하다 · 이보람 첫 단독 콘서트 | SEEYA ARCHIVE",
-    "description": "첫 단독 콘서트에서 만난 이보람. 남규리와 함께한 무대 기록도 담았습니다."
+    "description": "이보람 첫 단독 콘서트의 기록이에요. 남규리와 함께한 무대도 볼 수 있어요."
   },
   {
     "key": "concert",
     "concertId": "yeonji-daegu-2017",
     "path": "/archive/concerts/yeonji-daegu-2017/",
     "title": "김연지 첫 단독 콘서트 · 단독 콘서트 in 대구 | SEEYA ARCHIVE",
-    "description": "대구에서 열린 김연지 첫 단독 콘서트의 공연 정보와 현장 자료입니다."
+    "description": "대구에서 열린 김연지 첫 단독 콘서트의 공연 정보와 현장 자료예요."
   },
   {
     "key": "concert",
     "concertId": "rebloom-2026",
     "path": "/archive/concerts/rebloom-2026/",
     "title": "RE:BLOOM · 씨야 재결합 기념 첫 팬미팅 | SEEYA ARCHIVE",
-    "description": "다시 피어나는 씨야. 재결합을 기념해 팬들과 마주한 첫 팬미팅의 기록입니다."
+    "description": "재결합을 기념해 연 첫 팬미팅의 기록이에요."
   },
   {
     "key": "concert",
     "concertId": "gyuri-lux-2024",
     "path": "/archive/concerts/gyuri-lux-2024/",
     "title": "LUX · 남규리 첫 팬미팅 | SEEYA ARCHIVE",
-    "description": "남규리와 팬들이 함께한 첫 팬미팅. 등록된 공연 정보와 관련 자료를 모았습니다."
+    "description": "남규리 첫 팬미팅의 공연 정보와 관련 자료를 모았어요."
   },
   {
     "key": "guide",
     "path": "/guide/",
     "title": "씨야 SeeYa 입문 가이드 | SEEYA ARCHIVE",
-    "description": "씨야 입문 가이드. 대표곡과 추천 앨범, 2006년 데뷔부터 2026년 재결합까지의 이야기를 만나보세요."
+    "description": "씨야 입문 가이드. 대표곡과 추천 앨범, 2006년 데뷔부터 2026년 재결합까지의 활동을 정리했어요."
   },
   {
     "key": "dictionary",
@@ -260,7 +260,7 @@
     "key": "calendar",
     "path": "/calendar/",
     "title": "씨야 일정 캘린더 · 공연·방송·기념일 | SEEYA ARCHIVE",
-    "description": "씨야와 남규리·김연지·이보람의 공연, 방송, 발매 일정과 기념일을 달력으로 만나고 개인 캘린더에서 구독하세요."
+    "description": "씨야와 남규리·김연지·이보람의 공연, 방송, 발매 일정과 기념일을 달력으로 보고 개인 캘린더에서 구독하세요."
   },
   {
     "key": "games",
@@ -284,7 +284,7 @@
     "key": "worldcup",
     "path": "/game/worldcup/",
     "title": "이상형 월드컵 | SEEYA PLAY",
-    "description": "씨야 노래·솔로곡·뮤비·남규리 필모드컵·4집·커버곡 중 나의 최애를 고르고 우승 결과와 전체 순위를 만나보세요."
+    "description": "씨야 노래·솔로곡·뮤비·남규리 필모드컵·4집·커버곡 중 나의 최애를 고르고 우승 결과와 전체 순위를 확인하세요."
   },
   {
     "key": "clinic",
@@ -314,7 +314,7 @@
     "key": "install",
     "path": "/about/install/",
     "title": "홈 화면에 추가 · ABOUT | SEEYA ARCHIVE",
-    "description": "SEEYA ARCHIVE를 홈 화면에 추가해 가까이 만나보세요. 아이폰·안드로이드·PC 설치 방법을 안내합니다."
+    "description": "SEEYA ARCHIVE를 홈 화면에 추가해 바로 열어 보세요. 아이폰·안드로이드·PC 설치 방법을 안내합니다."
   },
   {
     "key": "notifications",
@@ -347,7 +347,7 @@
     "key": "map",
     "path": "/map/",
     "title": "씨야 대동여지도 · 걸어서 씨야 속으로 | SEEYA ARCHIVE",
-    "description": "걸어서 씨야 속으로. 씨야와 멤버들의 방문·여행·공연·팬 행사 장소를 지도에서 만나보세요."
+    "description": "걸어서 씨야 속으로. 씨야와 멤버들의 방문·여행·공연·팬 행사 장소를 지도에서 볼 수 있어요."
   },
   {
     "key": "passport",

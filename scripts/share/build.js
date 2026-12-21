@@ -89,6 +89,8 @@ function page(file){
    return 'href="'+recordPath(record)+'"';
   });
  }
+ // These pages have dedicated search and sharing descriptions in routes.json.
+ if(['/guide/','/calendar/','/gallery/fans/','/archive/concerts/','/game/worldcup/','/about/install/','/map/'].includes(url)||/^\/music\/stages\/[^/]+\/$/.test(url))desc=description;
  const theme=require('../../src/renewal/theme/meta.json')[file];
  if(theme){
   title=theme.shareTitle;desc=theme.description;alt=theme.alt;
@@ -101,7 +103,7 @@ function page(file){
  }else if(url==='/today/'){
   title=Number(today.slice(5,7))+'월 '+Number(today.slice(8))+'일, 오늘의 씨야 | 씨야 아카이브';
   desc='그날의 기록 · 오늘의 운세 · 추천곡';
-  const headline=first?.title||'씨야의 지난 활동을 만나봐요';
+  const headline=first?.title||'씨야의 지난 활동을 돌아봐요';
   image=add({kind:'today',out:'og/today/'+stamp+'.png',date,exact,title:headline,label:first?daily.record.year+' · '+kind(first):'SEEYA ARCHIVE',song:song.song});
   alt=date+' · '+headline+' · 오늘의 추천곡 「'+song.song+'」';
   const content=links(todayPage({rows:visible,today}));

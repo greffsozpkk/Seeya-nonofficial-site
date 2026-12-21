@@ -83,7 +83,7 @@ function historyPage(){return W(`
   <section class="history-chapter">
     <div><span class="history-no">05 · AGAIN, BUT NOT YET</span><span class="history-years">2020</span></div>
     <h2>다시 만났지만, 아직은 아니었던</h2>
-    <div class="history-sub">아홉 해 만의 세 사람.</div>
+    <div class="history-sub">9년 만에 다시 모인 세 사람</div>
     <div class="history-copy">
       <p>그렇게 9년이 흘렀다. 2020년 JTBC <b>슈가맨3</b>에서 남규리, 김연지, 이보람이 다시 씨야라는 이름으로 한 무대에 섰다.</p>
       <p>오랜 시간이 흘렀음에도 세 사람의 목소리는 여전히 씨야였고, 이 만남은 추억으로만 남아 있던 이름을 다시 움직이게 했다. 실제로 프로젝트 앨범을 통한 재결합까지 추진됐지만, 계획은 결국 성사되지 못했다.</p>

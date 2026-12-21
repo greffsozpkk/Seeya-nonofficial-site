@@ -11,7 +11,7 @@ function poolFor(videos, mode) {
  return videos.filter(v=>validVideo(v)&&(!seen.has(v.youtubeId))&&(mode==='all'||v.category===mode)&&(seen.add(v.youtubeId),true));
 }
 function createGame(videos, random=Math.random) {
- if(videos.length<2)throw Error('비교할 영상이 두 편 이상 필요합니다.');
+ if(videos.length<2)throw Error('비교할 영상이 두 편 이상 필요해요.');
  const deck=[...videos];
  for(let i=deck.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]];}
  return {deck,index:1,score:0,phase:'question',history:[],correct:null};

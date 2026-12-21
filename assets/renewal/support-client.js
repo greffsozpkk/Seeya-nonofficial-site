@@ -34,7 +34,7 @@ function initConcerts(){
   const q=state.q.toLowerCase().replace(/\s+/g,'');const found=cards.filter(c=>(!q||c.dataset.search.toLowerCase().replace(/\s+/g,'').includes(q))&&(state.category==='all'||c.dataset.category===state.category)&&(state.year==='all'||c.dataset.years.split('|').includes(state.year)));
   found.sort((a,b)=>state.sort==='newest'?b.dataset.last.localeCompare(a.dataset.last):state.sort==='oldest'?a.dataset.date.localeCompare(b.dataset.date):Number(a.dataset.order)-Number(b.dataset.order));
   const pages=Math.max(1,Math.ceil(found.length/9));state.page=Math.min(pages,state.page);cards.forEach(c=>c.hidden=true);found.forEach((c,i)=>{grid.append(c);c.hidden=i<(state.page-1)*9||i>=state.page*9;});
-  status.textContent=found.length+'개 기록관'+(found.length?' · '+state.page+' / '+pages+' 페이지':'');root.querySelector('.concert-empty').hidden=found.length>0;pager.hidden=pages<=1;
+  status.textContent='공연 '+found.length+'개'+(found.length?' · '+state.page+' / '+pages+' 페이지':'');root.querySelector('.concert-empty').hidden=found.length>0;pager.hidden=pages<=1;
   const button=(p,label,disabled)=>`<button type="button" data-concert-page="${p}"${disabled?' disabled':''}${String(p)===label&&p===state.page?' aria-current="page"':''}>${label}</button>`;
   pager.innerHTML=pages<=1?'':button(state.page-1,'이전',state.page===1)+Array.from({length:pages},(_,i)=>button(i+1,String(i+1))).join('')+button(state.page+1,'다음',state.page===pages);
   const url=new URL(location.href);for(const k in defaults){url.searchParams.delete(k);if(String(state[k])!==String(defaults[k]))url.searchParams.set(k,state[k]);}if(url.href!==location.href)history[push?'pushState':'replaceState'](null,'',url);

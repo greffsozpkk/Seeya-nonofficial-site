@@ -2,13 +2,13 @@
 const T=require('../shared/christmas-tree');
 const SERVICE='seeya-christmas-test-2026-v1';
 const messages={
- PASSWORD:'가사 비밀번호가 맞지 않습니다.',
- LIMIT:'비밀번호를 여러 번 틀렸습니다. 1분 뒤 다시 시도해 주세요.',
- MISSING:'이미 삭제되었거나 숨겨진 가사입니다.',
- CONFLICT:'다른 곳에서 먼저 수정했습니다. 최신 가사를 다시 열어 주세요.',
+ PASSWORD:'가사 비밀번호가 맞지 않아요.',
+ LIMIT:'비밀번호를 여러 번 틀렸어요. 1분 뒤 다시 시도해 주세요.',
+ MISSING:'이미 삭제되었거나 숨겨진 가사예요.',
+ CONFLICT:'다른 곳에서 먼저 수정했어요. 최신 가사를 다시 열어 주세요.',
  INVALID:'제목, 가사, 작성자 이름을 확인해 주세요.',
- SETUP:'공동 트리 저장소를 준비 중입니다.',
- BUSY:'다른 가사를 저장 중입니다. 잠시 후 다시 시도해 주세요.'
+ SETUP:'공동 트리 저장소를 준비하고 있어요.',
+ BUSY:'다른 가사를 저장하고 있어요. 잠시 후 다시 시도해 주세요.'
 };
 async function proofFor(id,password){
  const encoder=new TextEncoder();
@@ -38,7 +38,7 @@ function connect(endpoint,songs,request=fetch){
    if(!response.ok)throw Error();
    const data=await response.json();
    if(data.service!==SERVICE)throw Error();
-   if(!data.ok)throw Object.assign(Error(messages[data.code]||'저장소에서 요청을 처리하지 못했습니다.'),{code:data.code});
+   if(!data.ok)throw Object.assign(Error(messages[data.code]||'저장소에서 요청을 처리하지 못했어요.'),{code:data.code});
    if(!payload){
     const entries=data.entries.map(parse);
     if(new Set(entries.map(e=>e.id)).size!==entries.length)throw Error();
@@ -49,11 +49,11 @@ function connect(endpoint,songs,request=fetch){
    return parse(data.entry);
   }catch(e){
    if(Object.hasOwn(messages,e.code))throw e;
-   throw Error(payload?'저장 결과를 확인하지 못했습니다. 같은 내용으로 다시 시도해 주세요.':'공동 트리를 불러오지 못했습니다. 다시 불러와 주세요.');
+   throw Error(payload?'저장 결과를 확인하지 못했어요. 같은 내용으로 다시 시도해 주세요.':'공동 트리를 불러오지 못했어요. 다시 불러와 주세요.');
   }finally{clearTimeout(timer);}
  }
  return {local,list:()=>call(),async change(payload,password){
-  if(!crypto.subtle)throw Error('보안 연결에서만 가사를 저장할 수 있습니다.');
+  if(!crypto.subtle)throw Error('보안 연결에서만 가사를 저장할 수 있어요.');
   const proof=await proofFor(payload.id,password);
   return call({...payload,proof});
  }};

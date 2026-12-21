@@ -27,7 +27,7 @@ for(const session of sessions){const row=archive.find(r=>r.id===session.archiveI
   if(possible.length){const source=possible[0];evidence.push({sessionId:session.id,songId:songs[i].id,status:'confirmed',sources:[{url:source.url,scope:/메들리|일부|한소절|shorts/i.test(source.label)?'excerpt':'documented'}]});if(!process.argv.includes('--candidates'))console.log(session.date,name,'|',source.label);}
  }
 }
-const data={tourId:tour.id,checkedAt:'2026-11-24',scopeNote:'씨야 발표곡 25곡의 기존 아카이브 영상 제목을 기준으로 회차별 무대을 정리한 첫 미리보기입니다. 솔로곡·외부 커버곡과 전체 셋리스트 검토는 아직 포함하지 않았습니다.',songs,sessions,evidence};
+const data={tourId:tour.id,checkedAt:'2026-11-24',scopeNote:'씨야 발표곡 25곡을 아카이브 영상 제목 기준으로 회차별로 정리했어요. 솔로곡, 커버곡, 전체 세트리스트는 아직 넣지 않았어요.',songs,sessions,evidence};
 if(process.argv.includes('--candidates'))fs.writeFileSync('output/live-video-audit/candidates.json',JSON.stringify(candidateGroups,null,2)+'\n');
 else fs.writeFileSync('src/data/live-evidence.json',JSON.stringify(data,null,2)+'\n');
 console.log('TOTAL',songs.length,sessions.length,evidence.length);

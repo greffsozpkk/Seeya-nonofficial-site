@@ -52,7 +52,7 @@ async function todayCard(d,shape){
   lines.forEach((l,i)=>text(l,x,y+(i-(lines.length-1)/2)*size*1.35,size,800,ink,width));
  }
  const memory=d.exact?'ON THIS DAY':'이번 주의 씨야';
- const recTitle=r?.title||'다시 만나고 싶은 씨야의 순간을 찾아봐요';
+ const recTitle=r?.title||'씨야의 지난 기록을 찾아보세요';
  const brand='SEEYA ARCHIVE · UNOFFICIAL FAN ARCHIVE';
  box(0,0,1080,canvas.height,'#fcf5f8',0);
  if(story){

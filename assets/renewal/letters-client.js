@@ -52,10 +52,10 @@
   $('glCompose').disabled=true;
   $('glForm').querySelector('.gl-form-note').textContent='작성한 편지는 이 브라우저의 씨야 다이어리에도 저장돼요.';
   $('glFind').querySelector('.gl-form-note').textContent='닉네임으로 편지를 찾을 수 있어요. 예전에 쓴 편지는 ‘편지 수정’에서 비밀번호를 입력하고 저장하면 이 기기의 다이어리에도 담겨요.';
-  $('glConnection').textContent=service?'공유 편지를 불러오고 있어요.':'공유 은하수는 구글 시트 연결을 기다리고 있어요.';
+  $('glConnection').textContent=service?'공유 편지를 불러오고 있어요.':'편지를 불러올 준비를 하고 있어요.';
  }else{
-  $('glForm').querySelector('.gl-form-note').textContent='예시 화면에 작성한 편지는 이 브라우저에서만 보입니다.';
-  $('glConnection').textContent='예시 은하수 · 여기서 직접 쓴 편지는 이 브라우저에만 저장됩니다.';
+  $('glForm').querySelector('.gl-form-note').textContent='예시 화면에 작성한 편지는 이 브라우저에서만 보여요.';
+  $('glConnection').textContent='예시 밤하늘 · 여기서 직접 쓴 편지는 이 브라우저에만 저장돼요.';
  }
  const demo=Array.from({length:1000},(_,i)=>{const base=samples[i%samples.length];return i<samples.length?base:{...base,id:'demo-'+i,nickname:'예시 팬 '+(i+1),body:'은하수가 커진 모습을 보여주는 예시 편지입니다.\n\n'+base.body};});
  const all=()=>shared?letters:[...demo.slice(0,Number(density.value)),...mine];const filtered=()=>all().filter(x=>filter==='전체'||x.recipient===filter);const size=()=>view==='sky'?Math.max(1,all().length):8;
@@ -67,11 +67,11 @@
   try{
    const entryId=navigator.locks?await navigator.locks.request('seeya-passport-save',task):task();
    if(letter){
-    notice('은하수와 이 기기의 다이어리에 편지를 저장했어요.');
+    notice('밤하늘과 이 기기의 다이어리에 편지를 저장했어요.');
     const link=$('glDiaryLink');link.href='/diary/#entry='+encodeURIComponent(entryId);link.hidden=false;
    }
   }catch{
-   notice(letter?'은하수에 편지를 저장했지만 이 기기의 다이어리에 담지 못했어요. 저장 공간을 확인한 뒤 편지 수정에서 다시 저장해 주세요.':'은하수에서 삭제했지만 이 기기의 다이어리 기록은 지우지 못했어요. 다이어리에서 삭제해 주세요.');
+   notice(letter?'밤하늘에 편지를 저장했지만 이 기기의 다이어리에 담지 못했어요. 저장 공간을 확인한 뒤 편지 수정에서 다시 저장해 주세요.':'밤하늘에서 삭제했지만 이 기기의 다이어리 기록은 지우지 못했어요. 다이어리에서 삭제해 주세요.');
   }
  }
  function open(dialog){lastFocus=document.activeElement;dialog.showModal();}
@@ -79,7 +79,7 @@
  function close(dialog){if(!saving(dialog))dialog.close();}
  for(const dialog of root.querySelectorAll('dialog'))dialog.addEventListener('cancel',e=>{if(saving(dialog))e.preventDefault();});
  root.querySelectorAll('dialog').forEach(dialog=>{dialog.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>close(dialog)));dialog.addEventListener('close',()=>{if(lastFocus&&lastFocus.isConnected)lastFocus.focus();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close(dialog);}});});
- function read(id){current=all().find(x=>x.id===id);if(!current)return;$('glLetterTitle').textContent='To. '+current.recipient;$('glLetterBody').textContent=current.body;$('glAuthor').textContent='From. '+current.nickname;$('glDate').textContent=current.date.replaceAll('-','. ');$('glDate').dateTime=current.date;$('glLetterKind').textContent=current.sample?'SAMPLE LETTER · 예시 편지':shared?'LETTER · 팬이 남긴 별':'MY LITTLE STAR · 나의 별';$('glLetterNote').textContent=current.sample?'화면을 살펴보기 위해 만든 예시 편지입니다.':shared?'작성할 때 정한 비밀번호로 수정하거나 삭제할 수 있어요.':'이 브라우저에 저장된 나의 편지입니다.';const protectedLetter=!current.sample&&(shared||validLock(current.lock));$('glEdit').hidden=$('glDelete').hidden=!protectedLetter;
+ function read(id){current=all().find(x=>x.id===id);if(!current)return;$('glLetterTitle').textContent='To. '+current.recipient;$('glLetterBody').textContent=current.body;$('glAuthor').textContent='From. '+current.nickname;$('glDate').textContent=current.date.replaceAll('-','. ');$('glDate').dateTime=current.date;$('glLetterKind').textContent=current.sample?'SAMPLE LETTER · 예시 편지':shared?'LETTER · 팬이 남긴 별':'MY LITTLE STAR · 나의 별';$('glLetterNote').textContent=current.sample?'화면을 살펴보기 위해 만든 예시 편지예요.':shared?'작성할 때 정한 비밀번호로 수정하거나 삭제할 수 있어요.':'이 브라우저에 저장된 나의 편지예요.';const protectedLetter=!current.sample&&(shared||validLock(current.lock));$('glEdit').hidden=$('glDelete').hidden=!protectedLetter;
  if(!current.sample&&!protectedLetter)$('glLetterNote').textContent='비밀번호 기능을 넣기 전에 쓴 편지라 읽기만 가능해요.';if(!$('glLetter').open)open($('glLetter'));}
  let skyEntries=[], activeHighlight=null, lastBand=-1;
  const skyCaption=root.querySelector('.gl-sky-caption');
@@ -109,7 +109,7 @@
   lastBand=band;
   const stars=$('glStars'),fragment=document.createDocumentFragment();
   stars.classList.toggle('gl-dense',dense);
-  skyCaption.textContent=band?'별무리를 누르면 가까이 모인 편지들이 펼쳐져요.':'작은 빛 하나에도 씨야를 향한 진심이 담겨있어요.';
+  skyCaption.textContent=band?'별무리를 누르면 가까이 모인 편지들이 펼쳐져요.':'작은 빛 하나에도 씨야를 향한 진심이 담겨 있어요.';
   const cloud=$('glLetterCloud');
   cloud.hidden=!band;
   const rect=$('glSky').getBoundingClientRect(),ratio=Math.min(devicePixelRatio||1,2);
@@ -199,7 +199,7 @@
  function persist(next){const old=mine;mine=next;if(save())return true;mine=old;return false;}
  const form=$('glForm'),removeForm=$('glRemoveForm'),editor=starEditor(form);let editing=null,removing=null;
  let draftId,draftPlace,writeRequest,deleteRequest;
- function compose(letter=null){draftId=letter?.id||newLetterId();writeRequest=crypto.randomUUID();editing=letter;form.reset();form.elements.body.setCustomValidity('');$('glError').textContent='';$('glWriteTitle').textContent=letter?'별에 담은 마음 고치기':'당신의 마음을 별로 남겨요.';
+ function compose(letter=null){draftId=letter?.id||newLetterId();writeRequest=crypto.randomUUID();editing=letter;form.reset();form.elements.body.setCustomValidity('');$('glError').textContent='';$('glWriteTitle').textContent=letter?'편지 수정':'당신의 마음을 별로 남겨요.';
   $('glSubmit').textContent=letter?'비밀번호 확인 후 수정':'밤하늘에 내 별 띄우기';form.elements.password.autocomplete=letter?'current-password':'new-password';
   if(letter){form.elements.recipient.value=letter.recipient;form.elements.nickname.value=letter.nickname;form.elements.body.value=letter.body;}
   // Keep one coordinate for this draft, including retries and edits.
@@ -238,7 +238,7 @@
   try{if(shared){
     const proof=await verifier(removeForm.elements.password.value,target.id.replaceAll('-',''));
     await service.change({action:'delete',id:target.id,requestId:deleteRequest,revision:target.revision,proof});
-    applyShared(target.id,null);$('glRemove').close();render();notice('공유 은하수에서 편지를 삭제했어요.');await updateDiary(target.id,null);return;
+    applyShared(target.id,null);$('glRemove').close();render();notice('밤하늘에서 편지를 삭제했어요.');await updateDiary(target.id,null);return;
    }
    if(!await accepts(target,removeForm.elements.password.value)){$('glRemoveError').textContent='편지 비밀번호가 맞지 않아요.';return;}if(!$('glRemove').open||target!==removing)return;
    if(!persist(mine.filter(x=>x.id!==target.id))){$('glRemoveError').textContent='삭제 내용을 저장할 수 없어요.';return;}close($('glRemove'));render();notice('편지와 별을 삭제했어요.');
@@ -280,7 +280,7 @@
    if(version!==generation)return;
    letters=next.filter(letter=>letter.id.startsWith(publicPrefix)===publicPage);connected=true;lastRead=Date.now();
    $('glCompose').disabled=false;
-   $('glConnection').textContent=letters.length?'':'아직 별이 없어요. 첫 편지를 남겨 함께 보는 은하수를 시작해 주세요.';
+   $('glConnection').textContent=letters.length?'':'아직 별이 없어요. 첫 편지를 남겨 함께 보는 밤하늘을 시작해 주세요.';
    render();
    $('glSkyStatus').hidden=true;
    if($('glFind').open)search();
@@ -299,7 +299,7 @@
   document.addEventListener('visibilitychange',whenVisible);window.addEventListener('focus',whenVisible);
   setInterval(whenVisible,60000);refresh();
  }
- let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{if(view==='sky')camera.reset();render();},150);});render();if(!shared&&!storageOK)notice('브라우저 저장 공간을 읽지 못했어요. 새 편지를 저장할 때 다시 확인합니다.');
+ let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{if(view==='sky')camera.reset();render();},150);});render();if(!shared&&!storageOK)notice('브라우저 저장 공간을 읽지 못했어요. 새 편지를 저장할 때 다시 확인해요.');
 })();
 
 },
@@ -500,7 +500,7 @@ function update(adapter, id, letter) {
   const now = new Date().toISOString();
   entries.push(P.entry({
    ...previous, entryId, kind:'story', status:'done', date:letter.date,
-   title:letter.recipient+'에게 보낸 은하수 편지', members:[members[letter.recipient]],
+   title:letter.recipient+'에게 보낸 밤하늘 편지', members:[members[letter.recipient]],
    note:letter.body, snapshot:{title:letter.nickname},
    createdAt:previous?.createdAt || now, updatedAt:now
   }));
@@ -523,7 +523,7 @@ const MEMBERS={seeya:'씨야 완전체',gyuri:'남규리',yeonji:'김연지',bor
 const COLORS={rose:'#ac365f',violet:'#6856af',teal:'#267866',ink:'#29242d'};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
-function text(x,max=200){if(typeof x!=='string'||x.length>max)throw Error('글자 수나 입력 형식이 맞지 않습니다.');return x.trim();}
+function text(x,max=200){if(typeof x!=='string'||x.length>max)throw Error('글자 수나 입력 형식이 맞지 않아요.');return x.trim();}
 function date(value){
  if(value==='')return '';
  if(typeof value!=='string'||!/^\d{4}(-\d{2}){0,2}$/.test(value))throw Error('날짜 형식을 확인해 주세요.');
@@ -531,14 +531,14 @@ function date(value){
 }
 const precision=d=>['none','year','month','day'][d?d.split('-').length:0];
 const dateLabel=d=>d?d.split('-').map((x,i)=>Number(x)+['년','월','일'][i]).join(' '):'날짜 미상';
-function profile(p={},allowLegacy=false){if(!p||typeof p!=='object'||Array.isArray(p))throw Error('신분 카드 형식이 올바르지 않습니다.');const since=date(p.since||'');if(!allowLegacy&&beforeDebut(since))throw Error('처음 좋아한 날은 데뷔일인 2006년 3월 12일부터 입력할 수 있어요.');if(since>today().slice(0,since.length))throw Error('입덕일은 오늘 이전으로 입력해 주세요.');return {nickname:text(p.nickname||'',30),since,motto:text(p.motto||'',120),favMember:Object.hasOwn(MEMBERS,p.favMember)?p.favMember:'seeya',favSong:text(p.favSong||'',160),color:Object.hasOwn(COLORS,p.color)?p.color:'rose'};}
+function profile(p={},allowLegacy=false){if(!p||typeof p!=='object'||Array.isArray(p))throw Error('신분 카드 형식이 올바르지 않아요.');const since=date(p.since||'');if(!allowLegacy&&beforeDebut(since))throw Error('처음 좋아한 날은 데뷔일인 2006년 3월 12일부터 입력할 수 있어요.');if(since>today().slice(0,since.length))throw Error('입덕일은 오늘 이전으로 입력해 주세요.');return {nickname:text(p.nickname||'',30),since,motto:text(p.motto||'',120),favMember:Object.hasOwn(MEMBERS,p.favMember)?p.favMember:'seeya',favSong:text(p.favSong||'',160),color:Object.hasOwn(COLORS,p.color)?p.color:'rose'};}
 function entry(e){
- if(!e||typeof e!=='object'||!Object.hasOwn(KINDS,e.kind)||!['planned','done'].includes(e.status)||typeof e.entryId!=='string'||!/^[-a-zA-Z0-9]{8,80}$/.test(e.entryId))throw Error('기록 형식이 올바르지 않습니다.');
+ if(!e||typeof e!=='object'||!Object.hasOwn(KINDS,e.kind)||!['planned','done'].includes(e.status)||typeof e.entryId!=='string'||!/^[-a-zA-Z0-9]{8,80}$/.test(e.entryId))throw Error('기록 형식이 올바르지 않아요.');
  const title=text(e.title,160);if(!title)throw Error('제목을 입력해 주세요.');
- const dt=date(e.date||'');if(!Array.isArray(e.members)||e.members.length>4||e.members.some(m=>!Object.hasOwn(MEMBERS,m)))throw Error('멤버 정보가 올바르지 않습니다.');
+ const dt=date(e.date||'');if(!Array.isArray(e.members)||e.members.length>4||e.members.some(m=>!Object.hasOwn(MEMBERS,m)))throw Error('멤버 정보가 올바르지 않아요.');
  if(e.status==='done'&&dt>today().slice(0,dt.length))throw Error('미래 날짜는 예정 상태로 저장해 주세요.');
  const time=text(e.time||'',5);if(time&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(time))throw Error('시간을 확인해 주세요.');
- for(const k of ['createdAt','updatedAt'])if(typeof e[k]!=='string'||!/^\d{4}-/.test(e[k])||!Number.isFinite(Date.parse(e[k])))throw Error('기록 저장 시각이 올바르지 않습니다.');
+ for(const k of ['createdAt','updatedAt'])if(typeof e[k]!=='string'||!/^\d{4}-/.test(e[k])||!Number.isFinite(Date.parse(e[k])))throw Error('기록 저장 시각이 올바르지 않아요.');
  const snap=e.snapshot||{};
  const songs=e.songs||[],links=e.links||[];
  if(!Array.isArray(songs)||songs.length>400||songs.some(s=>typeof s!=='string'||s.length>180))throw Error('곡 목록을 확인해 주세요.');
@@ -547,8 +547,8 @@ function entry(e){
  return {entryId:e.entryId,kind:e.kind,status:e.status,title,date:dt,datePrecision:precision(dt),time,members:[...new Set(e.members)],eventId:text(e.eventId||'',160),placeId:text(e.placeId||'',160),archiveId:text(e.archiveId||'',160),songs:e.kind==='concert'?[...new Set(songs)]:[],links:checkedLinks,seat:text(e.seat||'',100),companions:text(e.companions||'',120),note:text(e.note||'',4000),...(e.kind==='goods'?{goods:G.clean(e.goods)}:{}),...(e.kind==='play'?{play:Play.clean(e.play),...(e.concertPoster?{concertPoster:Concert.clean(e.concertPoster)}:{})}:{}),snapshot:{title:text(snap.title||'',300),place:text(snap.place||'',300),address:text(snap.address||'',400)},createdAt:e.createdAt,updatedAt:e.updatedAt};
 }
 function validate(input,allowLegacyProfile=false){
- if(!input||input.schemaVersion!==1||!Array.isArray(input.entries)||input.entries.length>2000)throw Error('지원하지 않는 백업이거나 기록이 2,000건을 넘습니다.');
- const entries=input.entries.map(entry);if(new Set(entries.map(e=>e.entryId)).size!==entries.length)throw Error('파일 안에 동일한 기록 ID가 반복됩니다.');
+ if(!input||input.schemaVersion!==1||!Array.isArray(input.entries)||input.entries.length>2000)throw Error('지원하지 않는 백업이거나 기록이 2,000건을 넘어요.');
+ const entries=input.entries.map(entry);if(new Set(entries.map(e=>e.entryId)).size!==entries.length)throw Error('파일 안에 동일한 기록 ID가 반복돼요.');
  return {schemaVersion:1,profile:profile(input.profile,allowLegacyProfile),entries};
 }
 const empty=()=>({schemaVersion:1,profile:profile(),entries:[]});
@@ -557,7 +557,7 @@ function review(current,incoming){return {added:incoming.entries.filter(e=>!curr
 function merge(current,incoming,replace=false,replaceProfile=false){const rows=new Map(current.entries.map(e=>[e.entryId,e]));for(const e of incoming.entries)if(replace||!rows.has(e.entryId))rows.set(e.entryId,e);return validate({schemaVersion:1,profile:replaceProfile?incoming.profile:current.profile,entries:[...rows.values()]});}
 function completed(e,day=today()){return e.status==='done'&&(!e.date||e.date<=day.slice(0,e.date.length));}
 function summary(entries,day=today()){const done=entries.filter(e=>completed(e,day));return {concert:done.filter(e=>e.kind==='concert').length,visit:done.filter(e=>e.kind==='visit').length,event:done.filter(e=>e.kind==='event').length,story:done.filter(e=>e.kind==='story').length,goods:done.filter(e=>e.kind==='goods').length,play:done.filter(e=>e.kind==='play').length};}
-function storage(adapter){let raw=adapter.getItem(KEY),state=raw?validate(JSON.parse(raw),true):empty();return {get:()=>state,raw:()=>raw,save(next){const checked=validate(next);if(adapter.getItem(KEY)!==raw)throw Error('다른 창에서 수첩이 변경됐습니다. 입력 내용을 복사한 뒤 새로고침해 주세요.');const value=JSON.stringify(checked);adapter.setItem(KEY,value);raw=value;state=checked;return state;}};}
+function storage(adapter){let raw=adapter.getItem(KEY),state=raw?validate(JSON.parse(raw),true):empty();return {get:()=>state,raw:()=>raw,save(next){const checked=validate(next);if(adapter.getItem(KEY)!==raw)throw Error('다른 창에서 수첩이 변경됐어요. 입력 내용을 복사한 뒤 새로고침해 주세요.');const value=JSON.stringify(checked);adapter.setItem(KEY,value);raw=value;state=checked;return state;}};}
 module.exports={KEY,DEBUT,defaultStatus,beforeDebut,KINDS,MEMBERS,COLORS,esc,today,date,precision,dateLabel,profile,entry,validate,empty,duplicate,review,merge,completed,summary,storage};
 
 },

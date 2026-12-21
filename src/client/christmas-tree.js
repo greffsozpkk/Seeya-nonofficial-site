@@ -31,7 +31,7 @@ function visible(){return users;}
 function byId(id){return users.find(e=>e.id===id);}
 function say(s){$('ctStatus').textContent=s;}
 function connectionStatus(){
- $('ctConnection').textContent='모든 참여자가 같은 트리를 봅니다. '+
+ $('ctConnection').textContent='모든 참여자가 같은 트리를 봐요. '+
   '등록된 가사 '+users.length.toLocaleString('ko-KR')+'소절 · 자동 갱신';
 }
 async function refresh(){
@@ -44,7 +44,7 @@ async function refresh(){
   if(!loaded||JSON.stringify(entries)!==JSON.stringify(users)){users=entries;draw();}
   loaded=true;$('ctCompose').disabled=false;connectionStatus();
  }catch(e){
-  if(started===generation)$('ctConnection').textContent=e.message+(loaded?' 마지막으로 받은 내용을 표시합니다.':'');
+  if(started===generation)$('ctConnection').textContent=e.message+(loaded?' 마지막으로 받은 내용을 표시해요.':'');
  }finally{loading=false;$('ctRefresh').disabled=false;}
 }
 function sharedSetup(){
@@ -53,16 +53,16 @@ function sharedSetup(){
  $('ctSwitch').textContent=shared?'내 기기 트리 보기':'공동 트리 보기';
  if(!shared){
   $('ctMode').textContent='내 기기 트리';
-  $('ctConnection').textContent='추가한 가사는 이 브라우저에만 저장됩니다. 다른 사람과 공유되지 않아요.';
+  $('ctConnection').textContent='추가한 가사는 이 브라우저에만 저장돼요. 다른 사람과 공유되지 않아요.';
   return;
  }
  $('ctMode').textContent='공동 트리';
- $('ctConnection').textContent='공동 트리를 불러오는 중입니다.';
+ $('ctConnection').textContent='공동 트리를 불러오고 있어요.';
  $('ctRefresh').hidden=false;$('ctRefresh').addEventListener('click',refresh);
  $('ctCompose').disabled=true;$('ctFind').hidden=false;$('ctOptional').hidden=true;
  $('ctNickname').required=true;$('ctNickname').placeholder='트리에 표시할 닉네임';
  $('ctLock').hidden=false;$('ctPassword').disabled=false;$('ctPassword').required=true;
- $('ctPrivacy').textContent='노래 제목, 가사, 작성자 이름이 공동 트리에 공개됩니다. 다른 기기에서는 전체 가사 검색으로 찾을 수 있어요.';
+ $('ctPrivacy').textContent='노래 제목, 가사, 작성자 이름이 공동 트리에 공개돼요. 다른 기기에서는 전체 가사 검색으로 찾을 수 있어요.';
  refresh();
  setInterval(()=>{if(!document.hidden)refresh();},60000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
@@ -93,12 +93,12 @@ function portraitLabels(){
  $('ctRotationControls').hidden=!!portraitTarget||transitioning;
  $('ctSave').disabled=transitioning;
  $('ctSave').textContent=portraitTarget?'글자 사진 저장':'트리 이미지 저장';
- $('ctSceneHint').textContent=portraitTarget?'글자를 누르면 해당 소절 전체와 곡명이 열립니다.':'글자를 눌러 읽기 · 좌우로 밀어 돌리기';
+ $('ctSceneHint').textContent=portraitTarget?'글자를 누르면 해당 소절 전체와 곡명이 열려요.':'글자를 눌러 읽기 · 좌우로 밀어 돌리기';
  $('ctCanvas').setAttribute('aria-label',portraitTarget?'팬들의 글자가 모여 만든 씨야 세 멤버의 초상화':'한 줄 가사 글자가 입체적으로 회전하는 씨야 크리스마스 트리');
  $('ctCanvas').parentElement.classList.toggle('ct-is-portrait',!!portraitTarget);
  if(!transitioning&&!portraitLoading){
-  let status='입력한 글자를 사진 모양으로 배치합니다.';
-  if(portraitTarget)status=geometry.complete?'가사가 늘어나면 사진도 더 많이 채워집니다.':'트리가 완성되면 원본 사진을 겹쳐 볼 수 있어요.';
+  let status='입력한 글자를 사진 모양으로 배치해요.';
+  if(portraitTarget)status=geometry.complete?'가사가 늘어나면 사진도 더 많이 채워져요.':'트리가 완성되면 원본 사진을 겹쳐 볼 수 있어요.';
   $('ctPortraitStatus').textContent=status;
  }
 }
@@ -126,7 +126,7 @@ function draw(){
  hitButtons=Array.from($('ctOrnaments').children);paint();portraitLabels();
  $('ctCount').textContent=Art.countLabel(users.length,geometry.glyphs.length);
  $('ctMine').textContent=`내가 추가한 가사 · ${myEntries().length}`;
- if(corrupt)say('저장된 기록을 읽지 못했어요. 기존 데이터 보호를 위해 새 저장을 중단했습니다.');
+ if(corrupt)say('저장된 기록을 읽지 못했어요. 기존 데이터 보호를 위해 새 저장을 중단했어요.');
 }
 let lastFrame=0,frameRequest=0,lastRotation=performance.now();
 function advanceRotation(now){
@@ -215,7 +215,7 @@ function resetForm(){editing=null;draft=null;selected=null;$('ctForm').reset();$
 function focusForm(){ $('ctComposePanel').hidden=false; $('ctComposePanel').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});$('ctFormTitle').focus({preventScroll:true});}
 function dialog(title,html){$('ctDialogTitle').textContent=title;$('ctDialogBody').innerHTML=html;if(!$('ctDialog').open)$('ctDialog').showModal();}
 function openEntry(id){
- const e=byId(id);if(!e){dialog('가사 보기','<p>이미 삭제되었거나 숨겨진 가사입니다.</p>');return;}
+ const e=byId(id);if(!e){dialog('가사 보기','<p>이미 삭제되었거나 숨겨진 가사예요.</p>');return;}
  opened=e;highlight=id;portraitFocus=null;paint();const song=T.songFor(e,songs);
  dialog('가사 보기',`<div class="ct-letter"><p class="ct-letter-message">${E(e.message)}</p><p class="ct-sign">From. ${E(e.nickname)}</p><div class="ct-letter-song"><span>노래 제목</span><strong>${E(song.title)}</strong>${song.artist?`<span>${E(song.artist)}</span>`:''}${listenLink(song,'YouTube에서 듣기')}</div></div><div class="ct-modal-actions"><button type="button" data-card="${e.id}" class="ct-primary">가사 카드 저장</button><button type="button" data-edit="${e.id}">수정하기</button><button type="button" data-remove="${e.id}">삭제하기</button></div>`);
 }
@@ -225,7 +225,7 @@ function entryList(entries){
 function mine(){
  const entries=myEntries();
  dialog('내가 추가한 가사',`<p class="ct-note">이 브라우저에서 추가한 가사 ${entries.length}개</p>`+
-  (entries.length?`<div class="ct-entry-list">${entryList(entries)}</div>`:'<div class="ct-empty"><p>이 기기에서 추가한 가사가 없습니다.</p><button type="button" data-compose class="ct-primary">가사 입력</button></div>')+
+  (entries.length?`<div class="ct-entry-list">${entryList(entries)}</div>`:'<div class="ct-empty"><p>이 기기에서 추가한 가사가 없어요.</p><button type="button" data-compose class="ct-primary">가사 입력</button></div>')+
   (shared?'<div class="ct-modal-actions"><button type="button" data-find>다른 기기에서 쓴 가사 찾기</button></div>':''));
 }
 function findEntries(){
@@ -233,24 +233,24 @@ function findEntries(){
  const search=()=>{
   const query=$('ctQuery').value.trim().toLowerCase();
   const matches=users.filter(e=>[e.nickname,e.message,T.songFor(e,songs).title].some(s=>s.toLowerCase().includes(query)));
-  $('ctResults').innerHTML=entryList(matches.reverse())||'<p class="ct-note">검색 결과가 없습니다.</p>';
+  $('ctResults').innerHTML=entryList(matches.reverse())||'<p class="ct-note">검색 결과가 없어요.</p>';
  };
  $('ctQuery').addEventListener('input',search);search();$('ctQuery').focus();
 }
 function showPlaylist(){
  const list=T.playlist(visible(),songs);
- dialog('노래 목록',`<p class="ct-note">${shared?'공동 트리에 등록된':'내가 추가한'} 가사 ${users.length}개에 담긴 곡입니다.</p><div class="ct-playlist">${list.length?list.map((s,i)=>`<article><span>${String(i+1).padStart(2,'0')}</span><div><strong>${E(s.title)}</strong><small>${s.artist?E(s.artist)+' · ':''}가사 ${s.count}개</small></div>${listenLink(s,'듣기')}</article>`).join(''):'<p>등록된 노래가 없습니다.</p>'}</div>`);
+ dialog('노래 목록',`<p class="ct-note">${shared?'공동 트리에 등록된':'내가 추가한'} 가사 ${users.length}개에 담긴 곡이에요.</p><div class="ct-playlist">${list.length?list.map((s,i)=>`<article><span>${String(i+1).padStart(2,'0')}</span><div><strong>${E(s.title)}</strong><small>${s.artist?E(s.artist)+' · ':''}가사 ${s.count}개</small></div>${listenLink(s,'듣기')}</article>`).join(''):'<p>등록된 노래가 없어요.</p>'}</div>`);
 }
 async function exportImage(entry){
  if(transitioning)return;
  const button=entry?null:$('ctSave');if(button)button.disabled=true;
  try{if(document.fonts?.ready)await document.fonts.ready;const canvas=document.createElement('canvas');entry?Art.messageCard(canvas,entry,T.songFor(entry,songs)):renderScene(canvas,true);
   const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw Error('image');if(exportUrl)URL.revokeObjectURL(exportUrl);exportUrl=URL.createObjectURL(blob);
-  dialog(entry?'가사 카드 저장':portraitTarget?'글자 사진 저장':'트리 이미지 저장',`<p class="ct-note">${entry?'노래 제목과 가사를 이미지로 저장합니다.':'현재 화면의 글자를 이미지로 저장합니다.'}</p><img class="ct-export" src="${exportUrl}" alt="${entry?'씨야 크리스마스 가사 카드':portraitTarget?'글자로 만든 씨야':'씨야 크리스마스 트리'} 미리보기"><div class="ct-modal-actions"><a class="ct-primary" href="${exportUrl}" download="seeya-christmas-${entry?'message':portraitTarget?'portrait':'tree'}.png">이미지 내려받기</a><button type="button" data-close>닫기</button></div>`);
+  dialog(entry?'가사 카드 저장':portraitTarget?'글자 사진 저장':'트리 이미지 저장',`<p class="ct-note">${entry?'노래 제목과 가사를 이미지로 저장해요.':'현재 화면의 글자를 이미지로 저장해요.'}</p><img class="ct-export" src="${exportUrl}" alt="${entry?'씨야 크리스마스 가사 카드':portraitTarget?'글자로 만든 씨야':'씨야 크리스마스 트리'} 미리보기"><div class="ct-modal-actions"><a class="ct-primary" href="${exportUrl}" download="seeya-christmas-${entry?'message':portraitTarget?'portrait':'tree'}.png">이미지 내려받기</a><button type="button" data-close>닫기</button></div>`);
  }catch(_){say('이미지를 만들지 못했어요. 잠시 후 다시 시도해 주세요.');}finally{if(button)button.disabled=false;}
 }
 async function changeShared(payload,password){
- if(writing)throw Error('저장 중입니다.');
+ if(writing)throw Error('저장하고 있어요.');
  writing=true;generation++;
  try{
   const entry=await shared.change(payload,password);
@@ -271,10 +271,10 @@ async function submitShared(entry,title){
  const signature=JSON.stringify(fields);
  if(draft.signature!==signature){draft.signature=signature;draft.requestId=crypto.randomUUID();}
  const payload={...fields,action:editing?'edit':'create',id:draft.id,revision:draft.revision,requestId:draft.requestId};
- $('ctError').textContent='공동 트리에 저장 중입니다…';$('ctComposePanel').inert=true;$('ctDialog').inert=true;
+ $('ctError').textContent='공동 트리에 저장하고 있어요…';$('ctComposePanel').inert=true;$('ctDialog').inert=true;
  try{
   await changeShared(payload,password);
-  highlight=payload.id;resetForm();draw();say('공동 트리에 저장했습니다.');
+  highlight=payload.id;resetForm();draw();say('공동 트리에 저장했어요.');
   $('ctComposePanel').hidden=true;$('ctCanvas').scrollIntoView({behavior:motionQuery.matches?'auto':'smooth',block:'center'});
  }catch(err){
   $('ctError').textContent=err.message;
@@ -284,17 +284,17 @@ async function submitShared(entry,title){
 $('ctForm').addEventListener('submit',event=>{
  event.preventDefault();$('ctError').textContent='';
  if(writing)return;
- if(corrupt){$('ctError').textContent='기존 저장 내용을 읽지 못해 덮어쓰기를 중단했습니다.';return;}
+ if(corrupt){$('ctError').textContent='기존 저장 내용을 읽지 못해 덮어쓰기를 중단했어요.';return;}
  const fresh=shared||!storageOK?users:read();if(corrupt)return;
  const title=$('ctSearch').value.trim();
  if(!title){$('ctError').textContent='노래 제목을 입력해 주세요.';$('ctSearch').focus();return;}
  const message=$('ctMessage').value.trim().replace(/\s+/g,' '),nickname=$('ctNickname').value.trim()||'익명의 씨야 팬';
  if(!message||Array.from(message).length>80){$('ctError').textContent='가사는 1~80자로 입력해 주세요.';$('ctMessage').focus();return;}
- const old=editing&&fresh.find(e=>e.id===editing);if(editing&&!old){$('ctError').textContent='다른 창에서 삭제한 가사입니다. 수정 취소 후 다시 입력해 주세요.';return;}
+ const old=editing&&fresh.find(e=>e.id===editing);if(editing&&!old){$('ctError').textContent='다른 창에서 삭제한 가사예요. 수정 취소 후 다시 입력해 주세요.';return;}
  const entry={id:old?old.id:crypto.randomUUID(),...T.songFields(title,songs,selected),message,nickname,createdAt:old?old.createdAt:new Date().toISOString()};
  if(!T.validate(entry,songs)){ $('ctError').textContent='입력한 내용을 다시 확인해 주세요.';return;}
  if(shared)return submitShared(entry,title);
- const saved=persist(old?fresh.map(e=>e.id===old.id?entry:e):[...fresh,entry]);highlight=entry.id;resetForm();draw();say(saved?'가사를 저장했습니다. 새로고침 후에도 유지됩니다.':'가사를 추가했지만 저장하지 못했습니다. 새로고침하면 사라집니다.');$('ctComposePanel').hidden=true;$('ctCanvas').scrollIntoView({behavior:motionQuery.matches?'auto':'smooth',block:'center'});
+ const saved=persist(old?fresh.map(e=>e.id===old.id?entry:e):[...fresh,entry]);highlight=entry.id;resetForm();draw();say(saved?'가사를 저장했어요. 새로고침 후에도 유지돼요.':'가사를 추가했지만 저장하지 못했어요. 새로고침하면 사라져요.');$('ctComposePanel').hidden=true;$('ctCanvas').scrollIntoView({behavior:motionQuery.matches?'auto':'smooth',block:'center'});
 });
 $('ctMessage').addEventListener('input',()=>{const n=Array.from($('ctMessage').value).length;$('ctLength').textContent=`${n} / 80`;$('ctMessage').setCustomValidity(n>80?'80자 이내로 적어 주세요.':'');});
 $('ctSearch').addEventListener('input',()=>{selected=null;renderSongs();});
@@ -312,7 +312,7 @@ function askRemove(e){
   event.preventDefault();if(writing||corrupt)return;
   const form=event.currentTarget,target=removing;
   if(shared){
-   form.inert=true;$('ctRemoveError').textContent='삭제 중입니다…';
+   form.inert=true;$('ctRemoveError').textContent='삭제하고 있어요…';
    try{await changeShared(target,$('ctRemovePassword').value);}
    catch(err){
     form.inert=false;$('ctRemoveError').textContent=err.message;
@@ -325,7 +325,7 @@ function askRemove(e){
   }
   if(editing===target.id)resetForm();
   $('ctDialog').close();highlight=null;draw();
-  say(shared?'공동 트리에서 삭제했습니다.':storageOK?'가사를 삭제했습니다.':'저장하지 못했어요. 새로고침하면 다시 보일 수 있습니다.');
+  say(shared?'공동 트리에서 삭제했어요.':storageOK?'가사를 삭제했어요.':'저장하지 못했어요. 새로고침하면 다시 보일 수 있어요.');
  });
 }
 $('christmasTree').addEventListener('click',event=>{

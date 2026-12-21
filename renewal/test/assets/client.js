@@ -61,7 +61,7 @@
     document.querySelector('[data-page-label]').textContent = selected.label;
     if (!document.querySelector("[data-subpage]")) document.title = `${selected.label} | 씨야 아카이브`;
     const note = document.querySelector('.sa-preview-note');
-    if (note && key && !document.body.dataset.screen) note.innerHTML = '<strong>' + selected.label + ' · 다음 단계 준비 중</strong><p>아직 새 본문을 연결하지 않은 메뉴예요. 왼쪽 또는 전체 메뉴에서 홈·기록 찾기·일정·멤버·히스토리·음악·라디오를 살펴보세요.</p>';
+    if (note && key && !document.body.dataset.screen) note.innerHTML = '<strong>' + selected.label + ' · 다음 단계 준비 중</strong><p>준비 중인 메뉴예요. 왼쪽 또는 전체 메뉴에서 다른 메뉴를 골라 주세요.</p>';
     const quickKeys = ['home', 'archive', 'calendar'];
     document.querySelector('.sa-tabbar button').classList.toggle('sa-tab-context', !quickKeys.includes(selected.key));
     if (moveFocus) document.getElementById('renewal-content').focus();

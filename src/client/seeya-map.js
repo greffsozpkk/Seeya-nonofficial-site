@@ -59,7 +59,7 @@ function paintScreen(returning=false){
  }
  $('mapSelectedMobile').hidden=!(p&&screen.view==='map');
  if(p){$('mapSelectedName').textContent=p.name;$('mapSelectedMeta').textContent=p.city+' · '+p.category+' · '+p.date.replaceAll('-','.');$('mapSelectedAddress').textContent=p.address;$('mapSelectedOpen').setAttribute('aria-label',p.name+' 상세 보기');}
- $('mapHint').textContent=p?p.name+' · '+p.date:'장소를 선택하면 씨야와의 이야기와 방문 정보를 볼 수 있어요.';
+ $('mapHint').textContent=p?p.name+' · '+p.date:'장소를 선택하면 씨야와 관련된 기록과 방문 정보를 볼 수 있어요.';
  renderList();renderPins();
  if(!expanded&&sidebar&&base==='list')sidebar.scrollTop=screen.listScroll;
  if(map)requestAnimationFrame(()=>map.invalidateSize());

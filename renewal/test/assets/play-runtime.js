@@ -44,9 +44,9 @@
   if(node.dataset.rpCompact)return;node.dataset.rpCompact='true';
   if(kind==='exam'){
    const body=node.querySelector('.exam-welcome-body');
-   body.querySelector('.exam-area-heading').textContent='어떤 기억을 펼쳐볼까요?';
+   body.querySelector('.exam-area-heading').textContent='어느 영역을 풀어 볼까요?';
    const selected=body.querySelector('[data-area][aria-pressed="true"]'),area=selected.querySelector('strong').textContent;
-   const description={reunion:'다시 만난 씨야의 2026년 활동을 돌아봐요.',memory:'처음 씨야를 만났던 2006–2011년의 추억을 펼쳐요.',hard:'데뷔부터 재회까지, 씨야의 모든 시간을 만나봐요.'};
+   const description={reunion:'다시 만난 씨야의 2026년 활동을 돌아봐요.',memory:'2006–2011년 활동을 돌아봐요.',hard:'데뷔부터 재결합까지 전체 활동을 돌아봐요.'};
    body.querySelector('.exam-area-summary').textContent=description[selected.dataset.area]||area;
    body.querySelector('.exam-facts').innerHTML='<div>25문항</div><div>100점 만점</div><div>시간 제한 없음</div>';
    const name=body.querySelector('.exam-name-field');name.querySelector('label').innerHTML='닉네임 <small>선택</small>';name.querySelector('.exam-help').textContent='입력하지 않아도 시작할 수 있어요.';

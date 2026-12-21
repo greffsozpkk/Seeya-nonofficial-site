@@ -14,7 +14,7 @@ function music(route="/music/"){
     <section class="fanchant">
       <div class="fanchant-copy">
         <div class="eye">FAN CHANT · 응원법</div>
-        <h2>같이 부르면, 더 씨야답게.</h2>
+        <h2>응원법 안내.</h2>
         <p>콘서트에서 함께 외칠 수 있는 씨야 응원법을 한눈에 확인해보세요.</p>
         <a class="fanchant-btn" href="https://seeya-fighting.linkstory.co.kr/" target="_blank" rel="noopener noreferrer">응원법 전용 페이지 →</a>
       </div>
