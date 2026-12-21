@@ -94,8 +94,11 @@ for(const file of Object.keys(require('../src/renewal/theme/meta.json'))){
 for(const name of ['stats.css','stats-client.js']){
  fs.copyFileSync(path.join(root,'src/renewal',name),path.join(output,'assets',name));
 }
+const stats=require('../src/renewal/stats');
+const statsData=stats.buildData({rows,today});
+require('./build-recap')({rows,today,statsData});
 writePage('renewal/test/stats/index.html',render({
- key:'stats', content:require('../src/renewal/stats')({rows,today}),
+ key:'stats', content:stats({rows,today},statsData),
  featureCss:'stats.css', script:'stats-client.js'
 }));
 for(const key of completed.filter(k=>k!=='theme'&&k!=='stats')){let content=testLinks(pages[key]({rows,allRows,events,today,hero,diaryCatalog}));if(key==='radio')content=adaptRadio(content).replaceAll('/renewal/test/renewal/test/','/renewal/test/');const script=key==='letters'?'letters-client.js':library.paths[key]?'library-client.js':['radio','map','diary','play'].includes(key)?key+'-client.js':['home','archive','calendar','members','history','music'].includes(key)?'pages-client.js':'extra-client.js';writePage(key==='home'?'home/test/index.html':library.paths[key]?library.paths[key].slice(1)+'index.html':`renewal/test/${key}/index.html`,render({key,content,script,extraHead:['home','play'].includes(key)?treeInviteHead:'',featureCss:key==='about'?'about.css':key==='letters'?'letters.css':library.paths[key]?'library.css':['map','diary','play'].includes(key)?key+'.css':''}));}

@@ -9,7 +9,7 @@ for(const name of fs.readdirSync(path.join(root,'.github/workflows'))){
  const source=fs.readFileSync(path.join(root,'.github/workflows',name),'utf8');
  if(!source.includes('node build.js'))continue;
  const previewFiles=dir=>fs.readdirSync(path.join(root,dir),{withFileTypes:true}).flatMap(e=>e.isDirectory()?previewFiles(dir+'/'+e.name):[dir+'/'+e.name]);
- const outputs=[...publicOutputs,...(source.includes('node scripts/check-archive-links.js')?['data/archive-link-checks.json']:[]),...(source.includes('node scripts/build-renewal.js')?['home/test/index.html',...previewFiles('renewal/test')]:[])];
+ const outputs=[...publicOutputs,...(source.includes('node scripts/check-archive-links.js')?['data/archive-link-checks.json']:[]),...(source.includes('node scripts/build-renewal.js')?['home/test/index.html',...previewFiles('renewal/test'),'recap/2026/index.html','recap/2026/monthly/index.html','recap/2026/year.json',...previewFiles('recap/2026/media')]:[])];
  const lines=[...source.matchAll(/^\s+git add (.+)$/gm)];
  assert(lines.length,name+' must save generated outputs');
  const scratch=fs.mkdtempSync(path.join(os.tmpdir(),'seeya-deploy-'));

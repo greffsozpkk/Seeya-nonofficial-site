@@ -18,7 +18,7 @@ async function remote(url){
   }catch(e){if(i===2)throw e;await sleep(500);}
  }
 }
-async function run(tasks,draw){
+async function run(tasks,draw,renderer=path.join(__dirname,'draw.js')){
  if(!tasks.length)return;
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'seeya-og-'));
  const chrome=process.env.CHROME_PATH|| (process.platform==='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':process.platform==='darwin'?'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome':'google-chrome');
@@ -51,7 +51,7 @@ async function run(tasks,draw){
     ws.send(JSON.stringify({id:seq,method:'Runtime.evaluate',params:{expression,awaitPromise:true,returnByValue:true}}));
    });
   }
-  await evaluate(fs.readFileSync(path.join(__dirname,'draw.js'),'utf8'));
+  await evaluate(fs.readFileSync(renderer,'utf8'));
   for(const [family,url] of Object.entries(fonts)){
    const bytes=await remote(url);
    await evaluate(`(async()=>{const face=await new FontFace('${family}',Uint8Array.from(atob('${bytes.toString('base64')}'),v=>v.charCodeAt(0)),{weight:'100 900'}).load();document.fonts.add(face);await document.fonts.ready})()`);

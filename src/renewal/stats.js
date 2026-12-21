@@ -63,7 +63,7 @@ function activities(rows,today){
   return {tour:tourRows,events:events.sort((a,b)=>b.date.localeCompare(a.date))};
 }
 
-module.exports=function stats({rows:input,today}){
+function buildData({rows:input,today}){
   const rows=input.slice().sort((a,b)=>b.date.localeCompare(a.date));
   const index = new Map(rows.map((r,i) => [r.id,i]));
   function group(key) {
@@ -85,6 +85,11 @@ module.exports=function stats({rows:input,today}){
     songs: songs.map(({id,name}) => ({id,name,items:[...new Set(performances(rows,id,today).map(p => index.get(p.id)))]}))
   };
   if (index.size !== rows.length || data.songs.some(s => s.items.includes(undefined))) throw Error('Check record ids');
+  data.activity=activities(rows,today);
+  return data;
+}
+
+module.exports=function stats({rows,today},data=buildData({rows,today})){
   const panels = [
     ['years','연도별 기록',''],
     ['types','활동 종류별 기록',''],
@@ -122,6 +127,6 @@ module.exports=function stats({rows:input,today}){
   </section></div>
   <dialog id="n-dialog" aria-labelledby="n-title"><div class="n-dialog-head"><div><p id="n-sub"></p><h2 id="n-title"></h2></div><button aria-label="닫기" autofocus>×</button></div><div id="n-list"></div><div id="n-pages"></div></dialog>
   </div>`;
-  data.activity=activities(rows,today);
   return content+'<script type="application/json" id="stats-data">'+JSON.stringify(data).replaceAll('<','\\u003c')+'</script>';
 };
+module.exports.buildData=buildData;
