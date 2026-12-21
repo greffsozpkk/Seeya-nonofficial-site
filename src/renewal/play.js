@@ -7,7 +7,7 @@ const games=[
  {id:'worldcup',title:'이상형 월드컵',tag:'WORLD CUP',desc:'둘 중 하나를 골라 가며 나의 최애를 정해요.',meta:'6가지 월드컵',art:'/images/game/seeya-worldcup.png',cta:'시작하기',rules:['노래·솔로곡·뮤비·배역·4집·커버곡 중에서 골라요.','커버곡은 전체와 방송 무대 중 범위를 고를 수 있어요.','후보와 대진은 매번 무작위로 정해져요.']},
  {id:'clinic',title:'씨야 과몰입 진단소',tag:'SETI · FAN CHECK',desc:'나의 팬 성향과 과몰입 지수를 살펴보고, 나만의 진단서를 받아요.',meta:Object.values(forms.modes).map(m=>m.ids.length).join(' · ')+'문항',art:'/images/game/seeya-clinic.png',cta:'검사하기',rules:['성향은 A/B, 마음은 다섯 단계로 답해요.','행동은 문항에 표시된 기간과 현재 설정을 기준으로 골라요.','의학적 진단이 아닌, 좋아하는 방식을 알아보는 팬 테스트예요.']},
  {id:'my-concert',title:'나만의 씨야 콘서트',tag:'MY CONCERT',desc:'첫 곡부터 마지막 앙코르까지, 내가 꿈꾸던 씨야의 무대를 만들어요.',meta:'3~32곡 · 세트리스트 포스터',art:'/images/game/seeya-my-concert.png',cta:'만들기',rules:['오프닝·본 무대·앙코르에 최소 한 곡씩 담아요.','VCR과 히든 스테이지도 더할 수 있어요.','완성한 포스터를 저장하고, 내가 고른 순서로 무대를 감상해요.']},
- {id:'our-stage',title:'씨야 키우기',tag:'OUR STAGE',desc:'연습하고 노래와 추억을 모아 무대를 완성해요.',meta:'8개 앨범 · 82트랙',art:'/images/game/our-stage/seeya-pixel-base.png',cta:'연습실로',rules:['연습하고 노래와 추억을 모아 세 사람의 무대를 완성해요.','앨범을 모으며 이야기와 도트 카드, 배지를 만나보세요.','기기를 바꾸기 전에는 게임의 저장 관리에서 백업해 주세요.']}
+ {id:'our-stage',title:'씨야 키우기',tag:'OUR STAGE',desc:'연습하고 노래와 추억을 모아 무대를 완성해요.',meta:'8개 앨범 · 82트랙',art:'/images/game/our-stage/seeya-pixel-base.png',cta:'연습실로',rules:['연습하고 노래와 추억을 모아 세 사람의 무대를 완성해요.','앨범을 모으며 이야기와 도트 카드, 배지도 살펴보세요.','기기를 바꾸기 전에는 게임의 저장 관리에서 백업해 주세요.']}
 ];
 const path=g=>`/renewal/test/play/${g.id}/`;
 const updown={id:'updown',title:'씨야 조회수 업다운',tag:'UP &amp; DOWN',desc:'두 영상 중 어느 쪽의 유튜브 조회수가 더 높을까요?',meta:'4가지 영상 범위 · 연속 정답 도전',art:'/renewal/test/assets/updown-card.svg',cta:'도전하기'};
