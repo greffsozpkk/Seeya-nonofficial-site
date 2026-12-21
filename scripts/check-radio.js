@@ -95,7 +95,7 @@ assert.equal(loads.length,1);assert.equal(loads[0].videoId,queued[9].videoId);as
 options.events.onStateChange({data:0});assert.equal(loads.length,1,'Ignore duplicate ended while next video loads');
 playing();ended();assert.equal(loads.at(-1).videoId,queued[10].videoId);
 options.events.onError({data:150});assert(nodes.radioSelectionStatus.textContent.includes('건너뛰고'));drain();assert.equal(loads.at(-1).videoId,queued[11].videoId);
-playing();ended();const count=loads.length;assert(nodes.radioSelectionStatus.textContent.includes('마쳤습니다'));ended();assert.equal(loads.length,count,'No wrapping or endless retry');
+playing();ended();const count=loads.length;assert(nodes.radioSelectionStatus.textContent.includes('마쳤어요'));ended();assert.equal(loads.length,count,'No wrapping or endless retry');
 bootQueue();nodes.radioSort.value='oldest';nodes.radioSort.handlers.change();enable();playing();ended();options.events.onError({data:100});nodes.radioContinuous.checked=false;nodes.radioContinuous.handlers.change();drain();assert.equal(loads.length,1,'Turning off cancels pending skip');
 bootQueue();nodes.radioSort.value='oldest';nodes.radioSort.handlers.change();enable();playing();ended();options.events.onAutoplayBlocked();ended();assert.equal(loads.length,1,'Blocked autoplay does not skip remaining queue');playing();ended();assert.equal(loads.length,2,'User resume restores opt-in continuation');
 bootQueue();enable();playing();nodes.radioSearch.value='방송 11';nodes.radioSearch.handlers.input();ended();assert.equal(loads.length,0,'Do not jump when current item is filtered out');

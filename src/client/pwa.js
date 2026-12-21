@@ -9,7 +9,7 @@
  function render(){
   const running=standalone();
   if(button){button.hidden=running||installed||!pending;button.disabled=busy;}
-  if(status&&(running||installed))status.textContent=running?'홈 화면 앱으로 이용 중이에요.':'추가되었습니다. 홈 화면 또는 앱 목록에서 SEEYA ARCHIVE를 찾아보세요.';
+  if(status&&(running||installed))status.textContent=running?'홈 화면 앱으로 이용 중이에요.':'추가했어요. 홈 화면 또는 앱 목록에서 SEEYA ARCHIVE를 찾아보세요.';
  }
  window.addEventListener('beforeinstallprompt',event=>{
   // Only suppress native promotion on the installation page, where an install button exists.
