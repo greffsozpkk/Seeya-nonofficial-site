@@ -1,7 +1,7 @@
 const {W}=require('../shared/common');
 module.exports=({isTest=true}={})=>W(`<section id="ourStage" class="os-game">
 <a class="game-back" href="${isTest?'/game/test/':'/game/'}">← SEEYA PLAY</a>
-<header class="os-heading"><div><div class="eye">SEEYA · OUR STAGE</div><h1>씨야 키우기</h1><p>작은 연습이 모여, 우리의 무대가 됩니다.</p></div><button data-action="storage" class="quiet">저장 관리</button></header>
+<header class="os-heading"><div><div class="eye">SEEYA · OUR STAGE</div><h1>씨야 키우기</h1><p>연습하고 노래와 추억을 모아 무대를 완성해요.</p></div><button data-action="storage" class="quiet">저장 관리</button></header>
 ${isTest?'<p class="test-timing">로컬 테스트 · 첫 연습 약 1초, 이후 한 곡 연습 3초 · 공연은 곡별로 이어집니다.</p>':''}
 <section id="saveAlert" role="alert" hidden></section>
 <div class="os-chapter"><span>CHAPTER 01</span><strong>The First Mind</strong><small>첫 번째 앨범, 열두 개의 기억</small></div>

@@ -50,8 +50,7 @@
           "channel": "제리제이 Jerry.j",
           "seconds": 3977
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "홍콩 골목에서 라디오 부스까지",
@@ -103,8 +102,7 @@
           "channel": "남규리의 귤멍",
           "seconds": 850
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "15년 만에, 다시 씨야",
@@ -157,12 +155,6 @@
           "frame": 3,
           "channel": "정아선",
           "seconds": 410
-        }
-      ],
-      "photos": [
-        {
-          "image": "/images/gallery/2026-still-here-still-us.jpg",
-          "title": "그럼에도, 우린 · 싱글 커버"
         }
       ]
     },
@@ -225,8 +217,7 @@
           "channel": "BTN라디오",
           "seconds": 3445
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "정규 4집, First, Again",
@@ -296,36 +287,6 @@
           "channel": "KBS 레전드 케이팝",
           "seconds": 264
         }
-      ],
-      "photos": [
-        {
-          "image": "/images/gallery/2026-first-again-group-room.jpg",
-          "title": "First, Again · 단체 화보"
-        },
-        {
-          "image": "/images/gallery/2026-first-again-group-01.jpg",
-          "title": "First, Again · 단체 화보 Ⅰ"
-        },
-        {
-          "image": "/images/gallery/2026-first-again-group-02.jpg",
-          "title": "First, Again · 단체 화보 Ⅱ"
-        },
-        {
-          "image": "/images/gallery/2026-first-again-moment-01.jpg",
-          "title": "First, Again · 개인 화보 Ⅰ"
-        },
-        {
-          "image": "/images/gallery/2026-first-again-moment-02.jpg",
-          "title": "First, Again · 개인 화보 Ⅱ"
-        },
-        {
-          "image": "/images/gallery/2026-first-again-moment-03.jpg",
-          "title": "First, Again · 개인 화보 Ⅲ"
-        },
-        {
-          "image": "/images/gallery/2026-first-again-cover.webp",
-          "title": "First, Again · 앨범 커버"
-        }
       ]
     },
     {
@@ -387,8 +348,7 @@
           "channel": "제리제이 Jerry.j",
           "seconds": 2323
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "인천에서 태백, 다대포까지",
@@ -440,8 +400,7 @@
           "channel": "BAAMBC LIVE | 뱀비씨 라이브",
           "seconds": 207
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "서울에서 막을 올린 THE FAN",
@@ -518,12 +477,6 @@
           "stillImage": "/recap/2026/media/still-xg0WrLFWAic-28_1.jpg",
           "stillAt": 28.1
         }
-      ],
-      "photos": [
-        {
-          "image": "/images/music/the-fan-official-poster.jpg",
-          "title": "THE FAN · 서울 공연 포스터"
-        }
       ]
     },
     {
@@ -596,8 +549,7 @@
           "frame": 2,
           "seconds": 35
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "7개 도시, 8회 공연",
@@ -622,7 +574,7 @@
           "channel": "🐿람보바라기",
           "seconds": 194,
           "stillImage": "/recap/2026/media/still-NUQx9Fn4EuM-37_0.jpg",
-          "stillAt": 37.0,
+          "stillAt": 37,
           "stillY": 21
         },
         {
@@ -664,8 +616,7 @@
           "stillAt": 42.6,
           "stillZoom": 1.8
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "공연이 끝난 뒤의 이야기",
@@ -717,8 +668,7 @@
           "channel": "행복한대규",
           "seconds": 232
         }
-      ],
-      "photos": []
+      ]
     },
     {
       "title": "첫눈과 신곡, 뮤지컬 무대",
@@ -786,8 +736,7 @@
           "channel": "제리제이 Jerry.j",
           "seconds": 2480
         }
-      ],
-      "photos": []
+      ]
     }
   ],
   "releases": [

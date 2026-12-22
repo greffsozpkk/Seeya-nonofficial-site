@@ -2,9 +2,10 @@ const fs=require('node:fs'),path=require('node:path');
 const run=require('./share/chrome');
 const editorial=require('../recap/2026/months.json');
 const dir='recap/2026/media';
-const tasks=editorial.months.flatMap(m=>m.photos.map(({image})=>({
+const cardImages=['/images/gallery/2026-first-again-cover.webp',...editorial.members.map(m=>m.image)];
+const tasks=cardImages.map(image=>({
  image,out:dir+'/'+path.parse(image).name+'.webp'
-})));
+}));
 for(const release of editorial.releases){
  if(release.coverSource)tasks.push({image:release.coverSource,out:dir+'/'+release.cover+'.webp',width:120});
 }

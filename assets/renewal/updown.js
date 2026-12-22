@@ -331,7 +331,7 @@ const themes = {
   curtain: {label:'커튼콜', left:102, right:978, top:152, bottom:1030, centered:true},
   skyline: {label:'도시의 밤', left:84, right:996, top:82, bottom:910, dark:true},
   blossom: {label:'벚꽃 무대', left:165, right:915, top:140, bottom:934, centered:true},
-  paper: {label:'종이 셋리스트', left:108, right:972, top:106, bottom:1210},
+  paper: {label:'종이 세트리스트', left:108, right:972, top:106, bottom:1210},
   breeze: {label:'봄빛 편지', left:126, right:954, top:178, bottom:1160, centered:true},
   spotlight: {label:'세 개의 스포트라이트', left:96, right:984, top:128, bottom:1120, dark:true, centered:true},
   pressed: {label:'장미 편지', left:120, right:960, top:330, bottom:1010, centered:true},

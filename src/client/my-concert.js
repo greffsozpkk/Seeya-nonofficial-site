@@ -69,7 +69,7 @@ if(root){
  }
  async function saveDiary(){
   const b=$('mcDiarySave'),status=$('mcDiaryStatus'),token=renderToken;b.disabled=true;status.textContent='다이어리에 포스터를 저장하고 있어요.';
-  try{const saved=await Diary.save(shared||draft,songs);if(token!==renderToken)return;status.textContent=saved.already?'이미 같은 포스터가 다이어리에 있어요.':'셋리스트와 포스터를 다이어리에 저장했어요.';const a=$('mcDiaryLink');a.href='/diary/#entry='+encodeURIComponent(saved.id);a.hidden=false;}
+  try{const saved=await Diary.save(shared||draft,songs);if(token!==renderToken)return;status.textContent=saved.already?'이미 같은 포스터가 다이어리에 있어요.':'세트리스트와 포스터를 다이어리에 저장했어요.';const a=$('mcDiaryLink');a.href='/diary/#entry='+encodeURIComponent(saved.id);a.hidden=false;}
   catch(e){if(token===renderToken)status.textContent='다이어리에 저장하지 못했어요. '+e.message+' 저장 버튼으로 다시 시도해 주세요.';}finally{if(token===renderToken)b.disabled=false;}
  }
  $('mcDiarySave').addEventListener('click',saveDiary);

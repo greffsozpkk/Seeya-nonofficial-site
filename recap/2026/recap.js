@@ -175,16 +175,18 @@ async function drawCard(){
  const canvas=$('canvas'), chosen=picked, notice=$('#notice'), save=$('#download');
  const custom=chosen==='custom';
  const [title,when,song]=custom?[draft.note.trim(),draft.date.replaceAll('-','.'),draft.title.trim()]:data.memories[chosen];
+ const logo=$('.brand img');
  const img=custom?draft.photo:new Image();
  if(!custom)img.src=art[chosen];
  save.disabled=true;
  notice.textContent=custom&&reading?'사진을 불러오고 있어요.':'';
  try{
   await Promise.all([
+   logo.decode(),
    custom?null:img.decode(),
    document.fonts.load('48px "Noto Sans KR"',title+'발매건공연회기록사진을 선택해 주세요'),
    document.fonts.load('800 86px "Noto Sans KR"',song||'씨야'),
-   document.fonts.load('56px Outfit','SEEYA 0123456789')
+   document.fonts.load('56px Outfit','20th Anniversary 0123456789')
   ]);
   if(canvas!==$('canvas')||version!==paintVersion)return;
   const ctx=canvas.getContext('2d');
@@ -193,7 +195,7 @@ async function drawCard(){
   const text=(str,x,y,font,color=ink,align='left')=>{
    ctx.fillStyle=color;ctx.textAlign=align;ctx.font=font;ctx.fillText(str,x,y,942);
   };
-  text('SEEYA',62,104,'66px Outfit, sans-serif');
+  ctx.drawImage(logo,62,19,220,100);
   text('2026   /   20th Anniversary',1018,96,'38px Outfit, sans-serif',red,'right');
   ctx.fillStyle=red;ctx.fillRect(62,138,956,4);
   if(img){
@@ -292,4 +294,4 @@ Promise.all(['months','year'].map(key=>fetch('./'+key+'.json').then(res=>res.jso
  });
  window.addEventListener('hashchange',fromHash);
  fromHash();
-}).catch(err=>{console.error(err);scene.textContent='월별 기록을 불러오지 못했어요. 잠시 후 새로고침해 주세요.'});
+}).catch(err=>{console.error(err);scene.textContent='리캡을 불러오지 못했어요. 잠시 후 새로고침해 주세요.'});

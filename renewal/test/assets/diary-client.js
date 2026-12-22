@@ -329,7 +329,7 @@ const themes = {
   curtain: {label:'커튼콜', left:102, right:978, top:152, bottom:1030, centered:true},
   skyline: {label:'도시의 밤', left:84, right:996, top:82, bottom:910, dark:true},
   blossom: {label:'벚꽃 무대', left:165, right:915, top:140, bottom:934, centered:true},
-  paper: {label:'종이 셋리스트', left:108, right:972, top:106, bottom:1210},
+  paper: {label:'종이 세트리스트', left:108, right:972, top:106, bottom:1210},
   breeze: {label:'봄빛 편지', left:126, right:954, top:178, bottom:1160, centered:true},
   spotlight: {label:'세 개의 스포트라이트', left:96, right:984, top:128, bottom:1120, dark:true, centered:true},
   pressed: {label:'장미 편지', left:120, right:960, top:330, bottom:1010, centered:true},
@@ -1768,7 +1768,7 @@ const C=__require("src/shared/concert-diary.js"),P=__require("src/shared/passpor
 async function save(d,songs){
  const concertPoster=C.snapshot(d,songs),json=JSON.stringify(concertPoster);
  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(json)))).map(v=>v.toString(16).padStart(2,'0')).join('');
- const at=new Date(),record=P.entry({entryId:'concert-'+hash,kind:'play',status:'done',date:P.today(),title:d.title,members:['seeya'],play:{game:'other',level:'나만의 씨야 콘서트',mode:Object.values(d.sections).flat().length+'곡',source:'result'},note:'직접 구성한 가상 콘서트의 셋리스트와 포스터입니다.',concertPoster,createdAt:at.toISOString(),updatedAt:at.toISOString()});
+ const at=new Date(),record=P.entry({entryId:'concert-'+hash,kind:'play',status:'done',date:P.today(),title:d.title,members:['seeya'],play:{game:'other',level:'나만의 씨야 콘서트',mode:Object.values(d.sections).flat().length+'곡',source:'result'},note:'직접 구성한 가상 콘서트의 세트리스트와 포스터예요.',concertPoster,createdAt:at.toISOString(),updatedAt:at.toISOString()});
  const task=()=>Save.save(localStorage,record);
  return navigator.locks?navigator.locks.request('seeya-passport-save',task):task();
 }
@@ -1776,8 +1776,8 @@ async function mount(host,value,download){
  host.innerHTML='<h3>나의 콘서트 포스터</h3><p role="status">포스터를 불러오고 있어요.</p>';
  try{
   const recipe=C.clean(value),canvas=document.createElement('canvas');await Poster.render(canvas,recipe.draft,recipe.songs);if(!host.isConnected)return;
-  canvas.setAttribute('role','img');canvas.setAttribute('aria-label',recipe.draft.title+' 콘서트 셋리스트 포스터');canvas.style.cssText='width:100%;height:auto;display:block;border-radius:12px';
-  host.querySelector('p').textContent='저장 당시의 셋리스트와 디자인이에요. 다이어리 백업에도 함께 포함돼요.';host.append(canvas);
+  canvas.setAttribute('role','img');canvas.setAttribute('aria-label',recipe.draft.title+' 콘서트 세트리스트 포스터');canvas.style.cssText='width:100%;height:auto;display:block;border-radius:12px';
+  host.querySelector('p').textContent='저장 당시의 세트리스트와 디자인이에요. 다이어리 백업에도 함께 포함돼요.';host.append(canvas);
   const button=document.createElement('button');button.type='button';button.textContent='콘서트 포스터 저장';host.append(button);
   button.onclick=async()=>{button.disabled=true;try{download(await Poster.png(canvas),'seeya-diary-concert.png');}catch(e){host.querySelector('p').textContent=e.message;}finally{button.disabled=false;}};
  }catch(e){if(host.isConnected)host.querySelector('p').textContent='포스터를 불러오지 못했어요. '+e.message;}
@@ -2058,7 +2058,7 @@ function change(d,action,songs){
 function encode(d){const payload={schema:3,hidden:Object.fromEntries(Object.entries(d.hidden||{}).filter(([id])=>find(d,id))),vcrs:d.vcrs||[],title:clean(d.title).trim(),planner:clean(d.planner).trim(),sections:d.sections,theme:d.theme,font:d.font,format:d.format};const bytes=new TextEncoder().encode(JSON.stringify(payload));return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
 function decode(value,songs){if(typeof value!=='string'||value.length>1000000||!/^[\w-]+$/.test(value))throw Error('공유 링크 형식을 확인해 주세요.');let raw;try{raw=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(value.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));}catch{throw Error('공유 링크를 읽지 못했어요.');}return validate(raw,songs,true).draft;}
 function filter(songs,query,artist,album){const q=clean(query).trim().toLocaleLowerCase('ko');return songs.filter(s=>s.enabled&&(artist==='all'||(artist==='group'?s.artistType==='group':s.memberId===artist))&&(album==='all'||s.albumId===album)&&s.title.toLocaleLowerCase('ko').includes(q));}
-function restore(raw,songs){if(!raw)return {draft:fresh(),issues:[]};if(raw.length>1000000)throw Error('저장된 구성의 크기를 확인해 주세요.');let data;try{data=JSON.parse(raw);}catch{throw Error('이전 편집본을 읽지 못했어요. 원본은 지우지 않았습니다.');}return validate(data,songs);}
+function restore(raw,songs){if(!raw)return {draft:fresh(),issues:[]};if(raw.length>1000000)throw Error('저장된 구성의 크기를 확인해 주세요.');let data;try{data=JSON.parse(raw);}catch{throw Error('이전 편집본을 읽지 못했어요. 원본은 지우지 않았어요.');}return validate(data,songs);}
 module.exports={SECTIONS,THEMES,KEY,chars,clean,fresh,count,find,problems,validate,change,encode,decode,filter,restore};
 
 },

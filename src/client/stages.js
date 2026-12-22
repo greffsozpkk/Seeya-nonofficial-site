@@ -30,7 +30,7 @@ function initStages(){
   const pages=Math.max(1,Math.ceil(matches.length/size));state.page=Math.min(state.page,pages);items.forEach(item=>item.hidden=true);
   matches.forEach((item,i)=>{grid.append(item);item.hidden=i<(state.page-1)*size||i>=state.page*size;});
   status.textContent=`${matches.length}${catalog?'곡':'개 무대'}${matches.length?' · '+state.page+' / '+pages+' 페이지':''}`;
-  if(needle&&trackCount)status.textContent=(matches.length?status.textContent+' · ':'')+'셋리스트 '+trackCount+'곡';
+  if(needle&&trackCount)status.textContent=(matches.length?status.textContent+' · ':'')+'세트리스트 '+trackCount+'곡';
   root.querySelector('.stage-empty').hidden=matches.length>0||trackCount>0;
   root.querySelectorAll('[data-stage-type]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.stageType===state.type)));
   const button=(p,label,disabled=false)=>`<button type="button" data-stage-page="${p}"${disabled?' disabled':''}${p===state.page&&!isNaN(Number(label))?' aria-current="page"':''}>${label}</button>`;
