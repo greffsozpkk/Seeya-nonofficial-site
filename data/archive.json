@@ -21244,6 +21244,12 @@
         "label": "쎈욱 · 이보람 Still singing 콘서트 - 형",
         "url": "https://www.youtube.com/watch?v=gcLLAusIbU0",
         "publishedDate": "2026-04-26"
+      },
+      {
+        "label": "h.a.p.p.y.3.6.5",
+        "url": "https://www.youtube.com/watch?v=ncT-EonOZEU",
+        "publishedDate": "2025-12-16",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -21257,7 +21263,7 @@
     "dateBasis": "event",
     "endDate": "2025-12-07",
     "venue": "성신여자대학교 운정그린캠퍼스 대강당",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-22T06:56:02.358096+00:00"
   },
   {
     "id": "v4145-6JiTQ12-tFg",
@@ -33099,6 +33105,12 @@
         "label": "STRAWBERRY KPOP · 김연지-여인의 눈물(2021.01.15.)",
         "url": "https://www.youtube.com/watch?v=qhA3RB98fsc",
         "publishedDate": "2021-04-06"
+      },
+      {
+        "label": "장난감병정",
+        "url": "https://www.youtube.com/watch?v=3uZeNViGKjs",
+        "publishedDate": "2025-02-15",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -33109,7 +33121,7 @@
     "note": "",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-22T06:56:02.358096+00:00"
   },
   {
     "id": "v4145-nLpIgkzAa1A",
