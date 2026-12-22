@@ -1,9 +1,9 @@
 {
   "summary": {
-    "records": 194,
-    "venues": 156,
+    "records": 196,
+    "venues": 158,
     "linked": 124,
-    "pending": 70,
+    "pending": 72,
     "unreviewed": 0
   },
   "rows": [
@@ -1588,6 +1588,14 @@
       "status": "linked"
     },
     {
+      "recordId": "20270122-boram-sebayeo-jinju",
+      "title": "이보람 · 세상을 바꾸는 여자들 진주 공연 예정",
+      "venue": "진주 MBC컨벤션 1층 대연회장",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-21 주최 측 공지로 2027년 1월 22일 이보람 초청 공연 장소를 확인했습니다. 주소와 좌표를 대조한 뒤 지도에 연결합니다."
+    },
+    {
       "recordId": "20261208-gyuri-kbo-golden-glove",
       "title": "남규리 · 2026 KBO 골든글러브 시상자 참석",
       "venue": "서울 롯데호텔 월드 크리스탈 볼룸",
@@ -1702,6 +1710,14 @@
       "placeIds": [],
       "status": "pending",
       "reason": "2026-12-20 하비 드라이브앤라이브 공식 설명에서 촬영 장소를 확인했습니다. 지점명과 좌표를 대조한 뒤 연결합니다."
+    },
+    {
+      "recordId": "20270114-boram-sebayeo-mokpo",
+      "title": "이보람 · 세상을 바꾸는 여자들 목포 공연 예정",
+      "venue": "목포 예술웨딩컨벤션 6층 연회장",
+      "placeIds": [],
+      "status": "pending",
+      "reason": "2026-12-21 주최 측 공지로 2027년 1월 14일 이보람 초청 공연 장소를 확인했습니다. 주소와 좌표를 대조한 뒤 지도에 연결합니다."
     }
   ]
 }

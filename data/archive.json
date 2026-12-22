@@ -1053,7 +1053,7 @@
     "id": "20261218-boram-moifin-live",
     "date": "2026-12-18",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "DK·이보람 · 여수 모이핀 라이브",
     "program": "MOIFIN LIVE",
     "type": "event",
@@ -1199,6 +1199,21 @@
         "label": "팬 촬영 · @cup_soohans · 여수 모이핀 라이브 하이라이트",
         "url": "https://www.instagram.com/reel/DhKcSczxq_T/",
         "publishedDate": "2026-12-20"
+      },
+      {
+        "label": "@_jerry.j_ramficial · 이보람의 모이핀 시그니처 음료 시음",
+        "url": "https://www.instagram.com/reel/DhOsJq5S7-t/",
+        "publishedDate": "2026-12-22"
+      },
+      {
+        "label": "@cup_soohans · 여수 모이핀 공연 중 음료 시음",
+        "url": "https://www.instagram.com/reel/DhM-Cv8xx1o/",
+        "publishedDate": "2026-12-21"
+      },
+      {
+        "label": "@_jerry.j_ramficial · 모이핀 라이브 현장 사진",
+        "url": "https://www.instagram.com/p/DhNBMjgAIYz/",
+        "publishedDate": "2026-12-21"
       }
     ],
     "status": "available",
@@ -1226,7 +1241,7 @@
     "id": "20261215-boram-six-season",
     "date": "2026-12-15",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 식스 더 뮤지컬 한국 공연 개막 · 시모어 역",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -1441,6 +1456,16 @@
         "label": "람보사랑 · [식스더뮤지컬] 아주 신났어요",
         "url": "https://www.youtube.com/watch?v=yRrhzZitkZg",
         "publishedDate": "2026-12-17"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · 드레스 코드 위크 컬러 캔디 증정 안내",
+        "url": "https://www.instagram.com/p/DhPnaHBTfk-/",
+        "publishedDate": "2026-12-22"
+      },
+      {
+        "label": "@nam_hee0928 · 12월 17일·19일 식스 커튼콜 모음",
+        "url": "https://www.instagram.com/reel/DhPfPjOzY5u/",
+        "publishedDate": "2026-12-22"
       }
     ],
     "status": "available",
@@ -1463,7 +1488,7 @@
     "id": "20261113-gyuri-mv-fan-invitation",
     "date": "2026-11-13",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 신곡 뮤직비디오 촬영 현장 팬 초대",
     "program": "남규리 신곡 발매 사전 프로모션",
     "type": "event",
@@ -1693,6 +1718,11 @@
         "label": "나만 듣기 아까운 노래 · 비주얼 실화예요..? 뮤비 촬영장에 팬들 초대한 남규리 [남규리 (Nam Gyu Ri) - 첫눈이 뭐길래 (12/9 6PM 발매)]",
         "url": "https://www.youtube.com/watch?v=DXk7wYaQlFw",
         "publishedDate": "2026-12-10"
+      },
+      {
+        "label": "@seeyaho_gyul · 11월 13일 뮤직비디오 촬영 현장 문답",
+        "url": "https://www.instagram.com/reel/DhNiKJwgBnq/",
+        "publishedDate": "2026-12-21"
       }
     ],
     "status": "documented",
@@ -38739,6 +38769,11 @@
         "label": "JTBC Entertainment · (귀호강♡) 오랜만에 듣는 남규리(Nam Gyu－ri)의 ′사랑의 인사′♬ 한끼줍쇼 116회",
         "url": "https://www.youtube.com/watch?v=Suk08K4zHWU",
         "publishedDate": "2019-02-28"
+      },
+      {
+        "label": "텐아시아 · 남규리의 상도동 어린 시절 이야기",
+        "url": "https://www.tenasia.co.kr/article/2019022719724",
+        "publishedDate": "2019-02-27"
       }
     ],
     "status": "documented",
@@ -38746,10 +38781,10 @@
       "2012~2019",
       "남규리"
     ],
-    "note": "상도1동 편 출연입니다.",
+    "note": "남규리와 오지호가 출연한 상도1동 편입니다. 남규리는 어린 시절 상도동 놀이터에서 노래와 춤을 연습하며 가수의 꿈을 키운 이야기를 들려줬습니다.",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "updatedAt": "2026-11-07"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "v490-immortal-2019-02-16",
@@ -61159,7 +61194,7 @@
     "id": "20261219-boram-six-1700",
     "date": "2026-12-19",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 19일 17:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61189,6 +61224,11 @@
         "label": "팬 촬영 · @nam_hee0928 · 오후 5시 공연 사진",
         "url": "https://www.instagram.com/p/DhIJa6cE-1S/",
         "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "람보사랑 · 이보람 17시 공연 커튼콜 직캠",
+        "url": "https://www.youtube.com/watch?v=LjIkrs0XXKY",
+        "publishedDate": "2026-12-20"
       }
     ],
     "status": "available",
@@ -61216,7 +61256,7 @@
     "id": "20261219-boram-six-2030",
     "date": "2026-12-19",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 19일 20:30 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61231,11 +61271,17 @@
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
       "publishedDate": "2026-09-30"
     },
-    "additionalSources": [],
-    "status": "documented",
+    "additionalSources": [
+      {
+        "label": "Andrew Baek · 장보람·김지우·이보람·김지선·효정·주다온 커튼콜",
+        "url": "https://www.youtube.com/watch?v=yD5lxua1FbE",
+        "publishedDate": "2026-12-19"
+      }
+    ],
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "venue": "홍익대 대학로 아트센터 대극장",
     "tags": [
       "2026",
@@ -61243,7 +61289,7 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "이보람이 제인 시모어 역으로 출연한 12월 19일 저녁 공연입니다. 장보람·김지우·이보람·김지선·효정·주다온이 함께한 커튼콜을 볼 수 있습니다.",
     "calendar": {
       "time": "20:30",
       "timeLabel": "공연 시작",
@@ -61254,7 +61300,7 @@
     "id": "20261222-boram-six-2000",
     "date": "2026-12-22",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 22일 20:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61269,11 +61315,16 @@
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
       "publishedDate": "2026-09-30"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뮤지컬 모아보기 · 식스 회차별 캐스팅",
+        "url": "https://musical-moa.vercel.app/show/PF302744"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "venue": "홍익대 대학로 아트센터 대극장",
     "tags": [
       "2026",
@@ -61281,7 +61332,7 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "12월 22일 오후 8시 홍익대 대학로 아트센터 대극장 공연입니다. 캐스팅표 기준으로 장보람·김지우·이보람·최현선·김려원·유주혜가 배역을 맡은 회차이며 이보람의 역할은 제인 시모어입니다.",
     "calendar": {
       "time": "20:00",
       "timeLabel": "공연 시작",
@@ -71050,7 +71101,7 @@
     "id": "20261220-gyuri-gyulmung-schedule",
     "date": "2026-12-20",
     "addedAt": "2026-11-29",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 귤멍 EP.75 남타리나 MMA 파이터 도전기",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -71069,6 +71120,26 @@
       {
         "label": "스포츠경향 · 남규리의 MMA 도전과 세 선수의 지도",
         "url": "https://sports.khan.co.kr/article/202612201258003",
+        "publishedDate": "2026-12-20"
+      },
+      {
+        "label": "남규리의 귤멍 · 철권 여신 남타리나 출격",
+        "url": "https://www.youtube.com/watch?v=9fSs4I6L1ew",
+        "publishedDate": "2026-12-22"
+      },
+      {
+        "label": "남규리의 귤멍 · 가슴은 뜨겁게 머리도 뜨겁게",
+        "url": "https://www.youtube.com/watch?v=bXA2blEmYcs",
+        "publishedDate": "2026-12-22"
+      },
+      {
+        "label": "엑스포츠뉴스 · 남규리의 종합격투기 도전",
+        "url": "https://www.xportsnews.com/article/2230701",
+        "publishedDate": "2026-12-21"
+      },
+      {
+        "label": "PAP 매거진 · 귤멍 남타리나의 MMA 도전",
+        "url": "https://www.pap-magazine.com/article/nam-gyuri-mma-challenge-namtarina-gyulmeong",
         "publishedDate": "2026-12-20"
       }
     ],
@@ -72469,7 +72540,7 @@
     "id": "20261218-gyuri-gangnam-art-gangnam-square-1900",
     "date": "2026-12-18",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 강남스퀘어 3회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -72477,7 +72548,12 @@
       "남규리"
     ],
     "songs": [
-      "첫눈이 뭐길래"
+      "사랑의 인사",
+      "첫눈이 뭐길래",
+      "The First Noel",
+      "Feliz Navidad",
+      "The Fan (별)",
+      "우리 사랑 그런 거 해요 Part.1"
     ],
     "album": "",
     "thumbnail": "",
@@ -72565,6 +72641,11 @@
         "label": "UNZENAMAY · 오후 7시 공연 현장 영상",
         "url": "https://www.youtube.com/watch?v=6ISPb3NCLEI",
         "publishedDate": "2026-12-19"
+      },
+      {
+        "label": "Today’s Sunshine · 강남스퀘어 3회 버스킹 전체 영상",
+        "url": "https://www.youtube.com/watch?v=mEH3APXJ6Iw",
+        "publishedDate": "2026-12-19"
       }
     ],
     "status": "available",
@@ -72592,7 +72673,7 @@
     "id": "20261209-gyuri-first-snow-entry-deadline",
     "date": "2026-12-09",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 「첫눈이 뭐길래」 첫눈 사진·사연 이벤트 응모 마감",
     "program": "첫눈이 뭐길래 · 나만의 첫눈 스팟",
     "type": "event",
@@ -72617,7 +72698,7 @@
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "tags": [
       "2026",
       "예정"
@@ -72634,7 +72715,7 @@
     "id": "20261207-gyuri-first-snow-billboard-event",
     "date": "2026-12-07",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 「첫눈이 뭐길래」 강남 전광판 인증 이벤트",
     "program": "첫눈이 뭐길래 · 강남 전광판 인증",
     "type": "event",
@@ -72659,12 +72740,22 @@
         "label": "매일경제 · 남규리, 신곡 ‘첫눈이 뭐길래’ 9일 공개…전광판 인증·강남 게릴라 버스킹 등 이벤트 3종 진행 - 매일경제",
         "url": "https://www.mk.co.kr/news/entertain/12223289",
         "publishedDate": "2026-12-01"
+      },
+      {
+        "label": "@seeya_tree.weathered · 강남 전광판 인증 사진",
+        "url": "https://www.instagram.com/p/DhNM8MimgMQ/",
+        "publishedDate": "2026-12-21"
+      },
+      {
+        "label": "@seeyaho_gyul · 12월 21일 강남 전광판 인증",
+        "url": "https://www.instagram.com/p/DhNTCFXkq0P/",
+        "publishedDate": "2026-12-21"
       }
     ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "tags": [
       "2026",
       "예정"
@@ -72944,7 +73035,7 @@
     "id": "20261211-gyuri-photozone-coex",
     "date": "2026-12-11",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 강남아트 버스킹 무대 포토존 · 코엑스",
     "program": "",
     "type": "event",
@@ -72969,7 +73060,7 @@
     "note": "공연 후 버스킹 무대가 포토존으로 운영됩니다. 운영 기간은 2026-12-11~2026-12-16입니다.\n#남규리 #첫눈이뭐길래 해시태그로 인증샷을 올린 참여자 중 추첨 선물을 안내했습니다. 포토존 운영 기간이며 남규리가 매일 출연하는 일정이 아닙니다. 세부 운영 시간과 별도의 응모 마감 시각은 공지되지 않았습니다.",
     "endDate": "2026-12-16",
     "venue": "코엑스 동측광장",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "performance",
@@ -73289,7 +73380,7 @@
     "id": "20261205-boram-six-starfield-sale",
     "date": "2026-12-05",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 식스 더 뮤지컬 타임세일 예매",
     "program": "식스 더 뮤지컬",
     "type": "official",
@@ -73322,7 +73413,7 @@
     ],
     "note": "12월 5일 10:00부터 12월 6일 23:59까지 진행하는 식스 더 뮤지컬 할인 예매입니다. 대상 공연은 12월 15일~27일, 전석 35% 할인·1인 4매이며 다른 할인과 중복 적용되지 않습니다. 예매 시 「스타필드 스페셜에서 우리 봤죠?」 권종을 선택합니다.\n이보람 출연 회차는 개별 캐스팅표를 확인해 주세요. 할인 행사 이름에 포함된 스타필드 미니 콘서트에 이보람이 출연한다는 뜻은 아닙니다.",
     "endDate": "2026-12-06",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "booking",
@@ -73535,7 +73626,7 @@
     "id": "20270122-boram-sebayeo-jinju",
     "date": "2027-01-22",
     "addedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 세상을 바꾸는 여자들 진주 공연 예정",
     "program": "세상을 바꾸는 여자들",
     "type": "event",
@@ -73549,24 +73640,31 @@
       "label": "세상을 바꾸는 여자들 공식 · 2027년 1월 22일 이보람 진주 공연",
       "url": "https://www.instagram.com/p/Dgg-FRbsTQx/"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "세상을 바꾸는 여자들 공식 · 이보람 목포·진주 무료 초청 공연",
+        "url": "https://www.instagram.com/p/DhMUG8liNc-/",
+        "publishedDate": "2026-12-21"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "tags": [
       "2027"
     ],
-    "note": "공식 포스터에 2027년 1월 22일(금) 19:20, 진주, 사전예약 중·장소 추후 공지로 안내된 이보람 단독 초청 무료공연입니다.\n19:20은 행사 시작 안내 시각이며, 이보람의 개별 무대 시작 시각은 별도 공지되지 않았습니다. 후원사 홍보가 포함된 행사이며 1인 1좌석으로 동반자도 개별 신청해야 합니다. 장소와 신청 조건은 주최 측 원문에서 확인해 주세요.",
+    "note": "2027년 1월 22일 진주 MBC컨벤션 1층 대연회장에서 열리는 이보람 무료 초청 공연입니다. 19:20은 행사 시작 시각이며 이보람의 무대 시작 시각은 따로 공지되지 않았습니다. 주최 측 홈페이지에서 신청할 수 있으며 후원사 보람상조의 홍보 시간이 포함됩니다.",
     "eventState": "scheduled",
     "calendar": {
       "enabled": true,
       "type": "performance",
       "time": "19:20",
-      "timeLabel": "행사 시작 시각 · 진주, 장소 추후 공지"
+      "timeLabel": "행사 시작 시각 · 이보람 무대 시각 별도 안내 없음"
     },
     "homeActions": {
-      "notice": "https://www.instagram.com/p/Dgg-FRbsTQx/"
-    }
+      "notice": "https://www.instagram.com/p/DhMUG8liNc-/"
+    },
+    "venue": "진주 MBC컨벤션 1층 대연회장"
   },
   {
     "id": "20261207-boram-six-naver-sale",
@@ -75158,7 +75256,7 @@
     "id": "20261215-boram-six-opening-sale",
     "date": "2026-12-15",
     "addedAt": "2026-12-15",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 식스 더 뮤지컬 개막 기념 타임세일",
     "program": "식스 더 뮤지컬",
     "type": "official",
@@ -75191,7 +75289,7 @@
     ],
     "note": "12월 15일 오전 10시부터 18일 오후 11시 59분까지 예매할 수 있습니다. 12월 15일~1월 10일 공연이 대상이며 전석 35% 할인, 1인 4매까지입니다. 다른 할인과 중복 적용되지 않습니다. 이보람 출연 회차는 캐스팅표를 확인해 주세요.",
     "endDate": "2026-12-18",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "booking",
@@ -75509,7 +75607,7 @@
     "id": "20261216-yeonji-fanmeeting-survey",
     "date": "2026-12-16",
     "addedAt": "2026-12-17",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "title": "김연지 · 팬미팅 「연지의 작은 정원」 사전 설문",
     "program": "숲세권 라이브",
     "type": "official",
@@ -75533,7 +75631,7 @@
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "tags": [
       "2026"
     ],
@@ -78363,7 +78461,7 @@
     "id": "20261218-gyuri-gangnam-square-busking-clips",
     "date": "2026-12-18",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "남규리 · 강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "program": "강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "type": "video",
@@ -78507,6 +78605,26 @@
       {
         "label": "팬 촬영 · @seeyaho_gyul · 강남스퀘어 무대 사진",
         "url": "https://www.instagram.com/p/DhK1ih7kouj/",
+        "publishedDate": "2026-12-20"
+      },
+      {
+        "label": "@seeya_tree.weathered · 강남 버스킹 현장 사진",
+        "url": "https://www.instagram.com/p/DhN5GIfGuLn/",
+        "publishedDate": "2026-12-22"
+      },
+      {
+        "label": "@seeya_tree.weathered · 강남스퀘어 남규리 사진",
+        "url": "https://www.instagram.com/p/DhMAsrgEuip/",
+        "publishedDate": "2026-12-21"
+      },
+      {
+        "label": "@seeyaho_gyul · 12월 18일 강남스퀘어 현장",
+        "url": "https://www.instagram.com/p/DhLS6ZoEnYd/",
+        "publishedDate": "2026-12-21"
+      },
+      {
+        "label": "@seeyaho_gyul · 12월 18일 남규리 사진",
+        "url": "https://www.instagram.com/p/DhLLGvuEtXY/",
         "publishedDate": "2026-12-20"
       }
     ],
@@ -83281,7 +83399,7 @@
     "id": "20261219-boram-immortal-six-queens",
     "date": "2026-12-19",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "title": "이보람 · 불후의 명곡 「식스 퀸즈」 It’s Raining Men",
     "program": "KBS2 · 불후의 명곡 785회",
     "type": "music-show",
@@ -83317,6 +83435,11 @@
         "label": "아이즈 · 조수미 특집 1부 출연진과 선곡",
         "url": "https://www.ize.co.kr/news/articleView.html?idxno=83744",
         "publishedDate": "2026-12-20"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · 식스 퀸즈 불후의 명곡 출연",
+        "url": "https://www.instagram.com/p/DhHRAP0zzBE/",
+        "publishedDate": "2026-12-19"
       }
     ],
     "status": "available",
@@ -83458,5 +83581,312 @@
     },
     "note": "뮤지컬 「식스」에 출연 중인 이보람이 팬들이 선물한 바지와 음료에 감사 인사를 전했습니다.",
     "publishedDate": "2026-12-20"
+  },
+  {
+    "id": "20261221-seeya-ent-investigation",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "씨야 · 씨야엔터 「씨야가 알고싶다」",
+    "program": "(주)씨야엔터",
+    "type": "official",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SEEYA Official · 씨야가 알고싶다",
+      "url": "https://www.youtube.com/watch?v=sgUX5bnPaJM",
+      "publishedDate": "2026-12-21"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "씨야엔터",
+      "THE FAN"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "씨야의 노래와 뮤직비디오, 댄스 그룹으로서의 모습을 조명한 씨야엔터 영상입니다. 배우 김호창이 특별 출연했습니다.",
+    "publishedDate": "2026-12-21",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=sgUX5bnPaJM"
+    }
+  },
+  {
+    "id": "20261222-seeya-ent-people",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "씨야 · 씨야엔터 「지금의 씨야를 만든 그 때 그 사람들」",
+    "program": "(주)씨야엔터",
+    "type": "official",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SEEYA Official · 지금의 씨야를 만든 그 때 그 사람들",
+      "url": "https://www.youtube.com/watch?v=nfzYjaPp8_A",
+      "publishedDate": "2026-12-22"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "씨야엔터",
+      "THE FAN"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "씨야와 함께해 온 사람들을 돌아보는 씨야엔터 영상입니다. 영상 설명에는 시리즈에 참여한 배우와 제작진에게 보내는 감사 인사를 담았습니다.",
+    "publishedDate": "2026-12-22",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=nfzYjaPp8_A"
+    }
+  },
+  {
+    "id": "20261221-gyuri-first-snow-bol4",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "남규리 × 볼빨간사춘기 · 「첫눈이 뭐길래」 챌린지",
+    "program": "남규리 공식 · 첫눈이 뭐길래 챌린지",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 공식 유튜브 · 볼빨간사춘기 버전",
+      "url": "https://www.youtube.com/watch?v=uzOC4zbFOio",
+      "publishedDate": "2026-12-21"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 공식 인스타그램 · 챌린지 릴스",
+        "url": "https://www.instagram.com/reel/DhNGxoVsDkM/",
+        "publishedDate": "2026-12-21"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "챌린지",
+      "볼빨간사춘기"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "남규리가 볼빨간사춘기와 함께한 「첫눈이 뭐길래」 챌린지입니다. 12월 21일 유튜브 쇼츠와 인스타그램 릴스로 공개됐습니다.",
+    "publishedDate": "2026-12-21",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=uzOC4zbFOio"
+    }
+  },
+  {
+    "id": "20261222-gyuri-first-snow-look-vote",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "남규리 · 「첫눈이 뭐길래」 뮤직비디오 의상 투표 01~03",
+    "program": "남규리의 귤멍",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리의 귤멍 · 01 삐딱한 Y2K 스포티룩",
+      "url": "https://www.youtube.com/watch?v=bKtgHX-Xbs4",
+      "publishedDate": "2026-12-22"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 02 시큰둥한 왕리본 맨투맨룩",
+        "url": "https://www.youtube.com/watch?v=bNsKbaWi4V8",
+        "publishedDate": "2026-12-22"
+      },
+      {
+        "label": "남규리의 귤멍 · 03 현타 온 방구석 블록코어룩",
+        "url": "https://www.youtube.com/watch?v=T8RZNAvcyUY",
+        "publishedDate": "2026-12-22"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "귤멍",
+      "의상 투표"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "뮤직비디오에 등장한 열다섯 가지 의상 중 세 가지를 쇼츠로 공개했습니다. 영상에 좋아요를 눌러 투표하면 가장 많은 표를 받은 옷을 입고 첫눈을 찾아갑니다.",
+    "publishedDate": "2026-12-22",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=bKtgHX-Xbs4"
+    }
+  },
+  {
+    "id": "20261222-boram-six-rehearsal",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "이보람 · 「식스 더 뮤지컬」 연습실 스케치",
+    "program": "식스 더 뮤지컬",
+    "type": "official",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "아이엠컬처 · 2026 식스 더 뮤지컬 연습실 스케치",
+      "url": "https://www.youtube.com/watch?v=hedFGYQXatI",
+      "publishedDate": "2026-12-22"
+    },
+    "additionalSources": [
+      {
+        "label": "식스 더 뮤지컬 공식 · 연습실 스케치",
+        "url": "https://www.instagram.com/reel/DhPR7bZhZAK/",
+        "publishedDate": "2026-12-22"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "tags": [
+      "2026",
+      "뮤지컬",
+      "식스",
+      "연습실"
+    ],
+    "calendar": {
+      "enabled": false
+    },
+    "note": "이보람이 제인 시모어 역으로 참여하는 「식스 더 뮤지컬」의 연습실을 담은 공식 영상입니다. 12월 22일은 영상 공개일입니다.",
+    "publishedDate": "2026-12-22",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=hedFGYQXatI"
+    }
+  },
+  {
+    "id": "20261221-boram-six-yes24-sale",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "이보람 · 식스 더 뮤지컬 예스24 넵프라이즈 할인 예매",
+    "program": "식스 더 뮤지컬",
+    "type": "official",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 예스24 넵프라이즈",
+      "url": "https://www.instagram.com/p/DhMZGNhz6_A/",
+      "publishedDate": "2026-12-21"
+    },
+    "additionalSources": [
+      {
+        "label": "예스24티켓 · 식스 더 뮤지컬",
+        "url": "https://ticket.yes24.com/perf/60484"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "tags": [
+      "2026"
+    ],
+    "note": "12월 21일 오전 11시부터 31일 오후 11시 59분까지 예스24티켓에서 전석 40% 할인을 제공합니다. 12월 22일부터 2027년 1월 10일까지의 공연이 대상입니다. 이보람의 출연 회차는 캐스팅표에서 확인해 주세요.",
+    "endDate": "2026-12-31",
+    "eventState": "scheduled",
+    "calendar": {
+      "enabled": true,
+      "type": "booking",
+      "time": "11:00",
+      "endTime": "23:59",
+      "boundariesOnly": true,
+      "timeLabel": "할인 예매 시작·마감"
+    },
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DhMZGNhz6_A/"
+    }
+  },
+  {
+    "id": "20270114-boram-sebayeo-mokpo",
+    "date": "2027-01-14",
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "이보람 · 세상을 바꾸는 여자들 목포 공연 예정",
+    "program": "세상을 바꾸는 여자들",
+    "type": "event",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "세상을 바꾸는 여자들 공식 · 이보람 목포·진주 무료 초청 공연",
+      "url": "https://www.instagram.com/p/DhMUG8liNc-/",
+      "publishedDate": "2026-12-21"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "tags": [
+      "2027"
+    ],
+    "note": "2027년 1월 14일 목포 예술웨딩컨벤션 6층 연회장에서 열리는 이보람 무료 초청 공연입니다. 19:20은 행사 시작 시각이며 이보람의 무대 시작 시각은 따로 공지되지 않았습니다. 주최 측 홈페이지에서 신청할 수 있으며 후원사 보람상조의 홍보 시간이 포함됩니다.",
+    "eventState": "scheduled",
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "19:20",
+      "timeLabel": "행사 시작 시각 · 이보람 무대 시각 별도 안내 없음"
+    },
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DhMUG8liNc-/"
+    },
+    "venue": "목포 예술웨딩컨벤션 6층 연회장"
   }
 ]
