@@ -31,15 +31,32 @@ async function canvasImage(src){
   return loadImage(src,true);
 }
 const marks=Promise.all(['/assets/logo/seeya-logo-official.svg','/assets/renewal/seeya-archive-logo.svg'].map(canvasImage));
-async function surface(canvas,r,urls,height){
+// All previews and exports of one set of answers share the same font loads.
+const resources=new WeakMap();
+function prepare(r){
+  if(resources.has(r))return resources.get(r);
   const sample=JSON.stringify(r)+'올해의 노래 무대 기록 건 위 년부터 년째 함께한 공연 다시 꺼내 들은 곡 기억에 남는 순간 아카이브 기록 가장 많이 부른 노래 회 중 나의 씨야 리캡';
-  const [images,logos]=await Promise.all([
-    Promise.all(urls.map(canvasImage)),marks,
-    ...[500,600,700,800].map(w=>document.fonts.load(w+' 32px '+family,sample).catch(()=>[]))
-  ]);
-  await document.fonts.ready;
-  canvas.width=1080;canvas.height=height;
+  const fonts=Promise.all([500,600,700,800].map(w=>document.fonts.load(w+' 32px '+family,sample).catch(()=>[])));
+  const images=new Map();
+  function image(src){
+    if(!images.has(src)){
+      images.set(src,canvasImage(src).then(img=>{
+        if(!img)images.delete(src);
+        return img;
+      }));
+    }
+    return images.get(src);
+  }
+  const prepared={fonts,image};
+  resources.set(r,prepared);
+  return prepared;
+}
+async function surface(canvas,r,urls,height,scale=1){
+  const {fonts,image}=prepare(r);
+  const [images,logos]=await Promise.all([Promise.all(urls.map(image)),marks,fonts]);
+  canvas.width=1080*scale;canvas.height=height*scale;
   const g=canvas.getContext('2d');
+  g.scale(scale,scale);
   g.textBaseline='middle';
   function box(x,y,w,h,color,radius=0){
     g.beginPath();g.roundRect(x,y,w,h,radius);g.fillStyle=color;g.fill();
@@ -213,10 +230,10 @@ export function download(file){
   const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=file.name;a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),60000);
 }
-export async function paintCard(canvas,r,c){
+export async function paintCard(canvas,r,c,scale=1){
   const {i,title,item,sub,fact,counters,label,dark}=c;
   const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:item?.img||r.photo];
-  const {text,wrap,box,picture,signature,logo}=await surface(canvas,r,imgs,1350);
+  const {text,wrap,box,picture,signature,logo}=await surface(canvas,r,imgs,1350,scale);
   const bg=dark?deep:c.soft?soft:white,fg=dark?white:ink,accent=dark?pink:plum;
   box(0,0,1080,1350,bg);
   const center=(value,y,size,color=fg,w=800)=>text(value,540,y,size,952,color,w,'center');

@@ -220,9 +220,12 @@ function visual(i){
 }
 const progress=(at,total)=>`<div class="bar" aria-hidden="true">${Array.from({length:total},(_,i)=>`<i class="${i<=at?'done':''}"></i>`).join('')}</div>`;
 function render(){
+  releaseZoom();
   version++;
   const i=current();
   if(i===9){result();return}
+  exportsView=null;
+  file=null;
   book.innerHTML=`<div class="spread ${i===0?'intro':''}">${visual(i)}<section class="sheet">
     <div class="top">${progress(i,10)}<span class="step">${pad(i+1)} / 10</span></div>
     <div class="page"><div class="heading"><div class="eyebrow">${english[i]}</div><h1 tabindex="-1">${titles[i]}</h1><p>${guide[i]}</p></div>
@@ -436,7 +439,7 @@ document.addEventListener('click',ev=>{
     case 'share':if(file)share();break;
     case 'zoom':
       preview.innerHTML=dialogTop('나의 씨야 리캡')+'<img alt="내가 고른 2026 씨야 리캡">';
-      preview.querySelector('img').src=$('#zoom canvas').toDataURL('image/png');preview.showModal();break;
+      preview.querySelector('img').src=zoomURL;preview.showModal();break;
   }
 });
 
@@ -450,7 +453,12 @@ function model(){
     visitLabel,tourSong:tourClip(),members,note:a.note.trim(),
     day:new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date()).replaceAll('-','.')};
 }
-let file;
+// Keep compressed PNGs only while viewing the same answers.
+let exportsView=null,file,zoomURL;
+function releaseZoom(){
+  if(zoomURL)URL.revokeObjectURL(zoomURL);
+  zoomURL=null;
+}
 const captions=['표지','순간','올해의 노래','4집 TOP 3','올해의 무대','다시 들은 곡','THE FAN','세 사람','한마디'];
 const slugs=['cover','moment','song','top3','stage','repeat','tour','members','letter'];
 let savedNote=null,pending;
@@ -499,12 +507,13 @@ function writeDiary(){
   confirmDiary.close();
 }
 function result(){
+  exportsView??={r:model(),files:new Map(),thumbs:new Map()};
   file=null;
   const list=['summary',...pages().slice(0,-1)];
   book.innerHTML=`<div class="spread result">
     <div class="top">${progress(9,10)}<span class="step">10 / 10</span></div>
     <div class="heading"><div class="eyebrow">MY RECAP</div><h1 tabindex="-1">${titles[9]}</h1></div>
-    <div class="output"><button id="zoom" aria-label="이미지 크게 보기" disabled><canvas width="1080" height="1440"></canvas></button></div>
+    <div class="output"><button id="zoom" aria-label="이미지 크게 보기" disabled></button></div>
     <section class="controls">
       <div class="tools"><button class="primary" id="save" disabled>이미지 저장</button><button id="share" hidden>공유하기</button></div>
       <h3 class="top section">장별 카드<small>고른 이미지를 확인한 뒤 저장해요</small></h3>
@@ -516,33 +525,58 @@ function result(){
       <div class="links"><button id="read">완성된 내 리캡 보기</button><button data-step="0">선택 수정하기</button><button id="reset">처음부터 다시 만들기</button></div>
     </section></div>`;
   diaryRow();
+  const id=version;
   selectImage('summary');
-  thumbnails(model(),version).catch(()=>say('카드 미리보기를 만들지 못했어요.'));
+  thumbnails(exportsView,id).catch(()=>{if(id===version)say('카드 미리보기를 만들지 못했어요.')});
 }
 let drawId=0;
+async function cardFile(view,key,show){
+  if(view.files.has(key))return view.files.get(key);
+  const {r}=view,canvas=document.createElement('canvas'),summary=key==='summary';
+  const task=(async()=>{
+    if(summary)await paint(canvas,r);
+    else await paintCard(canvas,r,cardData(+key,r));
+    show?.(canvas);
+    return fileFor(canvas,summary?'post':slugs[+key]);
+  })();
+  view.files.set(key,task);
+  try{return await task}
+  catch(err){view.files.delete(key);throw err}
+}
 async function selectImage(key){
   const id=version,attempt=++drawId;
   const current=()=>id===version&&attempt===drawId;
-  const r=model(),summary=key==='summary',size=summary?'post':slugs[+key];
+  const zoom=$('#zoom');
   file=null;
-  $('#save').disabled=$('#zoom').disabled=true;
+  $('#save').disabled=zoom.disabled=true;
   $('#share').hidden=true;
   for(const button of document.querySelectorAll('.thumbs button'))
     button.setAttribute('aria-pressed',button.dataset.card===key);
   try{
-    const canvas=document.createElement('canvas');
-    if(summary)await paint(canvas,r);
-    else await paintCard(canvas,r,cardData(+key,r));
+    let image;
+    const png=await cardFile(exportsView,key,canvas=>{
+      if(current()){
+        image=canvas;
+        zoom.replaceChildren(canvas);
+      }
+    });
     if(!current())return;
-    $('#zoom').replaceChildren(canvas);
-    if(summary){
-      const thumb=$('.thumbs canvas');
-      thumb.height=canvas.height/10;
-      thumb.getContext('2d').drawImage(canvas,0,0,108,thumb.height);
+    releaseZoom();
+    zoomURL=URL.createObjectURL(png);
+    if(!image){
+      image=new Image();
+      image.alt='';
+      image.src=zoomURL;
+      await image.decode();
+      if(!current())return;
+      zoom.replaceChildren(image);
     }
-    const png=await fileFor(canvas,size);
-    if(!current())return;
-    file=png;$('#save').disabled=$('#zoom').disabled=false;
+    if(key==='summary'){
+      const thumb=$('.thumbs canvas');
+      thumb.height=144;
+      thumb.getContext('2d').drawImage(image,0,0,108,144);
+    }
+    file=png;$('#save').disabled=zoom.disabled=false;
     $('#share').hidden=!(navigator.share&&navigator.canShare?.({files:[file]}));
   }catch{if(current())say('이미지를 만들지 못했어요. 다시 시도해 주세요.')}
 }
@@ -608,12 +642,14 @@ function openCard(i){
   reading=i!==9;
   document.body.classList.toggle('reading',reading);
   if(!reading)return go(9);
+  releaseZoom();
   version++;step=i;
-  const r=model(),c=cardData(i,r);
+  const r=exportsView.r,c=cardData(i,r);
   book.innerHTML=`<article class="personal c${i} ${c.dark?'dark':c.soft?'soft':''}">${progress(j,seq.length)}${cardBody(c,r)}</article>
     <div class="pager"><button id="prev" aria-label="이전 장" ${j?'':'disabled'}>‹</button>
       <span>${j+1} / ${seq.length}</span><button data-card="${i}">↓ 이 장 저장</button>
       <button class="primary" id="forward">다음 →</button></div>`;
+  $('.personal').addEventListener('touchmove',onCardMove,{passive:false});
   $('h1').focus({preventScroll:true});
 }
 function turn(offset){
@@ -625,31 +661,54 @@ document.addEventListener('keydown',ev=>{
   if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();turn(ev.key==='ArrowRight'?1:-1)}
   if(ev.key==='Escape')openCard(9);
 });
+function cardTarget(ev){
+  return reading&&!$('dialog[open]')&&ev.target.closest('.personal')&&
+    !ev.target.closest('button,a,input,textarea,select')&&!(window.visualViewport?.scale>1);
+}
+book.addEventListener('click',ev=>{
+  if(cardTarget(ev)&&!window.getSelection()?.toString())turn(1);
+});
 let touch;
+function onCardMove(ev){
+  if(!touch||!ev.cancelable||ev.touches.length!==1)return;
+  const pt=ev.touches[0];
+  // Stop a horizontal fling from swallowing the next tap. Keep vertical scrolling native.
+  if(Math.abs(pt.clientX-touch.x)>Math.abs(pt.clientY-touch.y)*1.4)ev.preventDefault();
+}
 book.addEventListener('touchstart',ev=>{
-  touch=reading&&ev.touches.length===1?ev.touches[0]:null;
+  const pt=ev.touches[0];
+  touch=ev.touches.length===1&&cardTarget(ev)?{x:pt.clientX,y:pt.clientY,version}:null;
 },{passive:true});
+book.addEventListener('touchcancel',()=>{touch=null});
 book.addEventListener('touchend',ev=>{
-  if(!reading||!touch)return;
-  const pt=ev.changedTouches[0],dx=pt.clientX-touch.clientX;
-  if(Math.abs(dx)>56&&Math.abs(dx)>Math.abs(pt.clientY-touch.clientY)*2)turn(dx<0?1:-1);
+  const start=touch;
   touch=null;
-},{passive:true});
-async function thumbnails(r,id){
-  const canvas=document.createElement('canvas');
+  if(!start||start.version!==version||ev.touches.length||!cardTarget(ev))return;
+  const pt=ev.changedTouches[0],dx=pt.clientX-start.x,dy=pt.clientY-start.y;
+  if(Math.abs(dx)<36||Math.abs(dx)<Math.abs(dy)*1.4)return;
+  // A swipe must not also generate a tap on the newly displayed card.
+  if(ev.cancelable)ev.preventDefault();
+  turn(dx<0?1:-1);
+},{passive:false});
+async function thumbnails(view,id){
   for(const btn of document.querySelectorAll('.thumbs button')){
     if(id!==version)return;
-    if(btn.dataset.card==='summary')continue;
-    await paintCard(canvas,r,cardData(+btn.dataset.card,r));
+    const key=btn.dataset.card;
+    if(key==='summary')continue;
+    let thumb=view.thumbs.get(key);
+    if(!thumb){
+      await new Promise(requestAnimationFrame);
+      if(id!==version)return;
+      thumb=document.createElement('canvas');
+      await paintCard(thumb,view.r,cardData(+key,view.r),.1);
+      view.thumbs.set(key,thumb);
+    }
     if(id!==version)return;
-    btn.querySelector('canvas').getContext('2d').drawImage(canvas,0,0,108,135);
+    btn.replaceChild(thumb,btn.firstChild);
   }
 }
 async function saveCard(i){
-  const canvas=document.createElement('canvas'),r=model();
-  try{
-    await paintCard(canvas,r,cardData(i,r));
-    download(await fileFor(canvas,slugs[i]));
-  }catch{say('카드를 저장하지 못했어요. 다시 시도해 주세요.')}
+  try{download(await cardFile(exportsView,String(i)))}
+  catch{say('카드를 저장하지 못했어요. 다시 시도해 주세요.')}
 }
 start().catch(err=>{console.error(err);book.innerHTML='<p>리캡을 불러오지 못했어요. 잠시 후 새로고침해 주세요.</p>'});

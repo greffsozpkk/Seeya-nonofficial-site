@@ -160,7 +160,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:0;margin:.75rem 0}
 .result .top,.result .heading,.controls{grid-column:2}
 .output{grid-area:1/1/4/2;background:var(--surface-soft);min-height:0;border-radius:1rem;display:grid;place-items:center;grid-template-rows:minmax(0,1fr)}
 #zoom{width:100%;height:100%;padding:.5rem;background:transparent;border:0;cursor:zoom-in}
-#zoom canvas{max-width:100%;max-height:100%;border-radius:.5rem;object-fit:contain}
+#zoom canvas,#zoom img{max-width:100%;max-height:100%;border-radius:.5rem;object-fit:contain}
 .controls{align-self:center;min-width:0}
 .tools,.links,.thumbs{display:flex;gap:.5rem}
 .tools button{flex:1}
@@ -192,7 +192,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:0;margin:.75rem 0}
 .pager span{margin-right:auto;font-family:var(--font-latin)}
 #prev{padding:0;font-size:1.5rem}
 #forward{flex:none}
-.personal{display:flex;flex-direction:column;gap:1rem;border-radius:1.25rem;border:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;min-width:0;padding:1.25rem 1.5rem 1.5rem;background:var(--surface);font-size:1rem}
+.personal{touch-action:pan-y pinch-zoom;cursor:pointer;display:flex;flex-direction:column;gap:1rem;border-radius:1.25rem;border:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;min-width:0;padding:1.25rem 1.5rem 1.5rem;background:var(--surface);font-size:1rem}
 .personal>*{flex:none;min-width:0}
 .personal .bar{width:100%}
 .personal h1{font-size:1.875rem;margin-top:.625rem}
