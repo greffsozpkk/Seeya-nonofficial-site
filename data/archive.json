@@ -61300,7 +61300,7 @@
     "id": "20261222-boram-six-2000",
     "date": "2026-12-22",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23T06:24:27.123594+00:00",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 22일 20:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61319,6 +61319,12 @@
       {
         "label": "뮤지컬 모아보기 · 식스 회차별 캐스팅",
         "url": "https://musical-moa.vercel.app/show/PF302744"
+      },
+      {
+        "label": "달팽이",
+        "url": "https://www.youtube.com/watch?v=Xu5NUOCp3gk",
+        "publishedDate": "2026-12-23",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
@@ -70525,11 +70531,18 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-23T06:24:27.123594+00:00",
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "BTN라디오",
+        "url": "https://www.youtube.com/watch?v=aZVz-D5YgsE",
+        "publishedDate": "2026-12-23",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "tags": [
@@ -73671,7 +73684,7 @@
     "date": "2026-12-07",
     "endDate": "2026-12-13",
     "addedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-23T06:24:27.123594+00:00",
     "title": "이보람 · 식스 더 뮤지컬 네이버 특가 예매",
     "program": "식스 더 뮤지컬",
     "type": "official",
@@ -73686,7 +73699,14 @@
       "url": "https://www.instagram.com/p/DgoBHGbzR8j/",
       "publishedDate": "2026-12-07"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "Jin, and..",
+        "url": "https://www.youtube.com/watch?v=YZPitN56SXw",
+        "publishedDate": "2026-12-22",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
