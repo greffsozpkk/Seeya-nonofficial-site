@@ -195,6 +195,13 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:0;margin:.75rem 0}
 .personal{touch-action:pan-y pinch-zoom;cursor:pointer;display:flex;flex-direction:column;gap:1rem;border-radius:1.25rem;border:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;min-width:0;padding:1.25rem 1.5rem 1.5rem;background:var(--surface);font-size:1rem}
 .personal>*{flex:none;min-width:0}
 .personal .bar{width:100%}
+.personal .bar::after{
+ content:"";flex:0 0 clamp(3.5rem,15%,4.25rem);aspect-ratio:330/150;
+ margin:-.625rem 0 -.625rem .5rem;
+ background:url('/assets/renewal/seeya-archive-logo.svg') center/contain no-repeat;
+}
+.personal.dark .bar::after{filter:brightness(0) invert(1)}
+.personal.c0 .bar::after{filter:brightness(0) invert(1) drop-shadow(0 1px 3px #230e23cc)}
 .personal h1{font-size:1.875rem;margin-top:.625rem}
 .personal.soft{background:var(--surface-soft)}
 .dark{background:var(--plum-deep);color:var(--surface);border-color:transparent}
