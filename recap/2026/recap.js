@@ -91,7 +91,8 @@ function pages(){
   </div>
   <label>문구<input id="custom-note" placeholder="사진에 담고 싶은 한마디" maxlength="50"></label>
  </div>
- <small id="notice" role="status"></small>${basis}<button id="download" class="primary" disabled>이미지 저장</button><button id="restart">처음부터 다시 보기</button>`
+ <small id="notice" role="status"></small>${basis}<button id="download" class="primary" disabled>이미지 저장</button>
+ <div class="card-options"><button id="restart">처음부터 다시 보기</button><a href="./my-test/">내 리캡 만들기 →</a></div>`
  };
 }
 // Drafts stay in this tab. Never put personal text or photo data in the URL.

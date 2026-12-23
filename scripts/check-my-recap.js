@@ -9,8 +9,17 @@ const stats=JSON.parse(read(page+'song-stats.json'));
 const year=JSON.parse(read('recap/2026/year.json'));
 const data=JSON.parse(read('archive/stats/index.html').match(/id="stats-data">([\s\S]*?)<\/script>/)[1]);
 assert.match(read(page+'index.html'),/content="noindex,\s*nofollow"/);
-for(const html of ['index.html','sitemap.xml','recap/2026/index.html','recap/2026/monthly/index.html'])
+for(const html of ['index.html','sitemap.xml']){
   assert(!read(html).includes('my-test/'));
+  assert(!/href=["']\/recap\/["']|<loc>[^<]*\/recap\/<\/loc>/.test(read(html)));
+}
+const selection=read('recap/index.html');
+assert.match(selection,/content="noindex,nofollow"/);
+for(const route of ['2026/','2026/monthly/','2026/my-test/']){
+  assert(selection.includes('href="./'+route+'"'));
+  assert.match(read('recap/'+route+'index.html'),/name="robots" content="noindex/);
+}
+assert(read('recap/2026/monthly/index.html').includes('href="/recap/2026/my-test/"'));
 assert.equal(stats.until,year.until);
 assert.equal(stats.songs.length,75);
 assert.equal(stats.releases.length,18);

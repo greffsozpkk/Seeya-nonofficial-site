@@ -120,7 +120,7 @@ function render() {
   document.querySelector('[data-step="-1"]').disabled=month===1;
   document.querySelector('[data-step="1"]').disabled=month===12;
   $('pager').innerHTML=(month===1?'':`<a href="#${pad(month-1)}">‹ ${month-1}월 · ${safe(data.months[month-2].title)}</a>`)
-    +(month===12?'<a href="/recap/2026/">10장 리캡 보기</a>':
+    +(month===12?'<a href="/recap/2026/my-test/"><span><small>나의 씨야 리캡</small>내 리캡 만들기</span><b>›</b></a>':
      `<a href="#${pad(month+1)}"><span><small>다음 이야기</small>${month+1}월 · ${safe(data.months[month].title)}</span><b>›</b></a>`);
   $('title').focus({preventScroll:true});
   window.scrollTo({top:0,behavior:'instant'});

@@ -44,7 +44,7 @@ function publish(){
  require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'recap-media.js')],{stdio:'inherit'});
  const monthly=links(render({key:'recap',content:template('monthly'),extraHead:head(true)}))
   .replace(/<meta name="robots"[^>]*><title>.*?<\/title>/,'')
-  .replace('<strong data-page-label>공통 디자인</strong>','<a data-page-label href="/recap/2026/">2026 리캡</a><span aria-hidden="true">/</span><strong data-subpage>월별 리캡</strong>')
+  .replace('<strong data-page-label>공통 디자인</strong>','<a data-page-label href="/recap/">2026 리캡</a><span aria-hidden="true">/</span><strong data-subpage>월별 리캡</strong>')
   .replace('id="renewal-navigation">[','id="renewal-navigation">[{"key":"recap","label":"2026 리캡"},');
  write('recap/test/index.html',redirect('2026 씨야 리캡','/recap/2026/'));
  write('recap/monthly/index.html',redirect('월별 리캡','/recap/2026/monthly/'));

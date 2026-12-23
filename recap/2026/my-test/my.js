@@ -522,7 +522,7 @@ function result(){
         return `<button data-card="${i}" aria-pressed="${i==='summary'}" aria-label="${title} 미리 보기"><canvas width="108" height="135"></canvas>${title}</button>`;
       }).join('')}</div>
       <div id="diaryRow"></div>
-      <div class="links"><button id="read">완성된 내 리캡 보기</button><button data-step="0">선택 수정하기</button><button id="reset">처음부터 다시 만들기</button></div>
+      <div class="links"><button id="read">완성된 내 리캡 보기</button><a href="/recap/">다른 리캡 보기</a><button data-step="0">선택 수정하기</button><button id="reset">처음부터 다시 만들기</button></div>
     </section></div>`;
   diaryRow();
   const id=version;

@@ -8,6 +8,17 @@
 .monthly h3 span{color:var(--plum)}
 .monthly .line,.monthly .arrows,#credit,#pager,#lightbox .bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
 .monthly .description,#story{color:var(--ink-muted)}
+.monthly .recap-options{display:flex;gap:.5rem;flex-wrap:wrap}
+.monthly .recap-options a:last-child{background:var(--plum-deep);color:var(--on-plum);border-color:var(--plum-deep)}
+.monthly .mast .recap-back{display:none;border:0;color:var(--plum);font-size:.8125rem}
+@media(max-width:1023px){
+ .monthly .mast .recap-back{display:inline-flex;margin-left:auto}
+}
+@media(max-width:620px){
+ .monthly .mast{flex-wrap:wrap}
+ .monthly .recap-options{width:100%}
+ .monthly .recap-options a{flex:1;font-size:.8125rem}
+}
 #months{display:grid;grid-template-columns:repeat(12,1fr);gap:.375rem;margin:1.5rem 0}
 #months a{padding:.25rem}
 #months [aria-current=true],#pager b,#screen .play{background:var(--plum-deep);color:white;border-color:transparent}
