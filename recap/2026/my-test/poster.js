@@ -112,12 +112,22 @@ async function surface(canvas,r,urls,height,scale=1){
     g.drawImage(layer,x,Math.round(cy-layer.height/2));g.restore();
   }
   const logo=(x,y,width,opacity)=>mark(logos[0],x,y,width,true,opacity);
+  function cardLogo(dark,overPhoto){
+    g.save();
+    if(overPhoto){
+      g.shadowColor='rgba(35,14,35,.85)';
+      g.shadowBlur=8*scale;
+      g.shadowOffsetY=2*scale;
+    }
+    mark(logos[1],1024-146,68,146,dark);
+    g.restore();
+  }
   function signature(y,dark,width=142){
     text(domain,1024,y,24,240,dark?white:plum,500,'right');
     mark(logos[1],1024-width,y+20+width*.23,width,dark);
   }
   box(0,0,1080,height,white);
-  return {g,text,wrap,box,picture,logo,font,signature};
+  return {g,text,wrap,box,picture,logo,font,signature,cardLogo};
 }
 
 export async function paint(canvas,r){
@@ -233,7 +243,7 @@ export function download(file){
 export async function paintCard(canvas,r,c,scale=1){
   const {i,title,item,sub,fact,counters,label,dark}=c;
   const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:item?.img||r.photo];
-  const {text,wrap,box,picture,signature,logo}=await surface(canvas,r,imgs,1350,scale);
+  const {text,wrap,box,picture,signature,logo,cardLogo}=await surface(canvas,r,imgs,1350,scale);
   const bg=dark?deep:c.soft?soft:white,fg=dark?white:ink,accent=dark?pink:plum;
   box(0,0,1080,1350,bg);
   const center=(value,y,size,color=fg,w=800)=>text(value,540,y,size,952,color,w,'center');
@@ -292,5 +302,6 @@ export async function paintCard(canvas,r,c,scale=1){
       text(sub,56,1228,32,968,muted,500);
     }
   }
+  cardLogo(dark,i===0);
   text(brand,56,1300,26,540,accent,600);signature(1280,dark,98);
 }
