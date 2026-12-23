@@ -27,6 +27,21 @@ for(const i of active){
 for(const r of JSON.parse(read('recap/2026/months.json')).releases){
   if(r.artist!=='씨야')assert(fs.existsSync(path.join(root,page,'covers',r.cover+'.jpg')));
 }
+const archive=new Map(require('../data/archive.json').map(r=>[r.id,r]));
+const tour=new Map(stats.stops.map(s=>[s.archiveId,s.city]));
+const ids=new Set();
+for(const v of stats.videos){
+  assert.match(v.video,/^[\w-]{11}$/);
+  assert(!ids.has(v.video)&&activities.has(v.record)&&v.title);
+  ids.add(v.video);
+  const record=archive.get(v.record);
+  assert([record.source,...record.additionalSources||[]].some(x=>x?.url?.includes(v.video)));
+  assert(v.date>=record.date&&v.date<=(record.endDate||record.date));
+  assert.equal(v.city,tour.get(v.record));
+}
+for(const id of tour.keys())assert(stats.videos.some(v=>v.record===id));
+assert(fs.existsSync(path.join(root,page,'covers/20260906-gyuri-our-love-part2-mv.jpg')));
+console.log('Personal recap videos:',ids.size,'including',stats.videos.filter(v=>v.city).length,'THE FAN clips');
 const counts=new Map(data.songs.map(s=>['/music/stages/'+s.id+'/',new Set(s.items.filter(i=>active.has(i))).size]));
 for(const s of [...stats.songs,...stats.releases]){
   assert.equal(s.count,s.url?counts.get(s.url):0);
