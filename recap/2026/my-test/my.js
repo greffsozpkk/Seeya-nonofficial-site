@@ -125,20 +125,21 @@ async function start(){
   for(const r of releases){
     if(r.video==='DFBk5oSn72Y'){
       r.img=r.thumb='covers/20260906-gyuri-our-love-part2-mv.jpg';
-      r.wide=true;
+      r.squareCrop=true;
     }
     r.info=infos.get(r.id); r.artist=r.sub.split(' · ')[0];
     r.album=r.album?.split(' · ')[0]||data.releases.find(x=>r.id.startsWith(x.id))?.title;
   }
   const clip=(i,j)=>{const v=data.months[i-1].videos[j];return {record:v.id,id:'clip-'+v.video,title:v.title,sub:pad(i)+'.'+pad(v.day)+' · '+v.channel,video:v.video,img:v.stillImage||'https://i.ytimg.com/vi/'+v.video+'/hq'+(v.frame||'default')+'.jpg',wide:true}};
+  // Same YouTube IDs as the linked performances. The Incheon photo comes from
+  // https://www.topstarnews.net/news/articleView.html?idxno=16265792 (2026-11-02).
+  const performanceImage=video=>['moments/'+video+'.jpg',video,true];
   moments=[
-    ['03.12','15년 만의 완전체 재결합',photos[3]],['03.30','첫 팬미팅 RE:BLOOM',photos[0],clip(3,4).video],
-    ['05.14','정규 4집 First, Again 발매',cover,album[0].video],['06.18','엠카운트다운 컴백 무대',photos[2],clip(6,1).video],
+    ['03.12','15년 만의 완전체 재결합',photos[3]],['03.30','첫 팬미팅 RE:BLOOM',...performanceImage('QKNH-IrU78U')],
+    ['05.14','정규 4집 First, Again 발매',cover,album[0].video],['06.18','엠카운트다운 컴백 무대',...performanceImage('DzVxR_ALqV0')],
     ['08.27','K-WORLD DREAM AWARDS 수상',clip(8,3).img,clip(8,3).video],['08.29','전국 투어 첫날, 서울',tour,clip(8,4).video],
-    ['10.31','전국 투어 마지막 날, 인천',clip(10,5).img,clip(10,5).video],['11.14','불후의 명곡 「사랑하고 싶어」',photos[1],clip(11,2).video]
-  ].map(([sub,title,img,video])=>({id:'day-'+sub,title,sub,img,video}));
-  const records=['20260312-reunion-announced','20260330-rebloom-fanmeeting','20260514-first-again','20260618-mnet-mcountdown-stay','20260827-kwda-listener-choice','20260829-the-fan-seoul','20261031-the-fan-incheon','20261114-seeya-immortal-wax-broadcast'];
-  moments.forEach((m,i)=>m.record=records[i]);
+    ['10.31','전국 투어 마지막 날, 인천','moments/incheon-the-fan.jpg',clip(10,5).video,true],['11.14','불후의 명곡 「사랑하고 싶어」',...performanceImage('X6AllgM6ix4')]
+  ].map(([sub,title,img,video,wide])=>({id:'day-'+sub,title,sub,img,video,wide}));
   const recordsById=new Map(stats.activities.map(x=>[x.id,x]));
   const monthly=new Map(data.months.flatMap((m,i)=>m.videos.map((v,j)=>[v.video,clip(i+1,j)])));
   const day=s=>s.slice(5).replace('-','.');
@@ -166,7 +167,7 @@ function choices(items,key){
     const rank=answers.ranks.indexOf(x.id)+1;
     const selected=key==='ranks'?!!rank:answers[key]===x.id;
     return `<div class="track"><button class="pick" data-field="${key}" data-id="${e(x.id)}" aria-pressed="${selected}">
-      ${key==='again'&&!query?'':key==='ranks'?`<span class="num">${pad(i+1)}</span>`:`<img class="${x.wide?'still':''}" src="${x.thumb||x.img}" alt="" loading="lazy">`}
+      ${key==='again'&&!query?'':key==='ranks'?`<span class="num">${pad(i+1)}</span>`:`<img class="${x.wide?'still':x.squareCrop?'squareCrop':''}" src="${x.thumb||x.img}" alt="" loading="lazy">`}
       <span><strong>${e(x.title)}</strong>${key==='ranks'||key==='again'&&!query?'':`<small>${e(x.sub)}</small>`}</span>
       <span class="mark">${selected?(key==='ranks'?rank:'✓'):''}</span></button>${play(x)}</div>`;
   }).join('')||'<p>일치하는 곡이 없어요. 다른 제목이나 앨범명을 입력해 주세요.</p>';
@@ -212,7 +213,7 @@ function memberPic(m){return media+m.image.split('/').pop().replace('.jpg','.web
 function visual(i){
   const x=chosen(answers[actions[i]])||(i===3&&chosen(answers.ranks[0]));
   const src=i===0?photos[0]:x?.img||[null,photos[3],cover,cover,photos[1],groups[albumIndex]?.items[0].img||photos[0],tour,photos[2],photo()][i];
-  return `<aside class="visual ${x?.wide?'wideArt':''}"><img src="${src}" alt=""><div><span class="edition">${english[i]}</span>
+  return `<aside class="visual ${x?.wide?'wideArt':x?.squareCrop?'squareCrop':''}"><img src="${src}" alt=""><div><span class="edition">${english[i]}</span>
     ${i?`<h2>${e(x?.title||(i===3?'First, Again':i===6?'전국 투어 THE FAN':labels[i]))}</h2>`:'<strong>2026</strong><p>씨야와 함께한 나의 한 해</p>'}</div></aside>`;
 }
 const progress=(at,total)=>`<div class="bar" aria-hidden="true">${Array.from({length:total},(_,i)=>`<i class="${i<=at?'done':''}"></i>`).join('')}</div>`;
@@ -281,7 +282,8 @@ $('#menu').onclick=()=>{
 function openVideo(id){
   const v=stages.find(x=>x.video===id)||all.find(x=>x.video===id);
   if(!/^[\w-]{11}$/.test(id))return;
-  player.innerHTML=dialogTop(v?.title||'영상 미리 보기')+`<iframe title="유튜브 미리 보기" src="https://www.youtube.com/embed/${id}?playsinline=1&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="link" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">YouTube에서 열기 ↗</a>`;
+  player.innerHTML=dialogTop(v?.title||'영상 미리 보기')+`<iframe title="유튜브 미리 보기" src="https://www.youtube.com/embed/${id}?playsinline=1&autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  if(!reading)player.insertAdjacentHTML('beforeend',`<a class="link" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">YouTube에서 열기 ↗</a>`);
   player.showModal();
 }
 player.onclose=()=>player.replaceChildren();
@@ -500,7 +502,7 @@ function result(){
   book.innerHTML=`<div class="spread result">
     <div class="top">${progress(9,10)}<span class="step">10 / 10</span></div>
     <div class="heading"><div class="eyebrow">MY RECAP</div><h1 tabindex="-1">${titles[9]}</h1></div>
-    <div class="output"><button id="zoom" aria-label="이미지 크게 보기" disabled><canvas width="1080" height="1350"></canvas></button></div>
+    <div class="output"><button id="zoom" aria-label="이미지 크게 보기" disabled><canvas width="1080" height="1440"></canvas></button></div>
     <section class="controls">
       <div class="tools"><button class="primary" id="save" disabled>이미지 저장</button><button id="share" hidden>공유하기</button></div>
       <h3 class="top section">장별 카드<small>고른 이미지를 확인한 뒤 저장해요</small></h3>
@@ -583,23 +585,17 @@ function cardData(i,r){
 function cardBody(c,r){
   const {i,item,sub,fact,counters,title,label}=c;
   const heading=`<div class="cardTitle"><div class="eyebrow">${label}</div><h1 tabindex="-1">${e(title)}</h1></div>`;
-  const archive=id=>'/archive/record/'+id+'/';
-  const link=(url,text)=>`<a href="${e(url)}">${e(text)} <span aria-hidden="true">›</span></a>`;
   const panel=content=>`<div class="facts"><b>아카이브 기록</b>${content}</div>`;
-  const img=(src,playItem)=>`<div class="art"><img src="${src}" alt="">${playItem?play(playItem):''}</div>`;
+  const img=(src,playItem)=>`<div class="art${item?.squareCrop?' squareCrop':i===1&&item?.wide?' landscape':''}"><img src="${src}" alt="">${playItem?play(playItem):''}</div>`;
   const caption=()=>`<div class="caption"><h2>${e(item.title)}</h2><p>${e(sub)}</p></div>`;
   if(!i)return img(r.photo)+heading+`<p>씨야와 함께한 한 해</p><div class="counters">${counters.map(([k,v])=>`<div>${k}<b>${e(v)}</b></div>`).join('')}</div>`;
-  if(i===1||i===4)return heading+img(item.img,i===4?item:null)+caption()+panel(`<div class="cardLinks">${link(archive(item.record),i===4?'이 무대 기록 보기':'이 기록 보기')}${link('/recap/2026/monthly/#'+sub.slice(0,2),Number(sub.slice(0,2))+'월 리캡 보기')}</div>`);
+  if(i===1||i===4)return heading+img(item.img,i===4?item:null)+caption();
   if(i===2||i===5)return heading+img(item.img)+caption()+panel('<p>'+fact+'</p>')+
-    `<div class="cardLinks"><button class="primary" data-play="${item.video}">▶ ${i===2?'뮤직비디오':'듣기'}</button>${item.info.url?link(item.info.url,i===2?'곡별 무대 보기':'이 곡의 무대 보기'):''}</div>`;
-  if(i===3)return heading+`<div class="triplet">${r.top.map((s,j)=>`<div><b>${pad(j+1)}</b><img src="${s.img}" alt=""><div>${e(s.title)}${s.info.count?`<p>올해 무대 기록 ${s.info.count}건</p>`:''}</div></div>`).join('')}</div>`+panel(link('/archive/magazine/first-again/','4집 매거진'));
+    `<div class="cardLinks"><button class="primary" data-play="${item.video}">▶ ${i===2?'뮤직비디오':'듣기'}</button></div>`;
+  if(i===3)return heading+`<div class="triplet">${r.top.map((s,j)=>`<div><b>${pad(j+1)}</b><img src="${s.img}" alt=""><div>${e(s.title)}${s.info.count?`<p>올해 무대 기록 ${s.info.count}건</p>`:''}</div></div>`).join('')}</div>`;
   if(i===6)return heading+(sub?`<p>${sub}</p>`:'')+`<div class="stamps">${r.stops.map(s=>`<div class="${r.visits.includes(s)?'attended':''}"><span>${s.date.slice(5).replace('-','.')}<b>${s.city}</b></span>${r.visits.includes(s)?'함께함':''}</div>`).join('')}</div>`+
-    (item?img(item.img,item)+`<strong>기억에 남는 무대　${e(item.title)}</strong>`:'')+
-    (r.visits.length?panel(r.visits.map(s=>link(s.url,s.date.slice(5).replace('-','.')+' '+s.city+' 공연 기록 보기')).join('')):'');
-  if(i===7)return heading+`<div class="triplet">${r.members.map(m=>{
-    const body=`<img src="${m.img}" alt=""><div><small>${m.name}</small>${e(m.title)}</div>`;
-    return m.record?`<a href="${e(archive(m.record))}">${body}<span aria-hidden="true">›</span></a>`:`<div>${body}</div>`;
-  }).join('')}</div>`;
+    (item?img(item.img,item)+`<strong>기억에 남는 무대　${e(item.title)}</strong>`:'');
+  if(i===7)return heading+`<div class="triplet">${r.members.map(m=>`<div><img src="${m.img}" alt=""><div><small>${m.name}</small>${e(m.title)}</div></div>`).join('')}</div>`;
   return heading+img(r.photo)+(r.note?`<h2 class="message">${e(r.note)}</h2>`:'')+`<p>${e(sub)}</p><button class="primary" id="finish">저장하러 가기 →</button>`;
 }
 const header=document.querySelector('header');

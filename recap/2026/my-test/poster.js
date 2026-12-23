@@ -25,12 +25,12 @@ async function surface(canvas,r,urls,height){
   function box(x,y,w,h,color,radius=0){
     g.beginPath();g.roundRect(x,y,w,h,radius);g.fillStyle=color;g.fill();
   }
-  function picture(i,x,y,w,h,radius=0,align=.42){
+  function picture(i,x,y,w,h,radius=0,align=.42,focusX=.5){
     box(x,y,w,h,warm,radius);
     const img=images[i];if(!img)return;
     const scale=Math.max(w/img.naturalWidth,h/img.naturalHeight);
     const dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
-    g.save();g.clip();g.drawImage(img,x+(w-dw)/2,y+(h-dh)*align,dw,dh);g.restore();
+    g.save();g.clip();g.drawImage(img,x+(w-dw)*focusX,y+(h-dh)*align,dw,dh);g.restore();
   }
   function font(size,weight=800){
     g.font=weight+' '+size+'px '+family;
@@ -84,13 +84,15 @@ async function surface(canvas,r,urls,height){
 }
 
 export async function paint(canvas,r){
-  const {g,text,wrap,box,picture,logo,font,signature}=await surface(canvas,r,[r.photo,r.song.img],1350);
+  const {g,text,wrap,box,picture,logo,font,signature}=await surface(canvas,r,[r.photo,r.song.img],1440);
   const {song,top,visits,members,note,name,year}=r;
   const {rank,count,date}=song.info;
   const cells=[['내가 기억하는 순간',r.moment&&r.moment.sub+' '+r.moment.title],['다시 보고 싶은 무대',r.stage?.title],
     ['다시 꺼내 들은 곡',r.again?.title],['내가 고른 투어 무대',r.tourSong?.title]].filter(x=>x[1]);
-  const spare=(top?0:104)+240-Math.ceil(cells.length/2)*120+(visits.length?0:100)+(members?0:150)+(note?0:10);
-  const extra=Math.min(spare,140),head=420+extra,h=176+spare-extra;
+  const topH=top?118:0,cellH=144,cellsH=Math.ceil(cells.length/2)*cellH;
+  const visitsH=visits.length?112:0,membersH=members?166:0;
+  const room=canvas.height-topH-cellsH-visitsH-membersH-(note?160:150);
+  const head=Math.min(room-176,560),h=room-head;
   const title=name?name+'의':'나의',suffix=name?'리캡':'씨야 리캡',since=year+'년부터 '+(2027-Number(year))+'년째';
   {
     box(0,0,430,head,deep);picture(0,430,0,650,head,0,.35);
@@ -105,8 +107,7 @@ export async function paint(canvas,r){
   let y=head;
   box(0,y,1080,h,soft);
   const big=h>=360,art=Math.min(h-52,380),x=56+art+28,cy=y+h/2;
-  const artHeight=song.wide?art*9/16:art;
-  picture(1,56,cy-artHeight/2,art,artHeight,14);
+  picture(1,56,cy-art/2,art,art,14,.5,song.squareCrop?0:.5);
   const released=date.slice(5).replace('-','.')+'에 나온 노래예요.';
   const titleSize=Math.min(96,Math.floor(h*.38));
   const songLabel='내가 선택한 올해의 노래';
@@ -135,44 +136,45 @@ export async function paint(canvas,r){
   y+=h;
   function separate(space){y+=space;box(0,y-1,1080,2,line)}
   if(top){
-    text('4집 TOP 3',56,y+52,30,166,plum,700);
+    text('4집 TOP 3',56,y+topH/2,30,166,plum,700);
     let left=236;
     font(37,700);
     const widths=top.map(t=>g.measureText(t.title).width);
     const total=widths.reduce((a,b)=>a+b);
     top.forEach((t,i)=>{
       const w=total<600?widths[i]+(600-total)/3:600*widths[i]/total;
-      text('0'+(i+1),left,y+52,26,45,plum,600);
-      text(t.title,left+44,y+52,37,w+6,ink,700);left+=w+64;
+      text('0'+(i+1),left,y+topH/2,26,45,plum,600);
+      text(t.title,left+44,y+topH/2,37,w+6,ink,700);left+=w+64;
     });
-    separate(104);
+    separate(topH);
   }
   if(cells.length){
     cells.forEach(([label,value],i)=>{
-      const x=i%2?560:56,top=y+120*Math.floor(i/2),w=i%2===0&&i===cells.length-1?968:464;
-      text(label,x,top+24,28,w,plum,600);
+      const x=i%2?560:56,top=y+cellH*Math.floor(i/2),w=i%2===0&&i===cells.length-1?968:464;
+      text(label,x,top+36,28,w,plum,600);
       font(30,700);
-      if(g.measureText(value).width<=w)text(value,x,top+78,38,w,ink,700);
-      else wrap(value,x,top+78,w,29,26,2,ink,700);
+      if(g.measureText(value).width<=w)text(value,x,top+90,38,w,ink,700);
+      else wrap(value,x,top+90,w,29,26,2,ink,700);
     });
-    separate(Math.ceil(cells.length/2)*120);
+    separate(cellsH);
   }
   if(visits.length){
-    text('함께한 공연',56,y+50,30,180,plum,700);
+    const mid=y+visitsH/2;
+    text('함께한 공연',56,mid,30,180,plum,700);
     r.stops.forEach((s,i)=>{
-      box(252+49*i,y+30,40,40,line,20);
-      if(visits.includes(s))box(252+49*i,y+30,40,40,deep,20);
-      else box(254+49*i,y+32,36,36,white,18);
+      box(252+49*i,mid-20,40,40,line,20);
+      if(visits.includes(s))box(252+49*i,mid-20,40,40,deep,20);
+      else box(254+49*i,mid-18,36,36,white,18);
     });
-    text('8회 중 '+visits.length+'회',660,y+50,36,170);
-    text(r.visitLabel,1024,y+50,30,194,muted,500,'right');separate(100);
+    text('8회 중 '+visits.length+'회',660,mid,36,170);
+    text(r.visitLabel,1024,mid,30,194,muted,500,'right');separate(visitsH);
   }
   if(members){
     members.forEach((m,i)=>{
-      text(m.name,56+i*332,y+35,28,304,plum,600);
-      wrap(m.title,56+i*332,y+94,304,34,28,2,ink,700);
+      text(m.name,56+i*332,y+43,28,304,plum,600);
+      wrap(m.title,56+i*332,y+102,304,34,28,2,ink,700);
     });
-    separate(150);
+    separate(membersH);
   }
   box(0,y,1080,canvas.height-y,deep);
   {
@@ -213,14 +215,14 @@ export async function paintCard(canvas,r,c){
     text(label,56,68,28,968,accent,600);
     text(i===2?'내가 선택한 올해의 노래':title,56,152,64,968,fg,700);
     if(i===1||i===4){
-      const h=i===4?544:786,y=i===4?335:220;
+      const landscape=i===4||item.wide;
+      const h=landscape?544:786,y=landscape?335:220;
       picture(0,56,y,968,h,28);
       if(i===4)wrap(item.title,56,y+h+130,968,50,30,3,ink,700);
       else center(item.title,y+h+86,58);
       center(sub,y+h+(i===4?272:167),40,muted,500);
     }else if(i===2||i===5){
-      if(item.wide)picture(0,56,330,968,544,26);
-      else picture(0,155,218,770,770,26);
+      picture(0,155,218,770,770,26,.5,item.squareCrop?0:.5);
       center(item.title,1045,64);center(sub,1118,35,muted,500);
       box(56,1165,968,96,soft,24);wrap(fact,80,1212,920,36,30,2,deep);
     }else if(i===3||i===7){
