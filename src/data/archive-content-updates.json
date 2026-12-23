@@ -21356,5 +21356,446 @@
       "20261221-boram-six-yes24-sale",
       "20270114-boram-sebayeo-mokpo"
     ]
+  },
+  {
+    "id": "archive-2026-12-23-the-fan-btn35-osmanthus",
+    "checkedAt": "2026-12-23",
+    "additions": [
+      {
+        "id": "20261223-seeya-ent-the-fan",
+        "date": "2026-12-23",
+        "addedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "type": "official",
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "additionalSources": [],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "calendar": {
+          "enabled": false
+        },
+        "source": {
+          "label": "SEEYA Official · 씨야를 만든 사람들 2 : The Fan",
+          "url": "https://www.youtube.com/watch?v=saxDuo1Ratk",
+          "publishedDate": "2026-12-23"
+        },
+        "publishedDate": "2026-12-23",
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=saxDuo1Ratk"
+        },
+        "title": "씨야 · 씨야엔터 「씨야를 만든 사람들 2 : The Fan」",
+        "program": "(주)씨야엔터",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "tags": [
+          "2026",
+          "씨야엔터",
+          "THE FAN",
+          "콘서트 VCR"
+        ],
+        "note": "20주년 콘서트 VCR 시리즈의 마지막 편입니다. 씨야를 만들어 준 팬들에게 감사를 전했습니다. 영상 설명을 통해 콘서트 라이브 클립과 멜론 라이브 음원 발매를 준비 중이라고 알렸습니다."
+      },
+      {
+        "id": "20261224-seeya-season-greetings-preorder",
+        "date": "2026-12-24",
+        "addedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "type": "official",
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "additionalSources": [],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "booking",
+          "timeLabel": "예약판매 페이지 공개 · 시각 미정"
+        },
+        "title": "씨야 · 시즌그리팅 예약판매 페이지 공개 예정",
+        "program": "씨야 시즌그리팅",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "tags": [
+          "2026",
+          "시즌그리팅",
+          "예약판매",
+          "예정"
+        ],
+        "source": {
+          "label": "SEEYA Official · 12월 23일 영상 설명의 시즌그리팅 사전 공지",
+          "url": "https://www.youtube.com/watch?v=saxDuo1Ratk",
+          "publishedDate": "2026-12-23"
+        },
+        "homeActions": {
+          "notice": "https://www.youtube.com/watch?v=saxDuo1Ratk"
+        },
+        "note": "씨야 공식 채널에서 12월 24일 시즌그리팅 예약판매 페이지를 연다고 예고했습니다. 자세한 내용은 공식 유튜브 게시글과 인스타그램에서 안내할 예정입니다. 사전 공지에는 공개 시각이 명시되지 않았습니다."
+      },
+      {
+        "id": "20261223-gyuri-first-snow-look-vote",
+        "date": "2026-12-23",
+        "addedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "type": "video",
+        "songs": [
+          "첫눈이 뭐길래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "additionalSources": [
+          {
+            "label": "남규리의 귤멍 · 05 전화 기다리는 체리파자마룩",
+            "url": "https://www.youtube.com/watch?v=zm3kZpN4lLQ",
+            "publishedDate": "2026-12-23"
+          },
+          {
+            "label": "남규리의 귤멍 · 06 로맨스는 냉장보관 니트 토끼룩",
+            "url": "https://www.youtube.com/watch?v=AAnLuluFeGY",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "calendar": {
+          "enabled": false
+        },
+        "source": {
+          "label": "남규리의 귤멍 · 04 솔로만세 올화이트룩",
+          "url": "https://www.youtube.com/watch?v=RuezTm66j_Q",
+          "publishedDate": "2026-12-23"
+        },
+        "publishedDate": "2026-12-23",
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=RuezTm66j_Q"
+        },
+        "title": "남규리 · 「첫눈이 뭐길래」 뮤직비디오 의상 투표 04~06",
+        "program": "남규리의 귤멍",
+        "members": [
+          "남규리"
+        ],
+        "tags": [
+          "2026",
+          "귤멍",
+          "의상 투표"
+        ],
+        "note": "12월 22일에 이어 뮤직비디오 속 의상 세 벌을 쇼츠로 공개했습니다. 올화이트룩, 체리파자마룩, 니트 토끼룩 중 마음에 드는 영상에 좋아요를 누르는 방식입니다."
+      },
+      {
+        "id": "20261223-boram-six-opening-night",
+        "date": "2026-12-23",
+        "addedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "type": "official",
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "additionalSources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · 오프닝 나잇 현장 스케치",
+            "url": "https://www.instagram.com/reel/DhSX7bMBR6Z/",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "status": "available",
+        "dateStatus": "confirmed",
+        "dateBasis": "video-published",
+        "eventState": "completed",
+        "calendar": {
+          "enabled": false
+        },
+        "source": {
+          "label": "아이엠컬처 · 2026 식스 더 뮤지컬 오프닝 나잇 현장 스케치",
+          "url": "https://www.youtube.com/watch?v=IWjcyRm5x70",
+          "publishedDate": "2026-12-23"
+        },
+        "publishedDate": "2026-12-23",
+        "homeActions": {
+          "watch": "https://www.youtube.com/watch?v=IWjcyRm5x70"
+        },
+        "title": "이보람 · 「식스 더 뮤지컬」 오프닝 나잇 현장 스케치",
+        "program": "식스 더 뮤지컬",
+        "members": [
+          "이보람"
+        ],
+        "tags": [
+          "2026",
+          "뮤지컬",
+          "식스",
+          "오프닝 나잇"
+        ],
+        "note": "이보람이 제인 시모어 역으로 참여하는 「식스 더 뮤지컬」의 개막 현장을 담은 1분 4초 분량의 공식 영상입니다. 12월 23일은 영상 공개일입니다."
+      },
+      {
+        "id": "20261223-boram-six-yes24-lottery",
+        "date": "2026-12-23",
+        "addedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "type": "official",
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "additionalSources": [
+          {
+            "label": "예스24티켓 · 그래럭키 좌석 추첨 안내",
+            "url": "https://www.instagram.com/p/DhSEJgjj7pK/",
+            "publishedDate": "2026-12-23"
+          },
+          {
+            "label": "예스24티켓 · 그래럭키 응모 페이지",
+            "url": "https://m.ticket.yes24.com/event/PromotionInfo.aspx?id=4055",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "status": "documented",
+        "dateStatus": "confirmed",
+        "dateBasis": "event",
+        "eventState": "scheduled",
+        "calendar": {
+          "enabled": true,
+          "type": "booking",
+          "time": "15:00",
+          "endTime": "23:59",
+          "boundariesOnly": true,
+          "timeLabel": "로터리 티켓 응모 시작·마감"
+        },
+        "title": "이보람 · 식스 더 뮤지컬 「그래럭키」 로터리 티켓 응모",
+        "program": "식스 더 뮤지컬",
+        "members": [
+          "이보람"
+        ],
+        "source": {
+          "label": "식스 더 뮤지컬 공식 · 그래럭키 로터리 티켓",
+          "url": "https://www.instagram.com/p/DhRTGeyTIoE/",
+          "publishedDate": "2026-12-23"
+        },
+        "tags": [
+          "2026",
+          "식스",
+          "뮤지컬",
+          "예매"
+        ],
+        "endDate": "2026-12-27",
+        "homeActions": {
+          "notice": "https://www.instagram.com/p/DhRTGeyTIoE/"
+        },
+        "note": "12월 23일 오후 3시부터 27일 오후 11시 59분까지 예스24티켓에서 4만 원에 응모할 수 있습니다. 12월 29일 당첨자를 발표하며, 당첨자는 관람일에 현장에서 좌석을 추첨합니다. 미당첨 시 결제는 자동 취소됩니다. 대상 공연은 12월 30일부터 2027년 1월 10일까지이며 이보람 출연 회차는 캐스팅표에서 확인해 주세요."
+      }
+    ],
+    "updates": [
+      {
+        "id": "20261223-boram-btn-dream-schedule",
+        "sources": [
+          {
+            "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+            "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+          },
+          {
+            "label": "이보람 인스타그램 · 메리 크리스마스",
+            "url": "https://www.instagram.com/p/DhS1sV-k1bU/",
+            "publishedDate": "2026-12-23"
+          },
+          {
+            "label": "이보람 인스타그램 · 입학시켜줘 호그와트",
+            "url": "https://www.instagram.com/reel/DhS2saVTB4k/",
+            "publishedDate": "2026-12-23"
+          },
+          {
+            "label": "@ramirang_ · 한밤의 꿈 35회 현장 사진",
+            "url": "https://www.instagram.com/p/DhS0YYQEhk1/",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "removeAutomaticSources": [
+          "https://www.youtube.com/watch?v=aZVz-D5YgsE"
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg",
+          "expected": {
+            "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 23일 방송 예정",
+            "source": {
+              "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+              "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+            },
+            "status": "documented",
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "21:00",
+              "endTime": "23:00",
+              "timeLabel": "BTN라디오 정규 편성"
+            }
+          },
+          "values": {
+            "title": "이보람 · 한밤의 꿈 이보람입니다 35회",
+            "source": {
+              "label": "BTN라디오 · 한밤의 꿈 35회 전체 다시보기",
+              "url": "https://www.youtube.com/watch?v=aZVz-D5YgsE",
+              "publishedDate": "2026-12-23"
+            },
+            "status": "available",
+            "eventState": "completed",
+            "tags": [
+              "2026"
+            ],
+            "note": "12월 23일 밤 9시 BTN라디오에서 방송된 「한밤의 꿈 이보람입니다」 35회입니다. 이보람은 크리스마스를 앞두고 호그와트 교복 차림의 사진과 영상을 인스타그램에 공개했습니다.",
+            "calendar": {
+              "enabled": true,
+              "type": "broadcast",
+              "time": "21:00",
+              "endTime": "23:00",
+              "timeLabel": "보이는 라디오"
+            },
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=aZVz-D5YgsE"
+            }
+          }
+        }
+      },
+      {
+        "id": "20261223-yeonji-for-rest-osmanthus",
+        "sources": [
+          {
+            "label": "숲세권 라이브 공식 · 은목서 당일 진행 시간표와 굿즈 안내",
+            "url": "https://www.instagram.com/p/DhRqi2YH18a/",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.instagram.com/p/Dgeuuftp4Vy/",
+          "expected": {
+            "eventState": "scheduled",
+            "tags": [
+              "2026",
+              "예정"
+            ],
+            "homeActions": {
+              "notice": "https://ticket.melon.com/csoon/detail.htm?csoonId=13454"
+            },
+            "note": "12월 23일 오후 8시 김연지의 숲세권 라이브 팬미팅 「은목서」가 열립니다.\n장소는 서울 종로구 사직로 8 지하 1층, 숲세권 라이브 카인드스퀘어점입니다.\n공식 안내 기준 100석·러닝타임 100분이며, 예매 77,000원·현장 80,000원입니다. 예매는 12월 10일(목) 오후 8시 멜론티켓에서 시작합니다. 12월 3일 재공지로 예매 시작일이 변경됐으며, 팬미팅 날짜와 시작 시각은 동일합니다.\n멜론티켓 공식 안내에서 12월 23일 20:00, 종로구 사직로 8 지하 1층, 100석 지정석·100분 공연을 재확인했습니다. 예매 오픈은 12월 10일 20:00입니다.\n주최 측과 김연지가 「연지의 작은 정원」 사전 설문을 안내했습니다. 참여 기한은 12월 18일 오후 11시 30분까지입니다.\n씨야 갤러리 팬들이 신곡 「노래」를 부르는 동안 휴대폰 플래시를 켜는 응원을 제안했습니다. 팬들이 준비하는 자율 참여 이벤트입니다."
+          },
+          "values": {
+            "eventState": "completed",
+            "tags": [
+              "2026",
+              "숲세권 라이브",
+              "팬미팅",
+              "은목서"
+            ],
+            "homeActions": {
+              "notice": "https://www.instagram.com/p/DhRqi2YH18a/"
+            },
+            "note": "12월 23일 오후 8시 숲세권 라이브 카인드스퀘어점에서 열린 김연지의 팬미팅 「은목서」입니다. 주최 측은 오후 7시 티켓 부스 오픈, 7시 30분 관객 입장, 8시 공연 시작, 9시 40분 종료 예정으로 안내했습니다. 현장 굿즈 안내도 함께 볼 수 있습니다. 예매가는 77,000원, 현장가는 80,000원이었습니다.\n멜론티켓 공식 안내에서 12월 23일 20:00, 종로구 사직로 8 지하 1층, 100석 지정석·100분 공연을 재확인했습니다. 예매 오픈은 12월 10일 20:00입니다.\n주최 측과 김연지가 「연지의 작은 정원」 사전 설문을 안내했습니다. 참여 기한은 12월 18일 오후 11시 30분까지입니다.\n씨야 갤러리 팬들이 신곡 「노래」를 부르는 동안 휴대폰 플래시를 켜는 응원을 제안했습니다. 팬들이 준비하는 자율 참여 이벤트입니다."
+          }
+        }
+      },
+      {
+        "id": "20261217-gyuri-unkind-home",
+        "sources": [
+          {
+            "label": "스타패션 · 연말 사진 속 남규리의 퍼 재킷",
+            "url": "https://tabview.co.kr/views/view.php?ct=42001&num=20819",
+            "publishedDate": "2026-12-22"
+          },
+          {
+            "label": "스타패션 · 남규리와 지수의 연말 패션",
+            "url": "https://tabview.co.kr/views/view.php?ct=42001&num=20732",
+            "publishedDate": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "id": "20261218-boram-moifin-live",
+        "sources": [
+          {
+            "label": "@_jerry.j_ramficial · 여수 모이핀 라이브 현장 인사",
+            "url": "https://www.instagram.com/reel/DhRs0gygosA/",
+            "publishedDate": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "id": "20261215-boram-six-season",
+        "sources": [
+          {
+            "label": "식스 더 뮤지컬 공식 · You’re a QUEEN",
+            "url": "https://www.instagram.com/reel/DhRnKbKBS8-/",
+            "publishedDate": "2026-12-23"
+          },
+          {
+            "label": "@nam_hee0928 · 식스 커튼콜 이보람 직캠",
+            "url": "https://www.instagram.com/reel/DhR7oLQTdyW/",
+            "publishedDate": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "id": "20261222-boram-six-2000",
+        "sources": [
+          {
+            "label": "달팽이 · 12월 22일 식스 커튼콜 직캠",
+            "url": "https://www.youtube.com/watch?v=Xu5NUOCp3gk",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "removeAutomaticSources": [
+          "https://www.youtube.com/watch?v=Xu5NUOCp3gk"
+        ],
+        "correction": {
+          "sourceUrl": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
+          "expected": {
+            "status": "documented",
+            "note": "12월 22일 오후 8시 홍익대 대학로 아트센터 대극장 공연입니다. 캐스팅표 기준으로 장보람·김지우·이보람·최현선·김려원·유주혜가 배역을 맡은 회차이며 이보람의 역할은 제인 시모어입니다."
+          },
+          "values": {
+            "status": "available",
+            "homeActions": {
+              "watch": "https://www.youtube.com/watch?v=Xu5NUOCp3gk"
+            },
+            "note": "12월 22일 오후 8시 홍익대 대학로 아트센터 대극장에서 열린 공연입니다. 이보람이 제인 시모어 역으로 출연했습니다. 장보람·김지우·이보람·최현선·김려원·유주혜의 커튼콜을 볼 수 있습니다."
+          }
+        }
+      },
+      {
+        "id": "20261207-boram-six-naver-sale",
+        "sources": [],
+        "removeAutomaticSources": [
+          "https://www.youtube.com/watch?v=YZPitN56SXw"
+        ]
+      },
+      {
+        "id": "20261207-boram-kbs-volume",
+        "sources": [
+          {
+            "label": "Jin, and.. · 김지우·이보람·효정 SIX 라이브",
+            "url": "https://www.youtube.com/watch?v=YZPitN56SXw",
+            "publishedDate": "2026-12-22"
+          }
+        ]
+      }
+    ],
+    "separateOccurrences": [
+      "20261224-seeya-season-greetings-preorder"
+    ]
   }
 ]
