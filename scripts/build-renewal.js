@@ -97,6 +97,8 @@ for(const name of ['stats.css','stats-client.js']){
 const stats=require('../src/renewal/stats');
 const statsData=stats.buildData({rows,today});
 require('./build-recap')({rows,today,statsData});
+require('./build-my-recap')(statsData,JSON.parse(read('recap/2026/year.json')),diaryCatalog.tour);
+fs.writeFileSync(path.join(root,'recap/2026/my-test/diary.js'),bundle('src/client/my-recap-diary.js'));
 writePage('renewal/test/stats/index.html',render({
  key:'stats', content:stats({rows,today},statsData),
  featureCss:'stats.css', script:'stats-client.js'

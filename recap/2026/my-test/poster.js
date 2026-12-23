@@ -1,109 +1,243 @@
-const plum='#8c4462',deep='#4e2238',ink='#2a2025',muted='#705865';
-const family='"Outfit", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+const family='"Outfit","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+const brand='MY SEEYA · 2026',domain='seeya-fanpage.com';
+const palette=getComputedStyle(document.documentElement);
+const token=name=>palette.getPropertyValue('--'+name).trim();
+const [white,soft,deep,plum,ink,muted,pink,line,warm]=
+  ['surface','surface-soft','plum-deep','plum','ink','ink-muted','on-plum-muted','line','photo-warm'].map(token);
 
-async function image(src){
-  const img=new Image();img.src=src;await img.decode();return img;
+async function localImage(src){
+  if(!src||new URL(src,location.href).origin!==location.origin)return null;
+  const img=new Image();
+  img.src=src;
+  try{await img.decode();return img}catch{return null}
 }
-function crop(ctx,img,x,y,w,h,align=.42){
-  const scale=Math.max(w/img.naturalWidth,h/img.naturalHeight);
-  const dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
-  ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
-  ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)*align,dw,dh);ctx.restore();
-}
-export async function paint(c,r){
-  const logo=document.querySelector('#logo');
-  const sample=JSON.stringify(r)+'올해의 노래 기억에 남는 순간 무대 다시 꺼내 들은 곡 나의 리캡 함께한 공연';
-  const [photo,art]=await Promise.all([image(r.img),image(r.song.img),logo.decode(),
-    Promise.allSettled([500,700,800].map(weight=>document.fonts.load(weight+' 34px '+family,sample)))]);
-  const story=r.story;
-  c.width=1080;c.height=story?1920:1350;
-  const g=c.getContext('2d');
-  g.imageSmoothingQuality='high';g.textBaseline='middle';
-  function rect(x,y,w,h,color){g.fillStyle=color;g.fillRect(x,y,w,h)}
-  function rule(y){rect(54,y,972,2,'#eedde5')}
-  function text(str,x,y,width,size,weight=700,color=ink,align='left'){
-    g.textAlign=align;g.fillStyle=color;
-    do{g.font=weight+' '+size--+'px '+family}while(g.measureText(str).width>width&&size>22);
-    g.fillText(str,x,y,width);
+async function surface(canvas,r,urls,height){
+  const sample=JSON.stringify(r)+'올해의 노래 무대 기록 건 위 년부터 년째 함께한 공연 다시 꺼내 들은 곡 기억에 남는 순간 아카이브 기록 가장 많이 부른 노래 회 중 나의 씨야 리캡';
+  const [images]=await Promise.all([
+    Promise.all(urls.map(localImage)),
+    ...[500,600,700,800].map(w=>document.fonts.load(w+' 32px '+family,sample).catch(()=>[]))
+  ]);
+  await document.fonts.ready;
+  canvas.width=1080;canvas.height=height;
+  const g=canvas.getContext('2d');
+  g.textBaseline='middle';
+  function box(x,y,w,h,color,radius=0){
+    g.beginPath();g.roundRect(x,y,w,h,radius);g.fillStyle=color;g.fill();
   }
-  function wrap(str,x,y,width,size,color){
-    const chars=Array.from(str.replace(/\s+/g,' ').trim());
-    g.font='700 '+size+'px '+family;
-    if(g.measureText(chars.join('')).width<=width)return text(chars.join(''),x,y,width,size,700,color,'center');
-    let cut=Math.ceil(chars.length/2);
-    for(let j=0;j<5;j++){
-      const at=[cut+j,cut-j].find(k=>chars[k]===' ');
-      if(at){cut=at;break}
+  function picture(i,x,y,w,h,radius=0,align=.42){
+    box(x,y,w,h,warm,radius);
+    const img=images[i];if(!img)return;
+    const scale=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+    const dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
+    g.save();g.clip();g.drawImage(img,x+(w-dw)/2,y+(h-dh)*align,dw,dh);g.restore();
+  }
+  function font(size,weight=800){
+    g.font=weight+' '+size+'px '+family;
+  }
+  function text(value,x,y,size,width,color=ink,weight=800,align='left'){
+    let str=String(value).replace(/\s+/g,' ').trim();
+    font(size,weight);
+    while(size>30&&g.measureText(str).width>width)font(--size,weight);
+    if(g.measureText(str).width>width){
+      const chars=Array.from(str);
+      while(chars.length&&g.measureText(chars.join('')+'…').width>width)chars.pop();
+      str=chars.join('')+'…';
     }
-    [chars.slice(0,cut),chars.slice(cut)].forEach((s,i)=>text(s.join('').trim(),x,y+(i-.5)*(size+9),width,size,700,color,'center'));
+    g.fillStyle=color;g.textAlign=align;g.fillText(str,x,y);
   }
-  rect(0,0,c.width,c.height,'#fff');
-  const header=story?172:104,hero=story?654:407;
-  g.drawImage(logo,46,header-100,194,88);
-  text('MY SEEYA   /   2026',1026,header-49,720,32,700,plum,'right');
-  // Preserve the whole photo on the shorter print and for portrait uploads.
-  const split=!story||photo.naturalWidth/photo.naturalHeight<1.34;
-  if(split){
-    rect(0,header,1080,hero,deep);
-    const scale=Math.min(670/photo.naturalWidth,hero/photo.naturalHeight);
-    const w=photo.naturalWidth*scale,h=photo.naturalHeight*scale,x=1080-w;
-    g.drawImage(photo,x,header+(hero-h)/2,w,h);
-    text('✦   2026',48,header+hero*.26,x-80,38,700,'#f1d4e0');
-    wrap(r.name+'의 리캡',x/2,header+hero*.51,x-72,48,'white');
-    text(r.who,x/2,header+hero*.78,x-66,26,500,'#f1d4e0','center');
-  }else crop(g,photo,0,header,1080,hero,.19);
-  const edge=header+hero;
-  if(!split){
-  const shade=g.createLinearGradient(0,edge-hero*.56,0,edge);
-  shade.addColorStop(0,'rgba(28,10,21,0)');shade.addColorStop(1,'rgba(28,10,21,.83)');
-  rect(0,edge-hero*.56,1080,hero*.56,shade);
-  text(r.name+'의 리캡',54,edge-104,972,62,800,'white');
-  text(r.who,56,edge-41,965,29,500,'white');
+  function wrap(value,x,y,width,size,min,maxLines,color=ink){
+    const chars=Array.from(value.replace(/\s+/g,' ').trim());
+    let lines;
+    do{
+      font(size);lines=[''];
+      for(const ch of chars){
+        if(g.measureText(lines.at(-1)+ch).width>width)lines.push('');
+        lines[lines.length-1]+=ch;
+      }
+      if(lines.length<=maxLines||size===min)break;
+      size--;
+    }while(size>=min);
+    lines.slice(0,maxLines).forEach((s,i)=>text(s,x,y+(i-(Math.min(lines.length,maxLines)-1)/2)*size*1.21,size,width,color));
   }
-  const band=story?215:156;
-  rect(0,edge,1080,band,'#fcf5f8');
-  const mid=edge+band/2,sz=story?154:114;
-  crop(g,art,54,mid-sz/2,sz,sz);
-  text('올해의 노래   /   '+r.song.sub.split(' · ')[0],78+sz,mid-30,934-sz,28,700,plum);
-  text(r.song.title,78+sz,mid+24,934-sz,story?53:47,800,deep);
-  let y=edge+band;
-  const row=story?109:88;
-  text('4집 TOP 3',54,y+row/2,158,29,700,plum);
-  r.top.forEach((song,j)=>{
-    const x=231+j*269;
-    text('0'+(j+1),x,y+row/2,40,24,700,plum);
-    text(song,x+44,y+row/2,212,31,700,ink);
-  });
-  y+=row;rule(y);
-  const items=[['기억에 남는 순간',r.moment],['올해의 무대',r.stage],['다시 꺼내 들은 곡',r.again],['THE FAN',r.tour]];
-  const cell=story?134:110;
-  items.forEach(([k,v],i)=>{
-    const x=i%2?563:54,top=y+Math.floor(i/2)*cell;
-    text(k,x,top+cell*.3,466,26,700,plum);
-    text(v,x,top+cell*.7,466,story?36:33);
-  });
-  y+=cell*2;rule(y);
-  if(r.cities.length){
-    const stops=r.cities;
-    const h=story?114:91;
-    text('함께한 공연',54,y+h/2,170,27,700,plum);
-    const lines=stops.length>4?[stops.slice(0,4),stops.slice(4)]:[stops];
-    lines.forEach((line,i)=>text(line.join('   ·   '),230,y+h/2+(i-(lines.length-1)/2)*36,800,27,500,muted));
-    y+=h;rule(y);
+  function logo(x,y,size,opacity=1){
+    g.save();g.globalAlpha=opacity;g.translate(x,y);g.transform(1,0,-.19,1,0,0);
+    text('SEEYA',0,0,size,size*4,white);g.restore();
   }
-  const mh=story?156:117;
-  r.members.forEach(([n,v],j)=>{
-    const x=210+j*330;
-    text(n,x,y+mh*.32,300,26,700,plum,'center');text(v,x,y+mh*.68,303,29,700,ink,'center');
-  });
-  y+=mh;
-  rect(0,y,1080,c.height-y,deep);
-  const end=c.height-y-(story?68:0);
-  text('✦    DEAR SEEYA    ✦',540,y+end*.22,962,23,700,'#f1d4e0','center');
-  wrap(r.note,540,y+end*.63,960,story?39:35,'white');
+  box(0,0,1080,height,white);
+  return {g,text,wrap,box,picture,logo,font};
 }
-export function download(canvas,format){
-  const a=document.createElement('a');
-  a.href=canvas.toDataURL('image/png');a.download='MY-SEEYA-2026-'+format+'.png';
-  document.body.append(a);a.click();a.remove();
+
+export async function paint(canvas,r,story){
+  const {g,text,wrap,box,picture,logo,font}=await surface(canvas,r,[r.photo,r.song.img],story?1920:1350);
+  const {song,top,visits,members,note,name,year}=r;
+  const {rank,count,date}=song.info;
+  const cells=[['기억에 남는 순간',r.moment&&r.moment.sub+' '+r.moment.title],['올해의 무대',r.stage?.title],
+    ['다시 꺼내 들은 곡',r.again?.title],['THE FAN 무대',r.tourSong?.title]].filter(x=>x[1]);
+  const spare=(top?0:104)+240-Math.ceil(cells.length/2)*120+(visits.length?0:100)+(members?0:150)+(note?0:story?142:10);
+  const extra=Math.min(spare,story?200:140),head=420+extra,h=(story?200:176)+spare-extra;
+  const title=name?name+'의':'나의',suffix=name?'리캡':'씨야 리캡',since=year+'년부터 '+(2027-Number(year))+'년째';
+  if(story){
+    picture(0,0,0,1080,head);
+    box(0,head,1080,180,deep);
+    text(brand,56,head+36,26,700,pink,600);
+    logo(884,head+67,40);
+    if(year)text(since,1024,head+121,30,288,white,500,'right');
+    const heading=title+' '+suffix, width=year?650:800;
+    let size=84;font(size);
+    while(size>48&&g.measureText(heading).width>width)font(--size);
+    if(g.measureText(heading).width>width){
+      text(title,56,head+84,48,width,white);
+      text(suffix,56,head+141,48,width,white);
+    }else text(heading,56,head+110,size,width,white);
+  }else{
+    box(0,0,430,head,deep);picture(0,430,0,650,head,0,.35);
+    const cy=head/2;
+    logo(56,cy-150,40);text(brand,56,cy-92,26,352,pink,600);
+    let size=76;font(size);
+    while(size>48&&g.measureText(title).width>352)font(--size);
+    wrap(title,56,cy-16,352,size,48,2,white);
+    text(suffix,56,cy+81,76,350,white);
+    if(year)text(since,56,cy+155,30,352,white,500);
+  }
+  let y=head+(story?180:0);
+  box(0,y,1080,h,soft);
+  const big=h>=360,art=Math.min(h-(story&&h===200?50:52),380),x=56+art+28,cy=y+h/2;
+  picture(1,56,cy-art/2,art,art,14);
+  const released=date.slice(5).replace('-','.')+'에 나온 노래예요.';
+  const titleSize=Math.min(128,Math.floor(h*(story ? .42 : .41)));
+  if(big){
+    const w=1024-x,cy1=cy-75;
+    text('올해의 노래',x,cy1-68,30,w,plum,700);
+    text(song.title,x,cy1+5,titleSize,w,deep);
+    text(song.artist+' · '+song.album,x,cy1+83,32,w,muted,500);
+    box(x,cy+46,w,rank?128:104,white,20);
+    text('아카이브 기록',x+18,cy+72,30,w-36,plum,700);
+    text(count?'올해 무대 기록 '+count+'건':released,x+18,cy+112,38,w-36);
+    if(rank)text('무대에서 가장 많이 부른 노래 '+rank+'위',x+18,cy+152,30,w-36,muted,500);
+  }else{
+    text('올해의 노래',x,cy-titleSize*.48,30,400,plum,700);
+    text(song.title,x,cy+24,titleSize,790-x,deep);
+    if(count){
+      text('올해 무대 기록',1024,cy-28,30,220,muted,500,'right');
+      const end='건'+(rank?' · '+rank+'위':'');font(30,700);
+      text(count,1024-g.measureText(end).width-4,cy+23,48,104,deep,800,'right');
+      text(end,1024,cy+27,30,170,ink,700,'right');
+    }else{
+      text(released.slice(0,6),1024,cy-20,30,220,muted,500,'right');
+      text('나온 노래예요.',1024,cy+20,30,220,muted,500,'right');
+    }
+  }
+  y+=h;
+  function separate(space){y+=space;box(0,y-1,1080,2,line)}
+  if(top){
+    text('4집 TOP 3',56,y+52,30,166,plum,700);
+    let left=236;
+    font(38);
+    const widths=top.map(t=>g.measureText(t.title).width);
+    const total=widths.reduce((a,b)=>a+b);
+    top.forEach((t,i)=>{
+      const w=total<600?widths[i]+(600-total)/3:600*widths[i]/total;
+      text('0'+(i+1),left,y+52,26,45,plum,600);
+      text(t.title,left+44,y+52,38,w+6);left+=w+64;
+    });
+    separate(104);
+  }
+  if(cells.length){
+    cells.forEach(([label,value],i)=>{
+      const x=i%2?560:56,top=y+120*Math.floor(i/2),w=i%2===0&&i===cells.length-1?968:464;
+      text(label,x,top+33,30,w,plum,700);text(value,x,top+82,40,w);
+    });
+    separate(Math.ceil(cells.length/2)*120);
+  }
+  if(visits.length){
+    text('함께한 공연',56,y+50,30,180,plum,700);
+    r.stops.forEach((s,i)=>{
+      box(252+49*i,y+30,40,40,line,20);
+      if(visits.includes(s))box(252+49*i,y+30,40,40,deep,20);
+      else box(254+49*i,y+32,36,36,white,18);
+    });
+    text('8회 중 '+visits.length+'회',660,y+50,36,170);
+    text(r.cities.join(' · '),1024,y+50,30,194,muted,500,'right');separate(100);
+  }
+  if(members){
+    members.forEach((m,i)=>{
+      text(m.name,56+i*332,y+53,30,304,plum,700);
+      text(m.title,56+i*332,y+101,34,304,ink,700);
+    });
+    separate(150);
+  }
+  box(0,y,1080,canvas.height-y,deep);
+  if(!story||note){
+    text(note?'DEAR SEEYA':brand,56,y+(note?34:75),26,540,pink,600);
+    text(domain,1024,y+(note?34:75),24,380,white,500,'right');
+    if(note){
+      font(48);
+      wrap(note,56,y+(story?96:103),968,g.measureText(note).width>968?36:48,30,2,white);
+    }
+  }
+  if(story)logo(231,1728,190,.14);
+}
+export function fileFor(canvas,id){
+  return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(new File([b],'seeya-my-recap-2026-'+id+'.png',{type:'image/png'})):reject(Error('PNG')),'image/png'));
+}
+export function download(file){
+  const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=file.name;a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+}
+export async function paintCard(canvas,r,c){
+  const {i,title,item,sub,fact,counters,label,dark}=c;
+  const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:item?.img||r.photo];
+  const {text,wrap,box,picture}=await surface(canvas,r,imgs,1350);
+  const bg=dark?deep:c.soft?soft:white,fg=dark?white:ink,accent=dark?pink:plum;
+  box(0,0,1080,1350,bg);
+  const center=(value,y,size,color=fg,w=800)=>text(value,540,y,size,952,color,w,'center');
+  if(i===0){
+    picture(0,0,0,1080,805,0,.34);
+    text(label,56,865,30,968,pink,600);
+    text(title,56,944,74,968,white);
+    text('씨야와 함께한 한 해',56,1020,34,968,pink,500);
+    box(56,1070,968,2,plum);
+    const w=968/counters.length;
+    counters.forEach(([k,v],j)=>{
+      text(k,56+j*w,1128,30,w-12,pink,500);
+      text(v,56+j*w,1193,56,w-12,white);
+    });
+  }else{
+    text(label,56,68,28,968,accent,600);
+    text(title,56,152,64,968,fg);
+    if(i===1||i===4){
+      const h=i===4?544:786,y=i===4?335:220;
+      picture(0,56,y,968,h,28);
+      center(item.title,y+h+86,58);center(sub,y+h+167,40,muted,500);
+    }else if(i===2||i===5){
+      picture(0,155,218,770,770,26);
+      center(item.title,1045,64);center(sub,1118,35,muted,500);
+      box(56,1165,968,96,soft,24);wrap(fact,80,1212,920,36,30,2,deep);
+    }else if(i===3||i===7){
+      (i===3?r.top:r.members).forEach((m,j)=>{
+        const y=235+345*j;
+        box(56,y,968,312,white,28);
+        picture(i===3?0:j,80,y+24,264,264,18,.28);
+        text(i===3?String(j+1).padStart(2,'0'):m.name,384,y+80,40,604,plum,700);
+        text(m.title,384,y+156,54,604);
+        if(m.info?.count)text('올해 무대 기록 '+m.info.count+'건',384,y+238,34,604,muted,500);
+      });
+    }else if(i===6){
+      if(sub)text(sub,56,242,40,960,pink,500);
+      r.stops.forEach((s,j)=>{
+        const x=177+(j%4)*242,y=(item?407:520)+Math.floor(j/4)*(item?242:332),on=r.visits.includes(s);
+        box(x-100,y-100,200,200,on?white:plum,100);
+        if(!on)box(x-97,y-97,194,194,deep,97);
+        text(s.date.slice(5).replace('-','.'),x,y-28,34,185,on?deep:white,700,'center');
+        text(s.city,x,y+27,44,185,on?deep:white,800,'center');
+      });
+      if(item){picture(0,56,794,968,360,24);center(item.title,1210,44)}
+      else center(r.visits.map(t=>t.city+' '+t.date.slice(5).replace('-','.')).join(' · '),1120,40);
+    }else{
+      picture(0,56,220,968,r.note?747:906,24,.33);
+      if(r.note)wrap(r.note,56,1086,968,60,30,3);
+      text(sub,56,1228,32,968,muted,500);
+    }
+  }
+  text(brand,56,1300,26,540,accent,600);text(domain,1024,1300,24,390,accent,500,'right');
 }

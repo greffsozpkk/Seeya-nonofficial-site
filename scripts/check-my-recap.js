@@ -1,0 +1,50 @@
+'use strict';
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const read=file=>fs.readFileSync(path.join(root,file),'utf8');
+const page='recap/2026/my-test/';
+const stats=JSON.parse(read(page+'song-stats.json'));
+const year=JSON.parse(read('recap/2026/year.json'));
+const data=JSON.parse(read('archive/stats/index.html').match(/id="stats-data">([\s\S]*?)<\/script>/)[1]);
+assert.match(read(page+'index.html'),/content="noindex,\s*nofollow"/);
+for(const html of ['index.html','sitemap.xml','recap/2026/index.html','recap/2026/monthly/index.html'])
+  assert(!read(html).includes('my-test/'));
+assert.equal(stats.until,year.until);
+assert.equal(stats.songs.length,75);
+assert.equal(stats.releases.length,18);
+assert.equal(stats.stops.length,8);
+const active=new Set(data.years['2026']);
+const counts=new Map(data.songs.map(s=>['/music/stages/'+s.id+'/',new Set(s.items.filter(i=>active.has(i))).size]));
+for(const s of [...stats.songs,...stats.releases]){
+  assert.equal(s.count,s.url?counts.get(s.url):0);
+  if(s.url)assert(fs.existsSync(path.join(root,s.url,'index.html')));
+  if(s.rank)assert.equal(year.top[s.rank-1].count,s.count);
+}
+assert.deepEqual(stats.songs.filter(s=>s.rank).sort((a,b)=>a.rank-b.rank).map(s=>[s.title,s.count]),year.top.map(s=>[s.name,s.count]));
+assert(stats.releases.filter(s=>!s.id.startsWith('release-')&&s.title!=='그럼에도, 우린').every(s=>!s.url&&!s.count&&s.date));
+for(const t of stats.stops)assert(fs.existsSync(path.join(root,t.url,'index.html')));
+
+// Exercise the shipped diary adapter without touching a browser's storage.
+const windowStub={};
+require('node:vm').runInNewContext(read(page+'diary.js'),{window:windowStub,crypto:require('node:crypto'),URL});
+const P=require('../src/shared/passport'),X=require('../src/shared/passport-extra');
+let raw=null;
+const storage={getItem:()=>raw,setItem:(k,v)=>{assert.equal(k,P.KEY);raw=v}};
+const plan=(year,note,visits)=>windowStub.myRecapDiary.plan(storage,{year,note,visits});
+const first=plan('2008','처음',stats.stops.slice(0,1));
+assert.equal(raw,null);
+first.commit();
+const original=P.storage(storage).get().entries.find(e=>e.kind==='concert');
+const second=plan('2010','수정',stats.stops.slice(0,2));
+assert.equal(second.missing.length,1);
+second.commit();
+plan('2010','다시 수정',stats.stops.slice(0,2)).commit();
+const state=P.storage(storage).get();
+assert.equal(state.profile.since,'2008');
+assert.equal(state.entries.length,3);
+assert.deepEqual(X.tourEntries(stats.stops[0],state.entries),[original]);
+assert.equal(X.tourEntries(stats.stops[1],state.entries).length,1);
+assert.equal(state.entries.find(e=>e.kind==='story').note,'다시 수정');
+console.log('Personal recap OK:',stats.until,'· 75 tracks, 18 releases, 8 dates, diary update and stamp deduplication');
