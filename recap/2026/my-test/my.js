@@ -201,7 +201,9 @@ function input(i){
     case 7:return data.members.map(m=>`<div class="member"><div class="row"><img src="${memberPic(m)}" alt=""><b>${m.name}</b><span class="eyebrow">${m.english}</span>
       <button data-search="${m.name}" aria-label="${m.name} 기록 검색" aria-haspopup="dialog">기록 검색</button></div>
       <input data-person="${m.name}" aria-label="${m.name} 활동" placeholder="기억에 남는 활동 직접 입력" maxlength="80" value="${e(activity(m)?.title)}"></div>`).join('');
-    case 8:return `<label class="field">나의 한마디<small id="limit">${a.note.length} / 48</small><textarea maxlength="48" id="note" placeholder="다시 함께 노래해 줘서 고마워.">${e(a.note)}</textarea></label>
+    case 8:return `<div class="field"><label for="note">나의 한마디</label><small id="limit">${a.note.length} / 48</small>
+      <p id="noteHelp">이미지에서는 엔터가 공백으로 바뀌고, 글 길이에 맞춰 자동으로 줄이 바뀌어요.</p>
+      <textarea maxlength="48" id="note" aria-describedby="noteHelp limit" placeholder="다시 함께 노래해 줘서 고마워.">${e(a.note)}</textarea></div>
       <h3 class="section">리캡 사진</h3><div class="photos">${photos.map((src,j)=>`<button data-photo="${j}" aria-pressed="${!custom&&a.photo===j}" aria-label="사진 ${j+1}"><img src="${src}" alt=""></button>`).join('')}</div>
       <button class="wide" id="upload">＋ 내 사진 ${custom?'바꾸기':'넣기'}</button><input hidden id="file" type="file" accept="image/*">
       <p style="margin-top:8px">내 사진은 이 화면에서만 사용해요. 새로고침하면 기본 사진으로 돌아가요.</p>`;

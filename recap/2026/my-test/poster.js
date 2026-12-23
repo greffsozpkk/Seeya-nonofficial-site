@@ -5,17 +5,36 @@ const token=name=>palette.getPropertyValue('--'+name).trim();
 const [white,soft,deep,plum,ink,muted,pink,line,warm]=
   ['surface','surface-soft','plum-deep','plum','ink','ink-muted','on-plum-muted','line','photo-warm'].map(token);
 
-async function localImage(src){
-  if(!src||new URL(src,location.href).origin!==location.origin)return null;
+async function loadImage(src,remote=false){
   const img=new Image();
+  let timer;
+  if(remote){
+    // Cross-origin thumbnails must be readable by canvas before PNG export.
+    img.crossOrigin='anonymous';
+    img.referrerPolicy='no-referrer';
+    timer=setTimeout(()=>img.removeAttribute('src'),3500);
+  }
   img.src=src;
   try{await img.decode();return img}catch{return null}
+  finally{clearTimeout(timer)}
 }
-const marks=Promise.all(['/assets/logo/seeya-logo-official.svg','/assets/renewal/seeya-archive-logo.svg'].map(localImage));
+async function canvasImage(src){
+  if(!src)return null;
+  const url=new URL(src,location.href);
+  if(url.origin===location.origin)return loadImage(src);
+  if(url.origin!=='https://i.ytimg.com'||!/^\/vi\/[\w-]{11}\/hq(default|[0-3])\.jpg$/.test(url.pathname))return null;
+  // Keep a selected frame. Only the default thumbnail has a larger equivalent.
+  if(url.pathname.endsWith('/hqdefault.jpg')){
+    const large=await loadImage(src.replace('/hqdefault.jpg','/maxresdefault.jpg'),true);
+    if(large?.naturalWidth>=640)return large;
+  }
+  return loadImage(src,true);
+}
+const marks=Promise.all(['/assets/logo/seeya-logo-official.svg','/assets/renewal/seeya-archive-logo.svg'].map(canvasImage));
 async function surface(canvas,r,urls,height){
   const sample=JSON.stringify(r)+'올해의 노래 무대 기록 건 위 년부터 년째 함께한 공연 다시 꺼내 들은 곡 기억에 남는 순간 아카이브 기록 가장 많이 부른 노래 회 중 나의 씨야 리캡';
   const [images,logos]=await Promise.all([
-    Promise.all(urls.map(localImage)),marks,
+    Promise.all(urls.map(canvasImage)),marks,
     ...[500,600,700,800].map(w=>document.fonts.load(w+' 32px '+family,sample).catch(()=>[]))
   ]);
   await document.fonts.ready;
@@ -27,10 +46,11 @@ async function surface(canvas,r,urls,height){
   }
   function picture(i,x,y,w,h,radius=0,align=.42,focusX=.5){
     box(x,y,w,h,warm,radius);
-    const img=images[i];if(!img)return;
+    const img=images[i];if(!img)return false;
     const scale=Math.max(w/img.naturalWidth,h/img.naturalHeight);
     const dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
     g.save();g.clip();g.drawImage(img,x+(w-dw)*focusX,y+(h-dh)*align,dw,dh);g.restore();
+    return true;
   }
   function font(size,weight=800){
     g.font=weight+' '+size+'px '+family;
@@ -196,7 +216,7 @@ export function download(file){
 export async function paintCard(canvas,r,c){
   const {i,title,item,sub,fact,counters,label,dark}=c;
   const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:item?.img||r.photo];
-  const {text,wrap,box,picture,signature}=await surface(canvas,r,imgs,1350);
+  const {text,wrap,box,picture,signature,logo}=await surface(canvas,r,imgs,1350);
   const bg=dark?deep:c.soft?soft:white,fg=dark?white:ink,accent=dark?pink:plum;
   box(0,0,1080,1350,bg);
   const center=(value,y,size,color=fg,w=800)=>text(value,540,y,size,952,color,w,'center');
@@ -217,7 +237,10 @@ export async function paintCard(canvas,r,c){
     if(i===1||i===4){
       const landscape=i===4||item.wide;
       const h=landscape?544:786,y=landscape?335:220;
-      picture(0,56,y,968,h,28);
+      if(!picture(0,56,y,968,h,28,i===4 ? .5 : .42)){
+        box(56,y,968,h,deep,28);
+        logo(350,y+h/2,380);
+      }
       if(i===4)wrap(item.title,56,y+h+130,968,50,30,3,ink,700);
       else center(item.title,y+h+86,58);
       center(sub,y+h+(i===4?272:167),40,muted,500);
