@@ -9,6 +9,12 @@ const editorial=require('../recap/2026/months.json');
 module.exports=function buildMyRecap(stats,year,tour){
   // The stats page already groups all clips belonging to one archive record.
   const active=new Set(stats.years['2026']);
+  const membership=Object.entries(stats.members).map(([name,items])=>[name,new Set(items)]);
+  const activities=[...active].map(i=>{
+    const {id,date,title}=stats.records[i];
+    const members=membership.filter(([,items])=>items.has(i)).map(([name])=>name);
+    return {id,date,title,members};
+  }).sort((a,b)=>b.date.localeCompare(a.date));
   const counts=new Map(stats.songs.map(s=>[s.id,s.items.filter(i=>active.has(i)).length]));
   function info(id,title,releaseYear,solo=false){
     const song=solo?null:songByTitle(title);
@@ -33,5 +39,5 @@ module.exports=function buildMyRecap(stats,year,tour){
   });
   if(songs.length!==75||releases.length!==18||new Set([...songs,...releases].map(t=>t.id)).size!==93)
     throw Error('Check personal recap song catalog');
-  fs.writeFileSync(path.join(dir,'song-stats.json'),JSON.stringify({until:year.until,songs,releases,stops},null,2)+'\n');
+  fs.writeFileSync(path.join(dir,'song-stats.json'),JSON.stringify({until:year.until,songs,releases,stops,activities},null,2)+'\n');
 };

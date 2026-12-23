@@ -11,10 +11,11 @@ async function localImage(src){
   img.src=src;
   try{await img.decode();return img}catch{return null}
 }
+const marks=Promise.all(['/assets/logo/seeya-logo-official.svg','/assets/renewal/seeya-archive-logo.svg'].map(localImage));
 async function surface(canvas,r,urls,height){
   const sample=JSON.stringify(r)+'올해의 노래 무대 기록 건 위 년부터 년째 함께한 공연 다시 꺼내 들은 곡 기억에 남는 순간 아카이브 기록 가장 많이 부른 노래 회 중 나의 씨야 리캡';
-  const [images]=await Promise.all([
-    Promise.all(urls.map(localImage)),
+  const [images,logos]=await Promise.all([
+    Promise.all(urls.map(localImage)),marks,
     ...[500,600,700,800].map(w=>document.fonts.load(w+' 32px '+family,sample).catch(()=>[]))
   ]);
   await document.fonts.ready;
@@ -57,18 +58,32 @@ async function surface(canvas,r,urls,height){
       if(lines.length<=maxLines||size===min)break;
       size--;
     }while(size>=min);
+    if(lines.length>maxLines)lines[maxLines-1]=Array.from(lines[maxLines-1]).slice(0,-1).join('')+'…';
     lines.slice(0,maxLines).forEach((s,i)=>text(s,x,y+(i-(Math.min(lines.length,maxLines)-1)/2)*size*1.21,size,width,color));
   }
-  function logo(x,y,size,opacity=1){
-    g.save();g.globalAlpha=opacity;g.translate(x,y);g.transform(1,0,-.19,1,0,0);
-    text('SEEYA',0,0,size,size*4,white);g.restore();
+  function mark(img,x,cy,w,light,opacity=1){
+    const layer=document.createElement('canvas');
+    layer.width=w;layer.height=Math.round(w*img.naturalHeight/img.naturalWidth);
+    const ctx=layer.getContext('2d');
+    ctx.drawImage(img,0,0,w,layer.height);
+    if(light){
+      ctx.globalCompositeOperation='source-in';
+      ctx.fillStyle=white;ctx.fillRect(0,0,w,layer.height);
+    }
+    g.save();g.globalAlpha=opacity;
+    g.drawImage(layer,x,Math.round(cy-layer.height/2));g.restore();
+  }
+  const logo=(x,y,width,opacity)=>mark(logos[0],x,y,width,true,opacity);
+  function signature(y,dark,width=142){
+    text(domain,1024,y,24,240,dark?white:plum,500,'right');
+    mark(logos[1],1024-width,y+20+width*.23,width,dark);
   }
   box(0,0,1080,height,white);
-  return {g,text,wrap,box,picture,logo,font};
+  return {g,text,wrap,box,picture,logo,font,signature};
 }
 
 export async function paint(canvas,r,story){
-  const {g,text,wrap,box,picture,logo,font}=await surface(canvas,r,[r.photo,r.song.img],story?1920:1350);
+  const {g,text,wrap,box,picture,logo,font,signature}=await surface(canvas,r,[r.photo,r.song.img],story?1920:1350);
   const {song,top,visits,members,note,name,year}=r;
   const {rank,count,date}=song.info;
   const cells=[['기억에 남는 순간',r.moment&&r.moment.sub+' '+r.moment.title],['올해의 무대',r.stage?.title],
@@ -80,7 +95,7 @@ export async function paint(canvas,r,story){
     picture(0,0,0,1080,head);
     box(0,head,1080,180,deep);
     text(brand,56,head+36,26,700,pink,600);
-    logo(884,head+67,40);
+    logo(870,head+60,154);
     if(year)text(since,1024,head+121,30,288,white,500,'right');
     const heading=title+' '+suffix, width=year?650:800;
     let size=84;font(size);
@@ -92,7 +107,7 @@ export async function paint(canvas,r,story){
   }else{
     box(0,0,430,head,deep);picture(0,430,0,650,head,0,.35);
     const cy=head/2;
-    logo(56,cy-150,40);text(brand,56,cy-92,26,352,pink,600);
+    logo(56,cy-150,154);text(brand,56,cy-92,26,352,pink,600);
     let size=76;font(size);
     while(size>48&&g.measureText(title).width>352)font(--size);
     wrap(title,56,cy-16,352,size,48,2,white);
@@ -157,25 +172,25 @@ export async function paint(canvas,r,story){
       else box(254+49*i,y+32,36,36,white,18);
     });
     text('8회 중 '+visits.length+'회',660,y+50,36,170);
-    text(r.cities.join(' · '),1024,y+50,30,194,muted,500,'right');separate(100);
+    text(r.visitLabel,1024,y+50,30,194,muted,500,'right');separate(100);
   }
   if(members){
     members.forEach((m,i)=>{
-      text(m.name,56+i*332,y+53,30,304,plum,700);
-      text(m.title,56+i*332,y+101,34,304,ink,700);
+      text(m.name,56+i*332,y+35,30,304,plum,700);
+      wrap(m.title,56+i*332,y+94,304,34,28,2);
     });
     separate(150);
   }
   box(0,y,1080,canvas.height-y,deep);
   if(!story||note){
     text(note?'DEAR SEEYA':brand,56,y+(note?34:75),26,540,pink,600);
-    text(domain,1024,y+(note?34:75),24,380,white,500,'right');
+    signature(y+34,true);
     if(note){
       font(48);
-      wrap(note,56,y+(story?96:103),968,g.measureText(note).width>968?36:48,30,2,white);
+      wrap(note,56,y+(story?91:98),782,g.measureText(note).width>782?36:48,30,2,white);
     }
   }
-  if(story)logo(231,1728,190,.14);
+  if(story)logo(231,1728,618,.14);
 }
 export function fileFor(canvas,id){
   return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(new File([b],'seeya-my-recap-2026-'+id+'.png',{type:'image/png'})):reject(Error('PNG')),'image/png'));
@@ -187,7 +202,7 @@ export function download(file){
 export async function paintCard(canvas,r,c){
   const {i,title,item,sub,fact,counters,label,dark}=c;
   const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:item?.img||r.photo];
-  const {text,wrap,box,picture}=await surface(canvas,r,imgs,1350);
+  const {text,wrap,box,picture,signature}=await surface(canvas,r,imgs,1350);
   const bg=dark?deep:c.soft?soft:white,fg=dark?white:ink,accent=dark?pink:plum;
   box(0,0,1080,1350,bg);
   const center=(value,y,size,color=fg,w=800)=>text(value,540,y,size,952,color,w,'center');
@@ -219,11 +234,12 @@ export async function paintCard(canvas,r,c){
         box(56,y,968,312,white,28);
         picture(i===3?0:j,80,y+24,264,264,18,.28);
         text(i===3?String(j+1).padStart(2,'0'):m.name,384,y+80,40,604,plum,700);
-        text(m.title,384,y+156,54,604);
+        if(i===7)wrap(m.title,384,y+199,604,48,26,4);
+        else text(m.title,384,y+156,54,604);
         if(m.info?.count)text('올해 무대 기록 '+m.info.count+'건',384,y+238,34,604,muted,500);
       });
     }else if(i===6){
-      if(sub)text(sub,56,242,40,960,pink,500);
+      if(sub&&item)text(sub,56,242,40,960,pink,500);
       r.stops.forEach((s,j)=>{
         const x=177+(j%4)*242,y=(item?407:520)+Math.floor(j/4)*(item?242:332),on=r.visits.includes(s);
         box(x-100,y-100,200,200,on?white:plum,100);
@@ -232,12 +248,12 @@ export async function paintCard(canvas,r,c){
         text(s.city,x,y+27,44,185,on?deep:white,800,'center');
       });
       if(item){picture(0,56,794,968,360,24);center(item.title,1210,44)}
-      else center(r.visits.map(t=>t.city+' '+t.date.slice(5).replace('-','.')).join(' · '),1120,40);
+      else center('함께한 공연 · '+r.visitLabel,1120,40);
     }else{
       picture(0,56,220,968,r.note?747:906,24,.33);
       if(r.note)wrap(r.note,56,1086,968,60,30,3);
       text(sub,56,1228,32,968,muted,500);
     }
   }
-  text(brand,56,1300,26,540,accent,600);text(domain,1024,1300,24,390,accent,500,'right');
+  text(brand,56,1300,26,540,accent,600);signature(1280,dark,98);
 }

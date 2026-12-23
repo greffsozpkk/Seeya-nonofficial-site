@@ -16,6 +16,17 @@ assert.equal(stats.songs.length,75);
 assert.equal(stats.releases.length,18);
 assert.equal(stats.stops.length,8);
 const active=new Set(data.years['2026']);
+assert.equal(stats.activities.length,active.size);
+const activities=new Map(stats.activities.map(a=>[a.id,a]));
+for(const i of active){
+  const {id,date,title}=data.records[i];
+  const members=Object.keys(data.members).filter(name=>data.members[name].includes(i));
+  assert.deepEqual(activities.get(id),{id,date,title,members});
+  assert(fs.existsSync(path.join(root,'archive/record',id,'index.html')));
+}
+for(const r of JSON.parse(read('recap/2026/months.json')).releases){
+  if(r.artist!=='씨야')assert(fs.existsSync(path.join(root,page,'covers',r.cover+'.jpg')));
+}
 const counts=new Map(data.songs.map(s=>['/music/stages/'+s.id+'/',new Set(s.items.filter(i=>active.has(i))).size]));
 for(const s of [...stats.songs,...stats.releases]){
   assert.equal(s.count,s.url?counts.get(s.url):0);

@@ -5,22 +5,49 @@ const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const pad=i=>String(i).padStart(2,'0');
 const media='../media/';
 const photos=['group-room','group-01','group-02'].map(v=>'/images/gallery/2026-first-again-'+v+'.jpg').concat(media+'2026-still-here-still-us.webp');
-const cover=media+'2026-first-again-cover.webp',tour=media+'the-fan-official-poster.webp';
+const cover='/images/gallery/2026-first-again-cover.webp',tour=media+'the-fan-official-poster.webp';
 const key='seeya.my-recap.2026.test.v1';
 const empty=()=>({name:'',year:'',moment:'',song:'',ranks:[],stage:'',again:'',cities:[],tourSong:'',favorites:{},note:'',photo:null,skipped:[]});
 let step=0,filter="전체",expanded=false,albumIndex=-1,format="post",stats,groups;
-let data,songs,album,releases,moments,stages,tourVideos,stops,all=[],answers=empty(),reading=false,query='',custom='',timer,version=0;
+let data,songs,album,releases,moments,stages,stops,all=[],answers=empty(),reading=false,query='',custom='',timer,version=0;
 const labels=['나의 2026년','기억에 남는 순간','올해의 노래','나의 4집 TOP 3','올해의 무대','다시 꺼내 들은 곡','THE FAN','세 사람의 시간','씨야에게 한마디','저장'];
 const titles=['나의 씨야 리캡','가장 기억에 남는 순간은?','올해의 노래를 골라 주세요','나의 4집 TOP 3','다시 보고 싶은 무대는?','다시 꺼내 들은 씨야 노래는?','어느 공연에 함께했나요?','세 사람의 올해를 골라 봐요','씨야에게 남기는 한마디','나의 리캡이 완성됐어요'];
-const guide=['올해의 노래와 무대를 고르면 나만의 리캡이 완성돼요.','올해 씨야와 함께한 한 장면을 골라 주세요.','올해 나온 18곡 중 한 곡을 골라요. 이 단계만 꼭 골라 주세요.','좋아하는 순서대로 3곡을 골라 주세요. 다시 누르면 선택이 풀려요.','▶로 살펴보고 한 편을 골라요.','앨범을 고르면 그 앨범의 곡만 보여요.','다녀온 날을 모두 눌러 주세요. 가지 못했다면 건너뛰어도 돼요.','멤버마다 기억에 남는 활동 1개를 골라 주세요.','마음에 드는 사진을 고르거나 한마디를 남겨 주세요.',''];
+const guide=['올해의 노래와 무대를 고르면 나만의 리캡이 완성돼요.','올해 씨야와 함께한 한 장면을 골라 주세요.','올해 나온 18곡 중 한 곡을 골라요. 이 단계만 꼭 골라 주세요.','좋아하는 순서대로 3곡을 골라 주세요. 다시 누르면 선택이 풀려요.','▶로 살펴보고 한 편을 골라요.','앨범을 고르면 그 앨범의 곡만 보여요.','다녀온 날을 모두 눌러 주세요. 가지 못했다면 건너뛰어도 돼요.','멤버별로 2026년 기록을 찾거나 기억에 남는 활동을 직접 적어 주세요.','마음에 드는 사진을 고르거나 한마디를 남겨 주세요.',''];
 const english=['MY SEEYA','THE MOMENT','SONG OF THE YEAR','FIRST, AGAIN','ON STAGE','ON REPEAT','THE FAN','THREE VOICES','DEAR SEEYA','MY RECAP'];
-const actions={1:'moment',2:'song',4:'stage',5:'again',6:'tourSong'};
+const actions={1:'moment',2:'song',4:'stage',5:'again'};
 const current=()=>step;
 const chosen=id=>all.find(item=>item.id===id);
 const photo=()=>custom||photos[answers.photo??0];
 const cityNames=()=>stops.filter(x=>answers.cities.includes(x.date)).map(x=>x.city+' '+x.date.slice(5).replace('-','.'));
 const rankTitles=()=>answers.ranks.map(id=>chosen(id).title);
-const favorites=()=>data.members.map(m=>[m.name,m.scenes.find(s=>s[2]===answers.favorites[m.name])?.[1]]);
+function activity(m,value=answers.favorites[m.name]){
+  if(typeof value?.text==='string')return {title:value.text.trim()};
+  const record=stats.activities.find(x=>x.id===value&&x.members.includes(m.name));
+  if(!record)return null;
+  const scene=m.scenes.find(s=>s[2]===record.id);
+  return {record:record.id,title:scene?.[1]||record.title.replace(m.name+' · ','')};
+}
+const favorites=()=>data.members.map(m=>[m.name,activity(m)?.title]);
+function youtubeId(raw){
+  try{
+    const u=new URL(raw.trim().replace(/^(?!https?:\/\/)/i,'https://'));
+    if(!['http:','https:'].includes(u.protocol)||u.username||u.password)return '';
+    const host=u.hostname.replace(/^www\./,''),[,kind,id]=u.pathname.split('/');
+    let video='';
+    if(host==='youtu.be')video=kind;
+    else if(['youtube.com','m.youtube.com','music.youtube.com','youtube-nocookie.com'].includes(host)){
+      if(kind==='watch')video=u.searchParams.get('v');
+      if(['shorts','live','embed'].includes(kind))video=id;
+    }
+    return video&&/^[\w-]{11}$/.test(video)?video:'';
+  }catch{return ''}
+}
+function tourClip(){
+  if(!answers.tourSong)return;
+  const video=answers.tourSong.slice(5);
+  const known=data.months.flatMap(m=>m.videos).find(x=>x.video===video);
+  return {video,title:known?.title||'내가 고른 투어 무대',img:known?.stillImage||tour,url:'https://youtu.be/'+video};
+}
 function say(msg){
   clearTimeout(timer);$('#toast').textContent=msg;timer=setTimeout(()=>$('#toast').textContent='',3200);
 }
@@ -59,11 +86,15 @@ function restore(){
   for(const k of ['name','note'])if(typeof s[k]==='string')a[k]=s[k].slice(0,k==='name'?12:48);
   if(/^(200[6-9]|201\d|202[0-6])$/.test(s.year))a.year=String(s.year);
   const valid=(items,id)=>items.some(x=>x.id===id);
-  for(const [field,items] of Object.entries({moment:moments,song:releases,stage:stages,again:songs,tourSong:tourVideos}))
+  for(const [field,items] of Object.entries({moment:moments,song:releases,stage:stages,again:songs}))
     if(valid(items,s[field]))a[field]=s[field];
+  if(typeof s.tourSong==='string'&&/^clip-[\w-]{11}$/.test(s.tourSong))a.tourSong=s.tourSong;
   if(Array.isArray(s.ranks))a.ranks=[...new Set(s.ranks)].filter(x=>valid(album,x)).slice(0,3);
   a.cities=stops.filter(x=>Array.isArray(s.cities)&&s.cities.includes(x.date)).map(x=>x.date);
-  for(const m of data.members)if(m.scenes.some(x=>x[2]===s.favorites?.[m.name]))a.favorites[m.name]=s.favorites[m.name];
+  for(const m of data.members){
+    const saved=s.favorites?.[m.name],item=activity(m,saved);
+    if(item?.title)a.favorites[m.name]=item.record||{text:item.title.slice(0,80)};
+  }
   if(Number.isInteger(s.photo)&&photos[s.photo])a.photo=s.photo;
   if(Array.isArray(s.skipped))for(const i of s.skipped)if(Number.isInteger(i))skip(i);
 }
@@ -87,8 +118,8 @@ async function start(){
   album=songs.filter(s=>s.album.startsWith('First, Again'));
   const videos={'구두':'w6vKt3MsnPE','결혼할까요':'ryC9V5X5pXk','사랑의 인사 2026':'sMV9vkvXV1c','빛의 반대편에서':'yjvTqgRzcXY','노래':'CGgkgRk5xEg','Part.1':'06MOxzzMPvI','Part.2':'DFBk5oSn72Y','첫눈이 뭐길래':'PdwUJOZzy-A','어린 날':'UXAaQyzW8pU'};
   releases=data.releases.flatMap(r=>{
-    if(r.title==='First, Again')return album.filter(x=>x.title!=='그럼에도, 우린').map(x=>({...x,id:'release-'+x.id,img:cover,sub:'씨야 · First, Again'}));
-    return (r.parts||[r]).map(p=>({id:r.id+(p.name||''),title:r.title+(p.name?' '+p.name:''),sub:r.artist+' · '+r.date.slice(5).replace('-','.'),img:media+r.cover+'.webp',video:videos[p.name||r.title]||album.find(x=>x.title===r.title)?.video}));
+    if(r.title==='First, Again')return album.filter(x=>x.title!=='그럼에도, 우린').map(x=>({...x,id:'release-'+x.id,img:cover,thumb:media+r.cover+'.webp',sub:'씨야 · First, Again'}));
+    return (r.parts||[r]).map(p=>({id:r.id+(p.name||''),title:r.title+(p.name?' '+p.name:''),sub:r.artist+' · '+r.date.slice(5).replace('-','.'),thumb:media+r.cover+'.webp',img:r.artist==='씨야'?'/images/gallery/'+r.cover+'.jpg':'covers/'+r.cover+'.jpg',video:videos[p.name||r.title]||album.find(x=>x.title===r.title)?.video}));
   });
   for(const r of releases){
     r.info=infos.get(r.id); r.artist=r.sub.split(' · ')[0];
@@ -106,8 +137,7 @@ async function start(){
   const list=pairs=>pairs.map(([m,i])=>clip(m,i));
   stages=list([[3,4],[4,0],[5,3],[5,4],[5,5],[5,6],[6,0],[6,1],[6,3],[6,4],[7,0],[7,2],[7,4],[8,3],[9,4],[11,2],[11,3],[11,4],[12,4],[12,5]]);
   stages.sort((a,b)=>a.sub.slice(0,5).localeCompare(b.sub.slice(0,5)));
-  tourVideos=list([[8,4],[8,6],[9,0],[9,1],[10,0],[10,1],[10,3],[10,5]]);
-  all=[...songs,...releases,...moments,...stages,...tourVideos];
+  all=[...songs,...releases,...moments,...stages];
   restore();$('#menu').disabled=false;render();
 }
 
@@ -120,7 +150,7 @@ function choices(items,key){
     const rank=answers.ranks.indexOf(x.id)+1;
     const selected=key==='ranks'?!!rank:answers[key]===x.id;
     return `<div class="track"><button class="pick" data-field="${key}" data-id="${e(x.id)}" aria-pressed="${selected}">
-      ${key==='again'&&!query?'':key==='ranks'?`<span class="num">${pad(i+1)}</span>`:`<img class="${x.wide?'still':''}" src="${x.img}" alt="" loading="lazy">`}
+      ${key==='again'&&!query?'':key==='ranks'?`<span class="num">${pad(i+1)}</span>`:`<img class="${x.wide?'still':''}" src="${x.thumb||x.img}" alt="" loading="lazy">`}
       <span><strong>${e(x.title)}</strong>${key==='ranks'||key==='again'&&!query?'':`<small>${e(x.sub)}</small>`}</span>
       <span class="mark">${selected?(key==='ranks'?rank:'✓'):''}</span></button>${play(x)}</div>`;
   }).join('')||'<p>일치하는 곡이 없어요. 다른 제목이나 앨범명을 입력해 주세요.</p>';
@@ -143,11 +173,15 @@ function input(i){
     case 1:return list(moments);
     case 2:return `<div class="filters">${['전체','씨야',...data.members.map(m=>m.name)].map(n=>`<button data-filter="${n}" aria-pressed="${n===filter}">${n}</button>`).join('')}</div>`+list(releases.filter(r=>filter==='전체'||r.artist===filter));
     case 3:return `<div class="list">${choices(album,'ranks')}</div>`;
-    case 4:return expanded?list(stages):list(stages.slice(0,5))+'<button class="wide" id="more">무대 15편 더 보기</button>';
+    case 4:return expanded?list(stages):list(stages.slice(0,5))+`<button class="wide" id="more">무대 ${stages.length-5}편 더 보기 · 전체 ${stages.length}편</button>`;
     case 5:return collection();
-    case 6:return `<div class="grid">${stops.map(s=>`<button class="ticket" data-id="${s.date}" data-field="cities" aria-pressed="${a.cities.includes(s.date)}">${s.city}<span class="date">${s.date.slice(5).replace('-','.')}</span></button>`).join('')}</div><h3 class="section">기억에 남는 투어 무대 한 편</h3>${list(tourVideos)}`;
-    case 7:return data.members.map(m=>`<div class="member"><div class="row"><img src="${memberPic(m)}" alt=""><b>${m.name}</b><span class="eyebrow">${m.english}</span></div>
-      <div class="grid">${m.scenes.map(([day,title,id])=>`<button data-field="favorites" data-person="${m.name}" data-id="${id}" aria-pressed="${a.favorites[m.name]===id}">${e(title)}</button>`).join('')}</div></div>`).join('');
+    case 6:return `<div class="grid">${stops.map(s=>`<button class="ticket" data-id="${s.date}" data-field="cities" aria-pressed="${a.cities.includes(s.date)}">${s.city}<span class="date">${s.date.slice(5).replace('-','.')}</span></button>`).join('')}</div>
+      <label class="field" for="tourUrl">투어 영상 링크<small>선택</small></label>
+      <div class="row tourInput"><input id="tourUrl" type="url" autocomplete="off" placeholder="YouTube 링크 붙여넣기" aria-describedby="urlHelp" value="${tourClip()?.url||''}"><span id="tourPlay">${a.tourSong?play(tourClip()):''}</span></div>
+      <small id="urlHelp" role="status"></small>`;
+    case 7:return data.members.map(m=>`<div class="member"><div class="row"><img src="${memberPic(m)}" alt=""><b>${m.name}</b><span class="eyebrow">${m.english}</span>
+      <button data-search="${m.name}" aria-label="${m.name} 기록 검색" aria-haspopup="dialog">기록 검색</button></div>
+      <input data-person="${m.name}" aria-label="${m.name} 활동" placeholder="기억에 남는 활동 직접 입력" maxlength="80" value="${e(activity(m)?.title)}"></div>`).join('');
     case 8:return `<label class="field">나의 한마디<small id="limit">${a.note.length} / 48</small><textarea maxlength="48" id="note" placeholder="다시 함께 노래해 줘서 고마워.">${e(a.note)}</textarea></label>
       <h3 class="section">리캡 사진</h3><div class="photos">${photos.map((src,j)=>`<button data-photo="${j}" aria-pressed="${!custom&&a.photo===j}" aria-label="사진 ${j+1}"><img src="${src}" alt=""></button>`).join('')}</div>
       <button class="wide" id="upload">＋ 내 사진 ${custom?'바꾸기':'넣기'}</button><input hidden id="file" type="file" accept="image/*">
@@ -196,31 +230,30 @@ function refresh(){
   const a=answers;
   if(current()===3)$('.rank').innerHTML=rankSlots();
   for(const btn of document.querySelectorAll('.flow [data-field]')){
-    const {field,id,person}=btn.dataset;
-    const value=person?a.favorites[person]:a[field];
+    const {field,id}=btn.dataset;
+    const value=a[field];
     const checked=Array.isArray(value)?value.includes(id):value===id;
     btn.setAttribute('aria-pressed',checked);
     const mark=btn.querySelector('.mark');
     if(mark)mark.textContent=checked?(field==='ranks'?value.indexOf(id)+1:'✓'):'';
   }
   if(actions[current()]||step===3)$('.visual').outerHTML=visual(current());
-  $('#next').disabled=!ready(current());touchStep();
+  $('#next').disabled=!ready(current())||!!$('#tourUrl[aria-invalid="true"]');touchStep();
 }
-function pick({field,id,person}){
+function pick({field,id}){
   const value=answers[field];
   if(Array.isArray(value)){
     if(value.includes(id))value.splice(value.indexOf(id),1);
     else if(field==='ranks'&&value.length===3)return say('바꿀 곡을 먼저 눌러 순위에서 빼 주세요.');
     else value.push(id);
-  }else if(person)value[person]=id;
-  else answers[field]=id;
+  }else answers[field]=id;
   refresh();
 }
 const dialogTop=title=>`<div class="top"><h2>${e(title)}</h2><button data-close aria-label="닫기">×</button></div>`;
 function selection(i){
   const a=answers;
   if(a.skipped.includes(i))return '건너뜀';
-  const selected=chosen(a[actions[i]])?.title;
+  const selected=i===6?tourClip()?.title:chosen(a[actions[i]])?.title;
   return [ [a.name,a.year&&a.year+'년'].filter(Boolean).join(' · '),selected,selected,rankTitles().join(' · '),selected,selected,[...cityNames(),selected].filter(Boolean).join(' · '),favorites().map(x=>x[1]).filter(Boolean).join(' · '),a.note|| (custom?'내 사진':a.photo!==null?'사진 '+(a.photo+1):''),a.song?'':'올해의 노래 선택 후'][i]||([0,9].includes(i)?'':'선택 전');
 }
 $('#menu').onclick=()=>{
@@ -240,8 +273,43 @@ function replacePhoto(url=''){
   if(custom)URL.revokeObjectURL(custom);
   custom=url;
 }
+const finder=$('#activityDialog');
+function findActivities(name){
+  const records=stats.activities.filter(x=>x.members.includes(name));
+  finder.innerHTML=dialogTop(name+' · 2026년 기록')+`<input type="search" aria-label="활동명 또는 날짜 검색" placeholder="활동명 또는 날짜 검색"><small role="status"></small><div class="matches"></div>`;
+  const field=finder.querySelector('input'),list=finder.querySelector('.matches');
+  const normalize=v=>v.toLowerCase().replace(/[\s.\-/]/g,'');
+  field.oninput=()=>{
+    const term=normalize(field.value);
+    const rows=records.filter(x=>normalize(x.date+x.title).includes(term));
+    finder.querySelector('small').textContent=rows.length?rows.length+'건':'일치하는 기록이 없어요. 창을 닫고 직접 입력할 수 있어요.';
+    list.innerHTML=rows.map(x=>`<button data-record="${e(x.id)}"><small>${x.date.slice(5).replace('-','.')}</small>${e(x.title)}</button>`).join('');
+    list.scrollTop=0;
+  };
+  list.onclick=ev=>{
+    const btn=ev.target.closest('[data-record]');
+    if(!btn)return;
+    answers.favorites[name]=btn.dataset.record;
+    const field=book.querySelector(`[data-person="${name}"]`);
+    field.value=activity(data.members.find(m=>m.name===name)).title;
+    finder.close();refresh();
+  };
+  field.oninput();finder.showModal();
+}
 book.addEventListener('input',ev=>{
   const t=ev.target;
+  if(t.id==='tourUrl'){
+    const video=youtubeId(t.value),bad=!!t.value.trim()&&!video;
+    answers.tourSong=video?'clip-'+video:'';
+    t.setAttribute('aria-invalid',bad);
+    $('#urlHelp').textContent=bad?'YouTube 영상 주소를 확인해 주세요.':'';
+    $('#tourPlay').innerHTML=video?play(tourClip()):'';
+    refresh();return;
+  }
+  if(t.dataset.person){
+    answers.favorites[t.dataset.person]={text:t.value};
+    refresh();return;
+  }
   if(t.matches('.search')){
     query=t.value;$('.flow').innerHTML=collection();$('.flow').scrollTop=0;return;
   }
@@ -272,15 +340,20 @@ document.addEventListener('click',ev=>{
   const d=btn.dataset;
   if('close' in d)return btn.closest('dialog').close();
   if(d.step){menu.close();return reading?openCard(+d.step):go(+d.step)}
-  if(d.card)return saveCard(+d.card);
+  if(d.search)return findActivities(d.search);
+  if(d.card){
+    if(reading)return saveCard(+d.card);
+    if($('#zoom').getBoundingClientRect().top<0)$('#zoom').scrollIntoView({block:'nearest'});
+    return selectImage(d.card);
+  }
   if(d.play)return openVideo(d.play);
   if(d.field)return pick(d);
   if(d.photo){replacePhoto();answers.photo=+d.photo;touchStep();render();return}
   if(d.filter){filter=d.filter;$('.flow').innerHTML=input(2);$('.flow').scrollTop=0;return}
   if(d.album){albumIndex=+d.album;$('.flow').innerHTML=collection();$('.visual').outerHTML=visual(5);return}
-  if(d.format&&format!==d.format){
+  if(d.format){
     format=d.format;
-    render();return;
+    return selectImage('summary');
   }
   switch(btn.id){
     case 'leave':askDiary();break;
@@ -307,13 +380,11 @@ document.addEventListener('click',ev=>{
 function model(){
   const a=answers;
   const visits=stops.filter(t=>a.cities.includes(t.date));
-  const members=ready(7)?data.members.map(m=>{
-    const [day,title,record,video]=m.scenes.find(s=>s[2]===a.favorites[m.name]);
-    return {name:m.name,day,title,record,video:video||data.months.flatMap(m=>m.videos).find(v=>v.id===record)?.video,img:memberPic(m)};
-  }):null;
+  const members=ready(7)?data.members.map(m=>({name:m.name,...activity(m),img:memberPic(m)})):null;
+  const visitLabel=visits.length?visits[0].city+(visits.length>1?' 외 '+(visits.length-1)+'회':''):'';
   return {name:a.name.trim(),year:a.year,photo:photo(),song:chosen(a.song),moment:chosen(a.moment),
     top:ready(3)?a.ranks.map(chosen):null,stage:chosen(a.stage),again:chosen(a.again),stops,visits,
-    cities:[...new Set(visits.map(t=>t.city))],tourSong:chosen(a.tourSong),members,note:a.note.trim(),
+    visitLabel,tourSong:tourClip(),members,note:a.note.trim(),
     day:new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date()).replaceAll('-','.')};
 }
 let file;
@@ -330,7 +401,7 @@ function diarySelection(){
     r.stage&&'올해의 무대 · '+r.stage.title,
     r.again&&'다시 꺼내 들은 곡 · '+r.again.title,
     r.visits.length&&'함께한 공연 · '+cityNames().join(' / '),
-    r.tourSong&&'THE FAN 무대 · '+r.tourSong.title,
+    r.tourSong&&'THE FAN 무대 · '+r.tourSong.title+' '+r.tourSong.url,
     ...(r.members||[]).map(m=>m.name+' · '+m.title),
     r.note&&'씨야에게 · '+r.note];
   return {note:values.filter(Boolean).join('\n'),visits:r.visits,year:r.year};
@@ -366,7 +437,7 @@ function writeDiary(){
 }
 function result(){
   file=null;
-  const list=pages().slice(0,-1),r=model();
+  const list=['summary',...pages().slice(0,-1)];
   book.innerHTML=`<div class="spread result">
     <div class="top">${progress(9,10)}<span class="step">10 / 10</span></div>
     <div class="heading"><div class="eyebrow">MY RECAP</div><h1 tabindex="-1">${titles[9]}</h1></div>
@@ -374,24 +445,48 @@ function result(){
     <section class="controls">
       <div class="formats">${['post','story'].map((s,j)=>`<button data-format="${s}" aria-pressed="${format===s}">${j?'스토리용':'게시물용'}<small>${j?'9:16 · 1080 × 1920':'4:5 · 1080 × 1350'}</small></button>`).join('')}</div>
       <div class="tools"><button class="primary" id="save" disabled>이미지 저장</button><button id="share" hidden>공유하기</button></div>
-      <h3 class="top section">장별 카드<small>한 장만 따로 저장할 수 있어요</small></h3>
-      <div class="thumbs">${list.map(i=>`<button data-card="${i}" disabled aria-label="${captions[i]} 저장"><canvas width="108" height="135"></canvas>${captions[i]}</button>`).join('')}</div>
+      <h3 class="top section">장별 카드<small>고른 이미지를 확인한 뒤 저장해요</small></h3>
+      <div class="thumbs">${list.map(i=>{
+        const title=i==='summary'?'전체 리캡':captions[i];
+        return `<button data-card="${i}" aria-pressed="${i==='summary'}" aria-label="${title} 미리 보기"><canvas width="108" height="135"></canvas>${title}</button>`;
+      }).join('')}</div>
       <div id="diaryRow"></div>
-      <div class="links"><button id="read">내 카드 보기</button><button data-step="0">선택 수정하기</button><button id="reset">처음부터 다시 만들기</button></div>
+      <div class="links"><button id="read">완성된 내 리캡 보기</button><button data-step="0">선택 수정하기</button><button id="reset">처음부터 다시 만들기</button></div>
     </section></div>`;
   diaryRow();
-  const id=version;
-  drawResult(r,id,format).catch(()=>{if(id===version)say('이미지를 만들지 못했어요. 다시 시도해 주세요.')});
+  selectImage('summary');
+  thumbnails(model(),version).catch(()=>say('카드 미리보기를 만들지 못했어요.'));
 }
-async function drawResult(r,id,size){
-  const canvas=$('#zoom canvas');
-  await paint(canvas,r,size==='story');
-  if(id!==version)return;
-  const png=await fileFor(canvas,size);
-  if(id!==version)return;
-  file=png;$('#save').disabled=false;$('#zoom').disabled=false;
-  $('#share').hidden=!(navigator.share&&navigator.canShare?.({files:[file]}));
-  await thumbnails(r,id);
+let drawId=0;
+async function selectImage(key){
+  const id=version,attempt=++drawId;
+  const current=()=>id===version&&attempt===drawId;
+  const r=model(),summary=key==='summary',size=summary?format:slugs[+key];
+  file=null;
+  $('#save').disabled=$('#zoom').disabled=true;
+  $('#share').hidden=true;
+  for(const button of document.querySelectorAll('.thumbs button'))
+    button.setAttribute('aria-pressed',button.dataset.card===key);
+  for(const button of document.querySelectorAll('.formats button')){
+    button.setAttribute('aria-pressed',button.dataset.format===(summary?format:'post'));
+    button.disabled=!summary;
+  }
+  try{
+    const canvas=document.createElement('canvas');
+    if(summary)await paint(canvas,r,size==='story');
+    else await paintCard(canvas,r,cardData(+key,r));
+    if(!current())return;
+    $('#zoom').replaceChildren(canvas);
+    if(summary){
+      const thumb=$('.thumbs canvas');
+      thumb.height=canvas.height/10;
+      thumb.getContext('2d').drawImage(canvas,0,0,108,thumb.height);
+    }
+    const png=await fileFor(canvas,size);
+    if(!current())return;
+    file=png;$('#save').disabled=$('#zoom').disabled=false;
+    $('#share').hidden=!(navigator.share&&navigator.canShare?.({files:[file]}));
+  }catch{if(current())say('이미지를 만들지 못했어요. 다시 시도해 주세요.')}
 }
 async function share(){
   try{await navigator.share({files:[file]})}
@@ -427,7 +522,7 @@ function cardData(i,r){
     fact=info.year===2026?'올해 나온 노래예요.':(2026-info.year)+'년 전에 나온 '+(item.title==='여인의 향기'?'데뷔곡이에요.':'노래예요.');
     if(info.count)fact+=' 올해 무대 기록은 '+info.count+'건이에요.';
   }
-  if(i===6)sub=r.cities.length?r.cities.length+'개 도시 · '+r.cities.join(', '):'';
+  if(i===6)sub=r.visitLabel;
   if(i===8)sub=[r.day,r.name].filter(Boolean).join(' · ');
   return {i,title,item,sub,fact,counters,label:i===6?'20TH ANNIVERSARY TOUR':i?english[i]:'MY SEEYA · 2026',dark:i===0||i===6,soft:i===3||i===7};
 }
@@ -447,7 +542,10 @@ function cardBody(c,r){
   if(i===6)return heading+(sub?`<p>${sub}</p>`:'')+`<div class="stamps">${r.stops.map(s=>`<div class="${r.visits.includes(s)?'attended':''}"><span>${s.date.slice(5).replace('-','.')}<b>${s.city}</b></span>${r.visits.includes(s)?'함께함':''}</div>`).join('')}</div>`+
     (item?img(item.img,item)+`<strong>기억에 남는 무대　${e(item.title)}</strong>`:'')+
     (r.visits.length?panel(r.visits.map(s=>link(s.url,s.date.slice(5).replace('-','.')+' '+s.city+' 공연 기록 보기')).join('')):'');
-  if(i===7)return heading+`<div class="triplet">${r.members.map(m=>`<a href="${archive(m.record)}"><img src="${m.img}" alt=""><div><small>${m.name}</small>${e(m.title)}</div><span aria-hidden="true">›</span></a>`).join('')}</div>`;
+  if(i===7)return heading+`<div class="triplet">${r.members.map(m=>{
+    const body=`<img src="${m.img}" alt=""><div><small>${m.name}</small>${e(m.title)}</div>`;
+    return m.record?`<a href="${e(archive(m.record))}">${body}<span aria-hidden="true">›</span></a>`:`<div>${body}</div>`;
+  }).join('')}</div>`;
   return heading+img(r.photo)+(r.note?`<h2 class="message">${e(r.note)}</h2>`:'')+`<p>${e(sub)}</p><button class="primary" id="finish">저장하러 가기 →</button>`;
 }
 const header=document.querySelector('header');
@@ -489,10 +587,10 @@ async function thumbnails(r,id){
   const canvas=document.createElement('canvas');
   for(const btn of document.querySelectorAll('.thumbs button')){
     if(id!==version)return;
+    if(btn.dataset.card==='summary')continue;
     await paintCard(canvas,r,cardData(+btn.dataset.card,r));
     if(id!==version)return;
     btn.querySelector('canvas').getContext('2d').drawImage(canvas,0,0,108,135);
-    btn.disabled=false;
   }
 }
 async function saveCard(i){
