@@ -14791,6 +14791,12 @@
         "label": "공연 스나이퍼 · 미모 재정비중인 #남규리 대구 룰리커피 가창점 버스킹 직캠",
         "url": "https://www.youtube.com/watch?v=smVjwUFIRNc",
         "publishedDate": "2026-06-29"
+      },
+      {
+        "label": "그냥취미활동",
+        "url": "https://www.youtube.com/watch?v=AZnmmgS1x6w",
+        "publishedDate": "2026-06-29",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -14800,7 +14806,7 @@
     ],
     "note": "2026년 6월 28일 룰리커피 가창점에서 진행한 남규리의 룰리버스킹입니다.\n매장 주최 보도자료와 현장 영상도 함께 볼 수 있습니다.",
     "venue": "룰리커피 가창점",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-24T06:33:24.985268+00:00"
   },
   {
     "id": "v4145-dKVDn4pUiLc",
@@ -70700,7 +70706,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24T06:33:24.985268+00:00",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -70748,6 +70754,90 @@
         "label": "숲세권 라이브 공식 · 은목서 당일 진행 시간표와 굿즈 안내",
         "url": "https://www.instagram.com/p/DhRqi2YH18a/",
         "publishedDate": "2026-12-23"
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=XsBYjl1uqN8",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "제리제이 Jerry.j",
+        "url": "https://www.youtube.com/watch?v=EWHHcS4CtP8",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=1MV3rWq426A",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "idori73",
+        "url": "https://www.youtube.com/watch?v=Jpy-Zk_qWto",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=kPmdeHlVJJA",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=p14DLGFyMK8",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=30iuNlprOTc",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "거햄",
+        "url": "https://www.youtube.com/watch?v=lmirNr0zfgY",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "람보사랑",
+        "url": "https://www.youtube.com/watch?v=Vq8TRuFVvnY",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "idori73",
+        "url": "https://www.youtube.com/watch?v=Uq7z3JhG8PE",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "거햄",
+        "url": "https://www.youtube.com/watch?v=qj4h7Qti614",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=tZJZeVBDgPc",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=104KIDQwyqc",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
+      },
+      {
+        "label": "정아선",
+        "url": "https://www.youtube.com/watch?v=GTzkDbGCM30",
+        "publishedDate": "2026-12-24",
+        "autoDiscovery": true
       }
     ],
     "status": "documented",
