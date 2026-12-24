@@ -1,5 +1,5 @@
 {
-  "until": "2026-12-23",
+  "until": "2026-12-24",
   "songs": [
     {
       "id": "song-YKW0KSHTF1k",
@@ -841,6 +841,24 @@
     }
   ],
   "activities": [
+    {
+      "id": "20261224-seeya-season-greetings-preorder",
+      "date": "2026-12-24",
+      "title": "씨야 · 2027 시즌그리팅 예약판매 시작",
+      "members": [
+        "남규리",
+        "김연지",
+        "이보람"
+      ]
+    },
+    {
+      "id": "20261224-gyuri-first-snow-look-vote",
+      "date": "2026-12-24",
+      "title": "남규리 · 「첫눈이 뭐길래」 뮤직비디오 의상 투표 07~09",
+      "members": [
+        "남규리"
+      ]
+    },
     {
       "id": "20261223-boram-btn-dream-schedule",
       "date": "2026-12-23",
@@ -4549,7 +4567,7 @@
   "videos": [
     {"video":"FhrhFWUhQMc","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연","source":"투카로그 · 은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연"},
     {"video":"XsBYjl1uqN8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"kyunphg"},
-    {"video":"EWHHcS4CtP8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"제리제이 Jerry.j"},
+    {"video":"EWHHcS4CtP8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 전체 영상 (1시간 43분 50초)","source":"제리제이 Jerry.j · 은목서 전체 영상 (1시간 43분 50초)"},
     {"video":"1MV3rWq426A","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"정아선"},
     {"video":"Jpy-Zk_qWto","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"idori73"},
     {"video":"kPmdeHlVJJA","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"정아선"},
@@ -4562,6 +4580,13 @@
     {"video":"tZJZeVBDgPc","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"정아선"},
     {"video":"104KIDQwyqc","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"정아선"},
     {"video":"GTzkDbGCM30","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"정아선"},
+    {"video":"ULxZsI6Ta50","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 어쩌다","source":"SPONG · 은목서 어쩌다"},
+    {"video":"UVo51OLRMb8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 바람이 불면","source":"SPONG · 은목서 바람이 불면"},
+    {"video":"Z8vyANkHjgo","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 어린 날","source":"SPONG · 은목서 어린 날"},
+    {"video":"Etgu-q6ymxg","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 노래","source":"SPONG · 은목서 노래"},
+    {"video":"7qYakvpCTYY","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 그래, 너야","source":"SPONG · 은목서 그래, 너야"},
+    {"video":"f1IKOpIxZEI","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 우리 다시 만나요","source":"SPONG · 은목서 우리 다시 만나요"},
+    {"video":"GMjE0JaFhis","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 사랑의 인사","source":"SPONG · 은목서 사랑의 인사"},
     {"video":"Xu5NUOCp3gk","record":"20261222-boram-six-2000","date":"2026-12-22","title":"12월 22일 식스 커튼콜 직캠","source":"달팽이 · 12월 22일 식스 커튼콜 직캠"},
     {"video":"88nFFnC2bvM","record":"20261220-gyuri-havy-christmas","date":"2026-12-20","title":"크리스마스에 온 선물 · 남규리와 김용준","source":"하비 Havy · 크리스마스에 온 선물 · 남규리와 김용준"},
     {"video":"qmpJqMokMRc","record":"20261219-boram-six-1700","date":"2026-12-19","title":"오후 5시 공연 커튼콜 직캠","source":"제리제이 Jerry.j · 오후 5시 공연 커튼콜 직캠"},
