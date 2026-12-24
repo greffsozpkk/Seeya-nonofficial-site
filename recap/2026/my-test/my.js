@@ -100,10 +100,9 @@ function restore(){
   if(Array.isArray(s.skipped))for(const i of s.skipped)if(Number.isInteger(i))skip(i);
 }
 async function start(){
-  const json=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()};
-  let year;
-  [data,songs,year,stats]=await Promise.all(['../months.json','tracks.json','../year.json','song-stats.json'].map(json));
-  if(year.until!==stats.until)throw Error('Inconsistent dates');
+  const json=async url=>{const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw Error(url);return r.json()};
+  // Personal counts and ranks are already bundled together in song-stats.
+  [data,songs,stats]=await Promise.all(['../months.json','tracks.json','song-stats.json'].map(json));
   stops=stats.stops;
   const infos=new Map([...stats.songs,...stats.releases].map(t=>[t.id,t]));
   const covers=['20060224-the-first-mind','20070525-lovely-sweet-heart','20080102-california-dream','20080926-brillant-change','20091026-rebloom','20110121-see-you-again','20260514-first-again','20080320-fool-allstar','20090506-womens-generation','20100107-wonder-woman','20100407-personal-taste-part2','20100906-baby-brown','20101008-twentieth-urban','20101011-seeya-davichi','20080313-fate-ost','20071115-koongya-ost'];
