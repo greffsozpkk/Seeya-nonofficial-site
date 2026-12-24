@@ -1,11 +1,11 @@
 'use strict';
 const $=s=>document.querySelector(s);
-const scene=$('#scene'), dialog=$('dialog');
+const scene=$('#scene'), dialog=$('dialog[aria-label="목차"]'), zoom=$('#zoom');
 const chapters={
  cover:'프롤로그',reunion:'다시 만난 씨야',
  releases:'올해 나온 노래',album:'First, Again',stage:'올해의 무대',songs:'가장 많이 부른 노래',
  youtube:'가장 많이 본 씨야',tour:'THE FAN',members:'세 사람의 시간',
- months:'월별 리캡',card:'나의 한 장'
+ months:'월별 리캡',calendar:'씨야로 채워진 365일',card:'나의 한 장'
 };
 const slugs=Object.keys(chapters),titles=Object.values(chapters);
 const art={room:'group-room',red:'group-02',black:'group-01',blue:'blue',tour:'tour',album:'cover'};
@@ -50,25 +50,74 @@ function youtube(){
   <small class="end">조회수 업다운에 수집된 씨야와 멤버 공식 채널 5곳의 2026년 공개 영상 기준이에요. 쇼츠도 포함해요.</small>
   <small class="basis">${asOf.replaceAll('-','.')} 기준</small>`;
 }
-function calendar(){
- const peak=Math.max(...y.days.flat());
- const dates=[];
- const months=y.days.map((days,m)=>{
-  const offset=new Date(Date.UTC(2026,m,1)).getUTCDay();
-  const cells=days.map((n,d)=>{
-   if(n===peak)dates.push(`${m+1}월 ${d+1}일`);
-   const level=n===0?0:n===1?1:n<=3?2:n<=5?3:4;
-   return `<i data-level="${level}"${d===0?' style="grid-column:'+(offset+1)+'"':''} title="${m+1}월 ${d+1}일 · ${n}건"></i>`;
-  }).join('');
-  return `<button data-month="${m+1}" aria-pressed="${month===m+1}" aria-label="${m+1}월 리캡 보기 · 기록 ${y.counts[m]}건">
-   <span>${m+1}월</span><span class="day-grid" aria-hidden="true">${cells}</span></button>`;
+const dayLevel=n=>n===0?0:n===1?1:n<=3?2:n<=5?3:4;
+function monthGrid(n,expanded=false){
+ const first=new Date(Date.UTC(2026,n-1,1)).getUTCDay();
+ const days=y.days[n-1].map((count,d)=>{
+  const label=`${n}월 ${d+1}일 · ${count}건`;
+  const attrs=`data-level="${dayLevel(count)}"${d===0?' style="grid-column:'+(first+1)+'"':''}`;
+  if(!expanded)return `<i ${attrs} title="${label}"></i>`;
+  if(!count)return `<span ${attrs}>${d+1}</span>`;
+  const date='2026-'+pad(n)+'-'+pad(d+1);
+  return `<a ${attrs} href="/archive/?from=${date}&amp;to=${date}" aria-label="${label}">${d+1}<small>${count}건</small></a>`;
  }).join('');
- const legend=['0','1','2–3','4–5','6+'].map((name,i)=>`<span><i data-level="${i}"></i>${name}</span>`).join('');
- return `<section class="calendar" aria-label="씨야로 채워진 365일">
-  <div class="cal-label"><h2>씨야로 채워진 365일</h2><div class="day-legend">${legend}건</div></div>
+ if(!expanded)return `<span class="day-grid" aria-hidden="true">${days}</span>`;
+ return `<div class="month-detail">${[...'일월화수목금토'].map(s=>'<b>'+s+'</b>').join('')}${days}</div>
+  <p>분홍색 날짜를 누르면 그날의 기록을 볼 수 있어요.</p>`;
+}
+function calendar(){
+ const peak=Math.max(...y.days.flat()), busiest=Math.max(...y.counts);
+ const dates=[], busiestMonths=[];
+ const months=y.days.map((days,m)=>{
+  if(y.counts[m]===busiest)busiestMonths.push((m+1)+'월');
+  days.forEach((n,d)=>{if(n===peak)dates.push(`${m+1}월 ${d+1}일`)});
+  return `<button data-month="${m+1}" aria-haspopup="dialog" aria-label="${m+1}월 달력 크게 보기 · 기록 ${y.counts[m]}건">
+   <span class="month-label">${m+1}월 <span>${y.counts[m]}건</span></span>${monthGrid(m+1)}</button>`;
+ }).join('');
+ const legend=['0','1','2–3','4–5','6+'].map((name,i)=>`<span><i data-level="${i}"></i>${name}건</span>`).join('');
+ return `${head('ACTIVITY CALENDAR',chapters.calendar,'달을 누르면 날짜별 기록을 볼 수 있어요.')}
+  <div class="day-legend">${legend}</div>
   <div class="year-grid">${months}</div>
-  <div class="peak-day">기록이 가장 많은 날 <b>${dates.join(' · ')} · ${peak}건</b></div>
-  </section>`;
+  <div class="peaks">
+   <div class="row">기록이 가장 많은 달 <b>${busiestMonths.join(' · ')} · ${busiest}건</b></div>
+   <div class="row">기록이 가장 많은 날 <b>${dates.join(' · ')} · ${peak}건</b></div>
+  </div>
+  <small class="basis">씨야와 멤버 개인 기록 · ${y.until.replaceAll('-','.')} 기준</small>`;
+}
+let zoomMonth;
+function openMonth(n){
+ if(n<1||n>12)return;
+ zoomMonth=n;
+ const body=$('#zoom-body'), title=$('#zoom-title');
+ const photo=slugs[index]==='months';
+ zoom.classList.toggle('zoom-photo',photo);
+ if(photo){
+  month=n;
+  for(const el of scene.querySelectorAll('[data-month]'))el.setAttribute('aria-pressed',Number(el.dataset.month)===n);
+  $('#selected').innerHTML=selection();
+  const m=data.months[n-1],v=m.videos[m.lead];
+  title.textContent=n+'월 · '+m.title;
+  const img=new Image();
+  img.alt=v.title;
+  img.src=scene.querySelector('[aria-pressed="true"] img').src;
+  body.replaceChildren(img);
+  const caption=document.createElement('p');
+  caption.textContent=v.title;
+  body.append(caption);
+  // Keep the thumbnail visible when YouTube has no full-size image.
+  const large=new Image();
+  large.onload=large.onerror=()=>{
+   if(img.isConnected)img.src=large.naturalWidth>480?large.src:`https://i.ytimg.com/vi/${v.video}/hqdefault.jpg`;
+  };
+  large.src=`https://i.ytimg.com/vi/${v.video}/maxresdefault.jpg`;
+ }else{
+  title.textContent=n+'월 · 기록 '+y.counts[n-1]+'건';
+  body.innerHTML=monthGrid(n,true);
+ }
+ $('#prev-month').disabled=n===1;
+ $('#next-month').disabled=n===12;
+ if(!zoom.open)zoom.showModal();
+ zoom.scrollTop=0;
 }
 function pages(){
  const basis=`<small class="basis">${y.until.replaceAll('-','.')} 기준</small>`;
@@ -114,10 +163,11 @@ function pages(){
  ${data.members.map(m=>`<div class="member"><img src="${thumb(m.image)}" alt=""><div><div class="row"><h2>${m.name}</h2><span class="tag">${m.english}</span></div>
  ${m.scenes.map(([date,title,id,vid])=>`<div class="scene-row">${record(id,`<time>${date}</time> ${title}`,'')}${vid?link(yt(vid),`<span aria-label="${title} YouTube에서 열기">▶</span>`,'watch'):''}</div>`).join('')}</div></div>`).join('')}
  <small class="end">제목을 누르면 기록으로, ▶를 누르면 영상으로 이동해요.</small>`,
- months:()=>`${head('JAN — DEC','월별 리캡','사진이나 달력에서 원하는 달을 골라 보세요.')}
- <div class="tiles">${data.months.map((m,i)=>{const v=m.videos[m.lead];return `<button data-month="${i+1}" aria-pressed="${month===i+1}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.video}/hqdefault.jpg"><span>${i+1}월</span></button>`}).join('')}</div>
+ months:()=>`${head('JAN — DEC','월별 리캡','사진을 누르면 크게 볼 수 있어요.')}
+ <div class="tiles">${data.months.map((m,i)=>{const v=m.videos[m.lead];return `<button data-month="${i+1}" aria-pressed="${month===i+1}" aria-haspopup="dialog" aria-label="${i+1}월 사진 크게 보기"><img alt="" src="https://i.ytimg.com/vi/${v.video}/mqdefault.jpg"><span>${i+1}월</span></button>`}).join('')}</div>
  <section id="selected" aria-live="polite">${selection()}</section>
- ${calendar()}<small class="basis">씨야와 멤버 개인 기록 · ${y.until.replaceAll('-','.')} 기준</small>`,
+ <small class="basis">씨야와 멤버 개인 기록 · ${y.until.replaceAll('-','.')} 기준</small>`,
+ calendar,
  card:()=>`${head('ENCORE','내가 고른 올해의 한 장')}<canvas width="1080" height="1350"></canvas>
  <div class="picks"><button data-pick="custom" aria-pressed="${picked==='custom'}">＋ 내 사진</button>${Object.entries(data.memories).map(([k,[,,song]])=>`<button data-pick="${k}" aria-pressed="${picked===k}">${song}</button>`).join('')}</div>
  <div id="custom" hidden>
@@ -264,7 +314,7 @@ scene.addEventListener('touchstart',e=>{
    startPoint=!e.target.closest('#custom')&&e.touches.length===1?e.touches[0]:null;
  },{passive:true});
  scene.addEventListener('touchend',e=>{
-  if(!startPoint||dialog.open||window.visualViewport?.scale>1)return;
+  if(!startPoint||dialog.open||zoom.open||window.visualViewport?.scale>1)return;
   const end=e.changedTouches[0],dx=end.clientX-startPoint.clientX;
   if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(end.clientY-startPoint.clientY)*1.6)go(index+(dx<0?1:-1));
   startPoint=null;
@@ -272,6 +322,7 @@ scene.addEventListener('touchstart',e=>{
 
 function go(i){
  if(i<0||i>=slugs.length)return;
+ if(zoom.open)zoom.close();
  index=i;
  const slug=slugs[i];
  history.replaceState(null,'','#'+slug);
@@ -286,7 +337,7 @@ function go(i){
  if(slug==='card')prepareCard();
 }
 function fromHash(){
- go(Math.max(0,slugs.indexOf(['#year','#calendar'].includes(location.hash)?'months':location.hash.slice(1))));
+ go(Math.max(0,slugs.indexOf(location.hash==='#year'?'months':location.hash.slice(1))));
 }
 try{ document.documentElement.classList.toggle('sa-large-type',localStorage.getItem('seeya-renewal-font-size')==='large'); }catch{}
 document.addEventListener('error',e=>{
@@ -301,6 +352,9 @@ Promise.all(['months','year'].map(key=>fetch('./'+key+'.json'+revision,{cache:'n
  [data,y]=values;
  $('#contents').onclick=()=>dialog.showModal();
  $('#dismiss').onclick=()=>dialog.close();
+ $('#close-zoom').onclick=()=>zoom.close();
+ $('#prev-month').onclick=()=>openMonth(zoomMonth-1);
+ $('#next-month').onclick=()=>openMonth(zoomMonth+1);
  $('nav').innerHTML=titles.map((t,i)=>`<button data-go="${i}">${pad(i+1)}　${t}</button>`).join('');
  $('nav').onclick=e=>{
   if(e.target.dataset.go!=null){dialog.close();go(+e.target.dataset.go)}
@@ -310,14 +364,7 @@ Promise.all(['months','year'].map(key=>fetch('./'+key+'.json'+revision,{cache:'n
  scene.onclick=e=>{
   const button=e.target.closest('button');
   if(!button)return;
-  if(button.dataset.month){
-   month=Number(button.dataset.month);
-   for(const el of scene.querySelectorAll('[data-month]'))el.setAttribute('aria-pressed',el.dataset.month===button.dataset.month);
-   const selected=$('#selected');
-   selected.innerHTML=selection();
-   const pos=selected.getBoundingClientRect(),bounds=scene.getBoundingClientRect();
-   if(pos.top<bounds.top||pos.bottom>bounds.bottom)selected.scrollIntoView({block:'nearest'});
-  }
+  if(button.dataset.month)openMonth(Number(button.dataset.month));
   if(button.dataset.pick){
    picked=button.dataset.pick;
    if(picked!=='custom')lastPreset=picked;
@@ -332,6 +379,11 @@ Promise.all(['months','year'].map(key=>fetch('./'+key+'.json'+revision,{cache:'n
  };
  window.addEventListener('keydown',e=>{
   if(e.target.closest?.('input,textarea,select')||dialog.open||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(zoom.open){
+   if(e.key==='ArrowRight')openMonth(zoomMonth+1);
+   if(e.key==='ArrowLeft')openMonth(zoomMonth-1);
+   return;
+  }
   if(e.key==='ArrowRight')go(index+1);
   if(e.key==='ArrowLeft')go(index-1);
  });
