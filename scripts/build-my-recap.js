@@ -2,8 +2,8 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const {songByTitle,songPath}=require('../src/shared/stage-data');
-const dir=path.resolve(__dirname,'../recap/2026/my-test');
-const tracks=require('../recap/2026/my-test/tracks.json');
+const dir=path.resolve(__dirname,'../recap/2026/my');
+const tracks=require('../recap/2026/my/tracks.json');
 const editorial=require('../recap/2026/months.json');
 
 // Only public completed activities present in this year's archive statistics.

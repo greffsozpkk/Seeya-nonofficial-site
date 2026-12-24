@@ -76,7 +76,13 @@ manifest.assets=[...new Set([...manifest.assets,'assets/theme/theme.css','assets
 manifest.auxiliary=[...new Set([...manifest.auxiliary,...pages.filter(p=>p.to.includes('/runtime/')).map(p=>p.to)])];
 manifest.renewalRelease={version:1,pages:publicFiles,runtime:pages.filter(p=>p.to.includes('/runtime/')).map(p=>p.to)};
 write('build-manifest.json',JSON.stringify(manifest,null,2)+'\n');
-let sitemap=read('sitemap.xml');for(const p of publicFiles){const url='https://seeya-fanpage.com/'+p.replace(/index\.html$/,'');if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>',`  <url><loc>${url}</loc></url>\n</urlset>`);}write('sitemap.xml',sitemap);
+const recapFiles=['recap/index.html','recap/2026/index.html','recap/2026/monthly/index.html','recap/2026/my/index.html'];
+let sitemap=read('sitemap.xml');
+for(const file of [...publicFiles,...recapFiles]){
+ const url='https://seeya-fanpage.com/'+file.replace(/index\.html$/,'');
+ if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>',`  <url><loc>${url}</loc></url>\n</urlset>`);
+}
+write('sitemap.xml',sitemap);
 console.log(`Published renewal: ${publicFiles.length} pages, ${assets.size} assets, 6 original game runtimes; public storage and data retained.`);
 // Metadata must be present in the GitHub Pages response, even for non-JS crawlers.
 require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'share/build.js')],{stdio:'inherit'});

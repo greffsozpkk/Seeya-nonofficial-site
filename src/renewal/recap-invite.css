@@ -1,0 +1,43 @@
+.sa-root[data-screen="home"] .sa-recap-banner {
+  position:relative; isolation:isolate; overflow:hidden;
+  display:flex; align-items:center; justify-content:space-between; gap:1rem;
+  padding:1.65rem 5% 1.65rem 17%;
+  background:radial-gradient(ellipse at 15% 135%,#ad4556,transparent 55%),
+    radial-gradient(ellipse at 86% -50%,#963953,transparent 63%),
+    linear-gradient(105deg,#521833,#321429 55%,#4b152e);
+  color:#fff6e8; text-decoration:none; word-break:keep-all;
+}
+.sa-recap-banner .year-sky {
+  position:absolute;inset:0;z-index:-1;pointer-events:none;
+}
+.year-sky>use{transform-box:view-box;transform-origin:0 0}
+.year-sky .year-left{transform:translate(7%,44%) scale(.87) rotate(9deg)}
+.year-sky .year-right{transform:translate(68%,34%) scale(.85) rotate(-6deg)}
+.year-sky .year-small{transform:translate(56%,84%) scale(.42) rotate(11deg)}
+.year-copy{display:grid;gap:.32rem}
+.year-copy strong{font:800 clamp(1.6rem,2.4vw,2.125rem)/1.22 var(--font-sans);letter-spacing:-.045em}
+.year-copy strong span{font:700 1.16em/1 var(--font-latin);color:#ffda90;vertical-align:-.015em}
+.year-copy>span{color:#ffe5df;font-size:.9375rem;letter-spacing:-.02em}
+.year-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:.75rem;
+  flex:none;min-height:3rem;padding:0 1.4rem;border:1px solid #fff1ce;border-radius:var(--radius-pill);
+  background:linear-gradient(115deg,#ffd58c,#fff0c9 48%,#ffda92);
+  color:#46182b;font-size:.9375rem;font-weight:800;
+  box-shadow:0 0 1.5rem #ffb04d29;
+}
+.sa-recap-banner:is(:hover,:focus-visible) .year-link{background:#fff4d8}
+@media(max-width:1100px){
+  .year-sky .year-left{transform:translate(7%,50%) scale(.65)}
+  .year-sky .year-right{transform:translate(65%,35%) scale(.56)}
+  .year-sky .year-small{display:none}
+}
+@media(max-width:700px){
+  .sa-root[data-screen="home"] .sa-recap-banner{
+    flex-direction:column;text-align:center;padding:1.25rem .875rem 1.125rem;gap:.875rem;
+  }
+  .year-sky .year-left{transform:translate(1%,18%) scale(.62)}
+  .year-sky .year-right{transform:translate(99%,79%) scale(.68) rotate(8deg)}
+  .year-copy strong{font-size:1.625rem}
+  .year-copy>span{font-size:.8125rem}
+  .year-link{font-size:.875rem;min-height:2.75rem;padding:0 1.5rem}
+}

@@ -10,7 +10,7 @@ for(const name of fs.readdirSync(path.join(root,'.github/workflows'))){
  if(!source.includes('node build.js'))continue;
  const previewFiles=dir=>fs.readdirSync(path.join(root,dir),{withFileTypes:true}).flatMap(e=>e.isDirectory()?previewFiles(dir+'/'+e.name):[dir+'/'+e.name]);
  const outputs=[...publicOutputs,...(source.includes('node scripts/check-archive-links.js')?['data/archive-link-checks.json']:[]),...(source.includes('node scripts/build-renewal.js')?['home/test/index.html',...previewFiles('renewal/test'),'recap/2026/index.html','recap/2026/monthly/index.html','recap/2026/year.json',...previewFiles('recap/2026/media')]:[])];
- if(source.includes('node scripts/build-renewal.js'))outputs.push('recap/2026/my-test/song-stats.json');
+ if(source.includes('node scripts/build-renewal.js'))outputs.push('recap/2026/my/song-stats.json');
  if(source.includes('node scripts/recap-views.js'))outputs.push('src/recap/youtube.json');
  const lines=[...source.matchAll(/^\s+git add (.+)$/gm)];
  assert(lines.length,name+' must save generated outputs');

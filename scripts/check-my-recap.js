@@ -4,22 +4,30 @@ const assert=require('node:assert/strict');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
-const page='recap/2026/my-test/';
+const page='recap/2026/my/';
 const stats=JSON.parse(read(page+'song-stats.json'));
 const year=JSON.parse(read('recap/2026/year.json'));
 const data=JSON.parse(read('archive/stats/index.html').match(/id="stats-data">([\s\S]*?)<\/script>/)[1]);
-assert.match(read(page+'index.html'),/content="noindex,\s*nofollow"/);
-for(const html of ['index.html','sitemap.xml']){
-  assert(!read(html).includes('my-test/'));
-  assert(!/href=["']\/recap\/["']|<loc>[^<]*\/recap\/<\/loc>/.test(read(html)));
+const home=read('index.html'),selection=read('recap/index.html'),sitemap=read('sitemap.xml');
+assert.match(home,/<a class="sa-recap-banner" href="\/recap\/">/);
+assert.deepEqual(home.match(/href="\/recap\/[^"]*"/g),['href="/recap/"']);
+assert(!sitemap.includes('/recap/2026/my-test/'));
+for(const route of ['','2026/','2026/monthly/','2026/my/']){
+  if(route)assert(selection.includes('href="./'+route+'"'));
+  const url='https://seeya-fanpage.com/recap/'+route;
+  const html=read('recap/'+route+'index.html');
+  assert.doesNotMatch(html,/noindex|my-test\//);
+  assert(html.includes('rel="canonical" href="'+url+'"'));
+  assert(sitemap.includes('<loc>'+url+'</loc>'));
 }
-const selection=read('recap/index.html');
-assert.match(selection,/content="noindex,nofollow"/);
-for(const route of ['2026/','2026/monthly/','2026/my-test/']){
-  assert(selection.includes('href="./'+route+'"'));
-  assert.match(read('recap/'+route+'index.html'),/name="robots" content="noindex/);
+for(const [alias,target] of [['test','2026'],['monthly','2026/monthly'],['2026/my-test','2026/my']]){
+  const redirect=read('recap/'+alias+'/index.html');
+  assert(!redirect.includes('noindex'));
+  assert(redirect.includes("location.replace('/recap/"+target+"/'+location.search+location.hash)"));
 }
-assert(read('recap/2026/monthly/index.html').includes('href="/recap/2026/my-test/"'));
+assert(read('recap/2026/monthly/index.html').includes('href="/recap/2026/my/"'));
+assert(read('recap/2026/monthly/monthly.js').includes('href="/recap/2026/my/"'));
+assert(read('recap/2026/recap.js').includes('href="./my/"'));
 assert.equal(stats.until,year.until);
 assert.equal(stats.songs.length,75);
 assert.equal(stats.releases.length,18);
