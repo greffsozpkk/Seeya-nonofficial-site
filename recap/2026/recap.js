@@ -128,7 +128,7 @@ function pages(){
  cover:()=>`<img class="hero" src="${art.room}" alt=""><div class="panel">
  ${head('SEEYA · 20TH ANNIVERSARY','2026 씨야 리캡','데뷔 20주년, 다시 모인 씨야의 한 해')}
  <div class="numbers"><div>다시 함께<b>${fmt(y.reunion)}<small>일째</small></b></div><div>데뷔<b>${fmt(y.debut)}<small>일째</small></b></div></div>
- <div class="row"><small>${y.yearEnd.replaceAll('-','.')} 기준</small><small>옆으로 넘겨 보세요 ›</small></div></div>`,
+ <div class="row"><small>${y.until.replaceAll('-','.')} 기준</small><small>옆으로 넘겨 보세요 ›</small></div></div>`,
  reunion:()=>`${head('MARCH · THE REUNION','15년 만에, <br>다시 씨야')}
  <div class="photo"><img src="${art.blue}" alt=""><span>STILL HERE, STILL US</span></div>
  ${row('03.12','완전체 재결합 발표','20260312-reunion-announced')}

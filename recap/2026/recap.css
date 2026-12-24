@@ -272,4 +272,70 @@ dialog::backdrop{background:#2a202589}nav button{width:100%;justify-content:star
  .view-total span{font-size:.75rem}
  .view-total b{font-size:1.4rem}
 }
+/* Short phones: leave controls at touch size and let long cards scroll. */
+@media(max-width:767px) and (max-height:760px){
+ body{grid-template-rows:calc(3.25rem + env(safe-area-inset-top)) minmax(0,1fr)}
+ main{grid-template-rows:minmax(0,1fr) 3.25rem}
+ #scene{padding:.75rem 1rem}
+ #scene .progress{margin-bottom:.45rem}
+ #scene h1{margin:.2rem 0 .5rem}
+ #scene>p{margin:0 0 .45rem}
+ .panel{margin-inline:-1rem;margin-bottom:-.75rem;padding:1rem}
+ .cover .panel{margin-top:calc(51dvh - 6.5rem)}
+ .reunion .photo{aspect-ratio:1.45;margin-bottom:.45rem}
+ .songs h1 br,.stage h1 br{display:none}
+ .actions,.end{padding-top:.4rem}
+ .release{line-height:1.25}
+ .release .cover{flex:none}
+ .release small{line-height:1.25}
+ div.album{margin:0 0 .65rem}
+ .sleeve{max-width:6rem}
+ .stage .numbers{margin:.25rem 0;padding:.5rem .75rem}
+ .live{margin:.18rem 0}
+ .rank{padding-block:.6rem}
+ .winner{padding:.55rem}
+ .poster{width:min(48%,clamp(6.5rem,calc(55dvh - 16rem),10rem));margin-block:.5rem}
+ .tour .panel{padding-top:0;padding-bottom:.5rem}
+ .tour .cities{margin-block:.25rem;line-height:1.35}
+ .tour .actions{padding-top:.25rem}
+ .members .member{margin-bottom:.25rem;padding-block:.25rem}
+ .card canvas{width:min(62%,27dvh)}
+ .picks{margin:.5rem 0;gap:.3rem}
+ .picks button{padding-inline:.4rem}
+ .card .basis{margin-bottom:.25rem}
+}
+@media(min-width:350px) and (max-width:767px) and (max-height:760px){
+ .split-release{display:flex;align-items:center;gap:.25rem}
+ .split-release .release{flex:1;gap:.3rem}
+ .parts{padding:0;gap:.25rem}
+ .parts a{padding-inline:.4rem}
+}
+@media(min-width:350px) and (max-width:767px) and (max-height:710px){
+ #scene.releases{padding-block:.5rem;display:grid;grid-template-columns:1fr auto;grid-template-rows:repeat(3,auto) repeat(10,minmax(min-content,1fr)) auto}
+ .releases>:not(small){grid-column:1/-1}
+ .releases>.tag{display:none}
+ #scene.releases h1{margin:0 0 .2rem;font-size:1.4rem}
+ #scene.releases>p{margin:0;font-size:.8125rem}
+ .releases>small{margin:0;padding:0;align-self:center}
+}
+@media(max-width:374px) and (max-height:710px){
+ #scene.releases{padding-inline:.65rem}
+ .split-release .release{font-size:.8125rem}
+ .parts a{padding-inline:.3rem;min-width:2.75rem}
+}
+@media(max-width:767px) and (max-height:660px){
+ #scene .progress{margin-bottom:.25rem}
+ #scene.reunion,#scene.members{padding-block:.6rem}
+ #scene.members>.tag,#scene.calendar>.tag{display:none}
+ .calendar .year-grid{grid-auto-rows:minmax(4.5rem,1fr)}
+ .tour .panel{padding-bottom:.2rem}
+}
+@media(max-width:767px) and (max-height:625px){
+ #scene{padding-block:.6rem}
+ #scene h1{font-size:1.35rem}
+ .reunion .photo{aspect-ratio:1.65}
+ .rank{padding-block:.4rem}
+ .member .tag{display:none}
+ .picks button{padding-inline:.3rem}
+}
 @media(prefers-reduced-motion:no-preference){article>h1{animation:appear .2s ease-out}.panel{animation:fade-in .2s ease-out}@keyframes fade-in{from{opacity:.4}}@keyframes appear{from{opacity:.4;transform:translateY(.4rem)}}}

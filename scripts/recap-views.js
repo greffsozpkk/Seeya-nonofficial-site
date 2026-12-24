@@ -1,5 +1,5 @@
 'use strict';
-// Refresh the dated 2026 snapshot with "node scripts/recap-views.js" before building.
+// Refresh the dated 2026 snapshot before building. Keep the previous file on failure.
 const fs=require('node:fs');
 const path=require('node:path');
 const {poolFor}=require('../src/shared/updown');
@@ -31,7 +31,11 @@ if(require.main===module){
   const response=await fetch(daily,{signal:AbortSignal.timeout(15000)});
   if(!response.ok)throw Error('Video snapshot HTTP '+response.status);
   const summary=summarize(await response.json());
-  fs.writeFileSync(path.join(__dirname,'../src/recap/youtube.json'),JSON.stringify(summary,null,2)+'\n');
+  const file=path.join(__dirname,'../src/recap/youtube.json');
+  const previous=JSON.parse(fs.readFileSync(file,'utf8'));
+  if(summary.asOf<previous.asOf||!Number.isSafeInteger(summary.views)||summary.views<=0||summary.top.length!==5)
+   throw Error('Stale or incomplete YouTube snapshot');
+  fs.writeFileSync(file,JSON.stringify(summary,null,2)+'\n');
   console.log(summary.asOf,summary.count,summary.views);
  })().catch(error=>{console.error(error);process.exitCode=1;});
 }

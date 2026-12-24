@@ -30,13 +30,48 @@ document.addEventListener('error', e => {
   else img.hidden = true;
 },true);
 
+// The embedded player remains usable even if the optional state API is blocked.
+let player, apiReady;
+function trackPlayback(frame, label) {
+  if (!window.YT?.Player && !apiReady) {
+    apiReady = new Promise(resolve => {
+      const previous = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = () => {
+        try { previous?.(); } finally { resolve(); }
+      };
+      const script = document.createElement('script');
+      script.src = 'https://www.youtube.com/iframe_api';
+      script.onerror = () => { apiReady = null; resolve(); };
+      document.head.append(script);
+    });
+  }
+  Promise.resolve(apiReady).then(() => {
+    if (!frame.isConnected || !window.YT?.Player) return;
+    const update = playing => {
+      if (frame.isConnected) label.textContent = playing ? '재생 중' : '선택됨';
+    };
+    player = new YT.Player(frame, {events:{
+      onReady: e => update(e.target.getPlayerState() === YT.PlayerState.PLAYING),
+      onStateChange: e => update(e.data === YT.PlayerState.PLAYING),
+      onError: () => update(false)
+    }});
+  });
+}
+
 function showVideo(index, play = false) {
   const v = issue.videos[index];
   const title = safe(v.title);
   const screen = $('screen');
+  player?.destroy();
+  player = null;
+  [...$('list').children].forEach((el,i) => {
+    el.setAttribute('aria-pressed',i===index);
+    el.querySelector('.playing').textContent = '선택됨';
+  });
   if (play) {
-    screen.innerHTML = `<iframe title="${title}" src="https://www.youtube.com/embed/${v.video}?autoplay=1&amp;playsinline=1&amp;rel=0"
+    screen.innerHTML = `<iframe title="${title}" src="https://www.youtube.com/embed/${v.video}?autoplay=1&amp;playsinline=1&amp;rel=0&amp;enablejsapi=1&amp;origin=${encodeURIComponent(location.origin)}"
       allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    trackPlayback(screen.firstElementChild, $('list').children[index].querySelector('.playing'));
   } else {
     screen.innerHTML = `<button aria-label="${title} 재생"><img src="${thumbnail(v)}" alt="" fetchpriority="high">
       <span class="play"></span><span class="time">${duration(v.seconds)}</span></button>`;
@@ -45,7 +80,6 @@ function showVideo(index, play = false) {
   $('credit').innerHTML = `<div><strong>${title}</strong><small>${pad(month)}.${pad(v.day)} · ${safe(v.channel)}</small></div>
     ${link(yt(v),'YouTube에서 열기')}
     ${link('/archive/record/'+encodeURIComponent(v.id)+'/','기록 보기')}`;
-  [...$('list').children].forEach((el,i) => el.setAttribute('aria-pressed',i===index));
 }
 
 function select(index) {
@@ -114,7 +148,7 @@ function render() {
   $('list').innerHTML = issue.videos.map((v,i) => `<button data-video="${i}">
     <time datetime="2026-${mm}-${pad(v.day)}">${mm}.${pad(v.day)}</time>
     ${v.showStill === false ? '' : `<span class="thumb"><img alt="" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/${v.video}/mqdefault.jpg"></span>`}
-    <span class="label">${safe(v.title)}<small>${duration(v.seconds)}${v.external?' · YouTube에서 보기 ↗':''}</small></span><span class="playing">재생 중</span></button>`).join('');
+    <span class="label">${safe(v.title)}<small>${duration(v.seconds)}${v.external?' · YouTube에서 보기 ↗':''}</small></span><span class="playing">선택됨</span></button>`).join('');
   showVideo(issue.lead);
   drawAlbum();
   document.querySelector('[data-step="-1"]').disabled=month===1;
