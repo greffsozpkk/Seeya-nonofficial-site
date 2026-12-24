@@ -1,4 +1,4 @@
-import {paint,paintCard,download,fileFor} from './poster.js';
+import {paint,paintCard,download,fileFor} from './poster.js?v=tour-title-2';
 const $=s=>document.querySelector(s);
 const book=$('#book'), menu=$('#contents'), player=$('#player'), preview=$('#preview');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -47,7 +47,7 @@ function tourClip(){
   const video=answers.tourSong.slice(5);
   const indexed=stages.find(s=>s.video===video);
   const known=data.months.flatMap(m=>m.videos).find(x=>x.video===video);
-  return {video,title:known?.title||indexed?.title||'내가 고른 투어 무대',img:known?.stillImage||tour,url:'https://youtu.be/'+video};
+  return {video,title:known?.title||indexed?.title||'내가 고른 투어 무대',url:'https://youtu.be/'+video};
 }
 function say(msg){
   clearTimeout(timer);$('#toast').textContent=msg;timer=setTimeout(()=>$('#toast').textContent='',3200);
@@ -613,9 +613,10 @@ function cardData(i,r){
     fact=info.year===2026?'올해 나온 노래예요.':(2026-info.year)+'년 전에 나온 '+(item.title==='여인의 향기'?'데뷔곡이에요.':'노래예요.');
     if(info.count)fact+=' 올해 무대 기록은 '+info.count+'건이에요.';
   }
-  if(i===6)sub=r.visitLabel;
+  if(i===6)return {i,title,item,sub:r.visitLabel,label:'20TH ANNIVERSARY TOUR',dark:true,
+    tourTitle:'/images/music/the-fan-title-transparent.png'};
   if(i===8)sub=[r.day,r.name].filter(Boolean).join(' · ');
-  return {i,title,item,sub,fact,counters,label:i===6?'20TH ANNIVERSARY TOUR':i?english[i]:'MY SEEYA · 2026',dark:i===0||i===6,soft:i===3||i===7};
+  return {i,title,item,sub,fact,counters,label:i?english[i]:'MY SEEYA · 2026',dark:i===0,soft:i===3||i===7};
 }
 function cardBody(c,r){
   const {i,item,sub,fact,counters,title,label}=c;
@@ -629,7 +630,8 @@ function cardBody(c,r){
     `<div class="cardLinks"><button class="primary" data-play="${item.video}">▶ ${i===2?'뮤직비디오':'듣기'}</button></div>`;
   if(i===3)return heading+`<div class="triplet">${r.top.map((s,j)=>`<div><b>${pad(j+1)}</b><img src="${s.img}" alt=""><div>${e(s.title)}${s.info.count?`<p>올해 무대 기록 ${s.info.count}건</p>`:''}</div></div>`).join('')}</div>`;
   if(i===6)return heading+(sub?`<p>${sub}</p>`:'')+`<div class="stamps">${r.stops.map(s=>`<div class="${r.visits.includes(s)?'attended':''}"><span>${s.date.slice(5).replace('-','.')}<b>${s.city}</b></span>${r.visits.includes(s)?'함께함':''}</div>`).join('')}</div>`+
-    (item?img(item.img,item)+`<strong>기억에 남는 무대　${e(item.title)}</strong>`:'');
+    `<div class="art"><img src="${c.tourTitle}" alt="씨야 20주년 전국 투어 콘서트 THE FAN"></div>`+
+    (item?`<div class="tour-caption">${play(item)}<strong>기억에 남는 무대　${e(item.title)}</strong></div>`:'');
   if(i===7)return heading+`<div class="triplet">${r.members.map(m=>`<div><img src="${m.img}" alt=""><div><small>${m.name}</small>${e(m.title)}</div></div>`).join('')}</div>`;
   return heading+img(r.photo)+(r.note?`<h2 class="message">${e(r.note)}</h2>`:'')+`<p>${e(sub)}</p><button class="primary" id="finish">저장하러 가기 →</button>`;
 }

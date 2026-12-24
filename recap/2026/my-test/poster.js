@@ -127,7 +127,7 @@ async function surface(canvas,r,urls,height,scale=1){
     mark(logos[1],1024-width,y+20+width*.23,width,dark);
   }
   box(0,0,1080,height,white);
-  return {g,text,wrap,box,picture,logo,font,signature,cardLogo};
+  return {g,text,wrap,box,picture,logo,font,signature,cardLogo,markImage:(i,x,y,w)=>images[i]&&mark(images[i],x,y,w,true)};
 }
 
 export async function paint(canvas,r){
@@ -242,8 +242,8 @@ export function download(file){
 }
 export async function paintCard(canvas,r,c,scale=1){
   const {i,title,item,sub,fact,counters,label,dark}=c;
-  const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:item?.img||r.photo];
-  const {text,wrap,box,picture,signature,logo,cardLogo}=await surface(canvas,r,imgs,1350,scale);
+  const imgs=i===7?r.members.map(m=>m.img):[i===3?r.top[0].img:c.tourTitle||item?.img||r.photo];
+  const {text,wrap,box,picture,signature,logo,cardLogo,markImage}=await surface(canvas,r,imgs,1350,scale);
   const bg=dark?deep:c.soft?soft:white,fg=dark?white:ink,accent=dark?pink:plum;
   box(0,0,1080,1350,bg);
   const center=(value,y,size,color=fg,w=800)=>text(value,540,y,size,952,color,w,'center');
@@ -286,16 +286,16 @@ export async function paintCard(canvas,r,c,scale=1){
         if(m.info?.count)text('올해 무대 기록 '+m.info.count+'건',384,y+238,34,604,muted,500);
       });
     }else if(i===6){
-      if(sub&&item)text(sub,56,242,40,960,pink,500);
+      if(sub)text(sub,56,242,40,960,pink,500);
       r.stops.forEach((s,j)=>{
-        const x=177+(j%4)*242,y=(item?407:520)+Math.floor(j/4)*(item?242:332),on=r.visits.includes(s);
+        const x=177+(j%4)*242,y=407+Math.floor(j/4)*242,on=r.visits.includes(s);
         box(x-100,y-100,200,200,on?white:plum,100);
         if(!on)box(x-97,y-97,194,194,deep,97);
         text(s.date.slice(5).replace('-','.'),x,y-28,34,185,on?deep:white,700,'center');
         text(s.city,x,y+27,44,185,on?deep:white,800,'center');
       });
-      if(item){picture(0,56,794,968,340,24);wrap(item.title,56,1208,968,42,30,3,white,700)}
-      else center('함께한 공연 · '+r.visitLabel,1120,40);
+      markImage(0,56,item?964:1010,968);
+      if(item)wrap(item.title,56,1208,968,42,30,3,white,700);
     }else{
       picture(0,56,220,968,r.note?747:906,24,.33);
       if(r.note)wrap(r.note,56,1086,968,60,30,3);
