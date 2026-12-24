@@ -1,5 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
+const {createHash}=require('node:crypto');
 const {render}=require('../src/renewal/shell');
 const {links}=require('../src/renewal/public-release');
 const read=p=>fs.readFileSync(p,'utf8');
@@ -25,6 +26,12 @@ ${reviewMeta}
 }
 function head(monthly){
  const name=monthly?'monthly':'recap';
+ const base=monthly?'monthly/monthly':'recap';
+ const hash=createHash('sha256');
+ for(const file of [base+'.css',base+'.js','months.json','year.json']){
+  hash.update(read('recap/2026/'+file).replaceAll('\r\n','\n'));
+ }
+ const revision=hash.digest('hex').slice(0,12);
  const title=monthly?'월별 리캡 | 2026 씨야 리캡':'2026 씨야 리캡 | 씨야 아카이브';
  const desc=monthly?'1월부터 12월까지, 그달의 주요 영상과 스틸컷을 모았어요.':'데뷔 20주년, 다시 모인 씨야의 한 해';
  const url=origin+'/recap/2026/'+(monthly?'monthly/':'');
@@ -37,7 +44,7 @@ ${reviewMeta}
 <meta property="og:description" content="${desc}"><meta property="og:image" content="${image}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${image}">
-<link rel="stylesheet" href="./${name}.css"><script defer src="./${name}.js"></script>
+<link rel="stylesheet" href="./${name}.css?v=${revision}"><script defer src="./${name}.js?v=${revision}"></script>
 ${analytics}`;
 }
 function publish(){
