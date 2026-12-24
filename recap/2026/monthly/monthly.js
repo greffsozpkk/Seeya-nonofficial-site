@@ -155,7 +155,8 @@ window.addEventListener('keydown',e=>{
   if ($('lightbox').open) openImage(picture+delta);
   else if (!$('screen').querySelector('iframe') && !e.target.closest('#strip')) step(delta);
 });
-Promise.all(['months','year'].map(name=>fetch('../'+name+'.json').then(resp=>resp.json()))).then(([editorial,year])=>{
+const revision=new URL(document.currentScript.src).search;
+Promise.all(['months','year'].map(name=>fetch('../'+name+'.json'+revision,{cache:'no-cache'}).then(resp=>resp.json()))).then(([editorial,year])=>{
   data={...editorial,...year};
   $('months').innerHTML=data.months.map((m,i)=>`<a href="#${pad(i+1)}" aria-label="${i+1}월 ${safe(m.title)}">${i+1}월</a>`).join('');
   $('basis').textContent = data.until.replaceAll('-','.')+'까지 공개된 아카이브 기록 기준';

@@ -1,8 +1,13 @@
 'use strict';
 const $=s=>document.querySelector(s);
 const scene=$('#scene'), dialog=$('dialog');
-const slugs=['cover','reunion','releases','album','stage','songs','tour','members','months','card'];
-const titles=['프롤로그','다시 만난 씨야','올해 나온 노래','First, Again','올해의 무대','가장 많이 부른 노래','THE FAN','세 사람의 시간','월별 리캡','나의 한 장'];
+const chapters={
+ cover:'프롤로그',reunion:'다시 만난 씨야',
+ releases:'올해 나온 노래',album:'First, Again',stage:'올해의 무대',songs:'가장 많이 부른 노래',
+ youtube:'가장 많이 본 씨야',tour:'THE FAN',members:'세 사람의 시간',
+ months:'월별 리캡',card:'나의 한 장'
+};
+const slugs=Object.keys(chapters),titles=Object.values(chapters);
 const art={room:'group-room',red:'group-02',black:'group-01',blue:'blue',tour:'tour',album:'cover'};
 for(const [key,val] of Object.entries(art)){
  art[key]=key==='blue'?'/images/gallery/2026-still-here-still-us.jpg':key==='tour'?'/images/music/the-fan-official-poster.jpg':
@@ -34,11 +39,43 @@ function selection(){
  <div class="actions">${link('./monthly/#'+mm,`▶ ${month}월 영상 ${m.videos.length}편`,'pill primary')}
  ${link('/archive/?from=2026-'+mm+'-01&amp;to='+to,'기록 '+y.counts[month-1]+'건 ›','')}</div>`;
 }
+const escapeText=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function youtube(){
+ const {top,views,count,asOf}=y.youtube;
+ return `${head('YOUTUBE · TOP 5',chapters.youtube)}
+  <div class="view-total"><span>올해 공개한 영상 ${fmt(count)}편<br>누적 조회수</span><div><b>${fmt(views)}</b>회</div></div>
+  <div class="chart-videos">${top.map((v,i)=>link(yt(v.id),
+   `<span class="place">${pad(i+1)}</span>${video(v.id)}<div><strong>${escapeText(v.title.replace(/^남규리 - /,'').replace(/ Official MV$/,''))}</strong>
+   <small>${escapeText(v.channel)}</small><b>${fmt(v.views)}회</b></div>`,'top-video')).join('')}</div>
+  <small class="end">조회수 업다운에 수집된 씨야와 멤버 공식 채널 5곳의 2026년 공개 영상 기준이에요. 쇼츠도 포함해요.</small>
+  <small class="basis">${asOf.replaceAll('-','.')} 기준</small>`;
+}
+function calendar(){
+ const peak=Math.max(...y.days.flat());
+ const dates=[];
+ const months=y.days.map((days,m)=>{
+  const offset=new Date(Date.UTC(2026,m,1)).getUTCDay();
+  const cells=days.map((n,d)=>{
+   if(n===peak)dates.push(`${m+1}월 ${d+1}일`);
+   const level=n===0?0:n===1?1:n<=3?2:n<=5?3:4;
+   return `<i data-level="${level}"${d===0?' style="grid-column:'+(offset+1)+'"':''} title="${m+1}월 ${d+1}일 · ${n}건"></i>`;
+  }).join('');
+  return `<button data-month="${m+1}" aria-pressed="${month===m+1}" aria-label="${m+1}월 리캡 보기 · 기록 ${y.counts[m]}건">
+   <span>${m+1}월</span><span class="day-grid" aria-hidden="true">${cells}</span></button>`;
+ }).join('');
+ const legend=['0','1','2–3','4–5','6+'].map((name,i)=>`<span><i data-level="${i}"></i>${name}</span>`).join('');
+ return `<section class="calendar" aria-label="씨야로 채워진 365일">
+  <div class="cal-label"><h2>씨야로 채워진 365일</h2><div class="day-legend">${legend}건</div></div>
+  <div class="year-grid">${months}</div>
+  <div class="peak-day">기록이 가장 많은 날 <b>${dates.join(' · ')} · ${peak}건</b></div>
+  </section>`;
+}
 function pages(){
  const basis=`<small class="basis">${y.until.replaceAll('-','.')} 기준</small>`;
  const cities=new Map();
  for(const stop of y.stops)cities.set(stop.city,[...(cities.get(stop.city)||[]),stop.date.slice(5).replace('-','.')]);
  return {
+ youtube,
  cover:()=>`<img class="hero" src="${art.room}" alt=""><div class="panel">
  ${head('SEEYA · 20TH ANNIVERSARY','2026 씨야 리캡','데뷔 20주년, 다시 모인 씨야의 한 해')}
  <div class="numbers"><div>다시 함께<b>${fmt(y.reunion)}<small>일째</small></b></div><div>데뷔<b>${fmt(y.debut)}<small>일째</small></b></div></div>
@@ -73,13 +110,14 @@ function pages(){
  <small>확정 예매</small><b class="big">${fmt(y.tickets)}<small>건</small></b>
  <small>회차별 예매 합계로, 실제 입장 인원과 다를 수 있어요.</small>${basis}
  <div class="actions">${link(yt('Sqfu6BzSj-k'),'▶ 투어 VCR','pill primary')}${link('/archive/concerts/the-fan-2026/','공연 기록')}</div></div>`,
- members:()=>`${head('THREE VOICES','세 사람의 시간')}
+ members:()=>`${head('THREE VOICES','세 사람의 시간','봄에는 각자의 목소리로 씨야의 노래를 다시 불렀고,<br>겨울에는 저마다의 무대에서 팬들을 만났어요.')}
  ${data.members.map(m=>`<div class="member"><img src="${thumb(m.image)}" alt=""><div><div class="row"><h2>${m.name}</h2><span class="tag">${m.english}</span></div>
  ${m.scenes.map(([date,title,id,vid])=>`<div class="scene-row">${record(id,`<time>${date}</time> ${title}`,'')}${vid?link(yt(vid),`<span aria-label="${title} YouTube에서 열기">▶</span>`,'watch'):''}</div>`).join('')}</div></div>`).join('')}
- <small class="end">멤버별로 올해의 장면을 2개씩 골랐어요. 누르면 기록이나 영상으로 이동해요.</small>`,
- months:()=>`${head('JAN — DEC','월별 리캡','달을 고르면 그달의 주요 영상과 스틸컷을 볼 수 있어요.')}
+ <small class="end">제목을 누르면 기록으로, ▶를 누르면 영상으로 이동해요.</small>`,
+ months:()=>`${head('JAN — DEC','월별 리캡','사진이나 달력에서 원하는 달을 골라 보세요.')}
  <div class="tiles">${data.months.map((m,i)=>{const v=m.videos[m.lead];return `<button data-month="${i+1}" aria-pressed="${month===i+1}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.video}/hqdefault.jpg"><span>${i+1}월</span></button>`}).join('')}</div>
- <section id="selected" aria-live="polite">${selection()}${basis}</section>`,
+ <section id="selected" aria-live="polite">${selection()}</section>
+ ${calendar()}<small class="basis">씨야와 멤버 개인 기록 · ${y.until.replaceAll('-','.')} 기준</small>`,
  card:()=>`${head('ENCORE','내가 고른 올해의 한 장')}<canvas width="1080" height="1350"></canvas>
  <div class="picks"><button data-pick="custom" aria-pressed="${picked==='custom'}">＋ 내 사진</button>${Object.entries(data.memories).map(([k,[,,song]])=>`<button data-pick="${k}" aria-pressed="${picked===k}">${song}</button>`).join('')}</div>
  <div id="custom" hidden>
@@ -238,7 +276,7 @@ function go(i){
  const slug=slugs[i];
  history.replaceState(null,'','#'+slug);
  document.title=(i?titles[i]+' · ':'')+'2026 씨야 리캡 | 씨야 아카이브';
- scene.className=slug+' '+([0,6,9].includes(i)?'dark':[2,4,7].includes(i)?'soft':'');
+ scene.className=slug+' '+(['cover','tour','card'].includes(slug)?'dark':['releases','stage','members'].includes(slug)?'soft':'');
  scene.innerHTML=`<div class="progress" aria-hidden="true">${slugs.map((_,j)=>`<i class="${j<=i?'done':''}"></i>`).join('')}</div>`+pages()[slug]();
  $('#prev').disabled=i===0;
  $('#next').disabled=i===slugs.length-1;
@@ -248,7 +286,7 @@ function go(i){
  if(slug==='card')prepareCard();
 }
 function fromHash(){
- go(Math.max(0,slugs.indexOf(location.hash==='#year'?'months':location.hash.slice(1))));
+ go(Math.max(0,slugs.indexOf(['#year','#calendar'].includes(location.hash)?'months':location.hash.slice(1))));
 }
 try{ document.documentElement.classList.toggle('sa-large-type',localStorage.getItem('seeya-renewal-font-size')==='large'); }catch{}
 document.addEventListener('error',e=>{
@@ -258,7 +296,8 @@ document.addEventListener('error',e=>{
   else img.hidden=true;
  }
 },true);
-Promise.all(['months','year'].map(key=>fetch('./'+key+'.json').then(res=>res.json()))).then(values=>{
+const revision=new URL(document.currentScript.src).search;
+Promise.all(['months','year'].map(key=>fetch('./'+key+'.json'+revision,{cache:'no-cache'}).then(res=>res.json()))).then(values=>{
  [data,y]=values;
  $('#contents').onclick=()=>dialog.showModal();
  $('#dismiss').onclick=()=>dialog.close();
@@ -273,8 +312,11 @@ Promise.all(['months','year'].map(key=>fetch('./'+key+'.json').then(res=>res.jso
   if(!button)return;
   if(button.dataset.month){
    month=Number(button.dataset.month);
-   for(const el of scene.querySelectorAll('[data-month]'))el.setAttribute('aria-pressed',el===button);
-   $('#selected').innerHTML=selection()+$('.basis').outerHTML;
+   for(const el of scene.querySelectorAll('[data-month]'))el.setAttribute('aria-pressed',el.dataset.month===button.dataset.month);
+   const selected=$('#selected');
+   selected.innerHTML=selection();
+   const pos=selected.getBoundingClientRect(),bounds=scene.getBoundingClientRect();
+   if(pos.top<bounds.top||pos.bottom>bounds.bottom)selected.scrollIntoView({block:'nearest'});
   }
   if(button.dataset.pick){
    picked=button.dataset.pick;

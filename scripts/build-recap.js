@@ -41,15 +41,17 @@ function numbers({rows,today,statsData},editorial){
  const active=new Set(statsData.years['2026']);
  const dates=[...active].map(i=>statsData.records[i].date).sort();
  const until=today>yearEnd?yearEnd:dates.at(-1);
- const counts=Array(12).fill(0);
- for(const d of dates)counts[Number(d.slice(5,7))-1]++;
+ const days=Array.from({length:12},(_,i)=>Array(new Date(Date.UTC(2026,i+1,0)).getUTCDate()).fill(0));
+ for(const d of dates)days[Number(d.slice(5,7))-1][Number(d.slice(8))-1]++;
+ const counts=days.map(month=>month.reduce((sum,n)=>sum+n,0));
  const {events,tour}=statsData.activity;
  const shows=kind=>new Set(events.filter(e=>e.kind===kind&&active.has(e.i)).map(e=>e.date+'|'+e.name)).size;
  const stops=tour.filter(t=>active.has(t.i)).map(({date,city,tickets})=>({date,city,tickets}));
  const top=statsData.songs.map(({id,name,items})=>({
   name,album:songs.find(s=>s.id===id).album,count:items.filter(i=>active.has(i)).length
  })).filter(s=>s.count).sort((a,b)=>b.count-a.count).slice(0,5);
- return {until,yearEnd,counts,total:active.size,reunion:daysSince('2026-03-12',yearEnd),
+ const youtube=require('../src/recap/youtube.json');
+ return {until,yearEnd,counts,days,total:active.size,youtube,reunion:daysSince('2026-03-12',yearEnd),
   debut:daysSince('2006-03-12',yearEnd),tv:shows('tv'),radio:shows('radio'),top,stops,
   tickets:stops.reduce((n,s)=>n+s.tickets,0),cities:new Set(stops.map(s=>s.city)).size,
   releases:editorial.releases.length,group:editorial.releases.filter(r=>r.artist==='씨야').length};
