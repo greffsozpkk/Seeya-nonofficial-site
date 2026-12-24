@@ -1,0 +1,17 @@
+import {parseFeed,combine} from './worker.mjs';
+import assert from 'node:assert/strict';
+const now='2026-12-24T07:00:00Z',old='2026-12-24T05:00:00Z';
+const rows=Array.from({length:9},(_,i)=>({id:'test-look-'+i,no:i+1,title:'a',likes:12}));
+const xml='<entry><yt:channelId>UC_naRJKw5Isgpv5nF8yNXLw</yt:channelId><yt:videoId>test-look-9</yt:videoId><title>[남규리 첫눈이 뭐길래 L👀K #10] test</title><media:starRating count="71" average="5.00"/></entry>';
+const next=parseFeed(xml);
+assert.equal(next.length,1);
+assert.equal(parseFeed(xml.replace('UC_na','OTHER')).length,0);
+assert.equal(parseFeed(xml.replace('count="71"','count="0"')).length,0);
+const one=combine(null,{asOf:old,rows},next,now);
+assert.equal(one.rows.length,10);
+assert.equal(one.rows.at(-1).likes,71);
+assert.equal(Date.parse(one.oldest),Date.parse(old));
+assert.deepEqual(combine(one,null,[],now),one);
+assert.equal(combine(one,null,[{...rows[0],id:'test-look-X',likes:3}],now).rows[0].likes,12);
+assert.throws(()=>combine(null,null,[],now));
+console.log('PASS: matching, incomplete responses, new entries, changed IDs, old counts');
