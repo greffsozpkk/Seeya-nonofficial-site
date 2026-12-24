@@ -1,0 +1,67 @@
+name: Publish checked SEEYA site
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: 'Checked main commit (full SHA)'
+        required: true
+        type: string
+permissions:
+  contents: read
+  pages: read
+  deployments: read
+concurrency:
+  group: seeya-pages
+  cancel-in-progress: false
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main' && inputs.revision == github.sha
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.confirm.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Skip an old or already deployed revision
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/pages-release.sh check
+      - name: Build using the existing Pages exclusions
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Verify deployment contents
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          for file in index.html news/index.html data/news.json data/visitors.json; do
+            cmp "$file" "_site/$file"
+          done
+          test ! -e _site/scripts
+          test ! -e _site/src
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.check.outputs.ready == 'true'
+      - name: Recheck main after packaging
+        if: steps.check.outputs.ready == 'true'
+        id: confirm
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/pages-release.sh confirm
+  deploy:
+    needs: package
+    if: needs.package.outputs.ready == 'true'
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy final revision
+        id: deployment
+        uses: actions/deploy-pages@v5

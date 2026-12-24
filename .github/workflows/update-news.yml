@@ -7,12 +7,14 @@ on:
     - cron: '17 */6 * * *'
 permissions:
   contents: write
-  pages: write
+  deployments: read
+  actions: write
 concurrency:
   group: seeya-generated-files
-  cancel-in-progress: false
+  queue: max
 jobs:
   update-news:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Test release decisions
+        run: bash scripts/test-pages-release.sh
       - name: Test news collection and filtering
         run: |
           python -m unittest discover -s scripts -p 'test_news*.py'
@@ -55,41 +59,21 @@ jobs:
           node scripts/share/check.js
           node scripts/check-pages-assets.js
           node scripts/prepare-pages-assets.js --check
-      - name: Commit news and generated files together
-        id: publish
+      - name: Report news source outage
+        if: steps.refresh.outcome == 'failure'
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          echo 'News refresh failed. Existing articles were retained and no deployment was requested.'
+          exit 1
+      - name: Commit news and generated files together
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           git add apple-touch-icon.png apple-touch-icon-precomposed.png data/archive.json data/archive-update-log.json data/news.json '*.html' assets calendar sitemap.xml manifest.webmanifest sw.js about/notifications/sw.js diary/sw.js passport/sw.js build-manifest.json map/coverage.json game/worldcup/catalog.json game/my-concert/catalog.json
           if [ -f data/visitors.json ]; then git add data/visitors.json; fi
           git add home/test renewal/test og archive/record recap/2026/media
           git add src/recap/youtube.json recap/2026/year.json recap/2026/my/song-stats.json
           git add _config.yml
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'chore: update news and prerendered pages'
-          # A new push to main queues its own refresh. Never replay stale HTML
-          # on top of a newer layout, and never hide unrelated push failures.
-          if ! git push origin HEAD:main; then
-            git fetch --no-tags origin main
-            if [ "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD)" ]; then
-              echo 'Remote already updated.'
-            elif [ "$(git rev-parse FETCH_HEAD)" != "$(git rev-parse HEAD^)" ]; then
-              echo '::notice::New main revision detected. Leaving publication to its queued refresh.'
-              echo 'superseded=true' >> "$GITHUB_OUTPUT"
-            else
-              exit 1
-            fi
-          fi
-      - name: Request GitHub Pages rebuild
-        if: steps.publish.outputs.superseded != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
-      - name: Report news source outage
-        if: steps.refresh.outcome == 'failure'
-        run: |
-          echo 'News refresh failed. Existing articles were retained and the site rebuild was requested.'
-          exit 1
+          bash scripts/pages-release.sh site 'chore: update news and prerendered pages'
       - name: Report visitor source outage
         if: always() && steps.visitors.outcome == 'failure'
         run: |
