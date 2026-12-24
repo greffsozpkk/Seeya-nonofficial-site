@@ -61372,7 +61372,7 @@
     "id": "20261225-boram-six-1700",
     "date": "2026-12-25",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-25",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 25일 17:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -61387,7 +61387,13 @@
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
       "publishedDate": "2026-09-30"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "식스 더 뮤지컬 공식 · 12월 25일 오후 5시 공연 객석 촬영 안내",
+        "url": "https://www.instagram.com/p/DhUpK53SP_j/",
+        "publishedDate": "2026-12-24"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
@@ -61399,11 +61405,14 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.\n오후 5시 공연에서는 SBS 「모닝와이드」와 「생방송 투데이」를 위한 공연 실황 및 객석 촬영이 예정돼 있습니다. 방송일은 공지되지 않았습니다.",
     "calendar": {
       "time": "17:00",
       "timeLabel": "공연 시작",
-      "sequence": 0
+      "sequence": 1
+    },
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DhUpK53SP_j/"
     }
   },
   {
@@ -70706,8 +70715,16 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-24T06:33:24.985268+00:00",
-    "songs": [],
+    "updatedAt": "2026-12-25",
+    "songs": [
+      "어쩌다",
+      "바람이 불면",
+      "어린 날",
+      "노래",
+      "그래, 너야",
+      "우리 다시 만나요",
+      "사랑의 인사"
+    ],
     "album": "",
     "thumbnail": "",
     "additionalSources": [
@@ -70762,7 +70779,7 @@
         "autoDiscovery": true
       },
       {
-        "label": "제리제이 Jerry.j",
+        "label": "제리제이 Jerry.j · 은목서 전체 영상 (1시간 43분 50초)",
         "url": "https://www.youtube.com/watch?v=EWHHcS4CtP8",
         "publishedDate": "2026-12-24",
         "autoDiscovery": true
@@ -70838,9 +70855,59 @@
         "url": "https://www.youtube.com/watch?v=GTzkDbGCM30",
         "publishedDate": "2026-12-24",
         "autoDiscovery": true
+      },
+      {
+        "label": "김연지 · 팬미팅 소감과 단체 사진",
+        "url": "https://www.instagram.com/p/DhTLTkMk6jr/",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "전남일보 · 김연지, 100명과 함께한 숲세권 라이브",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000097417",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 어쩌다",
+        "url": "https://www.youtube.com/watch?v=ULxZsI6Ta50",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 바람이 불면",
+        "url": "https://www.youtube.com/watch?v=UVo51OLRMb8",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 어린 날",
+        "url": "https://www.youtube.com/watch?v=Z8vyANkHjgo",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 노래",
+        "url": "https://www.youtube.com/watch?v=Etgu-q6ymxg",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 그래, 너야",
+        "url": "https://www.youtube.com/watch?v=7qYakvpCTYY",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 우리 다시 만나요",
+        "url": "https://www.youtube.com/watch?v=f1IKOpIxZEI",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 사랑의 인사",
+        "url": "https://www.youtube.com/watch?v=GMjE0JaFhis",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SPONG · 은목서 멘트",
+        "url": "https://www.youtube.com/watch?v=Wj8Tg6_tgfM",
+        "publishedDate": "2026-12-24"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "tags": [
       "2026",
@@ -70864,7 +70931,7 @@
       "publishedDate": "2026-12-03"
     },
     "venue": "숲세권 라이브 카인드스퀘어점",
-    "note": "12월 23일 오후 8시 숲세권 라이브 카인드스퀘어점에서 열린 김연지의 팬미팅 「은목서」입니다. 주최 측은 오후 7시 티켓 부스 오픈, 7시 30분 관객 입장, 8시 공연 시작, 9시 40분 종료 예정으로 안내했습니다. 현장 굿즈 안내도 함께 볼 수 있습니다. 예매가는 77,000원, 현장가는 80,000원이었습니다.\n멜론티켓 공식 안내에서 12월 23일 20:00, 종로구 사직로 8 지하 1층, 100석 지정석·100분 공연을 재확인했습니다. 예매 오픈은 12월 10일 20:00입니다.\n주최 측과 김연지가 「연지의 작은 정원」 사전 설문을 안내했습니다. 참여 기한은 12월 18일 오후 11시 30분까지입니다.\n씨야 갤러리 팬들이 신곡 「노래」를 부르는 동안 휴대폰 플래시를 켜는 응원을 제안했습니다. 팬들이 준비하는 자율 참여 이벤트입니다.",
+    "note": "12월 23일 오후 8시 숲세권 라이브 카인드스퀘어점에서 김연지가 팬 100명과 함께한 단독 팬미팅입니다. 「어쩌다」로 시작해 팬들의 사연을 읽고 OX 퀴즈와 소원 들어주기, 편지 낭독을 진행했습니다. 씨야 갤러리 팬들이 제안한 휴대폰 플래시 응원도 펼쳐졌고, 마지막에는 「우리 다시 만나요」와 「사랑의 인사」를 불렀습니다.\n김연지는 이튿날 공연 사진과 함께 팬들의 응원에서 위로와 힘을 얻었다는 소감을 전했습니다.\n주최 측은 오후 7시 티켓 부스 오픈, 7시 30분 관객 입장, 9시 40분 종료 예정으로 안내했습니다. 현장 굿즈 안내도 함께 볼 수 있습니다. 예매 시작은 12월 10일 오후 8시였으며, 예매가는 77,000원, 현장가는 80,000원이었습니다.\n공연 전에는 「연지의 작은 정원」 사전 설문을 12월 18일 오후 11시 30분까지 받았습니다.",
     "calendar": {
       "enabled": true,
       "type": "performance",
@@ -70873,7 +70940,8 @@
       "sequence": 1
     },
     "homeActions": {
-      "notice": "https://www.instagram.com/p/DhRqi2YH18a/"
+      "notice": "https://www.instagram.com/p/DhRqi2YH18a/",
+      "watch": "https://www.youtube.com/watch?v=EWHHcS4CtP8"
     }
   },
   {
@@ -84092,22 +84160,39 @@
     "id": "20261224-seeya-season-greetings-preorder",
     "date": "2026-12-24",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-25",
     "type": "official",
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "씨야엔터테인먼트 · 네이버 스마트스토어 판매 페이지",
+        "url": "https://smartstore.naver.com/seeyaent/products/13971919387",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SEEYA Official · 시즌그리팅 예약판매 공지",
+        "url": "https://www.youtube.com/post/UgkxX_529x9bjcQ_8My8cn0QktYERlY0zFu8",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "SEEYA Official · 12월 23일 영상 설명의 시즌그리팅 사전 공지",
+        "url": "https://www.youtube.com/watch?v=saxDuo1Ratk",
+        "publishedDate": "2026-12-23"
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "booking",
-      "timeLabel": "예약판매 페이지 공개 · 시각 미정"
+      "timeLabel": "예약판매 시작",
+      "sequence": 1
     },
-    "title": "씨야 · 시즌그리팅 예약판매 페이지 공개 예정",
+    "title": "씨야 · 2027 시즌그리팅 예약판매 시작",
     "program": "씨야 시즌그리팅",
     "members": [
       "남규리",
@@ -84118,17 +84203,18 @@
       "2026",
       "시즌그리팅",
       "예약판매",
-      "예정"
+      "THE FAN"
     ],
     "source": {
-      "label": "SEEYA Official · 12월 23일 영상 설명의 시즌그리팅 사전 공지",
-      "url": "https://www.youtube.com/watch?v=saxDuo1Ratk",
-      "publishedDate": "2026-12-23"
+      "label": "씨야엔터테인먼트 공식 · 2027 시즌그리팅 예약판매 안내",
+      "url": "https://www.instagram.com/p/DhUS73lmqL4/",
+      "publishedDate": "2026-12-24"
     },
     "homeActions": {
-      "notice": "https://www.youtube.com/watch?v=saxDuo1Ratk"
+      "notice": "https://www.instagram.com/p/DhUS73lmqL4/"
     },
-    "note": "씨야 공식 채널에서 12월 24일 시즌그리팅 예약판매 페이지를 연다고 예고했습니다. 자세한 내용은 공식 유튜브 게시글과 인스타그램에서 안내할 예정입니다. 사전 공지에는 공개 시각이 명시되지 않았습니다."
+    "note": "씨야가 20주년 전국 투어의 추억을 담은 2027 시즌그리팅 예약판매를 시작했습니다. 씨야엔터테인먼트 공식 네이버 스마트스토어에서 주문을 받으며, 2027년 1월 11일부터 순차 배송할 예정입니다.",
+    "publishedDate": "2026-12-24"
   },
   {
     "id": "20261223-gyuri-first-snow-look-vote",
@@ -84280,5 +84366,104 @@
       "notice": "https://www.instagram.com/p/DhRTGeyTIoE/"
     },
     "note": "12월 23일 오후 3시부터 27일 오후 11시 59분까지 예스24티켓에서 4만 원에 응모할 수 있습니다. 12월 29일 당첨자를 발표하며, 당첨자는 관람일에 현장에서 좌석을 추첨합니다. 미당첨 시 결제는 자동 취소됩니다. 대상 공연은 12월 30일부터 2027년 1월 10일까지이며 이보람 출연 회차는 캐스팅표에서 확인해 주세요."
+  },
+  {
+    "id": "20261224-gyuri-first-snow-look-vote",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "type": "video",
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 08 혼자서도 씩씩한 양갈래 트레이닝룩",
+        "url": "https://www.youtube.com/watch?v=YURfivPyn9U",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "남규리의 귤멍 · 09 욕조 안 시니컬 찢청룩",
+        "url": "https://www.youtube.com/watch?v=Qop1VJE82IA",
+        "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "남규리의 귤멍 · 첫눈룩 투표 방법과 공개 일정",
+        "url": "https://www.youtube.com/post/UgkxBwtbuxJUDaeGp56-SwQQKePWoECDSUqe"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "남규리의 귤멍 · 07 심술 잔뜩 집콕 바라클라바룩",
+      "url": "https://www.youtube.com/watch?v=Qw07XLmiT2c",
+      "publishedDate": "2026-12-24"
+    },
+    "publishedDate": "2026-12-24",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=Qw07XLmiT2c"
+    },
+    "title": "남규리 · 「첫눈이 뭐길래」 뮤직비디오 의상 투표 07~09",
+    "program": "남규리의 귤멍",
+    "members": [
+      "남규리"
+    ],
+    "tags": [
+      "2026",
+      "귤멍",
+      "의상 투표"
+    ],
+    "note": "세 번째 투표 영상으로 집콕 바라클라바룩, 양갈래 트레이닝룩, 욕조 안 찢청룩을 공개했습니다. 뮤직비디오 속 15가지 착장 중 마음에 드는 영상에 좋아요를 눌러 참여할 수 있습니다."
+  },
+  {
+    "id": "20261224-boram-six-christmas-sale",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "type": "official",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "calendar": {
+      "enabled": true,
+      "type": "booking",
+      "time": "10:00",
+      "endTime": "23:59",
+      "boundariesOnly": true,
+      "timeLabel": "크리스마스 타임세일 시작·마감"
+    },
+    "title": "이보람 · 식스 더 뮤지컬 크리스마스 타임세일",
+    "program": "식스 더 뮤지컬",
+    "members": [
+      "이보람"
+    ],
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 크리스마스 타임세일 안내",
+      "url": "https://www.instagram.com/p/DhTr8BUzkxp/",
+      "publishedDate": "2026-12-24"
+    },
+    "tags": [
+      "2026",
+      "식스",
+      "뮤지컬",
+      "예매"
+    ],
+    "endDate": "2026-12-28",
+    "homeActions": {
+      "notice": "https://www.instagram.com/p/DhTr8BUzkxp/"
+    },
+    "note": "12월 24일 오전 10시부터 28일 오후 11시 59분까지 「크리스마스 타임세일」 권종으로 예매하면 전석 40% 할인이 적용됩니다. 대상 공연은 12월 24일부터 2027년 1월 10일까지입니다. 이보람이 출연하는 회차는 캐스팅표에서 확인해 주세요."
   }
 ]
