@@ -8,7 +8,8 @@ const pagination=`<nav class="sa-pagination" id="extra-pages" aria-label="목록
 const path=p=>/^(https?:\/\/|\/)/.test(p||'')?p:'/'+p;
 function news({events,today}){
  const d=require('../../data/news.json'),{filterNews}=require('../shared/news-filter'),{newsStatus}=require('../shared/news-status');
- const groups=Object.fromEntries(['씨야','남규리','김연지','이보람'].map(m=>[m,filterNews(d[m]||[],m)]));
+ const latestNews=require('../shared/latest-news');
+ const groups=Object.fromEntries(['씨야','남규리','김연지','이보람'].map(m=>[m,latestNews(filterNews(d[m]||[],m))]));
  return `${heading('SEEYA NEWS','씨야 소식','씨야와 세 멤버의 최근 기사를 모았어요.')}<div class="sa-filtered-page">${chips()}<p class="sa-meta" id="news-check">${esc(newsStatus(d,''))}</p><div class="sa-editorial-grid"><section class="sa-paged"><div class="sa-result-body"><p id="extra-count" role="status" class="sa-count"></p><div id="extra-results"></div></div>${pagination}</section><aside class="sa-card sa-card--soft sa-upcoming"><h2 class="sa-h2--sm">다가오는 일정</h2>${events.filter(e=>e.date>=today).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,3).map(e=>`<a href="${href('calendar',{date:e.date,month:e.date.slice(0,7),event:e.id})}"><time>${esc(e.date)}</time><strong>${esc(e.title)}</strong></a>`).join('')}<p class="sa-meta">기사 전문은 싣지 않아요.<br>제목을 누르면 원문으로 이동해요.</p></aside></div></div>${payload({groups,statuses:Object.fromEntries(['',...Object.keys(groups)].map(k=>[k,newsStatus(d,k)]))})}`;
 }
 function todayPage({rows,today}){

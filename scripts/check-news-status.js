@@ -1,4 +1,11 @@
 const assert=require('node:assert/strict');
+const latestNews=require('../src/shared/latest-news');
+const articles=Array.from({length:10},(_,n)=>({link:String(n),pubDate:new Date(2026,0,n+1).toISOString()}));
+const mixed=[...articles,articles[9],{link:'missing-date'}];
+assert.deepEqual(latestNews(mixed).map(a=>a.link),['9','8','7','6','5','4','3']);
+assert.deepEqual(latestNews([articles[0],articles[0]]),[articles[0]]);
+assert.deepEqual(latestNews([]),[]);
+assert.equal(mixed[0].link,'0');
 const {newsStatus}=require('../src/shared/news-status');
 assert.equal(newsStatus({},'씨야'),'');
 const data={lastCheckedAt:'2026-10-05T06:00:00Z',categoryContentUpdatedAt:{'씨야':'2026-10-04T01:00:00Z'},categoryStatus:{'씨야':{status:'unchanged'}}};
