@@ -181,12 +181,13 @@ dialog::backdrop{background:#2a202589}nav button{width:100%;justify-content:star
 .top-video b{color:var(--plum);font:600 .875rem var(--font-latin)}
 .top-video:hover strong{text-decoration:underline}
 /* Monthly photographs and activity calendar */
-.months,.calendar{--columns:4;padding-block:1rem}
+.months,.calendar{--columns:3;padding-block:1rem}
+@media(min-width:768px){.calendar{--columns:4}}
 :is(.months,.calendar) .progress{margin-bottom:.65rem}
 :is(.months,.calendar) h1{margin:.25rem 0 .65rem}
 :is(.months,.calendar)>p{margin:0 0 .8rem}
 .tiles,.year-grid{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:.5rem;flex:1 0 auto;margin-bottom:.85rem}
-.tiles{grid-auto-rows:minmax(4.5rem,1fr)}
+.tiles{grid-auto-rows:minmax(4.375rem,1fr)}
 .tiles img{border-radius:0}
 .tiles button:hover,.year-grid button:hover{border-color:var(--plum)}
 .months #selected .tag{float:right;margin:.25rem 0 0 .35rem;letter-spacing:.08em}
@@ -222,7 +223,7 @@ dialog::backdrop{background:#2a202589}nav button{width:100%;justify-content:star
 .month-detail small{color:inherit;margin:0}
 .month-detail a:hover{outline:2px solid var(--plum-deep)}
 @media(max-width:767px){
- .months,.calendar{--columns:3;padding-inline:1rem}
+ .months,.calendar{padding-inline:1rem}
  .tiles{grid-auto-rows:minmax(3.75rem,1fr)}
  .months .actions,.peaks{font-size:.8125rem}
  .year-grid{gap:.375rem}
