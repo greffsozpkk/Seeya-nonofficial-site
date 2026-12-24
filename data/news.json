@@ -432,27 +432,34 @@
       "pubDate": "2026-10-28T07:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWEdWcTFpY3J4OHZwQllNOEVLbjNxYkZZcko1bEd2UDF3RGZNc3M5THNmMVRzSEFxWUdyU2p2UGlOcUpiNTY3QzB3TnFtdVJUTGlSNGlR?oc=5",
       "description": "'골때녀' 발라드림 조하·이보람·이예지 vs 아나콘다 박지혜·금채림·최지희 비즈엔터"
+    },
+    {
+      "title": "'골때리는그녀들' 이보람·이예지·조하 투입 (골때녀) - bnt뉴스",
+      "source": "bnt뉴스",
+      "pubDate": "2026-10-28T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10QVFpSmhuVTJibTl3UFlvTElkWjV2dzA4RFVtemFHa29vVmhFOWVRVEtQNXJkNTNRMEQxaVZmbDEwalFycWxzRUxBTWNCVUlWcFFBZU8wWUUyYWxOdUFOUGJ1RnE?oc=5",
+      "description": "'골때리는그녀들' 이보람·이예지·조하 투입 (골때녀) bnt뉴스"
     }
   ],
-  "updatedAt": "2026-12-24T14:04:30.888292+00:00",
-  "lastCheckedAt": "2026-12-24T14:04:30.888292+00:00",
+  "updatedAt": "2026-12-24T14:25:03.493988+00:00",
+  "lastCheckedAt": "2026-12-24T14:25:03.493988+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-24T14:04:30.888292+00:00",
-    "남규리": "2026-12-24T14:04:30.888292+00:00",
-    "김연지": "2026-12-24T14:04:30.888292+00:00",
-    "이보람": "2026-12-24T14:04:30.888292+00:00"
+    "씨야": "2026-12-24T14:25:03.493988+00:00",
+    "남규리": "2026-12-24T14:25:03.493988+00:00",
+    "김연지": "2026-12-24T14:25:03.493988+00:00",
+    "이보람": "2026-12-24T14:25:03.493988+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-23T15:06:16.896193+00:00",
     "남규리": "2026-12-23T15:06:16.896193+00:00",
-    "이보람": "2026-12-19T18:11:55.980627+00:00",
+    "이보람": "2026-12-24T14:25:03.493988+00:00",
     "김연지": "2026-12-24T03:16:18.606548+00:00"
   },
   "categoryStatus": {
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 23,
+      "accepted": 24,
       "changed": false,
       "status": "unchanged"
     },
@@ -473,9 +480,9 @@
     "이보람": {
       "queries": 6,
       "succeeded": 6,
-      "accepted": 9,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 10,
+      "changed": true,
+      "status": "changed"
     }
   }
 }
