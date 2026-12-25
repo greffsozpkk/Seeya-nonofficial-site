@@ -86811,14 +86811,14 @@
   },
   {
     "id": "20061119-ssu-baekma-video",
-    "date": "2006-11-19",
-    "dateBasis": "video-published",
+    "date": "2006-10-11",
+    "dateBasis": "event",
     "dateStatus": "confirmed",
     "addedAt": "2026-12-25",
     "updatedAt": "2026-12-25",
-    "title": "씨야 · 숭실대 백마가요제 3부 초대 무대 공개",
+    "title": "씨야 · 숭실대 백마가요제 3부 초대 무대",
     "program": "숭실대학교 백마가요제 3부",
-    "type": "video",
+    "type": "event",
     "members": [
       "남규리",
       "김연지",
@@ -86832,7 +86832,18 @@
       "url": "http://www.ssizen.net/home/playView.html?idx=138",
       "publishedDate": "2006-11-19"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "숭실대 씨즌넷 · 10월 11일 행사일이 명시된 총장 영상 소개",
+        "url": "http://www.ssizen.net/home/playView.html?idx=174",
+        "publishedDate": "2006-10-24"
+      },
+      {
+        "label": "숭실대 씨즌넷 · 2006 백마가요제 오프닝",
+        "url": "http://www.ssizen.net/home/playView.html?idx=135",
+        "publishedDate": "2006-10-24"
+      }
+    ],
     "status": "documented",
     "tags": [
       "2006",
@@ -86841,11 +86852,13 @@
       "백마가요제",
       "씨즌넷"
     ],
-    "note": "숭실대 인터넷방송국 씨즌넷이 백마가요제 3부에서 씨야와 김장훈의 초대 무대를 소개했다. 11월 19일은 방송국의 자료 게시일이며 현장 공연일은 확인되지 않았다.",
+    "note": "씨야가 10월 11일 숭실대 백마가요제 3부에 초대 가수로 출연했다. 숭실대 인터넷방송국 씨즌넷은 총장 영상 소개에 행사 날짜를 명시했고, 11월 19일에는 씨야와 김장훈의 무대를 담은 3부 자료를 공개했다.",
     "publishedDate": "2006-11-19",
     "calendar": {
-      "enabled": false
-    }
+      "enabled": true
+    },
+    "eventState": "completed",
+    "venue": "숭실대학교"
   },
   {
     "id": "20061222-mbc-noon-love",
@@ -86904,5 +86917,98 @@
     ],
     "note": "라디오 탄생 100주년 기념 생방송에서 환자와 가족들에게 「미친 사랑의 노래」를 들려줬다. 2부에는 SG워너비, 브라운아이드걸스와 함께 청취자 사연도 소개했다.",
     "venue": "삼성서울병원 대강당"
+  },
+  {
+    "id": "20060801-haeundae-kbs-happyfm",
+    "date": "2006-08-01",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "status": "documented",
+    "title": "씨야 · 부산바다축제 개막식 「싱싱한 12시」 공개방송",
+    "program": "KBS 해피FM 이영자·심현섭의 싱싱한 12시",
+    "type": "radio",
+    "songs": [],
+    "venue": "부산 해운대해수욕장 특설무대",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "라디오",
+      "공개방송",
+      "부산바다축제",
+      "해운대",
+      "KBS 해피FM"
+    ],
+    "source": {
+      "label": "서울신문 · 개막식 현장과 씨야 축하 무대",
+      "url": "https://go.seoul.co.kr/news/newsView.php?id=20060802010001",
+      "publishedDate": "2006-08-02"
+    },
+    "additionalSources": [
+      {
+        "label": "부산광역시 · 부산바다축제 개막 행사 안내",
+        "url": "https://www.newswire.co.kr/newsRead.php?no=173037",
+        "publishedDate": "2006-07-31"
+      },
+      {
+        "label": "연합뉴스 · 공개방송 프로그램과 편성 안내",
+        "url": "https://m.entertain.naver.com/home/article/001/0001362115",
+        "publishedDate": "2006-07-20"
+      },
+      {
+        "label": "뉴시스 · KBS 해피FM 특집 공개방송",
+        "url": "https://m.entertain.naver.com/home/article/003/0000135388",
+        "publishedDate": "2006-07-20"
+      }
+    ],
+    "note": "씨야가 해운대해수욕장에서 열린 부산바다축제 개막 축하 무대에 섰다. 이날 행사는 KBS 해피FM 「이영자·심현섭의 싱싱한 12시」 공개방송을 겸했다. 부산 KBS TV는 8월 3일, 해피FM은 8월 6일 방송 예정으로 안내됐다."
+  },
+  {
+    "id": "20060803-seeya-mcount-crazy-love",
+    "date": "2006-08-03",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "status": "documented",
+    "title": "씨야 · 엠카운트다운 「미친 사랑의 노래」",
+    "program": "Mnet 엠카운트다운",
+    "type": "music-show",
+    "songs": [
+      "미친 사랑의 노래"
+    ],
+    "tags": [
+      "2006",
+      "Mnet",
+      "엠카운트다운",
+      "투명인간 최장수"
+    ],
+    "source": {
+      "label": "Voice of Heaven 남규리 · 방송 다음 날 남긴 무대 기록",
+      "url": "https://cafe.naver.com/namkyulee/2505",
+      "publishedDate": "2006-08-04"
+    },
+    "additionalSources": [
+      {
+        "label": "TheTVDB · 엠카운트다운 8월 3일 방송 정보",
+        "url": "https://www.thetvdb.com/series/m-countdown/episodes/6255414"
+      }
+    ],
+    "note": "씨야가 엠카운트다운에서 「미친 사랑의 노래」를 선보였다. 이튿날 새벽 남규리 팬카페에 올라온 게시물에 방송일과 곡명이 함께 남아 있다. 원문에 첨부된 영상은 재생되지 않는다."
   }
 ]
