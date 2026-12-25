@@ -24671,5 +24671,111 @@
         }
       }
     ]
+  },
+  {
+    "id": "archive-2006-campus-fm-notices-20261225",
+    "checkedAt": "2026-12-25",
+    "additions": [
+      {
+        "id": "20060912-kyungnam-hanma-notice",
+        "date": "2006-09-12",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "status": "documented",
+        "calendar": {
+          "enabled": false
+        },
+        "title": "씨야 · 경남대 개교 60주년 한마콘서트 출연 예고",
+        "program": "경남대 60 한마콘서트",
+        "source": {
+          "label": "한겨레 · 경남대 한마콘서트 초청 가수와 행사 안내",
+          "url": "https://n.news.naver.com/mnews/article/028/0000170246?sid=102",
+          "publishedDate": "2006-09-12"
+        },
+        "additionalSources": [
+          {
+            "label": "동아일보 · 창원 지역 행사 일정과 출연진",
+            "url": "https://n.news.naver.com/mnews/article/020/0000366991",
+            "publishedDate": "2006-09-13"
+          }
+        ],
+        "tags": [
+          "2006",
+          "경남대",
+          "한마콘서트",
+          "창원",
+          "출연 예고"
+        ],
+        "note": "경남대가 개교 60주년을 맞아 지역 주민을 초청한 한마콘서트에 씨야가 SG워너비, 테이 등과 함께 출연진으로 소개됐다. 공연은 9월 13일 오후 7시 30분 창원실내체육관에서 열릴 예정이었다. 5월 17일 교내 한마대동제와는 별개의 행사다."
+      },
+      {
+        "id": "20061009-kbs-fm-parade-notice",
+        "date": "2006-10-09",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "status": "documented",
+        "calendar": {
+          "enabled": false
+        },
+        "title": "씨야 · 「황정민의 FM대행진」 8주년 공개방송 출연 예고",
+        "program": "KBS 쿨FM 황정민의 FM대행진",
+        "source": {
+          "label": "스타뉴스 · KBS가 발표한 「8년의 아침」 출연진과 방송 일정",
+          "url": "https://www.starnewskorea.com/broadcast-drama/2006/10/09/2006100912461211290",
+          "publishedDate": "2006-10-09"
+        },
+        "additionalSources": [
+          {
+            "label": "연합뉴스 · 8주년 특집 공개방송 안내",
+            "url": "https://m.entertain.naver.com/home/article/001/0001431089",
+            "publishedDate": "2006-10-09"
+          }
+        ],
+        "tags": [
+          "2006",
+          "KBS 쿨FM",
+          "황정민의 FM대행진",
+          "8년의 아침",
+          "공개방송",
+          "출연 예고"
+        ],
+        "note": "KBS가 「황정민의 FM대행진」 8주년 특집 「8년의 아침」 출연진으로 씨야를 소개했다. 공개 녹음은 10월 11일 오후 8시 서울 여의도 KBS 신관 라디오 공개홀에서, 방송은 10월 14일 오전 7시로 예고됐다."
+      }
+    ],
+    "updates": [
+      {
+        "id": "20060507-sportschosun-campus",
+        "sources": [
+          {
+            "label": "OSEN · 선문대와 광운대 등 봄 축제 섭외 소식",
+            "url": "https://www.osen.co.kr/article/G0604140070",
+            "publishedDate": "2006-04-14"
+          }
+        ],
+        "noteAppend": "4월 14일 OSEN은 씨야가 봄 축제 일정을 잡은 학교로 혜천대, 선문대, 광운대, 울산대, 경남대 등을 소개했다. 선문대와 광운대의 개별 공연일은 기사에 명시되지 않았다."
+      }
+    ]
   }
 ]
