@@ -30262,5 +30262,150 @@
       }
     ],
     "updates": []
+  },
+  {
+    "id": "archive-2006-campus-festivals-08-20261225",
+    "checkedAt": "2026-12-25",
+    "additions": [
+      {
+        "id": "20060522-seeya-gangneung-univ",
+        "date": "2006-05-22",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 강릉대학교 축제 초청 공연",
+        "program": "강릉대학교 축제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "삶과사랑 이야기 · 강릉대 축제 남규리 사진",
+          "url": "https://nkd89.tistory.com/1055",
+          "publishedDate": "2006-05-23"
+        },
+        "additionalSources": [
+          {
+            "label": "삶과사랑 이야기 · 강릉대 축제 이보람·김연지 사진",
+            "url": "https://nkd89.tistory.com/1054",
+            "publishedDate": "2006-05-24"
+          }
+        ],
+        "status": "documented",
+        "venue": "강릉대학교",
+        "eventState": "completed",
+        "tags": [
+          "2006",
+          "강릉대학교",
+          "대학 축제"
+        ],
+        "note": "남규리와 이보람·김연지의 강릉대 무대 사진 두 묶음이 5월 23일과 24일에 공개됐다. 원본 촬영 시각이 남아 있는 17장은 모두 5월 22일 오후 9시 31분부터 9시 50분 사이에 찍혔다."
+      },
+      {
+        "id": "20060525-seeya-changwon-college-photos",
+        "date": "2006-05-25",
+        "dateBasis": "post-published",
+        "dateStatus": "unknown",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 창원전문대학 제28회 아람대동제 현장 자료",
+        "program": "창원전문대학 아람대동제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "창원전문대 현장 촬영자의 사진 게시글",
+          "url": "https://cafe.naver.com/syntax/2012",
+          "publishedDate": "2006-05-25"
+        },
+        "additionalSources": [
+          {
+            "label": "축제 관람기와 작성자 답글 · 슈퍼키드와 씨야의 출연 순서",
+            "url": "https://cafe.naver.com/metalin/1442",
+            "publishedDate": "2006-05-26"
+          },
+          {
+            "label": "창전축제 2 · 무대의 행사명과 회차",
+            "url": "https://m.blog.naver.com/blueandmn/20024460760",
+            "publishedDate": "2006-05-28"
+          },
+          {
+            "label": "창전축제 4 · 무대의 축제 기간 표기",
+            "url": "https://m.blog.naver.com/blueandmn/20024465891",
+            "publishedDate": "2006-05-28"
+          }
+        ],
+        "status": "documented",
+        "venue": "창원전문대학",
+        "tags": [
+          "2006",
+          "창원전문대학",
+          "아람대동제",
+          "대학 축제",
+          "현장 자료"
+        ],
+        "note": "5월 25일은 현장 사진 글이 올라온 날이다. 축제 관람객은 슈퍼키드에 이어 씨야가 무대에 올랐다고 전했다. 현장 영상의 무대 배경에서 제28회 아람대동제와 5월 25일 종료 표기를 확인했으나 씨야의 정확한 공연일은 확인되지 않았다.",
+        "publishedDate": "2006-05-25",
+        "calendar": false
+      }
+    ],
+    "updates": [
+      {
+        "id": "20060825-seeya-school-festival",
+        "sources": [
+          {
+            "label": "분당 지역 고교 동문 목록 · 관람객 답글 대조용",
+            "url": "https://mlbpark.donga.com/mlbpark/b.php?b=bullpen2&id=5638528&m=search&p=181&query=%EC%9D%B4%EC%97%B0%ED%9D%AC&reply=&select=title&user=",
+            "publishedDate": "2016-08-05"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://cafe.naver.com/shootgoal/297500",
+          "expected": {
+            "date": "2006-08-25",
+            "dateBasis": "event",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 학교 축제 초청 공연",
+            "note": "8월 27일 올라온 두 관람 글이 공연일을 각각 금요일과 이틀 전으로 적고 네 곡의 무대를 전했다. 한 글에 네 곡의 제목이 모두 남아 있다. 학교 이름은 확인되지 않았다."
+          },
+          "values": {
+            "note": "8월 27일에 올라온 두 관람기는 공연일을 각각 금요일과 이틀 전으로 적었다. 첫 관람기에는 네 곡의 제목이 남아 있다. 작성자는 축제가 격년으로 열리며 2004년에는 SG워너비가 왔다고 전했다. 두 번째 글의 작성자가 졸업생으로 꼽은 김재원·이수영과 당시 재학생으로 언급한 이연희가 모두 분당중앙고등학교와 연결된다. 중앙공원을 언급한 댓글도 있어 이 학교가 유력하지만 당시 행사명과 학교명이 함께 적힌 자료는 확인되지 않았다."
+          }
+        }
+      },
+      {
+        "id": "20060507-sportschosun-campus",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://m.entertain.naver.com/home/article/076/0000030975",
+          "expected": {
+            "date": "2006-05-07",
+            "dateBasis": "article-published",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 방송 데뷔 전부터 찾아온 대학 축제 섭외",
+            "note": "멤버들은 방송 데뷔 전부터 대학 축제 섭외를 받았다고 밝혔다. 5월 Y-STAR는 25개 학교의 공연 계획을, 9월 세계일보는 15곳의 가을 축제 초청 소식을 전했다. 두 수치는 당시 섭외 현황으로 실제 공연 횟수와는 차이가 있을 수 있다.\n4월 14일 OSEN은 씨야가 봄 축제 일정을 잡은 학교로 혜천대, 선문대, 광운대, 울산대, 경남대 등을 소개했다. 선문대와 광운대의 개별 공연일은 기사에 명시되지 않았다.\n5월에 올라온 선린대 대동제 관람기와 강릉대·창원전문대 축제 사진 글에도 씨야가 등장한다. 이 세 학교의 공연일은 확인되지 않았다."
+          },
+          "values": {
+            "note": "멤버들은 방송 데뷔 전부터 대학 축제 섭외를 받았다고 밝혔다. 5월 Y-STAR는 25개 학교의 공연 계획을, 9월 세계일보는 15곳의 가을 축제 초청 소식을 전했다. 두 수치는 당시 섭외 현황으로 실제 공연 횟수와는 차이가 있을 수 있다.\n4월 14일 OSEN은 씨야가 봄 축제 일정을 잡은 학교로 혜천대, 선문대, 광운대, 울산대, 경남대 등을 소개했다. 선문대와 광운대의 개별 공연일은 기사에 명시되지 않았다.\n강릉대 공연은 현장 사진의 촬영 시각으로 5월 22일임을 확인했다. 선린대와 창원전문대는 관람기와 현장 자료가 남아 있으나 정확한 공연일은 확인되지 않았다."
+          }
+        }
+      }
+    ],
+    "separateOccurrences": [
+      "20060522-seeya-gangneung-univ",
+      "20060525-seeya-changwon-college-photos"
+    ]
   }
 ]
