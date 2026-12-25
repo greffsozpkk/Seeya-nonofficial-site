@@ -439,20 +439,27 @@
       "pubDate": "2026-10-28T07:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10QVFpSmhuVTJibTl3UFlvTElkWjV2dzA4RFVtemFHa29vVmhFOWVRVEtQNXJkNTNRMEQxaVZmbDEwalFycWxzRUxBTWNCVUlWcFFBZU8wWUUyYWxOdUFOUGJ1RnE?oc=5",
       "description": "'골때리는그녀들' 이보람·이예지·조하 투입 (골때녀) bnt뉴스"
+    },
+    {
+      "title": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 - 국제뉴스",
+      "source": "국제뉴스",
+      "pubDate": "2026-10-28T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrX3RSamhJY3lIM0NoYTB6VDRFQ012NGdIQ1hiTU5JRUtzTk9WYTlaVE04d3hkdGtrbUZSYlFNUTBfSkpyNm96c3VNN25aUVJ2dWFsUXl1MFlxeWNQSkdtU05iSTlDaWlNZ3NqMDR3?oc=5",
+      "description": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 국제뉴스"
     }
   ],
-  "updatedAt": "2026-12-25T04:25:39.386931+00:00",
-  "lastCheckedAt": "2026-12-25T04:25:39.386931+00:00",
+  "updatedAt": "2026-12-25T05:40:54.457663+00:00",
+  "lastCheckedAt": "2026-12-25T05:40:54.457663+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-25T04:25:39.386931+00:00",
-    "남규리": "2026-12-25T04:25:39.386931+00:00",
-    "김연지": "2026-12-25T04:25:39.386931+00:00",
-    "이보람": "2026-12-25T04:25:39.386931+00:00"
+    "씨야": "2026-12-25T05:40:54.457663+00:00",
+    "남규리": "2026-12-25T05:40:54.457663+00:00",
+    "김연지": "2026-12-25T05:40:54.457663+00:00",
+    "이보람": "2026-12-25T05:40:54.457663+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-25T03:04:09.362595+00:00",
     "남규리": "2026-12-23T15:06:16.896193+00:00",
-    "이보람": "2026-12-24T14:25:03.493988+00:00",
+    "이보람": "2026-12-25T05:40:54.457663+00:00",
     "김연지": "2026-12-24T03:16:18.606548+00:00"
   },
   "categoryStatus": {
@@ -466,7 +473,7 @@
     "남규리": {
       "queries": 5,
       "succeeded": 5,
-      "accepted": 79,
+      "accepted": 80,
       "changed": false,
       "status": "unchanged"
     },
@@ -479,10 +486,10 @@
     },
     "이보람": {
       "queries": 6,
-      "succeeded": 5,
-      "accepted": 10,
-      "changed": false,
-      "status": "partial"
+      "succeeded": 6,
+      "accepted": 11,
+      "changed": true,
+      "status": "changed"
     }
   }
 }
