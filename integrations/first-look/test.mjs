@@ -22,8 +22,7 @@ const original=globalThis.fetch;
 let snapshot=combine(null,{asOf:old,rows},[],now);
 const env={LOOKS:{get:async()=>snapshot,put:async(_,value)=>{snapshot=JSON.parse(value)}}};
 try{
-  for (const source of ['channel_id','playlist_id']){
-    const likes=source==='channel_id'?89:87;
+  for (const [source,likes] of [['channel_id',89],['playlist_id=UULF',87],['playlist_id=UU_',93]]){
     globalThis.fetch=async url=>url.includes(source)
       ?new Response(xml.replace('71',String(likes)))
       :new Response('',{status:503});
@@ -33,7 +32,8 @@ try{
     assert.equal(Date.parse(snapshot.oldest),Date.parse(old));
     await new Promise(resolve=>setTimeout(resolve,5));
   }
-  globalThis.fetch=async url=>url.includes('channel_id')?new Response(xml):new Response(xml.replace('71','42'));
+  globalThis.fetch=async url=>url.includes('githubusercontent')?Response.json({asOf:old,rows}):
+    url.includes('channel_id')?new Response(xml):new Response(xml.replace('71','42'));
   await worker.scheduled({},env);
   assert.equal(snapshot.rows[9].likes,71);
   const before=snapshot;
@@ -46,5 +46,5 @@ try{
   await worker.scheduled({},env);
   assert.equal(Date.parse(snapshot.rows[0].asOf),Date.parse(recent.asOf));
   assert.equal(snapshot.rows.length,10);
-  console.log('PASS: channel, playlist, source priority, retained snapshot, recovery from API');
+  console.log('PASS: channel, playlist, uploads, source priority, retained snapshot, recovery from API');
 }finally{globalThis.fetch=original}

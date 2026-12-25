@@ -8,6 +8,7 @@ const feeds = [
   'https://www.youtube.com/feeds/videos.xml?channel_id='+channel,
   'https://www.youtube.com/feeds/videos.xml?playlist_id=UULF'+channel.slice(2)
 ];
+const uploads='https://www.youtube.com/feeds/videos.xml?playlist_id=UU'+channel.slice(2);
 const key = 'likes-v1';
 const watch = /^\[남규리\s*첫눈이\s*뭐길래\s*L[^\]]{0,15}K\s*#(\d{1,2})\]\s*(.+)$/iu;
 const valid = r => Number.isInteger(r.no) && r.no>=1 && r.no<=15 &&
@@ -59,7 +60,7 @@ async function readFeed(url){
     if(!rows.length)throw Error('No matching counts');
     return rows;
   }catch(e){
-    console.warn('First Look',url.includes('channel_id')?'channel':'playlist',e.message);
+    console.warn('First Look',url===uploads?'uploads':url.includes('channel_id')?'channel':'playlist',e.message);
     return [];
   }
 }
@@ -69,7 +70,9 @@ async function refresh(env){
     get(api).then(r=>r.json()).catch(e=>{console.warn('First Look backup',e.message);return null}),
     ...feeds.map(readFeed)
   ]);
-  const merged=combine(prior,verified,sources.flat(),new Date().toISOString());
+  const rows=sources.flat();
+  if(!rows.length)rows.push(...await readFeed(uploads));
+  const merged=combine(prior,verified,rows,new Date().toISOString());
   if(merged.asOf!==prior?.asOf || JSON.stringify(merged.rows)!==JSON.stringify(prior?.rows)){
     await env.LOOKS.put(key,JSON.stringify(merged));
   }else{
