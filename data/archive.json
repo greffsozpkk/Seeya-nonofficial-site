@@ -56622,28 +56622,46 @@
     "id": "v485-news-54b53b0e8051",
     "date": "2006-12-30",
     "addedAt": "2026-09-12",
-    "title": "남규리 · KBS 가요대축제 리허설 사진",
-    "program": "뉴스엔",
+    "title": "씨야 · KBS 가요대축제 리허설 사진",
+    "program": "KBS 가요대축제 리허설",
     "type": "news",
     "members": [
-      "남규리"
+      "남규리",
+      "김연지",
+      "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "까만 안경"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · 뉴스엔",
       "url": "https://news.nate.com/view/20061230n05973"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 씨야 단체 리허설 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000275269",
+        "publishedDate": "2006-12-30"
+      },
+      {
+        "label": "마이데일리 · 이루와 이보람의 「까만 안경」 리허설",
+        "url": "https://m.entertain.naver.com/home/article/117/0000073333",
+        "publishedDate": "2006-12-30"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
-      "현장 사진"
+      "현장 사진",
+      "리허설",
+      "이루"
     ],
-    "note": "12월 30일 KBS홀 리허설을 담은 사진 기사. 사진은 원문에서 볼 수 있습니다.",
+    "note": "여의도 KBS홀에서 열린 가요대축제 리허설의 씨야 무대와 남규리 사진이다. 이보람은 카메라 리허설에서 이루와 「까만 안경」을 함께 불렀다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v480-stage-029",
@@ -57097,7 +57115,9 @@
       "김연지",
       "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "미친 사랑의 노래"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -57110,11 +57130,12 @@
       "2006",
       "과거 활동"
     ],
-    "note": "활동 날짜는 잠정입니다.",
+    "note": "10월 13일은 보관 영상의 잠정 날짜다. 9월 30일 고창 선운사 산사음악회 출연은 확인됐으나 이 영상이 그날의 녹화분인지, 10월 13일이 방송일인지 확인되지 않았다.",
     "dateStatus": "tentative",
     "dateBasis": "event",
     "activityYear": "2006",
-    "publishedDate": "2016-10-12"
+    "publishedDate": "2016-10-12",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-df8e8e4b1450",
@@ -57871,15 +57892,25 @@
         "label": "보람사랑2006 · (씨야-여인의 향기) 씨야 미친가창력 와 미쳤다😲😲😚😚🥹🥹🥺🥺😎😎",
         "url": "https://www.youtube.com/watch?v=lCvdqdqDYlA",
         "publishedDate": "2026-11-23"
+      },
+      {
+        "label": "텔레콘서트 관람자의 7월 25일 촬영 일지",
+        "url": "https://m.blog.naver.com/lovepotion7/80026717144",
+        "publishedDate": "2006-07-25"
+      },
+      {
+        "label": "같은 관람자가 공유한 「구두」 무대 사진 글",
+        "url": "https://m.blog.naver.com/lovepotion7/80026509913",
+        "publishedDate": "2006-07-19"
       }
     ],
     "status": "available",
     "tags": [
       "무대"
     ],
-    "note": "",
+    "note": "현장 관람자가 7월 19일 「구두」 사진을 올렸고, 25일에는 지난 화요일에 씨야와 트랜스픽션의 공연을 봤다고 기록했다. 관람기 기준 현장 공연일은 7월 18일이며 8월 11일은 방송일이다.",
     "publishedDate": "2018-04-13",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20060808-seeya-hellochat",
@@ -58183,7 +58214,7 @@
       "드라마",
       "OST"
     ],
-    "note": "Various Artists OST. 씨야 참여곡 수록.",
+    "note": "씨야가 KBS 수목드라마 「투명인간 최장수」의 주제가 「미친 사랑의 노래」를 불렀다. 안영민이 가사를 쓰고 조영수가 곡을 썼다.",
     "releaseType": "OST",
     "genre": "OST",
     "style": "TV 드라마",
@@ -58200,9 +58231,14 @@
         "label": "Music video official · SeeYa - Crazy Love Song | OFFICIAL MV |",
         "url": "https://www.youtube.com/watch?v=OQCZHfN2Lic",
         "publishedDate": "2022-07-08"
+      },
+      {
+        "label": "뉴시스 · 씨야의 드라마 주제가 참여와 곡 소개",
+        "url": "https://m.entertain.naver.com/home/article/003/0000122937",
+        "publishedDate": "2006-07-03"
       }
     ],
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-88855e1e1348",
@@ -58707,9 +58743,9 @@
     "id": "20060528-seeya-youth-concert",
     "date": "2006-05-28",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
-    "title": "씨야 · 청소년의 달 특집 콘서트 · 여인의 향기",
-    "program": "청소년의 달 특집 콘서트",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · EBS 청소년 콘서트 「아름다운 날들」 · 여인의 향기",
+    "program": "EBS 청소년 콘서트 아름다운 날들",
     "type": "music-show",
     "members": [
       "남규리",
@@ -58725,13 +58761,19 @@
       "label": "씨야 갤러리 · 팬 보관자료 목록",
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5169"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "세계일보 · 질병관리본부의 행사 결과와 EBS 방송 일정",
+        "url": "https://n.news.naver.com/mnews/article/022/0000164268",
+        "publishedDate": "2006-05-25"
+      }
+    ],
     "status": "documented",
     "tags": [
       "청소년의 달 특집 콘서트"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "5월 17일 열린 청소년 콘서트로, 장영란과 슈퍼주니어 강인이 진행했다. 씨야와 SG워너비, 버블시스터즈, 린 등이 출연했다. 5월 28일은 EBS 방송일이다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
   {
@@ -81729,7 +81771,7 @@
     "id": "20060929-seeya-gwangju-womens",
     "date": "2006-09-29",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 광주여대 축제",
     "program": "광주여대 축제",
     "type": "event",
@@ -81754,6 +81796,11 @@
         "label": "보람아몇씨야 · 06/09/29 씨야 미친 사랑의 노래 광주여대 축제。",
         "url": "https://www.youtube.com/watch?v=e7VACh7YgBQ",
         "publishedDate": "2020-06-20"
+      },
+      {
+        "label": "광주여대에서 남규리를 본 팬의 기록",
+        "url": "https://cafe.naver.com/namkyulee/7714",
+        "publishedDate": "2006-10-03"
       }
     ],
     "status": "available",
@@ -81766,8 +81813,9 @@
     "calendar": {
       "enabled": false
     },
-    "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
-    "publishedDate": "2020-06-10"
+    "note": "10월 3일에 올라온 글에서도 광주여대에서 남규리를 봤다는 내용이 확인된다. 정확한 공연일은 보관 영상의 9월 29일 표기 외에 별도 근거가 없어 잠정으로 둔다.",
+    "publishedDate": "2020-06-10",
+    "venue": "광주여자대학교"
   },
   {
     "id": "20060801-seeya-km-shoes",
@@ -85913,6 +85961,31 @@
         "label": "OSEN · 선문대와 광운대 등 봄 축제 섭외 소식",
         "url": "https://www.osen.co.kr/article/G0604140070",
         "publishedDate": "2006-04-14"
+      },
+      {
+        "label": "선린대 대동제 · 스타 빅 콘서트 첫 무대 관람기",
+        "url": "https://m.blog.naver.com/zagi84/100024299655",
+        "publishedDate": "2006-05-13"
+      },
+      {
+        "label": "강릉대 축제 · 남규리 사진 글",
+        "url": "https://nkd89.tistory.com/1055",
+        "publishedDate": "2006-05-23"
+      },
+      {
+        "label": "강릉대 축제 · 이보람과 김연지 사진 글",
+        "url": "https://nkd89.tistory.com/1054",
+        "publishedDate": "2006-05-24"
+      },
+      {
+        "label": "창원전문대 축제 · 직접 촬영한 사진 게시 기록",
+        "url": "https://cafe.naver.com/syntax/2012",
+        "publishedDate": "2006-05-25"
+      },
+      {
+        "label": "창원전문대 축제 관람 후기",
+        "url": "https://cafe.naver.com/metalin/1442",
+        "publishedDate": "2006-05-26"
       }
     ],
     "status": "documented",
@@ -85921,7 +85994,7 @@
       "인터뷰",
       "대학 축제"
     ],
-    "note": "멤버들은 방송 데뷔 전부터 대학 축제 섭외를 받았다고 밝혔다. 5월 Y-STAR는 25개 학교의 공연 계획을, 9월 세계일보는 15곳의 가을 축제 초청 소식을 전했다. 두 수치는 당시 섭외 현황으로 실제 공연 횟수와는 차이가 있을 수 있다.\n4월 14일 OSEN은 씨야가 봄 축제 일정을 잡은 학교로 혜천대, 선문대, 광운대, 울산대, 경남대 등을 소개했다. 선문대와 광운대의 개별 공연일은 기사에 명시되지 않았다."
+    "note": "멤버들은 방송 데뷔 전부터 대학 축제 섭외를 받았다고 밝혔다. 5월 Y-STAR는 25개 학교의 공연 계획을, 9월 세계일보는 15곳의 가을 축제 초청 소식을 전했다. 두 수치는 당시 섭외 현황으로 실제 공연 횟수와는 차이가 있을 수 있다.\n4월 14일 OSEN은 씨야가 봄 축제 일정을 잡은 학교로 혜천대, 선문대, 광운대, 울산대, 경남대 등을 소개했다. 선문대와 광운대의 개별 공연일은 기사에 명시되지 않았다.\n5월에 올라온 선린대 대동제 관람기와 강릉대·창원전문대 축제 사진 글에도 씨야가 등장한다. 이 세 학교의 공연일은 확인되지 않았다."
   },
   {
     "id": "20060519-mobile-starblog",
@@ -87629,12 +87702,12 @@
   },
   {
     "id": "20060912-kyungnam-hanma-notice",
-    "date": "2006-09-12",
-    "dateBasis": "article-published",
+    "date": "2006-09-13",
+    "dateBasis": "event",
     "dateStatus": "confirmed",
     "addedAt": "2026-12-25",
     "updatedAt": "2026-12-25",
-    "type": "news",
+    "type": "event",
     "members": [
       "남규리",
       "김연지",
@@ -87645,9 +87718,9 @@
     "thumbnail": "",
     "status": "documented",
     "calendar": {
-      "enabled": false
+      "enabled": true
     },
-    "title": "씨야 · 경남대 개교 60주년 한마콘서트 출연 예고",
+    "title": "씨야 · 경남대 개교 60주년 한마콘서트",
     "program": "경남대 60 한마콘서트",
     "source": {
       "label": "한겨레 · 경남대 한마콘서트 초청 가수와 행사 안내",
@@ -87659,16 +87732,22 @@
         "label": "동아일보 · 창원 지역 행사 일정과 출연진",
         "url": "https://n.news.naver.com/mnews/article/020/0000366991",
         "publishedDate": "2006-09-13"
+      },
+      {
+        "label": "경남대 60주년 한마콘서트 · VIP석 관람 후기",
+        "url": "https://cafe.naver.com/namkyulee/6801",
+        "publishedDate": "2006-09-20"
       }
     ],
     "tags": [
       "2006",
       "경남대",
       "한마콘서트",
-      "창원",
-      "출연 예고"
+      "창원"
     ],
-    "note": "경남대가 개교 60주년을 맞아 지역 주민을 초청한 한마콘서트에 씨야가 SG워너비, 테이 등과 함께 출연진으로 소개됐다. 공연은 9월 13일 오후 7시 30분 창원실내체육관에서 열릴 예정이었다. 5월 17일 교내 한마대동제와는 별개의 행사다."
+    "note": "경남대 개교 60주년을 맞아 창원실내체육관에서 열린 한마콘서트에 씨야가 출연했다. 9월 20일 관람 글에는 VIP석에서 남규리를 직접 봤다는 내용이 남아 있다. 5월 17일 교내 한마대동제와 별개의 공연이다.",
+    "eventState": "completed",
+    "venue": "창원실내체육관"
   },
   {
     "id": "20061009-kbs-fm-parade-notice",
@@ -90049,5 +90128,683 @@
       "MC몽"
     ],
     "note": "씨야가 첫 무대를 열고 남규리가 MC몽과 함께 진행했다. 11월 18일 에버랜드에서 녹음한 특집은 11월 25일 SBS 파워FM에서 방송됐다."
+  },
+  {
+    "id": "20060502-seeya-goodneighbors",
+    "date": "2006-05-02",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 굿네이버스 자선바자회 사인 CD 기증 소식",
+    "program": "굿네이버스 자선바자회",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠칸 · 연예인 소장품 자선 경매 참여 내역",
+      "url": "https://m.entertain.naver.com/home/article/144/0000014949",
+      "publishedDate": "2006-05-02"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "calendar": false,
+    "tags": [
+      "2006",
+      "굿네이버스",
+      "기부"
+    ],
+    "note": "결식아동과 소년소녀가장을 돕기 위한 롯데백화점 자선바자회에 씨야가 사인 CD를 내놓는다고 스포츠칸이 전했다. 날짜는 기사 게시일이다."
+  },
+  {
+    "id": "20060516-seeya-campus-may",
+    "date": "2006-05-16",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 학교 축제 초청 무대 · 임정희와 같은 날 출연",
+    "program": "학교 축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "공연 당일 · 씨야와 임정희 관람 후기",
+      "url": "https://cafe.naver.com/namkyulee/304",
+      "publishedDate": "2006-05-16"
+    },
+    "additionalSources": [
+      {
+        "label": "같은 날 다른 게시판에 남은 축제 후기",
+        "url": "https://cafe.naver.com/satomi/18516",
+        "publishedDate": "2006-05-16"
+      }
+    ],
+    "status": "documented",
+    "venue": "",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "학교 축제",
+      "임정희"
+    ],
+    "note": "5월 16일 당일 관람 글에 씨야와 임정희가 학교 축제에 초청된 사실과 남규리를 직접 본 이야기가 남아 있다. 학교명은 확인되지 않았다."
+  },
+  {
+    "id": "20060617-seeya-minwoo",
+    "date": "2006-06-17",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 민우회 콘서트 초청 무대",
+    "program": "민우회 콘서트",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "관람객 사진 기록 · 6월 17일 민우회 콘서트",
+      "url": "https://m.blog.naver.com/femiwo/70006089056",
+      "publishedDate": "2006-07-12"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "민우회",
+      "SG워너비"
+    ],
+    "note": "공연 사진을 기록한 글에 씨야의 무대와 SG워너비와 함께 노래한 장면이 소개돼 있다. 날짜는 사진 글 제목에 명시된 공연일이다."
+  },
+  {
+    "id": "20060701-seeya-sg-seoul-day1",
+    "date": "2006-07-01",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 서울 첫날 게스트",
+    "program": "SG워너비 3집 전국투어 · 서울 첫날",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑하기 때문에"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "조이뉴스24 · 7월 1일 합동 무대 현장",
+      "url": "https://m.entertain.naver.com/home/article/111/0000037878",
+      "publishedDate": "2006-07-02"
+    },
+    "additionalSources": [
+      {
+        "label": "관람 후기 · 서울 공연과 게스트 무대",
+        "url": "https://m.blog.naver.com/38579/120026207170",
+        "publishedDate": "2006-07-02"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 올림픽공원 올림픽홀",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "서울"
+    ],
+    "note": "씨야가 SG워너비의 채동하·김진호와 「사랑하기 때문에」를 함께 불렀다. 조이뉴스24는 김연지와 김진호가 서로 마주 보며 노래한 장면을 전했다."
+  },
+  {
+    "id": "20060702-seeya-sg-seoul-day2",
+    "date": "2006-07-02",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 서울 둘째 날 게스트",
+    "program": "SG워너비 3집 전국투어 · 서울 둘째 날",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "7월 2일 공연 관람기 · 씨야 라이브",
+      "url": "https://cafe.naver.com/sgwanabe/4341",
+      "publishedDate": "2006-07-02"
+    },
+    "additionalSources": [
+      {
+        "label": "서울 올림픽홀 7월 1~2일 공연 보도",
+        "url": "https://m.entertain.naver.com/home/article/076/0000035528",
+        "publishedDate": "2006-07-02"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 올림픽공원 올림픽홀",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "서울"
+    ],
+    "note": "서울 공연 둘째 날에도 씨야가 게스트로 무대에 섰다. 7월 2일자 관람기에 씨야의 라이브를 들은 소감이 남아 있다."
+  },
+  {
+    "id": "20060708-seeya-sg-bucheon",
+    "date": "2006-07-08",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 부천 게스트",
+    "program": "SG워너비 3집 전국투어 · 부천",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "전날 공연 관람 후기 · 씨야와 남규리 언급",
+      "url": "https://cafe.naver.com/gamewinds/317140",
+      "publishedDate": "2006-07-09"
+    },
+    "additionalSources": [
+      {
+        "label": "이영표 팬미팅 관람기 · 당일 저녁 부천 공연 언급",
+        "url": "https://m.blog.naver.com/ciytmt/40026203237",
+        "publishedDate": "2006-07-09"
+      }
+    ],
+    "status": "documented",
+    "venue": "경기 부천",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "부천"
+    ],
+    "note": "7월 8일 부천 공연 일정과 다음 날 올라온 관람 후기를 대조했다. 후기에는 씨야와 엠투엠, 박혜경이 게스트로 소개됐다."
+  },
+  {
+    "id": "20060715-seeya-sg-daegu",
+    "date": "2006-07-15",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 대구 게스트",
+    "program": "SG워너비 3집 전국투어 · 대구",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "관람 기록 · 7월 15일 호텔인터불고 공연",
+      "url": "https://m.blog.naver.com/1frshsm1/120026922133",
+      "publishedDate": "2006-07-23"
+    },
+    "additionalSources": [
+      {
+        "label": "공연 당일 후기 · 씨야와 엠투엠",
+        "url": "https://cafe.naver.com/sgwanabe/4584",
+        "publishedDate": "2006-07-15"
+      }
+    ],
+    "status": "documented",
+    "venue": "대구 호텔인터불고",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "대구"
+    ],
+    "note": "대구 호텔인터불고에서 열린 SG워너비 공연에 씨야와 엠투엠이 게스트로 출연했다."
+  },
+  {
+    "id": "20060722-seeya-sg-cheonan",
+    "date": "2006-07-22",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 천안 게스트",
+    "program": "SG워너비 3집 전국투어 · 천안",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "천안 공연 다음 날 · 현장과 리허설 후기",
+      "url": "https://cafe.naver.com/astron/6259",
+      "publishedDate": "2006-07-23"
+    },
+    "additionalSources": [
+      {
+        "label": "천안 공연 관람 후기를 소개한 글",
+        "url": "https://m.blog.naver.com/dan12089/60026666172",
+        "publishedDate": "2006-07-24"
+      }
+    ],
+    "status": "documented",
+    "venue": "충남 천안",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "천안"
+    ],
+    "note": "공연 다음 날 올라온 천안 공연 관람기에 리허설과 씨야의 게스트 참여가 함께 언급됐다."
+  },
+  {
+    "id": "20060729-seeya-sg-jeju",
+    "date": "2006-07-29",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 제주 게스트",
+    "program": "SG워너비 3집 전국투어 · 제주",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "미친 사랑의 노래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "제주 공연 기사 보관본 · 장소와 공연 시각, 선곡",
+      "url": "https://cafe.naver.com/sgwanabe/4759",
+      "publishedDate": "2006-07-30"
+    },
+    "additionalSources": [
+      {
+        "label": "제주 관객이 공연 당일 남긴 후기",
+        "url": "https://cafe.naver.com/decodiary/283305",
+        "publishedDate": "2006-07-29"
+      },
+      {
+        "label": "제주 공연 다음 날 공유된 현장 보도",
+        "url": "https://cafe.naver.com/namkyulee/2235",
+        "publishedDate": "2006-07-30"
+      }
+    ],
+    "status": "documented",
+    "venue": "제주 한라체육관",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "제주"
+    ],
+    "note": "오후 4시와 7시 30분 두 차례 열린 제주 공연에서 씨야가 「미친 사랑의 노래」를 안무와 함께 선보였다."
+  },
+  {
+    "id": "20060812-seeya-sg-wonju",
+    "date": "2006-08-12",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 원주 게스트",
+    "program": "SG워너비 3집 전국투어 · 원주",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SG워너비 원주 공연 관람 후기",
+      "url": "https://m.blog.naver.com/novassun/120028113728",
+      "publishedDate": "2006-08-25"
+    },
+    "additionalSources": [
+      {
+        "label": "같은 관람객의 씨야 게스트 무대 사진 글",
+        "url": "https://m.blog.naver.com/novassun/120028112280",
+        "publishedDate": "2006-08-25"
+      },
+      {
+        "label": "스타뉴스 · 8월 12일 원주 공연 일정과 장소",
+        "url": "https://m.entertain.naver.com/home/article/108/0000038736",
+        "publishedDate": "2006-07-26"
+      },
+      {
+        "label": "당시 공유된 씨야 게스트 출연 예정표",
+        "url": "https://cafe.naver.com/namkyulee/3501",
+        "publishedDate": "2006-08-11"
+      }
+    ],
+    "status": "documented",
+    "venue": "원주 치악체육관",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "원주"
+    ],
+    "note": "원주 공연에 씨야가 게스트로 출연했다. 당시 투어 일정과 현장 관람객이 남긴 공연 후기 및 씨야 사진 글을 대조했다."
+  },
+  {
+    "id": "20060920-seeya-hoseo",
+    "date": "2006-09-20",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 호서대학교 축제",
+    "program": "호서대학교 축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "호서대 축제 관람 후기 · 씨야와 배치기",
+      "url": "https://cafe.naver.com/bikecargogo/59589",
+      "publishedDate": "2006-09-21"
+    },
+    "additionalSources": [
+      {
+        "label": "학생의 축제 일기 · 전날 공연 현장",
+        "url": "https://m.blog.naver.com/comgoon/30008958877",
+        "publishedDate": "2006-09-21"
+      },
+      {
+        "label": "이보람 팬카페 · 9월 20일 호서대 안내",
+        "url": "https://cafe.naver.com/boramforever/263",
+        "publishedDate": "2006-09-10"
+      }
+    ],
+    "status": "documented",
+    "venue": "호서대학교",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "대학 축제",
+      "호서대"
+    ],
+    "note": "호서대 축제에 씨야와 배치기가 초대됐다. 공연 다음 날인 9월 21일 관람 후기 두 편이 올라왔다."
+  },
+  {
+    "id": "20060921-seeya-yeoju",
+    "date": "2006-09-21",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 여주대 용마축제",
+    "program": "여주대 용마축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "용마축제 당일 관람 후기",
+      "url": "https://cafe.naver.com/incheol333/2339",
+      "publishedDate": "2006-09-21"
+    },
+    "additionalSources": [
+      {
+        "label": "여주대 씨야 무대 당일 감상",
+        "url": "https://cafe.naver.com/namkyulee/6908",
+        "publishedDate": "2006-09-21"
+      },
+      {
+        "label": "여주대 축제 출연 안내",
+        "url": "https://m.blog.naver.com/wakdagu/150008887704",
+        "publishedDate": "2006-09-19"
+      }
+    ],
+    "status": "documented",
+    "venue": "경기 여주대학",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "대학 축제",
+      "여주대"
+    ],
+    "note": "여주대 용마축제에 씨야가 출연했다. 공연 전 안내와 당일 남규리를 직접 본 관람객의 글을 대조했다."
+  },
+  {
+    "id": "20060930-seeya-seonunsa",
+    "date": "2006-09-30",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 고창 선운사 제3회 산사음악회",
+    "program": "제3회 선운사 산사음악회",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 고창 선운사 제3회 산사음악회 현장",
+      "url": "https://n.news.naver.com/mnews/article/001/0001425835?sid=102",
+      "publishedDate": "2006-09-30"
+    },
+    "additionalSources": [
+      {
+        "label": "고창 관람 후기 · 전날 씨야와 SG워너비 등 출연",
+        "url": "https://cafe.naver.com/muggle/123440",
+        "publishedDate": "2006-10-01"
+      },
+      {
+        "label": "9월 30일 선운사 산사음악회 출연 안내",
+        "url": "https://cafe.naver.com/dbswp6363/117",
+        "publishedDate": "2006-09-24"
+      }
+    ],
+    "status": "documented",
+    "venue": "전북 고창 선운사",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "고창",
+      "선운사",
+      "산사음악회"
+    ],
+    "note": "선운사 앞마당 특설무대에서 열린 산사음악회에 씨야가 참여했다. 공연 당일 연합뉴스 보도와 출연진 안내, 다음 날 고창 관람 후기를 대조했다."
+  },
+  {
+    "id": "20061014-seeya-bexco-cj",
+    "date": "2006-10-14",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 부산 벡스코 CJ 페스티벌",
+    "program": "CJ 페스티벌",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "당일 밤 관람기 · 벡스코와 출연진",
+      "url": "https://m.blog.naver.com/haka2356/110009716825",
+      "publishedDate": "2006-10-14"
+    },
+    "additionalSources": [
+      {
+        "label": "씨야 팬의 토요일 공연 관람기",
+        "url": "https://m.blog.naver.com/qkrdbs110/110009771652",
+        "publishedDate": "2006-10-16"
+      }
+    ],
+    "status": "documented",
+    "venue": "부산 벡스코",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "부산",
+      "벡스코",
+      "CJ 페스티벌"
+    ],
+    "note": "씨야가 부산 벡스코에서 열린 CJ 페스티벌 무대에 섰다. 당일 밤과 이틀 뒤에 올라온 두 관람 기록에서 씨야와 슈퍼주니어 출연을 확인했다."
+  },
+  {
+    "id": "20061031-seeya-entertainment-awards",
+    "date": "2006-10-31",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 제13회 대한민국 연예예술상 그룹가수상 수상",
+    "program": "제13회 대한민국 연예예술상",
+    "type": "milestone",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 씨야 수상과 축하 무대",
+      "url": "https://m.entertain.naver.com/home/article/108/0000047573",
+      "publishedDate": "2006-10-31"
+    },
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 슈퍼주니어와 씨야의 그룹가수상 수상 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000221287",
+        "publishedDate": "2006-10-31"
+      },
+      {
+        "label": "스타뉴스 · 남규리 축하 무대 사진",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2006/10/31/2006103120571852436?type=1&outlink=1",
+        "publishedDate": "2006-10-31"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 어린이대공원 돔아트홀",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "주요 기록",
+      "수상",
+      "그룹가수상",
+      "연예예술상"
+    ],
+    "note": "씨야가 여자 그룹가수상을 받고 축하 무대를 선보였다. 남자 그룹가수상은 슈퍼주니어가 받았다."
+  },
+  {
+    "id": "20061210-seeya-sedaily",
+    "date": "2006-12-10",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 제9회 기업인을 위한 송년음악회",
+    "program": "제9회 기업인을 위한 송년음악회",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "서울경제 · 주최 측 공연 결과 보도",
+      "url": "https://m.entertain.naver.com/home/article/011/0000161281",
+      "publishedDate": "2006-12-10"
+    },
+    "additionalSources": [
+      {
+        "label": "서울경제 · 음악회 일시와 출연자 안내",
+        "url": "https://m.entertain.naver.com/home/article/011/0000159697",
+        "publishedDate": "2006-11-28"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 여의도 KBS홀",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "서울경제",
+      "송년음악회",
+      "KBS홀"
+    ],
+    "note": "서울경제신문이 주최한 송년음악회에 씨야가 출연했다. 서울아트오케스트라와 인순이, 김선경, 정세훈 등도 무대에 올랐다."
   }
 ]
