@@ -28230,5 +28230,590 @@
         ]
       }
     ]
+  },
+  {
+    "id": "archive-2007-followup-radio-campuses-20261225",
+    "checkedAt": "2026-12-25",
+    "additions": [
+      {
+        "id": "20070521-seeya-heart-concert",
+        "date": "2007-05-21",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · M 슈퍼콘서트 「아름다운 동행」",
+        "program": "M 슈퍼콘서트 아름다운 동행",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠서울 · 공연 현장과 출연진 (기사 보관본)",
+          "url": "https://cafe.naver.com/gkswldn58z/38401",
+          "publishedDate": "2007-05-22"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴시스 · 하트하트재단 공연 안내",
+            "url": "https://n.news.naver.com/mnews/article/003/0000419206?sid=102",
+            "publishedDate": "2007-05-17"
+          }
+        ],
+        "status": "documented",
+        "venue": "서울 장충체육관",
+        "eventState": "completed",
+        "tags": [
+          "2007",
+          "자선 공연",
+          "장충체육관"
+        ],
+        "note": "하트하트재단이 장애 아동의 재능 개발을 지원하기 위해 마련한 무대에 씨야가 출연했다. 손호영과 채연이 진행했다."
+      },
+      {
+        "id": "20070526-seeya-yangcheon",
+        "date": "2007-05-26",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 양천구민의 날 기념 열린음악회",
+        "program": "양천구민의 날 기념 열린음악회",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "양천공원 · 공연 다음 날 남긴 관람 일기",
+          "url": "https://cafe.naver.com/allyenglish/26",
+          "publishedDate": "2007-05-27"
+        },
+        "additionalSources": [
+          {
+            "label": "머니투데이 · 양천구민의 날 특집 안내",
+            "url": "https://www.mt.co.kr/article/2007052014501489544",
+            "publishedDate": "2007-05-20"
+          }
+        ],
+        "status": "documented",
+        "venue": "서울 양천공원",
+        "eventState": "completed",
+        "tags": [
+          "2007",
+          "양천구",
+          "지역 행사",
+          "KMTV"
+        ],
+        "note": "양천구민의 날을 기념해 양천공원에서 열린 음악회에 씨야가 출연했다. 날짜는 현장 관람 후기로 확인한 공연일이다."
+      },
+      {
+        "id": "20070828-seeya-hongcheon-military",
+        "date": "2007-08-28",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 국군방송 위문열차 · 홍천 11사단",
+        "program": "국군방송 위문열차",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "강원도민일보 · 11사단 특집공연 현장과 출연진",
+          "url": "https://www.kado.net/news/articleView.html?idxno=329117",
+          "publishedDate": "2007-08-30"
+        },
+        "additionalSources": [
+          {
+            "label": "강원일보 · 홍천종합운동장 공연 안내",
+            "url": "https://n.news.naver.com/mnews/article/087/0000133267?sid=102",
+            "publishedDate": "2007-08-28"
+          }
+        ],
+        "status": "documented",
+        "venue": "홍천종합운동장",
+        "eventState": "completed",
+        "tags": [
+          "2007",
+          "홍천",
+          "위문열차",
+          "11사단"
+        ],
+        "note": "육군 제11기계화보병사단 창설 57주년 기념 공연에 씨야와 양파, 타이푼 등이 출연했다. 장병과 홍천 군민이 함께 관람했다."
+      },
+      {
+        "id": "20070919-seeya-campus-september",
+        "date": "2007-09-19",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 대학 축제 초청 무대",
+        "program": "대학 축제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "연예 갤러리 · 공연 다음 날 올라온 현장 사진과 후기",
+          "url": "https://gall.dcinside.com/board/view/?id=entertainment&no=993519",
+          "publishedDate": "2007-09-20"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "venue": "",
+        "eventState": "completed",
+        "tags": [
+          "2007",
+          "대학 축제"
+        ],
+        "note": "9월 20일에 올라온 재학생의 사진 후기에 따르면 전날 LPG에 이어 씨야가 무대에 올랐다. 학교명은 확인되지 않았다."
+      },
+      {
+        "id": "20071031-seeya-workers-art",
+        "date": "2007-10-31",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 제28회 근로자문화예술대상 시상식 축하공연",
+        "program": "제28회 근로자문화예술대상 시상식",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "노동부 · 시상식 일시와 축하공연 안내",
+          "url": "https://n.news.naver.com/mnews/article/178/0000000638?sid=123",
+          "publishedDate": "2007-10-30"
+        },
+        "additionalSources": [
+          {
+            "label": "수상자 가족 · 시상식과 씨야 공연 사진",
+            "url": "https://m.blog.naver.com/naeda28/130023995650",
+            "publishedDate": "2007-11-01"
+          }
+        ],
+        "status": "documented",
+        "venue": "서울 여의도 KBS홀",
+        "eventState": "completed",
+        "tags": [
+          "2007",
+          "근로자문화예술제",
+          "축하공연",
+          "KBS홀"
+        ],
+        "note": "씨야가 제28회 근로자문화예술제 종합시상식 축하 무대에 섰다. 수상자 가족이 다음 날 올린 현장 사진과 노동부 발표에서 공연일을 확인했다."
+      },
+      {
+        "id": "20071118-seeya-everland-radio",
+        "date": "2007-11-18",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · MC몽의 동고동락 수험생 특집 공개방송",
+        "program": "SBS 파워FM MC몽의 동고동락",
+        "type": "radio",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "관람 후기 · 씨야 첫 무대와 남규리의 진행",
+          "url": "https://cafe.naver.com/younhalove/119429",
+          "publishedDate": "2007-11-18"
+        },
+        "additionalSources": [
+          {
+            "label": "서울신문 · 수험생 특집 공개방송 일정",
+            "url": "https://n.news.naver.com/mnews/article/081/0000157231?sid=103",
+            "publishedDate": "2007-11-15"
+          },
+          {
+            "label": "방송 안내 · 18일 공개녹음과 25일 편성",
+            "url": "https://cafe.naver.com/younhastory/10075",
+            "publishedDate": "2007-11-22"
+          },
+          {
+            "label": "청취 후기 · 25일 방송과 남규리의 진행",
+            "url": "https://cafe.naver.com/namkyulee/58974",
+            "publishedDate": "2007-11-26"
+          }
+        ],
+        "status": "documented",
+        "venue": "용인 에버랜드 그랜드 스테이지",
+        "eventState": "completed",
+        "tags": [
+          "2007",
+          "공개방송",
+          "에버랜드",
+          "남규리",
+          "MC몽"
+        ],
+        "note": "씨야가 첫 무대를 열고 남규리가 MC몽과 함께 진행했다. 11월 18일 에버랜드에서 녹음한 특집은 11월 25일 SBS 파워FM에서 방송됐다."
+      }
+    ],
+    "updates": [
+      {
+        "id": "20070527-gyuri-ready",
+        "sources": [
+          {
+            "label": "뉴스엔 · 5월 27일 방송 내용 (기사 보관본)",
+            "url": "https://m.blog.naver.com/lhj10b52/40038130368",
+            "publishedDate": "2007-05-29"
+          },
+          {
+            "label": "방송 다음 날 올라온 남규리 출연 기사 보관본",
+            "url": "https://cafe.naver.com/namkyulee/20935",
+            "publishedDate": "2007-05-28"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5166",
+          "expected": {
+            "date": "2007-05-27",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "남규리 · 해피선데이 · 준비됐어요",
+            "program": "해피선데이 · 준비됐어요",
+            "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "program": "KBS2 해피선데이 · 준비됐어요",
+            "note": "남규리가 KBS2 「해피선데이」의 코너 「준비됐어요」에 게스트로 출연해 한자 퀴즈에 참여했다."
+          }
+        }
+      },
+      {
+        "id": "20070530-seeya-campus-shoes",
+        "sources": [
+          {
+            "label": "부산 지역 게시판 · 29일 김장훈, 30일 씨야 출연 일정",
+            "url": "https://cafe.naver.com/freelinebusan/1192",
+            "publishedDate": "2007-05-29"
+          },
+          {
+            "label": "경성대 재학생 · 축제 일정과 초청 가수",
+            "url": "https://cafe.naver.com/jsmusic/52489",
+            "publishedDate": "2007-05-28"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=NBC84d4hCew",
+          "expected": {
+            "date": "2007-05-30",
+            "dateBasis": "event",
+            "dateStatus": "tentative",
+            "title": "씨야 · 경대 축제",
+            "program": "경대 축제",
+            "calendar": {
+              "enabled": false
+            },
+            "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "title": "씨야 · 경성대학교 축제",
+            "program": "경성대학교 축제",
+            "venue": "부산 경성대학교",
+            "calendar": {
+              "enabled": true
+            },
+            "note": "경성대 축제에서 「구두」를 불렀다. 보관 영상의 날짜와 축제 전날 올라온 부산 지역의 출연 일정이 일치한다."
+          }
+        }
+      },
+      {
+        "id": "20070615-seeya-starwatch",
+        "sources": [
+          {
+            "label": "씨야 스타워치 · 당시 Mnet 다시보기 주소가 남은 게시물",
+            "url": "https://cafe.naver.com/namkyulee/24068",
+            "publishedDate": "2007-07-01"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5166",
+          "expected": {
+            "date": "2007-06-15",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "씨야 · Mnet STAR WATCH 24",
+            "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다."
+          },
+          "values": {
+            "note": "7월 1일 팬 게시물에 씨야 편의 Mnet 다시보기 주소가 남아 있다. 6월 15일은 보관자료에 적힌 날짜로 초방 일자는 미확인이다."
+          }
+        }
+      },
+      {
+        "id": "20070705-seeya-mtv-live-wow",
+        "sources": [
+          {
+            "label": "MTV 라이브 와우 · 결혼할까요 무대 공유 기록",
+            "url": "https://cafe.naver.com/namkyulee/39816",
+            "publishedDate": "2007-08-16"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=FIrW1lnxvPk",
+          "expected": {
+            "date": "2007-07-05",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "씨야 · MTV Live Wow",
+            "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다."
+          },
+          "values": {
+            "note": "씨야의 「결혼할까요」 무대가 8월에 라이브 와우 영상으로 공유됐다. 보관 영상의 7월 5일 표기가 실제 방송일인지는 확인되지 않았다."
+          }
+        }
+      },
+      {
+        "id": "20070808-seeya-radio-kiss",
+        "sources": [
+          {
+            "label": "방송 당일 청취 후기 · 라이브 두 곡과 출연진",
+            "url": "https://cafe.naver.com/namkyulee/35299",
+            "publishedDate": "2007-08-08"
+          },
+          {
+            "label": "다음 날 청취 후기 · 이보람과 은혁",
+            "url": "https://cafe.naver.com/decodiary/1082396",
+            "publishedDate": "2007-08-09"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=bZkNO1b8v3Q",
+          "expected": {
+            "date": "2007-08-08",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "씨야 · 슈퍼주니어의 키스 더 라디오",
+            "program": "슈퍼주니어의 키스 더 라디오",
+            "songs": [],
+            "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "program": "KBS 쿨FM 슈퍼주니어의 키스 더 라디오",
+            "songs": [
+              "사랑의 인사",
+              "결혼할까요"
+            ],
+            "note": "씨야가 「사랑의 인사」와 「결혼할까요」를 라이브로 불렀다. 당일 밤과 다음 날 올라온 청취 후기에 이보람과 은혁이 나눈 이야기도 등장한다."
+          }
+        }
+      },
+      {
+        "id": "v482-event-007",
+        "sources": [
+          {
+            "label": "관람 후기 · 9월 5일 공연장과 출연 순서",
+            "url": "https://cafe.naver.com/mixmasterr/62955",
+            "publishedDate": "2007-09-06"
+          },
+          {
+            "label": "창원 관람 후기 · 만남의 광장 출연진",
+            "url": "https://cafe.naver.com/freelineskate/26486",
+            "publishedDate": "2007-09-06"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.newswire.co.kr/newsRead.php?no=279354",
+          "expected": {
+            "date": "2007-09-05",
+            "dateBasis": "schedule",
+            "dateStatus": "tentative",
+            "title": "씨야 · 제6회 전국평생학습축제 개막 축하무대",
+            "note": "창원시가 개막 행사에 초청한 가수로 씨야, FT아일랜드, 박현빈을 소개했다. 시 보도자료가 당일 개막 시각보다 앞서 게시돼 실제 출연 여부는 확인이 더 필요하다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "dateBasis": "event",
+            "eventState": "completed",
+            "note": "창원종합운동장 만남의 광장에서 열린 개막 축하무대에서 씨야는 박현빈에 이어 두 번째로 공연했다. 다음 순서는 FT아일랜드였다."
+          }
+        }
+      },
+      {
+        "id": "20070927-seeya-radio-cultwo",
+        "sources": [
+          {
+            "label": "방송 중 시청 기록 · SBS 고릴라 출연",
+            "url": "https://cafe.naver.com/namkyulee/49886",
+            "publishedDate": "2007-09-27"
+          },
+          {
+            "label": "방송 다음 날 공유된 SBS 다시보기 안내",
+            "url": "https://cafe.naver.com/namkyulee/50128",
+            "publishedDate": "2007-09-28"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=X06Y1wA7DwQ",
+          "expected": {
+            "date": "2007-09-27",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "씨야 · 두시탈출 컬투쇼",
+            "note": "9월 27일 씨야 갤러리에 올라온 청취 후기의 검색 결과에 씨야의 게스트 출연과 3부 시작 장면이 언급된다. 게시물 원문과 방송사 회차 정보를 대조하지 못해 날짜는 잠정이다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "note": "씨야가 SBS 파워FM 「두시탈출 컬투쇼」에 게스트로 출연했다. 당일 고릴라 시청 글과 방송 직후 올라온 3부 청취 후기로 확인했다."
+          }
+        }
+      },
+      {
+        "id": "20071027-seeya-life-concert",
+        "sources": [
+          {
+            "label": "평화방송 생명콘서트 방영을 언급한 당시 게시물",
+            "url": "https://cafe.naver.com/namkyulee/54714",
+            "publishedDate": "2007-10-28"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=RsyMx2zKqgk",
+          "expected": {
+            "date": "2007-10-27",
+            "dateBasis": "event",
+            "dateStatus": "tentative",
+            "title": "씨야 · 생명콘서트",
+            "program": "생명콘서트",
+            "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다."
+          },
+          "values": {
+            "dateBasis": "broadcast",
+            "title": "씨야 · 평화방송 생명콘서트 방송 영상",
+            "program": "평화방송 생명콘서트",
+            "note": "실제 공연은 10월 20일 서울 동성고등학교에서 열렸다. 10월 28일 평화방송 방영을 언급한 글이 있으나, 보관 영상의 27일이 정확한 방송일인지는 확인되지 않았다."
+          }
+        }
+      },
+      {
+        "id": "v487-history-014",
+        "sources": [
+          {
+            "label": "교향악단 팝스콘서트 · 칵테일 사랑 게시 기록",
+            "url": "https://cafe.naver.com/namkyulee/55568",
+            "publishedDate": "2007-11-05"
+          },
+          {
+            "label": "씨야 · 교향악단 팝스콘서트 게시 기록",
+            "url": "https://cafe.naver.com/namkyulee/56413",
+            "publishedDate": "2007-11-09"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=2SdINvR33nU",
+          "expected": {
+            "date": "2007-10-29",
+            "dateBasis": "event",
+            "dateStatus": "tentative",
+            "title": "씨야 · 팝 콘서트 — 칵테일 사랑·사랑의 인사",
+            "songs": [],
+            "note": "팝 콘서트 무대 보관 영상입니다. 정식 행사명과 공연 날짜는 잠정입니다."
+          },
+          "values": {
+            "songs": [
+              "칵테일 사랑",
+              "사랑의 인사"
+            ],
+            "note": "11월 초에 「교향악단 팝스콘서트」라는 제목으로 「칵테일 사랑」 무대가 공유됐다. 교향악단의 정식 명칭과 공연일은 미확인이다."
+          }
+        }
+      },
+      {
+        "id": "20071129-gyuri-romance2",
+        "sources": [
+          {
+            "label": "11월 29일 남규리 편 · 당일 회차 게시 기록",
+            "url": "https://cafe.naver.com/namkyulee/59336",
+            "publishedDate": "2007-11-29"
+          },
+          {
+            "label": "방송 후 남규리 편 시청자 글",
+            "url": "https://cafe.naver.com/namkyulee/59599",
+            "publishedDate": "2007-12-02"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5166",
+          "expected": {
+            "date": "2007-11-29",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "남규리 · 그녀의 로맨스 · 하편",
+            "program": "그녀의 로맨스 · 하편",
+            "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "program": "MBC드라마넷 그녀의 로맨스 · 하편",
+            "note": "11월 22일에 이어 남규리 편 하편이 방송됐다. 팬 보관목록의 방송일과 11월 29일 당일 회차를 네 부분으로 나눠 소개한 글의 날짜가 일치한다."
+          }
+        }
+      },
+      {
+        "id": "v487-history-017",
+        "sources": [
+          {
+            "label": "텐시러브 카페 · 12월 13일 위문열차 공연 일시와 장소, 출연진",
+            "url": "https://cafe.naver.com/tensilove00/6676",
+            "publishedDate": "2007-12-10"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=M8rRdR88B7U",
+          "expected": {
+            "date": "2007-12-13",
+            "dateBasis": "event",
+            "dateStatus": "tentative",
+            "title": "씨야 · 위문열차 — 52사단",
+            "note": "날짜는 잠정이며 실제 행사일과 방송일의 구분은 미상입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "eventState": "completed",
+            "venue": "경기 광명시 육군 제52사단",
+            "note": "광명시 육군 제52사단에서 열린 국군방송 「위문열차」에 씨야가 출연했다. 12월 13일은 함께 출연한 텐시러브 측의 공연 공지와 보관 영상을 대조한 현장 공연일이다."
+          }
+        }
+      }
+    ]
   }
 ]
