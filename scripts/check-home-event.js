@@ -2,14 +2,14 @@
 const assert=require('node:assert/strict');
 const {EVENT,STORAGE_KEY,active,koreaDay,suppressed,render}=require('../src/renewal/home-event');
 const {initHomeEvent}=require('../src/renewal/home-event-client');
-assert(!active(new Date('2026-12-06T14:59:59Z')));
-assert(active(new Date('2026-12-06T15:00:00Z')));
-assert(active(new Date('2026-12-21T14:59:59.999Z')));
-assert(!active(new Date('2026-12-21T15:00:00Z')));
+assert(!active(new Date('2026-12-23T14:59:59Z')));
+assert(active(new Date('2026-12-23T15:00:00Z')));
+assert(active(new Date('2027-01-10T14:59:59.999Z')));
+assert(!active(new Date('2027-01-10T15:00:00Z')));
 assert(!active(new Date('invalid')));
-assert.equal(koreaDay(new Date('2026-12-11T15:00:00Z')),'2026-12-12');
-assert(!suppressed('2026-12-11',new Date('2026-12-11T15:00:00Z')));
-function setup({saved=null,blocked=false,present=true,date='2026-12-11T12:00:00+09:00'}={}){
+assert.equal(koreaDay(new Date('2026-12-25T15:00:00Z')),'2026-12-26');
+assert(!suppressed('2026-12-25',new Date('2026-12-25T15:00:00Z')));
+function setup({saved=null,blocked=false,present=true,date='2026-12-25T12:00:00+09:00'}={}){
  const node=()=>({events:{},addEventListener(k,fn){this.events[k]=fn;}});
  let current=new Date(date),value=saved;
  const buttons=['today','never','close'].map(mode=>({...node(),dataset:{eventDismiss:mode}}));
@@ -21,15 +21,20 @@ function setup({saved=null,blocked=false,present=true,date='2026-12-11T12:00:00+
 }
 for(const mode of ['today','never','close']){
  const s=setup();assert(s.dialog.open);s.click(mode);assert(!s.dialog.open);assert(!s.classes.size);
- assert.equal(s.saved(),mode==='today'?'2026-12-11':mode==='never'?'never':null);
+ assert.equal(s.saved(),mode==='today'?'2026-12-25':mode==='never'?'never':null);
 }
-assert(!setup({saved:'2026-12-11'}).dialog.open);
-assert(setup({saved:'2026-12-10'}).dialog.open);
+assert(!setup({saved:'2026-12-25'}).dialog.open);
+assert(setup({saved:'2026-12-24'}).dialog.open);
 assert(!setup({saved:'never'}).dialog.open);
 assert(!setup({present:false}).dialog.open);
 assert(!setup({date:EVENT.end}).dialog.open);
 const blocked=setup({blocked:true});blocked.click('today');assert(!blocked.dialog.open);
 const expiry=setup();expiry.at(EVENT.end);assert(!expiry.dialog.open);assert(!expiry.classes.size);
 const escape=setup();escape.dialog.events.cancel({preventDefault(){}});assert(!escape.dialog.open);assert.equal(escape.saved(),null);
+const record=require('../data/archive.json').find(r=>r.id==='20261224-seeya-season-greetings-preorder');
+assert(record.additionalSources.some(s=>s.url===EVENT.url));
+assert.equal(STORAGE_KEY,'seeya-home-event:seeya-season-greetings-2027');
+assert(render().includes('src="/images/events/seeya-season-greetings-2027.jpg"'));
+assert(require('node:fs').existsSync(require('node:path').join(__dirname,'../images/events/seeya-season-greetings-2027.jpg')));
 assert(render().includes(EVENT.url));assert(render().includes('오늘 하루 보지 않기'));assert(render().includes('다시 보지 않기'));
 console.log('PASS home event: KST period/midnight, today/never/close, storage failure, expiry, Escape and home-only dialog.');
