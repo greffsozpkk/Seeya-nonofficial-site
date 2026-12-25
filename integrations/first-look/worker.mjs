@@ -2,6 +2,7 @@
 // videos that no longer appear in YouTube's recent long-form uploads feed.
 const channel = 'UC_naRJKw5Isgpv5nF8yNXLw';
 const api = 'https://raw.githubusercontent.com/greffsozpkk/Seeya-nonofficial-site/codex/first-look-data/status.json';
+const latest='https://api.github.com/repos/greffsozpkk/Seeya-nonofficial-site/contents/status.json?ref=codex%2Ffirst-look-data';
 // Playlist feeds sometimes return 503 while the official channel still works.
 // The long-form list also covers looks displaced by unrelated Shorts.
 const feeds = [
@@ -49,8 +50,8 @@ export function combine(prior,verified,feedRows,now) {
   const times=rows.map(r=>Date.parse(r.asOf));
   return {asOf:new Date(Math.max(...times)).toISOString(),oldest:new Date(Math.min(...times)).toISOString(),rows};
 }
-async function get(url){
-  const res=await fetch(url,{headers:{'User-Agent':'SeeyaFanArchive/1.0 (+https://seeya-fanpage.com/)'},signal:AbortSignal.timeout(9500)});
+async function get(url,headers={}){
+  const res=await fetch(url,{headers:{'User-Agent':'SeeyaFanArchive/1.0 (+https://seeya-fanpage.com/)',...headers},signal:AbortSignal.timeout(9500)});
   if(!res.ok)throw Error('Upstream status '+res.status);
   return res;
 }
@@ -64,10 +65,18 @@ async function readFeed(url){
     return [];
   }
 }
+async function readBackup(){
+  // Raw GitHub files may still serve the old revision for five minutes.
+  try{
+    const data=await (await get(latest,{Accept:'application/vnd.github.raw+json'})).json();
+    if(Array.isArray(data?.rows)&&data.rows.length>=9&&data.rows.every(valid)&&Number.isFinite(Date.parse(data.asOf)))return data;
+  }catch(e){console.warn('First Look latest',e.message)}
+  return get(api).then(r=>r.json()).catch(e=>{console.warn('First Look backup',e.message);return null});
+}
 async function refresh(env){
   const [prior,verified,...sources]=await Promise.all([
     env.LOOKS.get(key,'json'),
-    get(api).then(r=>r.json()).catch(e=>{console.warn('First Look backup',e.message);return null}),
+    readBackup(),
     ...feeds.map(readFeed)
   ]);
   const rows=sources.flat();

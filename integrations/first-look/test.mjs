@@ -46,5 +46,13 @@ try{
   await worker.scheduled({},env);
   assert.equal(Date.parse(snapshot.rows[0].asOf),Date.parse(recent.asOf));
   assert.equal(snapshot.rows.length,10);
+  const newest={asOf:new Date().toISOString(),rows:rows.map(r=>({...r,likes:19}))};
+  globalThis.fetch=async (url,opts)=>{
+    if(url.includes('api.github.com')&&opts.headers.Accept==='application/vnd.github.raw+json')return Response.json(newest);
+    return url.includes('githubusercontent')?Response.json(recent):new Response('',{status:503});
+  };
+  await worker.scheduled({},env);
+  assert.equal(snapshot.rows[0].likes,19);
+  assert.equal(snapshot.rows.length,10);
   console.log('PASS: channel, playlist, uploads, source priority, retained snapshot, recovery from API');
 }finally{globalThis.fetch=original}
