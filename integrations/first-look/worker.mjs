@@ -73,9 +73,64 @@ async function readBackup(){
   }catch(e){console.warn('First Look latest',e.message)}
   return get(api).then(r=>r.json()).catch(e=>{console.warn('First Look backup',e.message);return null});
 }
-async function refresh(env){
-  const [prior,verified,...sources]=await Promise.all([
-    env.LOOKS.get(key,'json'),
+// Use the same public metadata as the private manager. Only the scheduled
+// handler may consume YouTube API quota. Never expose the key in URLs or logs.
+async function youtube(resource,params,secret){
+  const url='https://www.googleapis.com/youtube/v3/'+resource+'?'+new URLSearchParams(params);
+  const response=await get(url,{'X-Goog-Api-Key':secret});
+  const {items}=await response.json();
+  if(!Array.isArray(items))throw Error('Invalid YouTube response');
+  return items;
+}
+async function readOfficial(prior,secret){
+  const ids=new Map((prior?.rows||[]).map(r=>[r.no,r.id]));
+  if(ids.size<15){
+    const uploads=await youtube('playlistItems',{
+      playlistId:'UU'+channel.slice(2),part:'snippet',maxResults:50,
+      fields:'items(snippet(title,resourceId/videoId))'
+    },secret).catch(()=>{
+      console.warn('First Look discovery unavailable, checking known videos');
+      return [];
+    });
+    for(const {snippet} of uploads){
+      const m=snippet?.title?.match(watch),no=Number(m?.[1]),id=snippet?.resourceId?.videoId;
+      if(!m||no<1||no>15||!/^[\w-]{11}$/.test(id))continue;
+      if(ids.has(no)&&ids.get(no)!==id)throw Error('Conflicting look number');
+      ids.set(no,id);
+    }
+  }
+  if(ids.size<9)throw Error('Missing First Look videos');
+  const items=await youtube('videos',{
+    id:[...ids.values()].join(','),part:'snippet,statistics,status',
+    fields:'items(id,snippet(channelId,title),statistics/likeCount,status/privacyStatus)'
+  },secret);
+  const rows=[];
+  for(const {id,snippet,statistics,status} of items){
+    const m=snippet?.title?.match(watch),no=Number(m?.[1]);
+    if(!m||ids.get(no)!==id||snippet.channelId!==channel||status?.privacyStatus!=='public'||
+       !/^\d+$/.test(statistics?.likeCount))continue;
+    const row={no,id,title:m[2].trim(),likes:Number(statistics.likeCount)};
+    if(valid(row))rows.push(row);
+  }
+  if(!rows.length)throw Error('No verified YouTube counts');
+  return rows;
+}
+async function refresh(env,scheduled=false){
+  const prior=await env.LOOKS.get(key,'json');
+  if(scheduled && env.YOUTUBE_API_KEY){
+    let official;
+    try{
+      const rows=await readOfficial(prior,env.YOUTUBE_API_KEY);
+      official=combine(prior,null,rows,new Date().toISOString());
+    }catch{
+      console.warn('First Look Data API unavailable, checking feeds');
+    }
+    if(official){
+      await env.LOOKS.put(key,JSON.stringify({...official,source:'youtube-api'}));
+      return official;
+    }
+  }
+  const [verified,...sources]=await Promise.all([
     readBackup(),
     ...feeds.map(readFeed)
   ]);
@@ -90,7 +145,7 @@ async function refresh(env){
   return merged;
 }
 export default {
-  async scheduled(event,env){await refresh(env)},
+  async scheduled(event,env){await refresh(env,true)},
   async fetch(req,env){
     if(new URL(req.url).pathname!='/status.json'||req.method!=='GET')return new Response(null,{status:404});
     const headers={'Access-Control-Allow-Origin':'*','Cache-Control':'public, max-age=30','X-Robots-Tag':'noindex'};

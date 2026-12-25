@@ -56,3 +56,52 @@ try{
   assert.equal(snapshot.rows.length,10);
   console.log('PASS: channel, playlist, uploads, source priority, retained snapshot, recovery from API');
 }finally{globalThis.fetch=original}
+
+// Exercise the private scheduled path with synthetic metadata and a fake key.
+const fakeKey='fixture-only';
+const calls=[];
+const videos=Array.from({length:15},(_,i)=>({
+  id:'test-look-'+i.toString(16),
+  snippet:{channelId:'UC_naRJKw5Isgpv5nF8yNXLw',title:'[남규리 첫눈이 뭐길래 L👀K #'+(i+1)+'] look'+i},
+  status:{privacyStatus:'public'},statistics:{likeCount:String(i)}
+}));
+const testEnv={...env,YOUTUBE_API_KEY:fakeKey};
+let size=10,discovery=true;
+try{
+  snapshot=combine(null,{asOf:old,rows},[],now);
+  globalThis.fetch=async (url,opts)=>{
+    calls.push([url,opts.headers['X-Goog-Api-Key']]);
+    if(url.includes('/playlistItems?'))return discovery?Response.json({items:videos.slice(0,size).map(v=>({
+      snippet:{...v.snippet,resourceId:{videoId:v.id}}
+    }))}):new Response('',{status:503});
+    if(url.includes('/videos?'))return Response.json({items:videos.filter(v=>new URL(url).searchParams.get('id').split(',').includes(v.id))});
+    return new Response('',{status:503});
+  };
+  await worker.scheduled({},testEnv);
+  assert.equal(snapshot.source,'youtube-api');
+  assert.equal(snapshot.rows.length,10);
+  assert.equal(snapshot.rows[0].likes,0);
+  assert.equal(snapshot.rows[9].likes,9);
+  assert.equal(calls.length,2);
+  const publicData=await worker.fetch(new Request('https://example.org/status.json'),testEnv);
+  assert.equal((await publicData.text()).includes(fakeKey),false);
+  assert.equal(calls.length,2);
+  assert.ok(calls.every(([url,header])=>url.startsWith('https://www.googleapis.com/youtube/v3/')&&!url.includes(fakeKey)&&header===fakeKey));
+  const first=snapshot.rows[0].asOf;
+  videos[0].snippet.channelId='unrelated';
+  videos[1].status.privacyStatus='private';
+  videos[2].statistics={};
+  discovery=false;
+  await new Promise(resolve=>setTimeout(resolve,5));
+  await worker.scheduled({},testEnv);
+  assert.ok(snapshot.rows.slice(0,3).every(r=>r.asOf===first));
+  assert.notEqual(snapshot.rows[3].asOf,first);
+  discovery=true;size=15;
+  await worker.scheduled({},testEnv);
+  assert.equal(snapshot.rows.length,15);
+  calls.length=0;
+  await worker.scheduled({},testEnv);
+  assert.equal(calls.length,1);
+  assert.ok(calls[0][0].includes('/videos?'));
+  console.log('PASS: scheduled API, read-only client, 10th and 15th discovery, private/hidden counts, restricted key scope');
+}finally{globalThis.fetch=original}
