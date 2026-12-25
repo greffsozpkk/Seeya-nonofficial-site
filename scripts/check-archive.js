@@ -83,7 +83,11 @@ assert(articles.length>=154,'Consolidated historic press records are missing');
 // These reports are dated by the verified appearance. Keep the original publication dates.
 const datedReports=new Map([
  ['v485-news-4d629503882f',['2006-09-17','방송일','2006-09-17']],
- ['v485-news-859c35986984',['2006-11-12','행사일','2006-11-14']]
+ ['v485-news-859c35986984',['2006-11-12','행사일','2006-11-14']],
+ ['v485-news-3f2d73537ddc',['2007-04-08','녹화일','2007-04-09']],
+ ['v485-news-4005184fe592',['2007-04-30','행사일','2007-04-30']],
+ ['v485-news-4b2a3cadad7b',['2007-12-25','행사일','2007-12-26']],
+ ['v485-news-a1e8b4dec3ed',['2007-12-22','행사일','2007-12-23']]
 ]);
 for(const [id,[date,label,published]] of datedReports){
  const x=articles.find(row=>row.id===id);
@@ -92,12 +96,15 @@ for(const [id,[date,label,published]] of datedReports){
  assert(archiveDateLabel(x).includes(label));
 }
 for(const x of articles)if(!datedReports.has(x.id))assert(archiveDateLabel(x).includes('기사 게시일'));
-const seen=new Set();
-const press=getFilteredArchive(rows,{...state,type:'news'});
-for(let page=1;page<=Math.ceil(press.length/9);page++){
- for(const m of archiveView(rows,{...state,type:'news',page}).grid.matchAll(/class="archive-source" href="([^"]+)"/g))seen.add(m[1].replace(/&amp;/g,'&'));
+// Keep each original article reachable under the verified activity category.
+for(const type of new Set(articles.map(x=>x.type))){
+ const seen=new Set();
+ const press=getFilteredArchive(rows,{...state,type});
+ for(let page=1;page<=Math.ceil(press.length/9);page++){
+  for(const m of archiveView(rows,{...state,type,page}).grid.matchAll(/class="archive-source" href="([^"]+)"/g))seen.add(m[1].replace(/&amp;/g,'&'));
+ }
+ for(const x of articles.filter(x=>x.type===type))assert(seen.has(x.source.url),x.id+' unreachable through pagination');
 }
-for(const x of articles)assert(seen.has(x.source.url),x.id+' unreachable through pagination');
 assert.equal(rows.find(x=>x.id==='20260605-seeya-powerfm-environment').recordedDate,'2026-06-02');
 assert.equal(rows.find(x=>x.id==='v487-2026-011').recordedDate,'2026-05-23');
 console.log(`PASS: ${rows.length} canonical records; dates, sources, filters, pagination and preserved key appearances`);

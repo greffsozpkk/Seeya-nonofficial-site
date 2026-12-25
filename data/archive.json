@@ -201,7 +201,7 @@
     "id": "20070621-seeya-phone-launch",
     "date": "2007-06-21",
     "addedAt": "2026-11-20",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 씨야폰 한정 제작·경품 이벤트 공개",
     "program": "LG텔레콤·엠넷미디어 씨야폰",
     "type": "news",
@@ -221,6 +221,11 @@
       {
         "label": "중앙일보 · 씨야폰 사진과 한정 제작·경품 안내",
         "url": "https://www.joongang.co.kr/article/2768110"
+      },
+      {
+        "label": "경향신문 · LG텔레콤의 씨야폰 행사",
+        "url": "https://n.news.naver.com/mnews/article/032/0000230595?sid=105",
+        "publishedDate": "2007-06-21"
       }
     ],
     "status": "available",
@@ -52386,30 +52391,46 @@
   },
   {
     "id": "v485-news-4b2a3cadad7b",
-    "date": "2007-12-26",
+    "date": "2007-12-25",
     "addedAt": "2026-09-12",
-    "title": "남규리 · 크리스마스 Big4 무대 사진",
-    "program": "뉴스엔",
-    "type": "news",
+    "title": "씨야 · 크리스마스 빅4 콘서트 특별 무대",
+    "program": "크리스마스 빅4 콘서트",
+    "type": "concert",
     "members": [
-      "남규리"
+      "남규리",
+      "김연지",
+      "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "사랑의 인사"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
       "label": "기사 읽기 · 뉴스엔",
       "url": "https://v.daum.net/v/20071226093710352"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 크리스마스 빅4 특별 게스트 합류",
+        "url": "https://m.entertain.naver.com/home/article/111/0000085072",
+        "publishedDate": "2007-12-12"
+      }
+    ],
     "status": "available",
     "tags": [
-      "기사",
-      "현장 사진"
+      "2007",
+      "빅4",
+      "크리스마스",
+      "공연"
     ],
-    "note": "크리스마스 콘서트를 담은 뉴스엔 사진 기사. 게시일 기준입니다.",
+    "note": "12월 25일 잠실실내체육관에서 열린 빅4 콘서트에 씨야 세 멤버가 특별 게스트로 참여했다. 「사랑의 인사」를 포함해 두 곡을 불렀다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "event",
+    "eventState": "completed",
+    "venue": "서울 잠실실내체육관",
+    "updatedAt": "2026-12-25",
+    "publishedDate": "2007-12-26"
   },
   {
     "id": "v485-news-b37587fa9941",
@@ -52440,11 +52461,11 @@
   },
   {
     "id": "v485-news-a1e8b4dec3ed",
-    "date": "2007-12-23",
+    "date": "2007-12-22",
     "addedAt": "2026-09-12",
-    "title": "씨야 · KBS 연예대상 단체 무대 사진",
-    "program": "조이뉴스24",
-    "type": "news",
+    "title": "씨야 · 2007 KBS 연예대상 축하 공연",
+    "program": "2007 KBS 연예대상",
+    "type": "event",
     "members": [
       "남규리",
       "김연지",
@@ -52461,17 +52482,36 @@
       {
         "label": "OSEN · 같은 축하 무대의 남규리 사진",
         "url": "https://www.osen.co.kr/article/G0712230005"
+      },
+      {
+        "label": "연합뉴스 · KBS 연예대상 현장",
+        "url": "https://m.entertain.naver.com/home/article/001/0001869146",
+        "publishedDate": "2007-12-23"
+      },
+      {
+        "label": "마이데일리 · 22일 축하 무대",
+        "url": "https://m.entertain.naver.com/home/article/117/0000123196",
+        "publishedDate": "2007-12-23"
+      },
+      {
+        "label": "한국경제 · 세 멤버의 특별 공연",
+        "url": "https://m.entertain.naver.com/home/article/015/0001023540",
+        "publishedDate": "2007-12-23"
       }
     ],
     "status": "available",
     "tags": [
-      "기사",
-      "현장 사진"
+      "2007",
+      "연예대상",
+      "축하 공연"
     ],
-    "note": "12월 22일 KBS 연예대상에서 축하 무대를 선보인 씨야의 단체 사진입니다.",
+    "note": "12월 22일 KBS 별관 공개홀에서 열린 연예대상 시상식에 씨야가 축하 가수로 출연했다. 현장 사진은 23일에 보도됐다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published",
-    "updatedAt": "2026-12-20"
+    "dateBasis": "event",
+    "updatedAt": "2026-12-25",
+    "eventState": "completed",
+    "venue": "서울 여의도 KBS 별관 공개홀",
+    "publishedDate": "2007-12-23"
   },
   {
     "id": "v482-event-004",
@@ -52564,16 +52604,26 @@
       "MBC",
       "슬픈 발걸음"
     ],
-    "note": "‘슬픈 발걸음 (구두 II)’ 활동기의 쇼! 음악중심 무대.",
+    "note": "‘슬픈 발걸음 (구두 II)’ 활동기의 쇼! 음악중심 무대.\n크리스마스 특집에서 「슬픈 발걸음」의 첫 지상파 무대를 선보였다.",
     "stageKind": "음악방송",
     "additionalSources": [
       {
         "label": "씨야박물관 · 팬 보관 영상",
         "url": "https://www.youtube.com/watch?v=S7SIT91sdDs",
         "publishedDate": "2020-03-10"
+      },
+      {
+        "label": "MBC · 쇼! 음악중심 101회 출연진",
+        "url": "https://playvod.imbc.com/Templete/VodView?bid=1000788100103100000",
+        "publishedDate": "2007-12-22"
+      },
+      {
+        "label": "마이데일리 · 크리스마스 특집 방송 보도",
+        "url": "https://m.entertain.naver.com/home/article/117/0000123109",
+        "publishedDate": "2007-12-22"
       }
     ],
-    "updatedAt": "2026-09-20"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20071220-sad-footsteps",
@@ -52603,7 +52653,7 @@
       "구두 시리즈",
       "싱글"
     ],
-    "note": "",
+    "note": "세계일보는 「슬픈 발걸음」이 12월 17일 선공개됐다고 전했다. 음반 정보에 표시된 발매일은 12월 20일이다.",
     "releaseType": "싱글",
     "genre": "발라드",
     "style": "발라드",
@@ -52614,7 +52664,15 @@
     "collaborators": [],
     "titleTracks": [
       "슬픈 발걸음 (구두 II)"
-    ]
+    ],
+    "additionalSources": [
+      {
+        "label": "세계일보 · 12월 17일 선공개와 후속 앨범 수록 안내",
+        "url": "https://m.entertain.naver.com/home/article/022/0000265678",
+        "publishedDate": "2007-12-27"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20071215-first-concert-busan",
@@ -52665,7 +52723,18 @@
       "label": "기사 읽기 · 이데일리",
       "url": "https://news.nate.com/view/20071214n22406"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "이데일리 · 골든디스크 시상식 레드카펫 단체 사진",
+        "url": "https://m.entertain.naver.com/home/article/018/0000545935",
+        "publishedDate": "2007-12-14"
+      },
+      {
+        "label": "마이데일리 · 이보람 현장 사진",
+        "url": "https://m.entertain.naver.com/home/article/117/0000122220",
+        "publishedDate": "2007-12-14"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -52673,7 +52742,8 @@
     ],
     "note": "시상식에 앞서 열린 레드카펫 행사 사진.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-31da4fc257c8",
@@ -52749,9 +52819,14 @@
         "label": "보람아몇씨야 · 07/12/14 골든디스크  씨야  결혼할까요, 구두2",
         "url": "https://www.youtube.com/watch?v=Csy0gzMVBCM",
         "publishedDate": "2020-07-04"
+      },
+      {
+        "label": "뉴시스 · 제22회 골든디스크 결과",
+        "url": "https://m.entertain.naver.com/home/article/003/0000687709",
+        "publishedDate": "2007-12-14"
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v487-history-017",
@@ -52855,7 +52930,15 @@
     ],
     "note": "첫 단독 콘서트 3개 도시 투어의 대구 공연.",
     "venue": "대구 시민회관 대극장",
-    "eventState": "completed"
+    "eventState": "completed",
+    "additionalSources": [
+      {
+        "label": "데일리안 · 대구 공연 장소와 회차 안내",
+        "url": "https://www.dailian.co.kr/news/view/93054/%EC%94%A8%EC%95%BC-%EB%8C%80%EA%B5%AC-%EC%BD%98%EC%84%9C%ED%8A%B8-%EC%97%AC%EC%9D%B8-%ED%96%A5%EA%B8%B0-%E2%80%98%EB%AC%BC%EC%94%AC%E2%80%99-2007",
+        "publishedDate": "2007-12-06"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-9603e2881dea",
@@ -53080,9 +53163,27 @@
       "첫 단독콘서트",
       "서울"
     ],
-    "note": "씨야 데뷔 후 첫 단독 콘서트. 서울 공연은 11월 23~25일 일정으로 소개됐다.",
+    "note": "씨야 데뷔 후 첫 단독 콘서트. 서울 공연은 11월 23~25일 일정으로 소개됐다.\n11월 24일 공연에서는 엠투엠과 함께 노래하고 부모님께 쓴 편지를 읽었다. 신곡 「슬픈 발걸음」 뮤직비디오도 콘서트에서 처음 공개했다.",
     "venue": "서울 멜론 악스홀",
-    "eventState": "completed"
+    "eventState": "completed",
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 부모님께 쓴 편지",
+        "url": "https://m.entertain.naver.com/home/article/117/0000118933",
+        "publishedDate": "2007-11-24"
+      },
+      {
+        "label": "마이데일리 · 엠투엠과 함께한 무대",
+        "url": "https://m.entertain.naver.com/home/article/117/0000118939",
+        "publishedDate": "2007-11-24"
+      },
+      {
+        "label": "노컷뉴스 · 「슬픈 발걸음」 뮤직비디오 첫 공개",
+        "url": "https://m.entertain.naver.com/home/article/079/0000204318",
+        "publishedDate": "2007-11-25"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20071122-gyuri-romance1",
@@ -53143,7 +53244,15 @@
     "note": "‘사랑의 인사’로 2007 MKMF 여자그룹상 수상.",
     "venue": "서울 잠실 실내체육관",
     "awardName": "2007 Mnet KM Music Festival",
-    "awardCategory": "여자그룹상"
+    "awardCategory": "여자그룹상",
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 2007 MKMF 수상 명단",
+        "url": "https://m.entertain.naver.com/home/article/117/0000117860",
+        "publishedDate": "2007-11-17"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20071115-koongya-ost",
@@ -53330,8 +53439,8 @@
   {
     "id": "v481-archive-028",
     "date": "2007-10-20",
-    "dateBasis": "schedule",
-    "dateStatus": "tentative",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
     "addedAt": "2026-09-12",
     "title": "씨야 · 2007 생명콘서트",
     "program": "2007 생명콘서트",
@@ -53341,7 +53450,9 @@
       "김연지",
       "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "결혼할까요"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -53352,13 +53463,26 @@
       {
         "label": "seeyalover",
         "url": "https://www.youtube.com/watch?v=9Glfr0vSijM"
+      },
+      {
+        "label": "뉴시스 · 10월 20일 「결혼할까요」 현장 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000610397",
+        "publishedDate": "2007-10-20"
+      },
+      {
+        "label": "뉴시스 · 동성고 대강당 공연 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000610398",
+        "publishedDate": "2007-10-20"
       }
     ],
     "status": "documented",
     "tags": [
       "공연"
     ],
-    "note": "서울 동성고등학교 대강당 공연입니다."
+    "note": "10월 20일 서울 혜화동 동성고등학교 대강당에서 열린 생명콘서트에서 「결혼할까요」를 불렀다.",
+    "eventState": "completed",
+    "venue": "서울 동성고등학교 대강당",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20071019-seeya-park-show",
@@ -53406,15 +53530,22 @@
       "label": "기사 읽기 · 뉴스와이어",
       "url": "https://www.newswire.co.kr/newsRead.php?no=289788"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "노컷뉴스 · 초대 모델과 게임 캐릭터 소개",
+        "url": "https://n.news.naver.com/mnews/article/079/0000195343?sid=105",
+        "publishedDate": "2007-10-18"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
       "광고"
     ],
-    "note": "CJ인터넷이 제공한 광고 및 게임 음성 참여 보도자료.",
+    "note": "CJ인터넷이 제공한 광고 및 게임 음성 참여 보도자료.\n남규리는 게임의 주요 캐릭터인 아리 역을 맡았다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20070927-seeya-radio-cultwo",
@@ -53529,12 +53660,24 @@
       "label": "행사 기록",
       "url": "https://m.etnews.com/200709180162"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 위촉패 수여 사진",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2007/09/18/2007091814185139101",
+        "publishedDate": "2007-09-18"
+      },
+      {
+        "label": "스타뉴스 · 민원 업무 체험",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2007/09/18/2007091814325931679",
+        "publishedDate": "2007-09-18"
+      }
+    ],
     "status": "documented",
     "tags": [
       "행사"
     ],
-    "note": "위촉패를 받고 신고·상담 업무를 체험한 현장입니다."
+    "note": "위촉패를 받고 신고·상담 업무를 체험한 현장입니다.\n위촉식과 함께 네티즌 민원 처리 업무를 직접 체험했다.",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v480-stage-032",
@@ -53544,7 +53687,7 @@
     "publishedDate": "2026-05-07",
     "addedAt": "2026-09-12",
     "title": "씨야 · 결혼할까요",
-    "program": "KBS 2007 전국기능경기대회 축하쇼",
+    "program": "KBS 뮤직뱅크 제42회 전국기능경기대회 특집",
     "type": "music-show",
     "members": [
       "남규리",
@@ -53561,21 +53704,34 @@
       "label": "공식 무대 모음 · 해당 구간",
       "url": "https://www.youtube.com/watch?v=Cu2s2DCmK6A&t=2456s"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 천안 뮤직뱅크 특집 녹화",
+        "url": "https://m.entertain.naver.com/home/article/111/0000075383",
+        "publishedDate": "2007-09-12"
+      },
+      {
+        "label": "데일리안 · 9월 11일 공연 출연진",
+        "url": "https://www.dailian.co.kr/news/view/81496/%EC%B6%A9%EB%82%A8%EC%A0%84%EA%B5%AD-%EA%B8%B0%EB%8A%A5%EC%9D%B8%EB%93%A4-%EC%B6%A9%EB%82%A8-%EC%A7%91%EA%B2%B0-%EA%B8%B0%EB%9F%89-%EB%BD%90-2007",
+        "publishedDate": "2007-09-13"
+      }
+    ],
     "status": "available",
     "tags": [
       "무대",
       "라이브"
     ],
-    "note": ""
+    "note": "9월 11일 천안종합운동장에서 열린 「기능·기술인의 밤」 축하 콘서트에서 녹화한 무대다. 아카이브 날짜는 9월 16일 방송 기준이다.",
+    "venue": "천안종합운동장",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20070916-seeya-radio-mr",
-    "date": "2007-09-16",
+    "date": "2007-09-08",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-20",
-    "title": "씨야 · Mr.라디오 공개방송",
-    "program": "Mr.라디오 공개방송",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「Mr.라디오」 첫 공개방송 Cool Concert 인천",
+    "program": "KBS 쿨FM 안재욱과 차태현의 Mr.라디오",
     "type": "radio",
     "members": [
       "남규리",
@@ -53594,15 +53750,30 @@
       {
         "label": "씨야 갤러리 · 팬 보관자료 목록",
         "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5156"
+      },
+      {
+        "label": "마이데일리 · 인천 서곶공원 공개 녹음 현장",
+        "url": "https://m.entertain.naver.com/home/article/117/0000106911",
+        "publishedDate": "2007-09-09"
+      },
+      {
+        "label": "연합뉴스 · 공연과 방송 예정일",
+        "url": "https://m.entertain.naver.com/home/article/001/0001745468",
+        "publishedDate": "2007-09-04"
       }
     ],
     "status": "available",
     "tags": [
-      "Mr.라디오 공개방송"
+      "2007",
+      "Mr.라디오",
+      "공개방송",
+      "인천"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
-    "dateBasis": "broadcast"
+    "note": "씨야가 9월 8일 인천 서곶공원에서 열린 첫 공개방송에 초대 손님으로 참여했다. 날짜는 현장 녹음 기준이며, 사전 보도에는 9월 15일 오후 4시 방송 예정으로 안내됐다.",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "completed",
+    "venue": "인천 서구 서곶공원"
   },
   {
     "id": "v485-news-0ef5c870c1e5",
@@ -53653,12 +53824,19 @@
       "label": "행사 기록",
       "url": "https://www.newswire.co.kr/newsRead.php?no=279354"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 창원 전국평생학습축제 일정",
+        "url": "https://n.news.naver.com/mnews/article/003/0000549768?sid=102",
+        "publishedDate": "2007-09-03"
+      }
+    ],
     "status": "documented",
     "tags": [
       "행사"
     ],
-    "note": "씨야의 축하무대가 예고된 잠정 일정입니다."
+    "note": "창원시가 개막 행사에 초청한 가수로 씨야, FT아일랜드, 박현빈을 소개했다. 시 보도자료가 당일 개막 시각보다 앞서 게시돼 실제 출연 여부는 확인이 더 필요하다.",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v481-archive-006",
@@ -53691,7 +53869,7 @@
     "id": "20070830-seeya-mcount",
     "date": "2007-08-30",
     "addedAt": "2026-09-18",
-    "updatedAt": "2026-09-18",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 엠카운트다운 · 결혼할까요",
     "program": "Mnet 엠카운트다운",
     "type": "music-show",
@@ -53710,14 +53888,21 @@
       "url": "https://www.youtube.com/watch?v=uMPhy9E_hHw",
       "publishedDate": "2020-03-09"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 8월 30일 엠카운트다운 현장 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000546893",
+        "publishedDate": "2007-08-30"
+      }
+    ],
     "status": "available",
     "tags": [
       "Mnet 엠카운트다운"
     ],
-    "note": "방송 날짜는 잠정입니다.",
-    "dateStatus": "tentative",
-    "dateBasis": "broadcast"
+    "note": "8월 30일 등촌동 88체육관에서 열린 엠카운트다운 무대에 섰다.",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "venue": "서울 등촌동 88체육관"
   },
   {
     "id": "v480-stage-048",
@@ -53754,6 +53939,11 @@
         "label": "휴우흐 · 070826 씨야 결혼할까요",
         "url": "https://www.youtube.com/watch?v=5j9yZnFLcyY",
         "publishedDate": "2013-10-06"
+      },
+      {
+        "label": "SBS · 인기가요 452회 출연진과 선곡",
+        "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006527",
+        "publishedDate": "2007-08-26"
       }
     ],
     "status": "available",
@@ -53762,15 +53952,15 @@
       "라이브"
     ],
     "note": "",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20070820-seeya-radio-donggo",
     "date": "2007-08-20",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-20",
-    "title": "씨야 · 동고동락",
-    "program": "동고동락",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · MC몽의 동고동락",
+    "program": "SBS 파워FM MC몽의 동고동락",
     "type": "radio",
     "members": [
       "남규리",
@@ -53789,24 +53979,34 @@
       {
         "label": "씨야 갤러리 · 팬 보관자료 목록",
         "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5156"
+      },
+      {
+        "label": "OSEN · 8월 20일 방송 내용",
+        "url": "https://m.entertain.naver.com/home/article/109/0000085509",
+        "publishedDate": "2007-08-22"
+      },
+      {
+        "label": "한국경제 · 보이는 라디오 현장",
+        "url": "https://m.entertain.naver.com/home/article/015/0000988897",
+        "publishedDate": "2007-08-24"
       }
     ],
     "status": "available",
     "tags": [
       "동고동락"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "씨야가 MC몽의 질문에 답하며 활동 중 가장 힘들었던 순간을 돌아봤다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
   {
     "id": "v482-event-014",
     "date": "2007-08-18",
-    "dateStatus": "tentative",
-    "dateBasis": "schedule",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
     "addedAt": "2026-09-12",
-    "title": "씨야 · 경남 e-스포츠대회 · 축하공연",
-    "program": "경남 e-스포츠대회 · 축하공연",
+    "title": "씨야 · 경남-STX컵 마스터즈 2007 축하 공연",
+    "program": "경남-STX컵 마스터즈 2007",
     "type": "event",
     "members": [
       "남규리",
@@ -53816,17 +54016,30 @@
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "venue": "창원실내체육관",
+    "venue": "창원체육관",
     "source": {
       "label": "행사 기록",
       "url": "https://www.newswire.co.kr/newsRead.php?no=272272"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "OSEN · 경기 전 축하 공연",
+        "url": "https://m.sports.naver.com/general/article/109/0000085008",
+        "publishedDate": "2007-08-18"
+      },
+      {
+        "label": "OSEN · 김연지 공연 사진",
+        "url": "https://m.sports.naver.com/general/article/109/0000085009",
+        "publishedDate": "2007-08-18"
+      }
+    ],
     "status": "documented",
     "tags": [
       "행사"
     ],
-    "note": "씨야 출연이 예고된 잠정 일정입니다."
+    "note": "경상남도와 STX가 공동 주최한 e스포츠 대회에서 경기 시작 전 축하 공연을 펼쳤다.",
+    "eventState": "completed",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-32c28cbf8984",
@@ -53861,7 +54074,7 @@
     "id": "20070816-seeya-mcount",
     "date": "2007-08-16",
     "addedAt": "2026-09-18",
-    "updatedAt": "2026-09-18",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 엠카운트다운 · 결혼할까요",
     "program": "Mnet 엠카운트다운",
     "type": "music-show",
@@ -53880,14 +54093,21 @@
       "url": "https://www.youtube.com/watch?v=hkP26XJfSVs",
       "publishedDate": "2020-03-19"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뉴스엔 · 8월 16일 「결혼할까요」 무대 사진",
+        "url": "https://news.nate.com/view/20070816n15532",
+        "publishedDate": "2007-08-17"
+      }
+    ],
     "status": "available",
     "tags": [
       "Mnet 엠카운트다운"
     ],
-    "note": "방송 날짜는 잠정입니다.",
-    "dateStatus": "tentative",
-    "dateBasis": "broadcast"
+    "note": "남규리, 이보람, 김연지가 흰 웨딩드레스를 입고 「결혼할까요」를 불렀다. 8월 17일자 사진 기사는 무대 날짜를 16일로 명시했다.",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "venue": "서울 등촌동 88체육관"
   },
   {
     "id": "20070814-seeya-radio-chinchin",
@@ -53975,7 +54195,15 @@
     ],
     "note": "뉴욕 공연에 이어 진행된 미국 BIG4 공연.",
     "venue": "미국 라스베이거스 시저스 팰리스 더 콜로세움",
-    "eventState": "completed"
+    "eventState": "completed",
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 미국 투어 두 도시와 출연진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000496330",
+        "publishedDate": "2007-07-19"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v481-archive-011",
@@ -54098,9 +54326,17 @@
       "BIG4",
       "뉴욕"
     ],
-    "note": "씨야·이효리·SG워너비·에픽하이가 함께한 미국 BIG4 공연.",
+    "note": "씨야·이효리·SG워너비·에픽하이가 함께한 미국 BIG4 공연.\n뉴욕 맨해튼센터 해머스타인 볼룸에서 열렸다. 현지 8월 4일 공연을 국내 기사에서는 한국 시간 8월 5일로 소개했다.",
     "venue": "미국 뉴욕 맨해튼 센터 해머스타인 볼룸",
-    "eventState": "completed"
+    "eventState": "completed",
+    "additionalSources": [
+      {
+        "label": "스포츠조선 · 뉴욕 공연을 마친 출연진과 공연장",
+        "url": "https://m.entertain.naver.com/home/article/076/0000069532",
+        "publishedDate": "2007-08-07"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v481-archive-021",
@@ -54159,9 +54395,9 @@
     "id": "20070726-seeya-radio-tenten",
     "date": "2007-07-26",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 하하의 텐텐클럽",
-    "program": "하하의 텐텐클럽",
+    "program": "SBS 파워FM 하하의 텐텐클럽",
     "type": "radio",
     "members": [
       "남규리",
@@ -54175,13 +54411,24 @@
       "label": "씨야 갤러리 · 팬 보관자료 목록",
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5156"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "OSEN · 7월 26일 방송 내용",
+        "url": "https://m.entertain.naver.com/home/article/109/0000082720",
+        "publishedDate": "2007-07-28"
+      },
+      {
+        "label": "조이뉴스24 · 7월 26일 텐텐클럽 출연 보도",
+        "url": "https://m.entertain.naver.com/home/article/111/0000070985",
+        "publishedDate": "2007-07-28"
+      }
+    ],
     "status": "documented",
     "tags": [
       "하하의 텐텐클럽"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "씨야가 하하의 텐텐클럽에서 멤버들이 좋아하는 음식과 여름철 보양식에 얽힌 일화를 들려줬다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
   {
@@ -54240,7 +54487,19 @@
     "note": "씨야가 참여한 2007 Summer Big4 콘서트.",
     "venue": "서울 올림픽공원 체조경기장",
     "eventState": "completed",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 체조경기장 공연 사진",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2007/07/22/2007072219203638284",
+        "publishedDate": "2007-07-22"
+      },
+      {
+        "label": "마이데일리 · 빅4 콘서트 무대",
+        "url": "https://m.entertain.naver.com/home/article/117/0000100081",
+        "publishedDate": "2007-07-22"
+      }
+    ],
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20070721-kbs-7080-love-greeting",
@@ -54922,12 +55181,19 @@
       "label": "행사 기록",
       "url": "https://news.nate.com/view/20070627n09395?mid=e1200"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 홍보대사 위촉식과 활동 기간",
+        "url": "https://m.entertain.naver.com/home/article/117/0000096492",
+        "publishedDate": "2007-06-27"
+      }
+    ],
     "status": "documented",
     "tags": [
       "행사"
     ],
-    "note": "저작권법 제정 50주년 기념 제4차 포럼에서 위촉장을 받은 현장입니다."
+    "note": "저작권법 제정 50주년 기념 제4차 포럼에서 위촉장을 받은 현장입니다.\n서울 소공동 롯데호텔에서 SG워너비, 인순이, 박광현과 함께 위촉장을 받았다.",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v480-stage-045",
@@ -55070,7 +55336,13 @@
       "label": "뉴스핌 · 씨야 2집 온라인·모바일 음원 유통 성과",
       "url": "https://www.newspim.com/news/view/20070612000208"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "한국경제 · 다날의 2집 음원 유통 성과",
+        "url": "https://n.news.naver.com/mnews/article/015/0000969614",
+        "publishedDate": "2007-06-12"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -55079,7 +55351,7 @@
     "note": "다날이 전한 온라인·모바일 유통 성과를 소개합니다.",
     "dateStatus": "confirmed",
     "dateBasis": "article-published",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-d1df1c0baf76",
@@ -55129,14 +55401,21 @@
       "label": "인터뷰 기사",
       "url": "https://news.nate.com/view/20070609n04137"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 2집 인터뷰 원문",
+        "url": "https://m.entertain.naver.com/home/article/117/0000094213",
+        "publishedDate": "2007-06-09"
+      }
+    ],
     "status": "available",
     "tags": [
       "인터뷰"
     ],
     "note": "Lovely Sweet Heart 활동과 음악적 변화에 관한 인터뷰입니다. 날짜는 기사 게시일입니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v481-archive-024",
@@ -55159,12 +55438,19 @@
       "label": "방송·공연 기록",
       "url": "https://www.donga.com/news/amp/all/20070610/8452269/9"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 6월 9일 공연 현장 사진",
+        "url": "https://www.starnewskorea.com/music/2007/06/09/2007060920051362229",
+        "publishedDate": "2007-06-09"
+      }
+    ],
     "status": "documented",
     "tags": [
       "공연"
     ],
-    "note": "씨야가 공연 1부에 출연했습니다."
+    "note": "씨야가 공연 1부에 출연했습니다.\n잠실 올림픽주경기장에서 열린 「사랑한다 대한민국 2007 드림콘서트」 무대에 섰다.",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-e46970ac5a8a",
@@ -55185,7 +55471,13 @@
       "label": "기사 읽기 · MBC·연합뉴스",
       "url": "https://news.imbc.com/news/2007/culture/article/2029388_31911.html"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "연합뉴스 · 2집 발매 인터뷰 원문",
+        "url": "https://m.entertain.naver.com/home/article/001/0001651090",
+        "publishedDate": "2007-05-30"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -55193,7 +55485,8 @@
     ],
     "note": "2집의 장르 변화와 활동 중 느낀 경험을 이야기한 인터뷰. MBC에 게재된 연합뉴스 기사입니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-409b02e0134e",
@@ -55285,6 +55578,11 @@
         "url": "https://www.youtube.com/watch?v=94LkM7fBk0E",
         "publishedDate": "2023-08-10",
         "autoDiscovery": true
+      },
+      {
+        "label": "SBS · 5월 27일 인기가요 다시보기와 선곡",
+        "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006515",
+        "publishedDate": "2007-05-27"
       }
     ],
     "status": "available",
@@ -55293,7 +55591,7 @@
       "라이브"
     ],
     "note": "",
-    "updatedAt": "2026-11-29T07:49:32.267674+00:00"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20070527-gyuri-ready",
@@ -55349,6 +55647,11 @@
         "label": "씨야 [Seeya] · [2007.05.26] 씨야 (SeeYa) - 사랑의 인사 (Love's Greeting)",
         "url": "https://www.youtube.com/watch?v=s4LrprhZ_UI",
         "publishedDate": "2015-01-05"
+      },
+      {
+        "label": "MBC · 쇼! 음악중심 75회 선곡",
+        "url": "https://playvod.imbc.com/Templete/VodView?bid=1000788100075100000",
+        "publishedDate": "2007-05-26"
       }
     ],
     "status": "available",
@@ -55357,7 +55660,7 @@
       "라이브"
     ],
     "note": "씨야 2집 컴백 무대입니다.",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "20070525-lovely-sweet-heart",
@@ -55448,9 +55751,9 @@
     "id": "v484-news-003",
     "date": "2007-05-23",
     "addedAt": "2026-09-12",
-    "title": "씨야 · 2집 선주문·선공개 소식",
-    "program": "OSEN",
-    "type": "news",
+    "title": "씨야 · 2집 「사랑의 인사」와 「너는 내 남자」 선공개",
+    "program": "엠넷닷컴",
+    "type": "official",
     "members": [
       "남규리",
       "김연지",
@@ -55466,14 +55769,23 @@
       "label": "기사 읽기 · OSEN",
       "url": "https://www.osen.co.kr/article/G0705230057"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 엠넷닷컴 공개 시각과 곡명",
+        "url": "https://m.entertain.naver.com/home/article/117/0000091615",
+        "publishedDate": "2007-05-23"
+      }
+    ],
     "status": "available",
     "tags": [
-      "기사"
+      "2007",
+      "2집",
+      "선공개"
     ],
-    "note": "2집 선주문 5만 장과 두 곡 선공개를 전한 당시 보도. 선주문은 최종 판매량과 다릅니다.",
+    "note": "정규 2집 발매 이틀 전인 5월 23일 오전 10시 엠넷닷컴에서 두 곡을 먼저 공개했다. 당시 음반 선주문은 5만 장으로 보도됐다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "release",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-715bc0b61fa1",
@@ -55494,7 +55806,13 @@
       "label": "기사 읽기 · 스타뉴스",
       "url": "https://www.starnewskorea.com/music/2007/05/21/2007052111420321520"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 2집 수록곡과 발매 일정",
+        "url": "https://m.entertain.naver.com/home/article/003/0000424317",
+        "publishedDate": "2007-05-21"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -55502,7 +55820,8 @@
     ],
     "note": "2집에서 시도한 장르와 수록곡 구성을 소개한 사전 기사. 예고 단계의 곡명은 최종 음반 정보와 구분합니다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-30a16ae838ba",
@@ -55568,7 +55887,7 @@
     "dateStatus": "confirmed",
     "addedAt": "2026-09-11",
     "title": "남규리 · 깊은 밤을 날아서",
-    "program": "MBC 쇼! 음악중심",
+    "program": "MBC 쇼! 음악중심 74회",
     "type": "music-show",
     "members": [
       "남규리"
@@ -55588,6 +55907,11 @@
         "url": "https://www.youtube.com/watch?v=310t_RF9tJA",
         "publishedDate": "2026-06-27",
         "autoDiscovery": true
+      },
+      {
+        "label": "MBC · 쇼! 음악중심 74회 출연진과 선곡",
+        "url": "https://playvod.imbc.com/Templete/VodView?bid=1000788100074100000",
+        "publishedDate": "2007-05-19"
       }
     ],
     "status": "available",
@@ -55598,7 +55922,7 @@
     "note": "",
     "dateBasis": "broadcast",
     "publishedDate": "2012-02-16",
-    "updatedAt": "2026-11-13T07:02:10.295562+00:00"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v474-stage-research-005",
@@ -55630,6 +55954,11 @@
         "label": "싸이코섹슨족 · [Live] 남규리 - 깊은 밤을 날아서 (음악중심 07.05.12)",
         "url": "https://www.youtube.com/watch?v=DCguKuab8p8",
         "publishedDate": "2022-12-27"
+      },
+      {
+        "label": "MBC · 쇼! 음악중심 73회 출연진과 선곡",
+        "url": "https://playvod.imbc.com/Templete/VodView?bid=1000788100073100000",
+        "publishedDate": "2007-05-12"
       }
     ],
     "status": "available",
@@ -55638,7 +55967,7 @@
       "라이브"
     ],
     "note": "",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-3927fd1b8760",
@@ -55673,7 +56002,7 @@
     "id": "20070507-seeya-wedding-showcase",
     "date": "2007-05-07",
     "addedAt": "2026-09-18",
-    "updatedAt": "2026-09-18",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 못말리는 결혼 대규모 시사회·축하공연",
     "program": "못말리는 결혼 음악 시사회",
     "type": "event",
@@ -55705,6 +56034,16 @@
         "label": "씨야박물관 · 팬 보관 영상",
         "url": "https://www.youtube.com/watch?v=sJ0cwg4525Y",
         "publishedDate": "2020-03-10"
+      },
+      {
+        "label": "스타뉴스 · 5월 7일 올림픽홀 시사회",
+        "url": "https://m.entertain.naver.com/home/article/108/0000066655",
+        "publishedDate": "2007-05-07"
+      },
+      {
+        "label": "노컷뉴스 · 음악 시사회 현장 취재",
+        "url": "https://m.entertain.naver.com/home/article/079/0000158875",
+        "publishedDate": "2007-05-11"
       }
     ],
     "status": "available",
@@ -55757,11 +56096,13 @@
     "id": "v485-news-4005184fe592",
     "date": "2007-04-30",
     "addedAt": "2026-09-12",
-    "title": "남규리 · 못말리는 결혼 VIP 시사회 참석 보도",
-    "program": "뉴스엔",
-    "type": "news",
+    "title": "씨야 · 영화 「못말리는 결혼」 VIP 시사회 참석",
+    "program": "못말리는 결혼",
+    "type": "event",
     "members": [
-      "남규리"
+      "남규리",
+      "김연지",
+      "이보람"
     ],
     "songs": [],
     "album": "",
@@ -55770,15 +56111,26 @@
       "label": "기사 읽기 · 뉴스엔",
       "url": "https://news.nate.com/view/20070430n16037"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스포츠조선 · 4월 30일 시사회 단체 사진",
+        "url": "https://m.entertain.naver.com/home/article/076/0000059099",
+        "publishedDate": "2007-05-01"
+      }
+    ],
     "status": "available",
     "tags": [
-      "기사",
-      "영화"
+      "2007",
+      "영화",
+      "시사회"
     ],
-    "note": "박태환과 함께 영화를 관람한 시사회 기사입니다.",
+    "note": "씨야가 4월 30일 저녁 롯데시네마 건대입구점에서 열린 영화 VIP 시사회에 참석했다. 스포츠조선이 다음 날 세 멤버의 현장 사진을 실었다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "event",
+    "eventState": "completed",
+    "venue": "롯데시네마 건대입구점",
+    "updatedAt": "2026-12-25",
+    "publishedDate": "2007-04-30"
   },
   {
     "id": "20070430-gyuri-yashim209",
@@ -55832,21 +56184,33 @@
       "label": "기사 읽기 · 마이데일리",
       "url": "https://news.nate.com/view/20070428n03642"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 「깊은 밤을 날아서」 엠넷·멜론 차트",
+        "url": "https://m.entertain.naver.com/home/article/117/0000088397",
+        "publishedDate": "2007-04-28"
+      },
+      {
+        "label": "세계일보 · 5월 15일 OST 차트 현황",
+        "url": "https://m.entertain.naver.com/home/article/022/0000226930",
+        "publishedDate": "2007-05-15"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
       "OST·프로젝트"
     ],
-    "note": "못말리는 결혼 삽입곡의 개별 서비스 순위를 소개한 기사.",
+    "note": "못말리는 결혼 삽입곡의 개별 서비스 순위를 소개한 기사.\n4월 28일 보도에서 엠넷닷컴 종합 차트와 멜론 OST 차트 모두 3위를 기록했다. 5월 15일 보도에서는 두 차트 모두 2위로 올랐다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-3f2d73537ddc",
-    "date": "2007-04-09",
+    "date": "2007-04-08",
     "addedAt": "2026-09-12",
-    "title": "남규리 · 깊은 밤을 날아서 녹음 현장 사진",
+    "title": "남규리 · 영화 「못말리는 결혼」 OST 「깊은 밤을 날아서」 녹음",
     "program": "뉴스엔",
     "type": "news",
     "members": [
@@ -55861,15 +56225,30 @@
       "label": "기사 읽기 · 뉴스엔",
       "url": "https://news.nate.com/view/20070409n00204"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 녹음 현장과 첫 영화 OST 소감",
+        "url": "https://m.entertain.naver.com/home/article/117/0000085857",
+        "publishedDate": "2007-04-08"
+      },
+      {
+        "label": "스타뉴스 · 녹음 현장 인터뷰",
+        "url": "https://m.entertain.naver.com/home/article/108/0000063901",
+        "publishedDate": "2007-04-08"
+      }
+    ],
     "status": "available",
     "tags": [
-      "기사",
-      "현장 사진"
+      "2007",
+      "OST",
+      "녹음"
     ],
-    "note": "4월 8일 OST 녹음 현장을 담은 사진 기사. 게시일은 다음 날입니다.",
+    "note": "남규리가 4월 8일 서울 삼성동의 녹음실에서 이문세의 「깊은 밤을 날아서」를 다시 불렀다. 현장 인터뷰에서 처음으로 영화 OST를 녹음한 소감과 씨야 2집 준비 소식을 전했다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "recording",
+    "venue": "서울 삼성동 녹음실",
+    "updatedAt": "2026-12-25",
+    "publishedDate": "2007-04-09"
   },
   {
     "id": "v487-history-009",
@@ -56031,7 +56410,13 @@
       "label": "기사 읽기 · 뉴스엔",
       "url": "https://news.nate.com/view/20070201n44821"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스포츠경향 · 「미워요」 활동 초기 음원 반응",
+        "url": "https://m.entertain.naver.com/home/article/144/0000037931",
+        "publishedDate": "2007-02-02"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -56039,7 +56424,8 @@
     ],
     "note": "SKT 모바일과 엠넷닷컴 다운로드 순위를 다룬 당시 보도.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-a9e0bca6027a",
@@ -56060,7 +56446,13 @@
       "label": "기사 읽기 · 스타뉴스",
       "url": "https://news.nate.com/view/20070123n04664"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 프로젝트 참여 가수와 타이틀곡",
+        "url": "https://m.entertain.naver.com/home/article/108/0000056760",
+        "publishedDate": "2007-01-23"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
@@ -56068,7 +56460,8 @@
     ],
     "note": "미워요가 수록된 프로젝트 앨범의 발매 예고 기사.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-54b53b0e8051",
@@ -81420,10 +81813,10 @@
   },
   {
     "id": "20070827-seeya-seoul-drama",
-    "date": "2007-08-27",
+    "date": "2007-08-26",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
-    "title": "씨야 · 서울 드라마 어워즈 축하 무대",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 2007 서울드라마어워즈 전야제 축하 무대",
     "program": "서울 드라마 어워즈 축하 무대",
     "type": "event",
     "members": [
@@ -81447,27 +81840,43 @@
         "label": "보람아몇씨야 · 07/08/27 씨야 SBS Seoul Drama Award 결혼할까요, 미친 사랑의 노래",
         "url": "https://www.youtube.com/watch?v=lBRV5-k7CB8",
         "publishedDate": "2020-07-04"
+      },
+      {
+        "label": "뉴시스 · 8월 26일 서울광장 전야제",
+        "url": "https://m.entertain.naver.com/home/article/003/0000541494",
+        "publishedDate": "2007-08-26"
+      },
+      {
+        "label": "뉴시스 · 웨딩드레스 무대 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000541496",
+        "publishedDate": "2007-08-26"
+      },
+      {
+        "label": "스타뉴스 · 전야제 축하 공연",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2007/08/26/2007082621360978298",
+        "publishedDate": "2007-08-26"
       }
     ],
     "status": "available",
-    "dateStatus": "tentative",
+    "dateStatus": "confirmed",
     "dateBasis": "event",
     "eventState": "completed",
     "tags": [
       "2007"
     ],
     "calendar": {
-      "enabled": false
+      "enabled": true
     },
-    "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
-    "publishedDate": "2020-06-28"
+    "note": "8월 26일 저녁 서울시청 앞 서울광장에서 열린 서울드라마어워즈 전야제에 출연했다. 뉴시스와 스타뉴스의 현장 사진을 기준으로 공연일을 정리했다.",
+    "publishedDate": "2020-06-28",
+    "venue": "서울광장"
   },
   {
     "id": "20071009-seeya-chungjang",
     "date": "2007-10-09",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
-    "title": "씨야 · 광주 충장로 축제",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 제4회 광주 충장로축제 개막 축하 공연",
     "program": "광주 충장로 축제",
     "type": "event",
     "members": [
@@ -81491,27 +81900,33 @@
         "label": "seeyalover · 071009 광주충장로축제 씨야 결혼할까요 미친사랑의노래",
         "url": "https://www.youtube.com/watch?v=2APX1-OVBHQ",
         "publishedDate": "2022-10-19"
+      },
+      {
+        "label": "연합뉴스 · 충장로축제 개막식 현장",
+        "url": "https://n.news.naver.com/mnews/article/001/0001921006?sid=115",
+        "publishedDate": "2007-10-10"
       }
     ],
     "status": "available",
-    "dateStatus": "tentative",
+    "dateStatus": "confirmed",
     "dateBasis": "event",
     "eventState": "completed",
     "tags": [
       "2007"
     ],
     "calendar": {
-      "enabled": false
+      "enabled": true
     },
-    "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
-    "publishedDate": "2020-07-04"
+    "note": "10월 9일 옛 전남도청 앞 특설무대에서 열린 충장로축제 개막식에서 축하 공연을 펼쳤다. 연합뉴스의 개막식 취재로 공연 날짜와 장소를 확인했다.",
+    "publishedDate": "2020-07-04",
+    "venue": "광주 옛 전남도청 앞 특설무대"
   },
   {
     "id": "20071018-seeya-jeongdong",
     "date": "2007-10-18",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
-    "title": "씨야 · 정동문화축제",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 제9회 정동문화축제 점심 공연",
     "program": "정동문화축제",
     "type": "event",
     "members": [
@@ -81529,19 +81944,31 @@
       "url": "https://www.youtube.com/watch?v=_5biTeiCk2k",
       "publishedDate": "2020-07-04"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "경향신문 · 정동길 현장 사진과 관객 반응",
+        "url": "https://www.khan.co.kr/article/200710181837381",
+        "publishedDate": "2007-10-18"
+      },
+      {
+        "label": "경향신문 · 공연 일정",
+        "url": "https://www.khan.co.kr/article/200710171741481",
+        "publishedDate": "2007-10-17"
+      }
+    ],
     "status": "available",
-    "dateStatus": "tentative",
+    "dateStatus": "confirmed",
     "dateBasis": "event",
     "eventState": "completed",
     "tags": [
       "2007"
     ],
     "calendar": {
-      "enabled": false
+      "enabled": true
     },
-    "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
-    "publishedDate": "2020-07-04"
+    "note": "제9회 정동문화축제 둘째 날, 점심시간을 맞아 정동길에 모인 직장인과 학생들 앞에서 노래했다.",
+    "publishedDate": "2020-07-04",
+    "venue": "서울 정동길 분수대 광장"
   },
   {
     "id": "20071027-seeya-life-concert",
@@ -87102,5 +87529,1710 @@
       "출연 예고"
     ],
     "note": "KBS가 「황정민의 FM대행진」 8주년 특집 「8년의 아침」 출연진으로 씨야를 소개했다. 공개 녹음은 10월 11일 오후 8시 서울 여의도 KBS 신관 라디오 공개홀에서, 방송은 10월 14일 오전 7시로 예고됐다."
+  },
+  {
+    "id": "20070129-all-star-online",
+    "date": "2007-01-29",
+    "dateBasis": "release",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 조영수 올스타 타이틀곡 「미워요」 온라인 공개",
+    "program": "조영수 All Star",
+    "type": "official",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "미워요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "OSEN · 온라인 공개일과 초기 차트 성적",
+      "url": "https://m.entertain.naver.com/home/article/109/0000062199",
+      "publishedDate": "2007-01-31"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "조영수",
+      "디지털 음원"
+    ],
+    "note": "조영수의 프로젝트 앨범 전곡이 온라인에 공개됐다. 씨야가 부른 타이틀곡 「미워요」는 공개 하루 만에 SKT 벨소리 다운로드 1위에 올랐다."
+  },
+  {
+    "id": "20070211-inkigayo-428",
+    "date": "2007-02-11",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SBS 인기가요 428회 · 미워요",
+    "program": "SBS 인기가요 428회",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "미워요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인기가요 428회 출연진과 선곡",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006503",
+      "publishedDate": "2007-02-11"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "조영수의 프로젝트 앨범에 참여한 씨야가 「미워요」로 인기가요 무대에 올랐다."
+  },
+  {
+    "id": "20070212-jukeon-miwoyo",
+    "date": "2007-02-12",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「미워요」 쥬크온 인기 차트 17위",
+    "program": "쥬크온",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "미워요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "마이데일리 · 쥬크온 인기 Top 100",
+      "url": "https://m.entertain.naver.com/home/article/117/0000078701",
+      "publishedDate": "2007-02-12"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007"
+    ],
+    "note": "「미워요」가 쥬크온 인기 차트에서 전주보다 55계단 올라 17위를 기록했다."
+  },
+  {
+    "id": "20070215-mcount-miwoyo",
+    "date": "2007-02-15",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · Mnet 엠카운트다운 · 미워요",
+    "program": "Mnet 엠카운트다운",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "미워요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "마이데일리 · 2월 15일 무대 사진",
+      "url": "https://m.entertain.naver.com/home/article/117/0000079109",
+      "publishedDate": "2007-02-15"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "서울 등촌동 88체육관",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "서울 등촌동 88체육관에서 열린 엠카운트다운에서 「미워요」를 불렀다."
+  },
+  {
+    "id": "20070217-bugs-miwoyo",
+    "date": "2007-02-17",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「미워요」 벅스 주간 10위에서 7위까지",
+    "program": "벅스",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "미워요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 2월 17일 주간 10위",
+      "url": "https://m.entertain.naver.com/home/article/001/0001551027",
+      "publishedDate": "2007-02-17"
+    },
+    "additionalSources": [
+      {
+        "label": "연합뉴스 · 2월 24일 주간 8위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001556419",
+        "publishedDate": "2007-02-24"
+      },
+      {
+        "label": "연합뉴스 · 3월 3일 주간 7위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001562767",
+        "publishedDate": "2007-03-03"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007"
+    ],
+    "note": "2월 17일 벅스 주간 순위에서 10위를 기록한 「미워요」는 2월 24일 8위, 3월 3일 7위로 올라갔다."
+  },
+  {
+    "id": "20070219-wkbl-all-star",
+    "date": "2007-02-19",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 여자프로농구 겨울리그 올스타전 축하 공연",
+    "program": "삼성생명배 2007 여자프로농구 올스타전",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "iMBC스포츠 · 여자프로농구 올스타전 현장",
+      "url": "https://m.sports.naver.com/basketball/article/049/0000031713",
+      "publishedDate": "2007-02-19"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "용인시실내체육관",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "용인에서 열린 남부와 중부 올스타의 경기에서 씨야가 축하 공연을 펼쳤다."
+  },
+  {
+    "id": "20070222-collect-call",
+    "date": "2007-02-22",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · 정재용과 1682 콜렉트콜 모델 발탁",
+    "program": "SK텔링크",
+    "type": "news",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "세계일보 · 1682 콜렉트콜 모델 선정",
+      "url": "https://m.entertain.naver.com/home/article/022/0000210981",
+      "publishedDate": "2007-02-22"
+    },
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 동반 모델 계약",
+        "url": "https://www.starnewskorea.com/music/2007/02/22/2007022211135676038",
+        "publishedDate": "2007-02-22"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "광고"
+    ],
+    "note": "남규리와 정재용이 SK텔링크의 1682 콜렉트콜 서비스 광고 모델로 선정됐다."
+  },
+  {
+    "id": "20070326-swimming-interview",
+    "date": "2007-03-26",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · 세계수영선수권에서 우승한 박태환에게 보낸 응원",
+    "program": "스타뉴스",
+    "type": "interview",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 인터뷰",
+      "url": "https://www.starnewskorea.com/music/2007/03/26/2007032616521379251",
+      "publishedDate": "2007-03-26"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "남규리가 세계수영선수권에서 금메달을 딴 박태환에게 축하를 전하고 씨야 공연에 초대하고 싶다고 밝혔다."
+  },
+  {
+    "id": "20070406-danal-contract",
+    "date": "2007-04-06",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 정규 2집 디지털 음원 유통 계약 발표",
+    "program": "다날",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "이데일리 · 다날과 포이보스의 계약 발표",
+      "url": "https://n.news.naver.com/mnews/article/018/0000471785?sid=101",
+      "publishedDate": "2007-04-06"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007"
+    ],
+    "note": "다날이 씨야의 2집을 포함한 포이보스 소속 가수들의 새 음반에 대해 디지털 음원 독점 유통 계약을 체결했다고 발표했다."
+  },
+  {
+    "id": "20070423-wedding-party",
+    "date": "2007-04-23",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 영화 「못말리는 결혼」 피로연 이벤트",
+    "program": "못말리는 결혼",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 피로연 현장 사진",
+      "url": "https://m.entertain.naver.com/home/article/108/0000065106",
+      "publishedDate": "2007-04-23"
+    },
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 씨야 단체 사진",
+        "url": "https://m.entertain.naver.com/home/article/111/0000062608",
+        "publishedDate": "2007-04-23"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 압구정동 주주클럽",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "씨야가 영화 개봉을 앞두고 서울 압구정동에서 열린 피로연 행사에 참석했다."
+  },
+  {
+    "id": "20070504-second-mv",
+    "date": "2007-05-04",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 2집 뮤직비디오에 이요원과 조현재 캐스팅",
+    "program": "Lovely Sweet Heart",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 이요원 캐스팅 발표",
+      "url": "https://m.entertain.naver.com/home/article/108/0000066342",
+      "publishedDate": "2007-05-04"
+    },
+    "additionalSources": [
+      {
+        "label": "OSEN · 조현재 합류와 두 배우의 재회",
+        "url": "https://m.entertain.naver.com/home/article/109/0000071968",
+        "publishedDate": "2007-05-09"
+      },
+      {
+        "label": "데일리안 · 공개된 뮤직비디오의 내용",
+        "url": "https://m.entertain.naver.com/home/article/119/0000030579",
+        "publishedDate": "2007-06-14"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "뮤직비디오",
+      "2집"
+    ],
+    "note": "이요원의 출연 소식에 이어 조현재의 합류가 발표됐다. 두 배우는 씨야 2집 뮤직비디오에서 전생과 현생을 잇는 사랑 이야기를 연기했다."
+  },
+  {
+    "id": "20070517-school-visit",
+    "date": "2007-05-17",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · 하석진과 미래산업과학고 방문",
+    "program": "못말리는 결혼",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠조선 · 5월 17일 학교 방문 사진",
+      "url": "https://m.entertain.naver.com/home/article/076/0000060876",
+      "publishedDate": "2007-05-18"
+    },
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 영화 홍보 행사 현장 보도",
+        "url": "https://m.entertain.naver.com/home/article/108/0000067517",
+        "publishedDate": "2007-05-18"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 노원구 미래산업과학고등학교",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "남규리가 하석진과 영화 홍보 행사로 학교를 찾아 학생들에게 피자를 선물했다."
+  },
+  {
+    "id": "20070524-mcount-comeback",
+    "date": "2007-05-24",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · Mnet 엠카운트다운 · 사랑의 인사",
+    "program": "Mnet 엠카운트다운",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴시스 · 24일 컴백 무대를 돌아본 씨야",
+      "url": "https://m.entertain.naver.com/home/article/003/0000434871",
+      "publishedDate": "2007-05-30"
+    },
+    "additionalSources": [
+      {
+        "label": "세계일보 · 2집 타이틀곡 무대 예고",
+        "url": "https://m.entertain.naver.com/home/article/022/0000228747",
+        "publishedDate": "2007-05-23"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "씨야가 엠카운트다운에서 정규 2집 활동을 시작했다. 세 멤버는 첫 무대가 끝난 뒤 삼겹살집에서 사이다로 건배하며 감격했던 순간을 인터뷰에서 떠올렸다."
+  },
+  {
+    "id": "20070529-soldiers-poll",
+    "date": "2007-05-29",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 국군 장병이 가장 좋아하는 가수 설문 1위",
+    "program": "장병 대상 설문",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "마이데일리 · 설문 결과 발표",
+      "url": "https://m.entertain.naver.com/home/article/117/0000092453",
+      "publishedDate": "2007-05-29"
+    },
+    "additionalSources": [
+      {
+        "label": "연합뉴스 · 위문 공연 계획",
+        "url": "https://m.entertain.naver.com/home/article/001/0001650030",
+        "publishedDate": "2007-05-29"
+      },
+      {
+        "label": "마이데일리 · 장병들의 응원에 대한 멤버 인터뷰",
+        "url": "https://m.entertain.naver.com/home/article/117/0000093529",
+        "publishedDate": "2007-06-05"
+      },
+      {
+        "label": "노컷뉴스 · 위문 공연에 관한 인터뷰",
+        "url": "https://m.entertain.naver.com/home/article/079/0000166893",
+        "publishedDate": "2007-06-14"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007"
+    ],
+    "note": "전국 국군 장병에게 가장 좋아하는 가수를 물은 설문에서 씨야가 1위를 차지했다. 멤버들은 장병들의 힘찬 응원이 기억에 남는다고 전했다."
+  },
+  {
+    "id": "20070603-inkigayo-441",
+    "date": "2007-06-03",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SBS 인기가요 441회 · 사랑의 인사",
+    "program": "SBS 인기가요 441회",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인기가요 441회 출연진과 선곡",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006516",
+      "publishedDate": "2007-06-03"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "인기가요 441회에서 2집 타이틀곡 「사랑의 인사」를 불렀다."
+  },
+  {
+    "id": "20070604-herald-voice",
+    "date": "2007-06-04",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 씨야만의 목소리를 찾아간 2집 이야기",
+    "program": "헤럴드경제",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "헤럴드경제 · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/112/0000068435",
+      "publishedDate": "2007-06-04"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "남규리는 데뷔 때부터 따라다닌 SG워너비와의 비교를 돌아보고, 밝은 분위기의 2집이 팀에 어떤 전환점이었는지 이야기했다."
+  },
+  {
+    "id": "20070604-joy-harmony",
+    "date": "2007-06-04",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 세 멤버가 꼽은 롤 모델 빅마마",
+    "program": "조이뉴스24",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "결혼할까요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "조이뉴스24 · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/111/0000065934",
+      "publishedDate": "2007-06-04"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "멤버들은 가창력으로 기억되는 빅마마 같은 팀이 되고 싶다고 말했다. 이보람은 「결혼할까요」를 녹음하며 귀여운 분위기를 표현했던 경험을 들려줬다."
+  },
+  {
+    "id": "20070614-gyuri-music",
+    "date": "2007-06-14",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · 남규리가 밝힌 노래와 연기에 대한 생각",
+    "program": "OSEN",
+    "type": "interview",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "OSEN · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/109/0000076762",
+      "publishedDate": "2007-06-14"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "남규리가 연기 활동을 병행할 생각이 있는지 묻는 질문에 당시에는 씨야의 음악에 집중하고 싶다고 답했다."
+  },
+  {
+    "id": "20070615-fradia",
+    "date": "2007-06-15",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 한강 잠원지구 프라디아 오픈 파티 참석",
+    "program": "프라디아 오픈 파티",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 행사장 단체 사진",
+      "url": "https://m.entertain.naver.com/home/article/108/0000070280",
+      "publishedDate": "2007-06-15"
+    },
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 세 멤버 입장 사진",
+        "url": "https://m.entertain.naver.com/home/article/108/0000070281",
+        "publishedDate": "2007-06-15"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 한강시민공원 잠원지구",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "씨야 세 멤버가 한강시민공원 잠원지구에서 열린 프라디아 오픈 행사에 참석했다."
+  },
+  {
+    "id": "20070615-album-signing-report",
+    "date": "2007-06-15",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 2집 발매 기념 팬사인회 현장 취재",
+    "program": "DMB 노컷연예뉴스",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "노컷뉴스 · 팬사인회 현장 취재",
+      "url": "https://m.entertain.naver.com/home/article/079/0000167018",
+      "publishedDate": "2007-06-15"
+    },
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 6월 10일 광화문 팬사인회 예고",
+        "url": "https://m.entertain.naver.com/home/article/117/0000092820",
+        "publishedDate": "2007-05-31"
+      },
+      {
+        "label": "OSEN · 첫 팬사인회를 앞둔 멤버들의 소감",
+        "url": "https://www.osen.co.kr/article/G0705310059",
+        "publishedDate": "2007-05-31"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "팬사인회",
+      "2집"
+    ],
+    "note": "세 멤버가 손을 잡고 사인회장에 들어서 팬들과 인사를 나누고 선물을 받는 모습이 소개됐다. 6월 15일은 현장 취재가 공개된 날이다."
+  },
+  {
+    "id": "20070616-bugs-love-greeting",
+    "date": "2007-06-16",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「사랑의 인사」 벅스 주간 차트 4주 연속 1위",
+    "program": "벅스",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 6월 16일 첫 1위",
+      "url": "https://m.entertain.naver.com/home/article/001/0001667943",
+      "publishedDate": "2007-06-16"
+    },
+    "additionalSources": [
+      {
+        "label": "연합뉴스 · 6월 30일 3주 연속 1위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001681844",
+        "publishedDate": "2007-06-30"
+      },
+      {
+        "label": "연합뉴스 · 7월 7일 4주 연속 1위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001688978",
+        "publishedDate": "2007-07-07"
+      },
+      {
+        "label": "연합뉴스 · 7월 14일 주간 순위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001695859",
+        "publishedDate": "2007-07-14"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "주간 차트",
+      "벅스"
+    ],
+    "note": "6월 16일 발표된 벅스 주간 차트에서 양파의 뒤를 이어 정상에 올랐다. 7월 7일까지 4주 연속 1위를 지켰고 7월 14일에는 5위에 올랐다."
+  },
+  {
+    "id": "20070620-munhwa-dance",
+    "date": "2007-06-20",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 왈츠부터 팝댄스까지, 달라진 2집 무대",
+    "program": "문화일보",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "문화일보 · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/021/0000197056",
+      "publishedDate": "2007-06-20"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "멤버들이 「사랑의 인사」의 창법과 왈츠풍 안무를 소개했다. 이보람은 처음엔 낯설었던 팝댄스의 리듬을 연습하면서 자연스럽게 밝은 목소리가 나왔다고 말했다."
+  },
+  {
+    "id": "20070624-inkigayo-443",
+    "date": "2007-06-24",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SBS 인기가요 443회 · 사랑의 인사",
+    "program": "SBS 인기가요 443회",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인기가요 443회 출연진과 선곡",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006518",
+      "publishedDate": "2007-06-24"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "인기가요 Take 7에 오른 「사랑의 인사」를 같은 날 방송 무대에서 선보였다."
+  },
+  {
+    "id": "20070624-osen-stage",
+    "date": "2007-06-24",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 한 소절만 들어도 기억되는 팀을 꿈꾸다",
+    "program": "OSEN",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "OSEN · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/109/0000077888",
+      "publishedDate": "2007-06-24"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "세 멤버가 엘가의 선율을 담은 「사랑의 인사」를 소개하고 무대 매너와 목소리로 강한 인상을 남기는 그룹이 되고 싶다고 말했다."
+  },
+  {
+    "id": "20070627-guri-military",
+    "date": "2007-06-27",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 경기도 구리 군부대 깜짝 위문 공연",
+    "program": "SK텔링크·국방일보 위문 행사",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사",
+      "미친 사랑의 노래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "마이데일리 · 6월 27일 방문과 공연 곡목",
+      "url": "https://m.entertain.naver.com/home/article/117/0000096580",
+      "publishedDate": "2007-06-28"
+    },
+    "additionalSources": [
+      {
+        "label": "스포츠조선 · 씨야와 장병들의 현장 사진",
+        "url": "https://m.entertain.naver.com/home/article/076/0000065380",
+        "publishedDate": "2007-07-01"
+      }
+    ],
+    "status": "documented",
+    "venue": "경기도 구리시 군부대",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "씨야가 행사에 당첨된 장병의 부대를 찾아 「사랑의 인사」와 「미친 사랑의 노래」를 불렀다. 공연을 마친 뒤 장병들에게 선물을 전달했다."
+  },
+  {
+    "id": "20070630-uclean",
+    "date": "2007-06-30",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 서울광장 U클린 콘서트",
+    "program": "U클린 라이브 콘서트",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 서울광장 공연 현장",
+      "url": "https://m.entertain.naver.com/home/article/001/0001682221",
+      "publishedDate": "2007-06-30"
+    },
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 씨야 무대 사진",
+        "url": "https://www.starnewskorea.com/music/2007/06/30/2007063020591323744",
+        "publishedDate": "2007-06-30"
+      },
+      {
+        "label": "데일리안 · 「사랑의 인사」 공연 사진",
+        "url": "https://n.news.naver.com/mnews/article/119/0000031813?sid=103",
+        "publishedDate": "2007-07-01"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울광장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "씨야가 올바른 인터넷 문화를 주제로 열린 서울광장 콘서트에서 「사랑의 인사」를 불렀다."
+  },
+  {
+    "id": "20070701-inkigayo-444",
+    "date": "2007-07-01",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SBS 인기가요 444회 · Honey",
+    "program": "SBS 인기가요 444회",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "Honey"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인기가요 444회 출연진과 선곡",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006519",
+      "publishedDate": "2007-07-01"
+    },
+    "additionalSources": [
+      {
+        "label": "스포츠조선 · 6월 28일 녹화 취재",
+        "url": "https://m.entertain.naver.com/home/article/076/0000065147",
+        "publishedDate": "2007-06-28"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "6월 28일 서울 등촌동 SBS 공개홀에서 녹화한 특별 무대다. 씨야는 박진영의 「Honey」에 맞춰 수영 동작을 살린 안무를 선보였다."
+  },
+  {
+    "id": "20070715-inkigayo-446",
+    "date": "2007-07-15",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SBS 인기가요 446회 · 사랑의 인사",
+    "program": "SBS 인기가요 446회",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인기가요 446회 출연진과 선곡",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006521",
+      "publishedDate": "2007-07-15"
+    },
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 당일 뮤티즌송 수상 소식",
+        "url": "https://www.starnewskorea.com/music/2007/07/15/2007071516160115211",
+        "publishedDate": "2007-07-15"
+      },
+      {
+        "label": "마이데일리 · 수상 현장",
+        "url": "https://m.entertain.naver.com/home/article/117/0000098988",
+        "publishedDate": "2007-07-15"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "「사랑의 인사」로 인기가요 뮤티즌송을 받았다. 2006년 4월 「여인의 향기」에 이어 다시 정상에 오른 무대다."
+  },
+  {
+    "id": "20070715-hani-vocal",
+    "date": "2007-07-15",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 멤버들이 이야기한 변화와 오래 노래하고 싶은 꿈",
+    "program": "한겨레",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "한겨레 · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/028/0000205834",
+      "publishedDate": "2007-07-15"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "1집과 달라진 2집 무대에 대한 생각을 나눴다. 이보람은 시간이 흘러서도 계속 노래하고 싶다는 바람을 전했다."
+  },
+  {
+    "id": "20070721-melon-love-greeting",
+    "date": "2007-07-21",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「사랑의 인사」 멜론 주간 차트 6주 연속 10위권 확인",
+    "program": "멜론",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 7월 21일 3위",
+      "url": "https://m.entertain.naver.com/home/article/001/0001702817",
+      "publishedDate": "2007-07-21"
+    },
+    "additionalSources": [
+      {
+        "label": "연합뉴스 · 7월 28일 4위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001710633",
+        "publishedDate": "2007-07-28"
+      },
+      {
+        "label": "연합뉴스 · 8월 4일 4위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001716978",
+        "publishedDate": "2007-08-04"
+      },
+      {
+        "label": "연합뉴스 · 8월 11일 5위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001723276",
+        "publishedDate": "2007-08-11"
+      },
+      {
+        "label": "연합뉴스 · 8월 18일 7위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001729675",
+        "publishedDate": "2007-08-18"
+      },
+      {
+        "label": "연합뉴스 · 8월 25일 9위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001736310",
+        "publishedDate": "2007-08-25"
+      },
+      {
+        "label": "연합뉴스 · 9월 1일 11위",
+        "url": "https://m.entertain.naver.com/home/article/001/0001743063",
+        "publishedDate": "2007-09-01"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "멜론",
+      "주간 차트"
+    ],
+    "note": "연합뉴스가 전한 멜론 순위에서 7월 21일 3위, 28일 4위를 기록했다. 8월에는 차례로 4위, 5위, 7위, 9위로 네 주 모두 10위권을 지켰다. 9월 1일 순위는 11위였다."
+  },
+  {
+    "id": "20070725-mbc-starry-night",
+    "date": "2007-07-25",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「그 해 여름, 별밤과 만나다」 공개방송",
+    "program": "MBC 표준FM 박정아의 별이 빛나는 밤에",
+    "type": "radio",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "사랑의 인사",
+      "결혼할까요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 공개 녹음 현장과 공연 곡목",
+      "url": "https://m.entertain.naver.com/home/article/001/0001708650",
+      "publishedDate": "2007-07-26"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "중앙대학교 아트센터 대극장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "라디오",
+      "공개방송",
+      "별밤"
+    ],
+    "note": "씨야가 SG워너비와 함께 별밤 여름 특집의 초대 손님으로 출연해 「사랑의 인사」와 「결혼할까요」를 불렀다. 이보람은 DJ 박정아와 결혼에 관한 이야기도 나눴다. 녹음분은 7월 30일 밤 10시 방송 예정으로 소개됐다."
+  },
+  {
+    "id": "20070907-korea-drama-festival",
+    "date": "2007-09-07",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 코리아드라마페스티벌 「아시아의 연인 이동건」 초대 무대",
+    "program": "2007 코리아드라마페스티벌",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠조선 · 9월 7일 진주 행사 현장",
+      "url": "https://m.entertain.naver.com/home/article/076/0000073353",
+      "publishedDate": "2007-09-08"
+    },
+    "additionalSources": [
+      {
+        "label": "노컷뉴스 · 씨야와 이동건의 현장 대화",
+        "url": "https://m.entertain.naver.com/home/article/079/0000186680",
+        "publishedDate": "2007-09-08"
+      }
+    ],
+    "status": "documented",
+    "venue": "경남 진주",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "진주에서 열린 한류스타와의 만남 행사에 씨야와 SG워너비가 특별 게스트로 참여했다. 남규리가 「파리의 연인」의 명장면을 꼽자 이동건이 즉석에서 그 장면을 재현했다."
+  },
+  {
+    "id": "20070909-inkigayo-454",
+    "date": "2007-09-09",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SBS 인기가요 454회 · 결혼할까요",
+    "program": "SBS 인기가요 454회",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "결혼할까요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인기가요 454회 출연진과 선곡",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006529",
+      "publishedDate": "2007-09-09"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "인기가요 454회에서 웨딩 콘셉트로 꾸민 「결혼할까요」 무대를 선보였다."
+  },
+  {
+    "id": "20071021-hallyu-fashion",
+    "date": "2007-10-21",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 한류패션페스티벌 참석과 남규리의 런웨이",
+    "program": "2007 F/W 한류패션페스티벌",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴시스 · 씨야 포토월 사진",
+      "url": "https://m.entertain.naver.com/home/article/003/0000611235",
+      "publishedDate": "2007-10-21"
+    },
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 남규리 런웨이 사진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000611323",
+        "publishedDate": "2007-10-21"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울광장 특설무대",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "씨야가 서울광장에서 열린 한류패션페스티벌에 참석했다. 남규리는 디자이너 양성숙의 옷을 입고 런웨이에 섰다."
+  },
+  {
+    "id": "20071021-boram-bicycle",
+    "date": "2007-10-21",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "이보람 · 한강에서 자전거를 타는 즐거움",
+    "program": "스포츠경향",
+    "type": "interview",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠경향 · 인터뷰",
+      "url": "https://sports.khan.co.kr/article/200710212212123",
+      "publishedDate": "2007-10-21"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "이보람이 가을 축제 현장에서 약 넉 달 전 시작한 취미를 소개했다. 한강변 자전거길을 달리며 스트레스를 푼다고 했다."
+  },
+  {
+    "id": "20071109-beyonce-seoul",
+    "date": "2007-11-09",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 비욘세 첫 내한 공연 관람",
+    "program": "비욘세 내한 공연",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 비욘세 첫 내한 공연 관람 현장",
+      "url": "https://m.entertain.naver.com/home/article/108/0000082595",
+      "publishedDate": "2007-11-09"
+    },
+    "additionalSources": [
+      {
+        "label": "스포츠경향 · 객석에서 함께한 가수들",
+        "url": "https://m.entertain.naver.com/home/article/144/0000058352",
+        "publishedDate": "2007-11-10"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 올림픽공원 체조경기장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "씨야가 올림픽공원 체조경기장에서 비욘세의 첫 내한 공연을 관람했다."
+  },
+  {
+    "id": "20071128-gyuri-zia",
+    "date": "2007-11-28",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · 지아와 함께 노래하고 싶은 마음을 전하다",
+    "program": "동아닷컴",
+    "type": "news",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "깊은 밤을 날아서"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "동아닷컴 · 남규리가 이야기한 지아의 목소리",
+      "url": "https://m.entertain.naver.com/home/article/020/0000440701",
+      "publishedDate": "2007-11-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007"
+    ],
+    "note": "남규리가 컴필레이션 음반 「바이올린」에 「깊은 밤을 날아서」를 수록하며 지아의 음악을 접한 계기와 함께 무대에 서고 싶다는 바람을 밝혔다."
+  },
+  {
+    "id": "20071130-mydaily-3rd",
+    "date": "2007-11-30",
+    "dateBasis": "video-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 마이데일리 창간 3주년 축하 영상",
+    "program": "마이데일리",
+    "type": "video",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "마이데일리 · 씨야의 영상 인사",
+      "url": "https://m.entertain.naver.com/home/article/117/0000119776",
+      "publishedDate": "2007-11-30"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "영상 인사"
+    ],
+    "note": "씨야가 마이데일리 창간 3주년을 맞아 영상으로 축하 인사를 전했다."
+  },
+  {
+    "id": "20071210-sportschosun-tour",
+    "date": "2007-12-10",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 첫 단독 콘서트에서 발견한 춤과 라이브의 즐거움",
+    "program": "스포츠조선",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "슬픈 발걸음 (구두 II)"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠조선 · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/076/0000085273",
+      "publishedDate": "2007-12-10"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "씨야가 첫 단독 콘서트에서 들은 관객들의 반응과 댄스 무대에 도전한 소감, 신곡 「슬픈 발걸음」을 소개한 순간을 돌아봤다."
+  },
+  {
+    "id": "20071218-sad-footsteps-mv",
+    "date": "2007-12-18",
+    "dateBasis": "release",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 「슬픈 발걸음」 뮤직비디오 온라인 공개",
+    "program": "엠넷닷컴",
+    "type": "official",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "슬픈 발걸음 (구두 II)"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠경향 · 공개 시각과 남규리의 배역",
+      "url": "https://m.entertain.naver.com/home/article/144/0000061286",
+      "publishedDate": "2007-12-18"
+    },
+    "additionalSources": [
+      {
+        "label": "OSEN · 공개 플랫폼과 「구두」의 연작 소개",
+        "url": "https://m.entertain.naver.com/home/article/109/0000102093",
+        "publishedDate": "2007-12-18"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "뮤직비디오",
+      "남규리"
+    ],
+    "note": "씨야의 단독 콘서트에서 먼저 선보인 「슬픈 발걸음」 뮤직비디오가 12월 18일 오후 6시 온라인에 공개됐다. 남규리가 동생의 학비를 마련하려는 주인공을 연기했다."
+  },
+  {
+    "id": "20071220-mcount-sad-footsteps",
+    "date": "2007-12-20",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · Mnet 엠카운트다운 · 슬픈 발걸음 (구두 II)",
+    "program": "Mnet 엠카운트다운",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "슬픈 발걸음 (구두 II)"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "매일경제 · 12월 20일 생방송 무대 사진",
+      "url": "https://n.news.naver.com/mnews/article/009/0000650754",
+      "publishedDate": "2007-12-22"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "음악방송"
+    ],
+    "note": "엠카운트다운 생방송에서 신곡 「슬픈 발걸음」을 선보였다. 22일자 매일경제 사진에는 이 무대에서 노래하는 남규리의 모습이 담겼다."
+  },
+  {
+    "id": "20071221-siheung-youth",
+    "date": "2007-12-21",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 시흥 청소년을 위한 꿈·사랑 대축제",
+    "program": "청소년을 위한 꿈·사랑 대축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴시스 · 12월 21일 행사 취재",
+      "url": "https://n.news.naver.com/mnews/article/003/0000699311?sid=102",
+      "publishedDate": "2007-12-24"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "시흥시체육관",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "시흥시체육관에서 열린 청소년 축제에 참여했다. 고등학교 동아리 아홉 팀의 경연과 함께 씨야, V.O.S, 메이비의 축하 무대가 열렸다."
+  },
+  {
+    "id": "20071227-new-year-hanbok",
+    "date": "2007-12-27",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 세계닷컴 새해맞이 한복 촬영",
+    "program": "세계닷컴",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "세계닷컴 · 12월 27일 한복 촬영 사진",
+      "url": "https://n.news.naver.com/mnews/article/022/0000265965?sid=102",
+      "publishedDate": "2007-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "세 멤버가 한복을 입고 새해 인사를 위한 사진을 촬영했다. 사진은 이튿날 세계닷컴에 공개됐다."
+  },
+  {
+    "id": "20071228-year-end-interview",
+    "date": "2007-12-28",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 멤버들이 꼽은 2007년 최고의 순간",
+    "program": "세계닷컴",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "세계닷컴 · 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/022/0000265968",
+      "publishedDate": "2007-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2007",
+      "인터뷰"
+    ],
+    "note": "세 멤버가 한 해의 가장 기억에 남는 순간으로 첫 단독 콘서트를 꼽았다. 관객과 만난 기쁨과 새해에 더 성숙한 모습을 보여 주고 싶다는 포부를 전했다."
+  },
+  {
+    "id": "20071229-sbs-gayo",
+    "date": "2007-12-29",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 2007 SBS 가요대전 무대",
+    "program": "2007 SBS 가요대전",
+    "type": "music-show",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · SBS가 제공한 본무대 사진",
+      "url": "https://m.entertain.naver.com/home/article/001/0001876197",
+      "publishedDate": "2007-12-30"
+    },
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 초신성과의 리허설",
+        "url": "https://m.entertain.naver.com/home/article/117/0000124152",
+        "publishedDate": "2007-12-29"
+      },
+      {
+        "label": "마이데일리 · 「Toxic」 리허설",
+        "url": "https://m.entertain.naver.com/home/article/117/0000124124",
+        "publishedDate": "2007-12-29"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 장충체육관",
+    "tags": [
+      "2007",
+      "가요대전",
+      "연말 특집"
+    ],
+    "note": "씨야가 장충체육관에서 열린 SBS 가요대전에 출연했다. 이날 리허설에서는 초신성과 무대를 맞추고 브리트니 스피어스의 「Toxic」을 연습하는 모습이 포착됐다."
+  },
+  {
+    "id": "20071230-kbs-year-rehearsal",
+    "date": "2007-12-30",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · KBS 가요대축제 리허설",
+    "program": "2007 KBS 가요대축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · KBS홀 리허설 현장",
+      "url": "https://m.entertain.naver.com/home/article/001/0001876916",
+      "publishedDate": "2007-12-30"
+    },
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 연습 곡목과 무대 사진",
+        "url": "https://m.entertain.naver.com/home/article/117/0000124403",
+        "publishedDate": "2007-12-30"
+      },
+      {
+        "label": "스타뉴스 · 리허설 단체 사진",
+        "url": "https://www.starnewskorea.com/broadcast-drama/2007/12/30/2007123021252086569",
+        "publishedDate": "2007-12-30"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 여의도 KBS홀",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "현장"
+    ],
+    "note": "세 멤버가 KBS 가요대축제 본방송을 앞두고 여의도 KBS홀에서 리허설에 참여했다. 연습 무대에서는 「Do Somethin’」을 불렀다."
   }
 ]
