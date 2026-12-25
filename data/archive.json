@@ -53189,9 +53189,9 @@
     "id": "20071122-gyuri-romance1",
     "date": "2007-11-22",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-25",
     "title": "남규리 · 그녀의 로맨스 · 상편",
-    "program": "그녀의 로맨스 · 상편",
+    "program": "MBC드라마넷 그녀의 로맨스 · 상편",
     "type": "variety",
     "members": [
       "남규리"
@@ -53203,13 +53203,24 @@
       "label": "씨야 갤러리 · 팬 보관자료 목록",
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5166"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 11월 13일 녹화와 22일 방송 안내",
+        "url": "https://m.entertain.naver.com/home/article/111/0000082490",
+        "publishedDate": "2007-11-20"
+      },
+      {
+        "label": "뉴시스 · 남규리 편 출연진과 방송일",
+        "url": "https://m.entertain.naver.com/home/article/003/0000653271",
+        "publishedDate": "2007-11-20"
+      }
+    ],
     "status": "documented",
     "tags": [
       "그녀의 로맨스 · 상편"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "남규리 편은 11월 13일 녹화해 22일 방송됐다. 서경석과 정형돈이 진행하고, 김효진·문천식·김성수·박영린이 각각 지인을 소개했다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
   {
@@ -53488,9 +53499,9 @@
     "id": "20071019-seeya-park-show",
     "date": "2007-10-19",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 박경림의 화려한 외출 7회",
-    "program": "박경림의 화려한 외출 7회",
+    "program": "MBC드라마넷 박경림의 화려한 외출 7회",
     "type": "variety",
     "members": [
       "남규리",
@@ -53504,13 +53515,24 @@
       "label": "씨야 갤러리 · 팬 보관자료 목록",
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5166"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "중앙일보 · 19일 방송에 나온 남규리의 이야기",
+        "url": "https://www.joongang.co.kr/article/2920434",
+        "publishedDate": "2007-10-20"
+      },
+      {
+        "label": "뉴스엔 · 방송 시각과 토크 주제",
+        "url": "https://www.newsen.com/news_view.php?uid=200710181148381001",
+        "publishedDate": "2007-10-18"
+      }
+    ],
     "status": "documented",
     "tags": [
       "박경림의 화려한 외출 7회"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "10월 19일 방송에서 남규리가 어린 시절 사촌들과 어울리며 얻은 별명과 어머니에게 혼났던 일화를 이야기했다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
   {
@@ -53551,9 +53573,9 @@
     "id": "20070927-seeya-radio-cultwo",
     "date": "2007-09-27",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-25",
     "title": "씨야 · 두시탈출 컬투쇼",
-    "program": "두시탈출 컬투쇼",
+    "program": "SBS 파워FM 두시탈출 컬투쇼",
     "type": "radio",
     "members": [
       "남규리",
@@ -53572,13 +53594,18 @@
       {
         "label": "씨야 갤러리 · 팬 보관자료 목록",
         "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5156"
+      },
+      {
+        "label": "씨야 갤러리 · 방송 청취 후기 (검색 결과로 확인)",
+        "url": "https://gall.dcinside.com/board/view/?id=seeya&no=40475",
+        "publishedDate": "2007-09-27"
       }
     ],
     "status": "available",
     "tags": [
       "두시탈출 컬투쇼"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
+    "note": "9월 27일 씨야 갤러리에 올라온 청취 후기의 검색 결과에 씨야의 게스트 출연과 3부 시작 장면이 언급된다. 게시물 원문과 방송사 회차 정보를 대조하지 못해 날짜는 잠정이다.",
     "dateStatus": "tentative",
     "dateBasis": "broadcast"
   },
@@ -53760,6 +53787,11 @@
         "label": "연합뉴스 · 공연과 방송 예정일",
         "url": "https://m.entertain.naver.com/home/article/001/0001745468",
         "publishedDate": "2007-09-04"
+      },
+      {
+        "label": "뉴시스 · 인천 그린파크 콘서트 2부 공개방송 안내",
+        "url": "https://n.news.naver.com/mnews/article/003/0000551229?sid=102",
+        "publishedDate": "2007-09-04"
       }
     ],
     "status": "available",
@@ -53769,11 +53801,11 @@
       "공개방송",
       "인천"
     ],
-    "note": "씨야가 9월 8일 인천 서곶공원에서 열린 첫 공개방송에 초대 손님으로 참여했다. 날짜는 현장 녹음 기준이며, 사전 보도에는 9월 15일 오후 4시 방송 예정으로 안내됐다.",
+    "note": "인천 그린파크 콘서트의 2부 대중음악 무대가 「Mr.라디오」 첫 공개방송으로 꾸며졌다. 씨야는 9월 8일 서곶근린공원에서 녹음에 참여했고, 사전 보도에는 9월 15일 오후 4시 방송 예정으로 안내됐다.",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "eventState": "completed",
-    "venue": "인천 서구 서곶공원"
+    "venue": "인천 서구 서곶근린공원 야외무대"
   },
   {
     "id": "v485-news-0ef5c870c1e5",
@@ -53995,7 +54027,7 @@
     "tags": [
       "동고동락"
     ],
-    "note": "씨야가 MC몽의 질문에 답하며 활동 중 가장 힘들었던 순간을 돌아봤다.",
+    "note": "씨야 세 멤버가 보이는 라디오 생방송에 출연해 활동 중 가장 힘들었던 순간을 돌아봤다. 이보람은 어려운 시기에 도와준 이들에게 고마움을 전했다.",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
@@ -54113,14 +54145,12 @@
     "id": "20070814-seeya-radio-chinchin",
     "date": "2007-08-14",
     "addedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
-    "title": "씨야 · 강인·조정린의 친한친구",
-    "program": "강인·조정린의 친한친구",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · 강인·조정린의 친한친구 「안 봐도 드라마」",
+    "program": "MBC FM4U 강인·조정린의 친한친구",
     "type": "radio",
     "members": [
-      "남규리",
-      "김연지",
-      "이보람"
+      "남규리"
     ],
     "songs": [],
     "album": "",
@@ -54129,13 +54159,18 @@
       "label": "씨야 갤러리 · 팬 보관자료 목록",
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=5156"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "MBC FM4U · 8월 13~19일 요일별 진행자와 초대 손님",
+        "url": "https://www.imbc.com/broad/radio/fm4u/bestfriend/notice2/1579787_21574.html"
+      }
+    ],
     "status": "documented",
     "tags": [
       "강인·조정린의 친한친구"
     ],
-    "note": "날짜는 팬 보관자료 표기 기준으로 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "남규리가 환희와 함께 화요일 코너 「안 봐도 드라마」에 출연했다. 강인 대신 일일 DJ를 맡은 김희철이 조정린과 함께 진행했다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast"
   },
   {
@@ -54751,9 +54786,9 @@
     "id": "v485-news-5221f5e2e956",
     "date": "2007-07-09",
     "addedAt": "2026-09-12",
-    "title": "씨야 · Big4 자선 행사 참여 사진",
-    "program": "뉴스엔",
-    "type": "news",
+    "title": "씨야 · 서울 SOS어린이마을 기부금 전달과 봉사 활동",
+    "program": "Summer Big4 콘서트 기부금 전달식",
+    "type": "event",
     "members": [
       "남규리",
       "김연지",
@@ -54766,15 +54801,31 @@
       "label": "기사 읽기 · 뉴스엔",
       "url": "https://v.daum.net/v/20070709182013084"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "마이데일리 · 7월 9일 방문과 기부금 전달",
+        "url": "https://m.entertain.naver.com/home/article/117/0000098114",
+        "publishedDate": "2007-07-09"
+      },
+      {
+        "label": "세계일보 · 자선 경매와 기부금 내역",
+        "url": "https://m.entertain.naver.com/home/article/022/0000237659",
+        "publishedDate": "2007-07-11"
+      }
+    ],
     "status": "available",
     "tags": [
-      "기사",
-      "현장 사진"
+      "빅4",
+      "기부",
+      "봉사 활동"
     ],
-    "note": "SG워너비·FT아일랜드와 함께한 기부 행사 현장 사진.",
+    "note": "씨야는 SG워너비, FT아일랜드와 함께 서울 SOS어린이마을을 방문해 어린이들과 놀이 시간을 가졌다. 7월 4일 자선 경매 수익금과 콘서트 티켓 판매 수익 일부를 합친 1천만 원을 전달했다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "event",
+    "publishedDate": "2007-07-09",
+    "venue": "서울 양천구 신월동 SOS어린이마을",
+    "eventState": "completed",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v485-news-269143468640",
@@ -54923,8 +54974,8 @@
     "id": "20070705-seeya-mcount-lovegreeting-win",
     "date": "2007-07-05",
     "addedAt": "2026-09-20",
-    "updatedAt": "2026-09-20",
-    "title": "씨야 · 엠카운트다운 · 사랑의 인사 1위 · 사랑의 인사",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · Mnet 엠카운트다운 「사랑의 인사」 1위",
     "program": "엠카운트다운 · 사랑의 인사 1위",
     "type": "milestone",
     "members": [
@@ -54946,18 +54997,24 @@
       {
         "label": "뉴스엔 · 당일 1위 보도",
         "url": "https://news.nate.com/view/20070705n16526"
+      },
+      {
+        "label": "마이데일리 · 생방송 장소와 1위 결과",
+        "url": "https://m.entertain.naver.com/home/article/117/0000097692",
+        "publishedDate": "2007-07-06"
       }
     ],
     "status": "available",
     "tags": [
       "엠카운트다운 · 사랑의 인사 1위"
     ],
-    "note": "사랑의 인사로 1위를 받은 씨야의 수상 순간입니다.",
+    "note": "등촌동 88체육관에서 생방송으로 진행된 엠카운트다운에서 다이나믹 듀오와 1위를 놓고 겨뤄 「사랑의 인사」로 정상에 올랐다.",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
     "publishedDate": "2020-02-25",
     "awardName": "Mnet 엠카운트다운",
-    "awardCategory": "1위"
+    "awardCategory": "1위",
+    "venue": "서울 등촌동 88체육관"
   },
   {
     "id": "v485-news-5e9b69e38229",
@@ -55879,7 +55936,8 @@
     "tags": [
       "행사"
     ],
-    "note": "학교 행사에서 선보인 씨야의 축하공연입니다."
+    "note": "경희대 노천극장에서 열린 경희사이버대학교 축제에 씨야가 재학생 초청 가수로 출연했다. SG워너비, 간종욱, 브라운아이드걸스도 무대를 꾸몄다.",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v474-stage-research-042",
@@ -56255,7 +56313,7 @@
     "date": "2007-03-28",
     "addedAt": "2026-09-12",
     "title": "씨야 · 음악공간 20회 — 미워요·사랑스러워 및 토크",
-    "program": "음악공간 20회",
+    "program": "SBS 음악공간 20회",
     "type": "music-show",
     "members": [
       "남규리",
@@ -56280,6 +56338,10 @@
       {
         "label": "스내치[SNATCH] · 사랑스러워 보관 영상",
         "url": "https://www.youtube.com/watch?v=NJCseAj6su4"
+      },
+      {
+        "label": "SBS · 음악공간 20회 방송일과 출연진",
+        "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/mspace/22000045538"
       }
     ],
     "status": "available",
@@ -56287,12 +56349,12 @@
       "2007",
       "과거 활동"
     ],
-    "note": "활동 날짜는 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "SBS 회차 정보에 씨야(SeeYa)가 하동균, 트랙스와 함께 출연진으로 소개됐다. 3월 27일 화요일 심야 편성으로, 자정을 넘긴 28일 오전 0시 35분에 방송됐다.",
+    "dateStatus": "confirmed",
     "dateBasis": "broadcast",
     "activityYear": "2007",
     "publishedDate": "2020-03-23",
-    "updatedAt": "2026-09-19"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v487-history-008",
@@ -56306,24 +56368,33 @@
       "김연지",
       "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "미워요"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
       "label": "씨야박물관 · 비공식 보관 영상",
       "url": "https://www.youtube.com/watch?v=R2Sf4TVhBVQ"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "OSEN · 3월 1일 엠카운트다운 1위 후보 예고",
+        "url": "https://m.entertain.naver.com/home/article/109/0000064647",
+        "publishedDate": "2007-03-01"
+      }
+    ],
     "status": "available",
     "tags": [
       "2007",
       "과거 활동"
     ],
-    "note": "활동 날짜는 잠정입니다.",
+    "note": "3월 1일자 OSEN은 씨야의 「미워요」와 에픽하이의 「Fan」이 이날 1위 후보라고 전했다. 보관 영상의 실제 무대 날짜는 잠정으로 남겨 두었다.",
     "dateStatus": "tentative",
     "dateBasis": "broadcast",
     "activityYear": "2007",
-    "publishedDate": "2020-03-10"
+    "publishedDate": "2020-03-10",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "v480-stage-030",
@@ -81954,6 +82025,11 @@
         "label": "경향신문 · 공연 일정",
         "url": "https://www.khan.co.kr/article/200710171741481",
         "publishedDate": "2007-10-17"
+      },
+      {
+        "label": "경향신문 · 서울시립미술관 앞 낮 공연 현장",
+        "url": "https://www.khan.co.kr/article/200710181549051",
+        "publishedDate": "2007-10-18"
       }
     ],
     "status": "available",
@@ -89180,6 +89256,11 @@
         "label": "마이데일리 · 「Toxic」 리허설",
         "url": "https://m.entertain.naver.com/home/article/117/0000124124",
         "publishedDate": "2007-12-29"
+      },
+      {
+        "label": "연합뉴스 · 방송 후 합동 무대 출연진 정리",
+        "url": "https://m.entertain.naver.com/home/article/001/0001876652",
+        "publishedDate": "2007-12-30"
       }
     ],
     "status": "documented",
@@ -89189,24 +89270,26 @@
       "가요대전",
       "연말 특집"
     ],
-    "note": "씨야가 장충체육관에서 열린 SBS 가요대전에 출연했다. 이날 리허설에서는 초신성과 무대를 맞추고 브리트니 스피어스의 「Toxic」을 연습하는 모습이 포착됐다."
+    "note": "장충체육관에서 열린 SBS 가요대전에서 씨야와 SG워너비의 무대에 FT아일랜드와 초신성이 함께했다. 리허설에서는 씨야가 브리트니 스피어스의 「Toxic」을 연습하는 모습도 포착됐다."
   },
   {
     "id": "20071230-kbs-year-rehearsal",
     "date": "2007-12-30",
-    "dateBasis": "event",
+    "dateBasis": "broadcast",
     "dateStatus": "confirmed",
     "addedAt": "2026-12-25",
     "updatedAt": "2026-12-25",
-    "title": "씨야 · KBS 가요대축제 리허설",
+    "title": "씨야 · KBS 가요대축제 「드림걸스」 무대와 리허설",
     "program": "2007 KBS 가요대축제",
-    "type": "event",
+    "type": "music-show",
     "members": [
       "남규리",
       "김연지",
       "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "Do Somethin’"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -89224,6 +89307,11 @@
         "label": "스타뉴스 · 리허설 단체 사진",
         "url": "https://www.starnewskorea.com/broadcast-drama/2007/12/30/2007123021252086569",
         "publishedDate": "2007-12-30"
+      },
+      {
+        "label": "OSEN · 가요대축제 본방송과 그룹별 공연 곡목",
+        "url": "https://www.osen.co.kr/article/G0712300147",
+        "publishedDate": "2007-12-30"
       }
     ],
     "status": "documented",
@@ -89231,8 +89319,379 @@
     "eventState": "completed",
     "tags": [
       "2007",
-      "현장"
+      "KBS 가요대축제",
+      "드림걸스",
+      "리허설"
     ],
-    "note": "세 멤버가 KBS 가요대축제 본방송을 앞두고 여의도 KBS홀에서 리허설에 참여했다. 연습 무대에서는 「Do Somethin’」을 불렀다."
+    "note": "여의도 KBS홀에서 열린 가요대축제의 「드림걸스」 특별 무대에 씨야, 원더걸스, 소녀시대가 차례로 등장했다. 씨야는 「Do Somethin’」을 선보였다. 같은 날 촬영된 리허설 사진도 함께 수록했다."
+  },
+  {
+    "id": "20070505-yeoncheon-opening",
+    "date": "2007-05-05",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 제15회 연천 전곡리 구석기 축제 개막 특별공연",
+    "program": "제15회 연천 전곡리 구석기 축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "데일리안 · 5월 5일 개막식 현장",
+      "url": "https://n.news.naver.com/mnews/article/119/0000027690?sid=102",
+      "publishedDate": "2007-05-07"
+    },
+    "additionalSources": [
+      {
+        "label": "한겨레 · 날짜별 공연 안내",
+        "url": "https://n.news.naver.com/mnews/article/028/0000196200?sid=103",
+        "publishedDate": "2007-04-26"
+      },
+      {
+        "label": "뉴시스 · 개막 축하공연 출연진",
+        "url": "https://m.entertain.naver.com/home/article/003/0000398403",
+        "publishedDate": "2007-04-30"
+      }
+    ],
+    "status": "documented",
+    "venue": "경기 연천군 전곡리 선사유적지",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "지역 축제",
+      "연천",
+      "경희대학교"
+    ],
+    "note": "개막식에서 연천군과 경희대학교의 자매결연 4주년을 기념하는 특별공연에 이효리, 박강성과 함께 참여했다."
+  },
+  {
+    "id": "20070514-hanbat-80th",
+    "date": "2007-05-14",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 한밭대학교 개교 80주년 기념 축하음악회",
+    "program": "한밭대학교 개교 80주년 기념 축하음악회",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "한밭대학교 · 개교 80주년 기념행사 자료집 46쪽",
+      "url": "https://www.hanbat.ac.kr/thumbnail/dwld/kor/document_80s.pdf#page=46"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "대전 한밭대학교 대운동장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "대학 행사",
+      "한밭대학교",
+      "CMB대전방송",
+      "Mnet"
+    ],
+    "note": "CMB대전방송과 Mnet이 주관한 개교 기념 음악회에 씨야가 출연했다. 학교 행사 자료집 46쪽에는 오후 7시부터 9시 30분까지 열린 음악회의 출연진과 진행자가, 이어지는 쪽에는 현장 사진이 실렸다."
+  },
+  {
+    "id": "20070601-miss-gangwon-wonju",
+    "date": "2007-06-01",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 2007 미스강원 선발대회 축하 공연",
+    "program": "2007 미스강원 선발대회",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "강원일보 · 선발대회 현장과 출연 가수",
+      "url": "https://n.news.naver.com/mnews/article/087/0000124221?sid=102",
+      "publishedDate": "2007-06-02"
+    },
+    "additionalSources": [
+      {
+        "label": "강원일보 · 축하 무대 사전 소개",
+        "url": "https://n.news.naver.com/mnews/article/087/0000123768?sid=102",
+        "publishedDate": "2007-05-30"
+      }
+    ],
+    "status": "documented",
+    "venue": "원주 치악체육관",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "지역 행사",
+      "원주",
+      "미스강원"
+    ],
+    "note": "오후 7시에 열린 미스강원 선발대회에 SG워너비, 카라, KCM 등과 함께 초청 가수로 출연했다."
+  },
+  {
+    "id": "20070704-summer-big4-charity-auction",
+    "date": "2007-07-04",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 서머 빅4 콘서트 자선 경매",
+    "program": "Summer Big4 콘서트 자선 바자회",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 씨야와 양파의 경매 현장 사진",
+      "url": "https://m.entertain.naver.com/home/article/108/0000071792",
+      "publishedDate": "2007-07-04"
+    },
+    "additionalSources": [
+      {
+        "label": "세계일보 · 이보람의 기증품과 낙찰 결과",
+        "url": "https://m.entertain.naver.com/home/article/022/0000236984",
+        "publishedDate": "2007-07-06"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 강남구 청담동",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "빅4",
+      "자선 경매",
+      "이보람"
+    ],
+    "note": "콘서트 출연진이 소장품을 내놓은 자선 경매에 참여해 양파와 함께 기념사진을 찍었다. 이보람이 기증한 게임기는 20만 원에 낙찰됐다."
+  },
+  {
+    "id": "20070712-tu-winglish-report",
+    "date": "2007-07-12",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 위성 DMB 「박현영의 뻔뻔 잉글리쉬」 출연 보도",
+    "program": "TU미디어 윈글리쉬 회화 · 가요 속 보물찾기",
+    "type": "news",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "아이뉴스24 · 가수들이 참여한 영어 회화 코너",
+      "url": "https://inews24.com/view/271454",
+      "publishedDate": "2007-07-12"
+    },
+    "additionalSources": [
+      {
+        "label": "한국경제 · 방송사 발표와 출연진",
+        "url": "https://n.news.naver.com/mnews/article/015/0000977422?sid=105",
+        "publishedDate": "2007-07-12"
+      }
+    ],
+    "status": "documented",
+    "calendar": false,
+    "tags": [
+      "2007",
+      "기사",
+      "라디오",
+      "위성 DMB",
+      "가요 속 보물찾기"
+    ],
+    "note": "씨야가 위성 DMB 오디오 채널의 「가요 속 보물찾기」에 출연해 자신들의 노래를 영어로 바꿔 배웠다. 7월 12일은 출연 소식이 보도된 날이며 실제 방송일은 확인되지 않았다."
+  },
+  {
+    "id": "20070714-peace-cup-daegu",
+    "date": "2007-07-14",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 피스컵 코리아 대구 경기 하프타임 공연",
+    "program": "2007 피스컵 코리아",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 피스컵 조직위원회 제공 공연 사진",
+      "url": "https://m.sports.naver.com/general/article/001/0001696230",
+      "publishedDate": "2007-07-15"
+    },
+    "additionalSources": [
+      {
+        "label": "세계일보 · 대구 경기와 공연 후기",
+        "url": "https://m.sports.naver.com/general/article/022/0000238701",
+        "publishedDate": "2007-07-17"
+      },
+      {
+        "label": "데일리안 · 대구 경기 하프타임 안내",
+        "url": "https://n.news.naver.com/mnews/article/119/0000032791?sid=102",
+        "publishedDate": "2007-07-13"
+      }
+    ],
+    "status": "documented",
+    "venue": "대구월드컵경기장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "축구",
+      "피스컵",
+      "대구"
+    ],
+    "note": "치바스 과달라하라와 볼턴 원더러스의 전반전이 끝난 뒤 씨야가 하프타임 특별공연을 펼쳤다."
+  },
+  {
+    "id": "20070901-tbs-happy-seoul",
+    "date": "2007-09-01",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 제7회 tbs 음악축제 「행복콘서트 서울」",
+    "program": "2007 tbs 행복콘서트 서울",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "노컷뉴스 · 공연 후 씨야 출연 보도",
+      "url": "https://m.entertain.naver.com/home/article/079/0000185594",
+      "publishedDate": "2007-09-04"
+    },
+    "additionalSources": [
+      {
+        "label": "서울신문 · 공동 주최사 행사 일시와 장소",
+        "url": "https://www.seoul.co.kr/news/plan/2007/08/31/20070831010011",
+        "publishedDate": "2007-08-31"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울월드컵경기장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "라디오",
+      "교통방송",
+      "tbs",
+      "서울"
+    ],
+    "note": "상암에서 열린 교통방송 음악축제에 씨야가 출연했다. 김흥국과 정연주 아나운서가 진행한 공연에는 채연, 플라이 투 더 스카이, FT아일랜드 등도 참여했다."
+  },
+  {
+    "id": "20071003-daegu-athletics",
+    "date": "2007-10-03",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 대구국제육상경기대회 식후 공연",
+    "program": "2007 대구국제육상경기대회",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴시스 · 대구월드컵경기장 식후 공연 현장",
+      "url": "https://n.news.naver.com/mnews/article/003/0000586084?sid=102",
+      "publishedDate": "2007-10-03"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "대구월드컵경기장",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "대구",
+      "육상",
+      "초청 공연"
+    ],
+    "note": "육상 경기를 마친 뒤 열린 초청 공연에 씨야가 출연했다. 빅뱅, FT아일랜드, 윤하, 이승환 등도 무대에 올랐다."
+  },
+  {
+    "id": "20071028-kra-autumn",
+    "date": "2007-10-28",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 부산경남경마공원 가을문화축제 슈퍼콘서트",
+    "program": "2007 가을문화축제 · 경마공원 슈퍼콘서트",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴시스 · 10월 28일 축제 현장과 공연 출연진",
+      "url": "https://n.news.naver.com/mnews/article/003/0000621181?sid=102",
+      "publishedDate": "2007-10-28"
+    },
+    "additionalSources": [
+      {
+        "label": "동아일보 · 축제 장소와 출연진 안내",
+        "url": "https://n.news.naver.com/mnews/article/020/0000433323?sid=102",
+        "publishedDate": "2007-10-24"
+      }
+    ],
+    "status": "documented",
+    "venue": "부산경남경마공원 승리의 광장 일대",
+    "eventState": "completed",
+    "tags": [
+      "2007",
+      "지역 축제",
+      "부산",
+      "경남",
+      "슈퍼콘서트"
+    ],
+    "note": "가을문화축제 마지막 날 열린 경마공원 슈퍼콘서트에 씨야와 FT아일랜드, 바다, 윤태규가 출연했다."
   }
 ]
