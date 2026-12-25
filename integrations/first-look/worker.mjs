@@ -2,7 +2,12 @@
 // videos that no longer appear in YouTube's recent long-form uploads feed.
 const channel = 'UC_naRJKw5Isgpv5nF8yNXLw';
 const api = 'https://raw.githubusercontent.com/greffsozpkk/Seeya-nonofficial-site/codex/first-look-data/status.json';
-const feed = 'https://www.youtube.com/feeds/videos.xml?playlist_id=UULF_naRJKw5Isgpv5nF8yNXLw';
+// Playlist feeds sometimes return 503 while the official channel still works.
+// The long-form list also covers looks displaced by unrelated Shorts.
+const feeds = [
+  'https://www.youtube.com/feeds/videos.xml?channel_id='+channel,
+  'https://www.youtube.com/feeds/videos.xml?playlist_id=UULF'+channel.slice(2)
+];
 const key = 'likes-v1';
 const watch = /^\[남규리\s*첫눈이\s*뭐길래\s*L[^\]]{0,15}K\s*#(\d{1,2})\]\s*(.+)$/iu;
 const valid = r => Number.isInteger(r.no) && r.no>=1 && r.no<=15 &&
@@ -31,8 +36,13 @@ export function combine(prior,verified,feedRows,now) {
     byNumber.set(r.no,{no:r.no,id:r.id,title:r.title,likes:r.likes,asOf:at});
   }
   for (const r of prior?.rows||[])insert(r,r.asOf||prior.asOf);
-  for (const r of verified?.rows||[])insert(r,verified.asOf);
-  for (const r of feedRows)insert(r,now);
+  for (const r of verified?.rows||[])insert(r,r.asOf||verified.asOf);
+  for (const r of feedRows){
+    // A fresh Data API reading takes priority over conflicting, cached feed data.
+    const apiRow=verified?.rows?.find(v=>v.no===r.no && v.id===r.id);
+    if(apiRow && apiRow.likes!==r.likes && Date.parse(now)-Date.parse(verified.asOf)<300000)continue;
+    insert(r,now);
+  }
   const rows=[...byNumber.values()].sort((a,b)=>a.no-b.no);
   if(rows.length<9 || new Set(rows.map(r=>r.id)).size!==rows.length)throw Error('Incomplete feed');
   const times=rows.map(r=>Date.parse(r.asOf));
@@ -43,15 +53,27 @@ async function get(url){
   if(!res.ok)throw Error('Upstream status '+res.status);
   return res;
 }
+async function readFeed(url){
+  try{
+    const rows=parseFeed(await (await get(url)).text());
+    if(!rows.length)throw Error('No matching counts');
+    return rows;
+  }catch(e){
+    console.warn('First Look',url.includes('channel_id')?'channel':'playlist',e.message);
+    return [];
+  }
+}
 async function refresh(env){
-  const [prior,verified,rows]=await Promise.all([
+  const [prior,verified,...sources]=await Promise.all([
     env.LOOKS.get(key,'json'),
-    get(api).then(r=>r.json()).catch(()=>null),
-    get(feed).then(r=>r.text()).then(parseFeed).catch(()=>[])
+    get(api).then(r=>r.json()).catch(e=>{console.warn('First Look backup',e.message);return null}),
+    ...feeds.map(readFeed)
   ]);
-  const merged=combine(prior,verified,rows,new Date().toISOString());
+  const merged=combine(prior,verified,sources.flat(),new Date().toISOString());
   if(merged.asOf!==prior?.asOf || JSON.stringify(merged.rows)!==JSON.stringify(prior?.rows)){
     await env.LOOKS.put(key,JSON.stringify(merged));
+  }else{
+    throw Error('No new First Look readings, retaining previous snapshot');
   }
   return merged;
 }

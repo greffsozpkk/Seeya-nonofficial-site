@@ -54,9 +54,8 @@ function draw(){
   a.classList.toggle('top',rank===1);
   const img=q('img');img.onerror=()=>{img.onerror=null;img.src='https://i.ytimg.com/vi/'+r.id+'/mqdefault.jpg'};
   img.src='https://i.ytimg.com/vi/'+r.id+'/maxresdefault.jpg';
-  if(r.asOf&&delayed(r.asOf))q('.num').append(' · '+stamp(r.asOf)+' 기준');
   q('.rank').textContent=(tie?'공동 ':'')+rank+'위';
-  q('.num').textContent='LOOK '+String(r.no).padStart(2,'0');
+  q('.num').textContent=lookLabel(r);
   q('h3').textContent=r.title;q('b span').textContent=r.likes.toLocaleString('ko-KR');
   q('.meter div').style.width=100*r.likes/peak+'%';
   return a;
@@ -67,6 +66,7 @@ const primary='https://seeya-first-look.seeya-push-test.workers.dev/status.json'
 const backup='https://raw.githubusercontent.com/greffsozpkk/Seeya-nonofficial-site/codex/first-look-data/status.json';
 const stamp=value=>new Date(Date.parse(value)+9*3600000).toISOString().slice(5,16).replace('-','.').replace('T',' ');
 const delayed=value=>Date.now()-Date.parse(value)>12*60*1000;
+const lookLabel=r=>'LOOK '+String(r.no).padStart(2,'0')+(r.asOf&&delayed(r.asOf)?' · '+stamp(r.asOf)+' 기준':'');
 function status(warn){
  const latest=data?stamp(data.asOf)+' 기준 (한국 시간)':'';
  const partial=data?.oldest&&delayed(data.oldest);
@@ -74,6 +74,10 @@ function status(warn){
  time.classList.toggle('warn',!!(lagged||partial));
  time.textContent=!data?'집계를 불러오지 못했어요. 잠시 후 다시 확인할게요.':
  latest+' · '+(lagged?'갱신 지연, 이전 집계 표시 중':partial?'일부 착장 갱신 지연':data.backup?'예비 집계 표시 중':'5분마다 갱신');
+ if(data)for(const r of data.rows){
+  const el=grid.querySelector('[data-look="'+r.no+'"] .num');
+  if(el&&el.textContent!==lookLabel(r))el.textContent=lookLabel(r);
+ }
 }
 async function read(url){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
@@ -84,23 +88,41 @@ async function read(url){
   if(!Number.isFinite(Date.parse(d.asOf))||!Array.isArray(d.rows)||d.rows.length<9||d.rows.length>15||
     new Set(d.rows.map(r=>r.no)).size!==d.rows.length||new Set(d.rows.map(r=>r.id)).size!==d.rows.length||
     !d.rows.every(r=>Number.isInteger(r.no)&&r.no>=1&&r.no<=15&&/^[\w-]{11}$/.test(r.id)&&
-      typeof r.title==='string'&&Number.isSafeInteger(r.likes)&&r.likes>=0))throw Error();
+      typeof r.title==='string'&&Number.isSafeInteger(r.likes)&&r.likes>=0&&
+      (!r.asOf||Number.isFinite(Date.parse(r.asOf)))))throw Error();
   return d;
  }finally{clearTimeout(timer)}
 }
+// Keep newer readings per look, including videos not in the backup yet.
+function merge(current,incoming){
+ if(!current)return incoming;
+ const rows=new Map(current.rows.map(r=>[r.no,{...r,asOf:r.asOf||current.asOf}]));
+ for(const r of incoming.rows){
+  const prev=rows.get(r.no),asOf=r.asOf||incoming.asOf;
+  if(!prev||(prev.id===r.id&&Date.parse(prev.asOf)<Date.parse(asOf)))rows.set(r.no,{...r,asOf});
+ }
+ const list=[...rows.values()],times=list.map(r=>Date.parse(r.asOf));
+ return {rows:list,asOf:new Date(Math.max(...times)).toISOString(),oldest:new Date(Math.min(...times)).toISOString(),
+  backup:Date.parse(incoming.asOf)>=Date.parse(current.asOf)?incoming.backup:current.backup};
+}
 async function load(){
  if(busy||document.hidden)return;
- busy=true;clearTimeout(timer);let delay=300;
+ busy=true;clearTimeout(timer);let delay=60;
  try{
   let body=await read(primary).catch(()=>null);
-  if(!body||delayed(body.asOf)){
+  if(!body||delayed(body.oldest||body.asOf)){
    const other=await read(backup).catch(()=>null);
-   if(other&&(!body||Date.parse(other.asOf)>Date.parse(body.asOf)))body={...other,backup:true};
-   delay=60;
+   if(other)body=merge(body,{...other,backup:true});
   }
-  if(!body||data&&Date.parse(data.asOf)>Date.parse(body.asOf))throw Error();
-  if(body.asOf!==data?.asOf){data=body;draw()}
+  if(!body)throw Error();
+  const next=merge(data,body),changed=JSON.stringify(next.rows)!==JSON.stringify(data?.rows);
+  data=next;
+  if(changed)draw();
   status(false);
+  // Check shortly after each five-minute run, allowing for KV propagation.
+  if(!data.backup&&!delayed(data.oldest||data.asOf)){
+   delay=Math.min(300,Math.max(60,360-(Date.now()-Date.parse(data.asOf))/1000));
+  }
  }catch{status(true);delay=60}finally{busy=false;timer=setTimeout(load,delay*1000)}
 }
 $('#byLikes').onclick=()=>{byLikes=true;draw()};$('#byNo').onclick=()=>{byLikes=false;draw()};

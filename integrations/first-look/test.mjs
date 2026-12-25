@@ -1,4 +1,4 @@
-import {parseFeed,combine} from './worker.mjs';
+import worker,{parseFeed,combine} from './worker.mjs';
 import assert from 'node:assert/strict';
 const now='2026-12-24T07:00:00Z',old='2026-12-24T05:00:00Z';
 const rows=Array.from({length:9},(_,i)=>({id:'test-look-'+i,no:i+1,title:'a',likes:12}));
@@ -15,3 +15,36 @@ assert.deepEqual(combine(one,null,[],now),one);
 assert.equal(combine(one,null,[{...rows[0],id:'test-look-X',likes:3}],now).rows[0].likes,12);
 assert.throws(()=>combine(null,null,[],now));
 console.log('PASS: matching, incomplete responses, new entries, changed IDs, old counts');
+
+const recent={asOf:new Date().toISOString(),rows};
+assert.equal(combine(null,recent,[{...rows[0],likes:1}],recent.asOf).rows[0].likes,12);
+const original=globalThis.fetch;
+let snapshot=combine(null,{asOf:old,rows},[],now);
+const env={LOOKS:{get:async()=>snapshot,put:async(_,value)=>{snapshot=JSON.parse(value)}}};
+try{
+  for (const source of ['channel_id','playlist_id']){
+    const likes=source==='channel_id'?89:87;
+    globalThis.fetch=async url=>url.includes(source)
+      ?new Response(xml.replace('71',String(likes)))
+      :new Response('',{status:503});
+    await worker.scheduled({},env);
+    assert.equal(snapshot.rows.length,10);
+    assert.equal(snapshot.rows[9].likes,likes);
+    assert.equal(Date.parse(snapshot.oldest),Date.parse(old));
+    await new Promise(resolve=>setTimeout(resolve,5));
+  }
+  globalThis.fetch=async url=>url.includes('channel_id')?new Response(xml):new Response(xml.replace('71','42'));
+  await worker.scheduled({},env);
+  assert.equal(snapshot.rows[9].likes,71);
+  const before=snapshot;
+  globalThis.fetch=async()=>new Response('',{status:503});
+  await assert.rejects(worker.scheduled({},env),/No new/);
+  assert.equal(snapshot,before);
+  const res=await worker.fetch(new Request('https://example.org/status.json'),env);
+  assert.deepEqual(await res.json(),before);
+  globalThis.fetch=async url=>url.includes('githubusercontent')?Response.json(recent):new Response('<feed/>');
+  await worker.scheduled({},env);
+  assert.equal(Date.parse(snapshot.rows[0].asOf),Date.parse(recent.asOf));
+  assert.equal(snapshot.rows.length,10);
+  console.log('PASS: channel, playlist, source priority, retained snapshot, recovery from API');
+}finally{globalThis.fetch=original}
