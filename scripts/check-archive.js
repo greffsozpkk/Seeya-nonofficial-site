@@ -82,6 +82,8 @@ const articles=rows.filter(x=>x.id.startsWith('v485-'));
 assert(articles.length>=154,'Consolidated historic press records are missing');
 // These reports are dated by the verified appearance. Keep the original publication dates.
 const datedReports=new Map([
+ ['v485-news-6bef923475de',['2009-05-14','방송일','2009-05-14']],
+ ['v485-news-5c040a4e1e45',['2010-06-20','행사일','2010-06-20']],
  ['v485-news-4d629503882f',['2006-09-17','방송일','2006-09-17']],
  ['v485-news-859c35986984',['2006-11-12','행사일','2006-11-14']],
  ['v485-news-3f2d73537ddc',['2007-04-08','녹화일','2007-04-09']],
