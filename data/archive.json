@@ -91033,5 +91033,201 @@
       "축하 공연"
     ],
     "note": "당일 창원 시상식에 참석한 관람객이 씨야의 축하 공연을 보고 남규리와 김연지의 무대에 대한 소감을 남겼다. 후기에는 시상식의 정식 명칭이 적혀 있지 않다."
+  },
+  {
+    "id": "20060624-seeya-sg-yeosu",
+    "date": "2006-06-24",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "남규리 · SG워너비 전국투어 여수 공연 현장",
+    "program": "SG워너비 3집 전국투어 · 여수",
+    "type": "concert",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리 팬카페 · 여수 콘서트의 남규리",
+      "url": "https://cafe.naver.com/namkyulee/1210",
+      "publishedDate": "2006-06-27"
+    },
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 6월 24일 여수 진남실내체육관 공연 안내",
+        "url": "https://m.entertain.naver.com/home/article/111/0000037135",
+        "publishedDate": "2006-06-23"
+      },
+      {
+        "label": "여수 공연 안내 · 날짜와 시각, 장소",
+        "url": "https://cafe.naver.com/sgwanabe/3457",
+        "publishedDate": "2006-05-09"
+      },
+      {
+        "label": "여수 관람기 · 6월 24일 SG워너비 공연",
+        "url": "https://cafe.naver.com/ysmam/5150",
+        "publishedDate": "2006-06-26"
+      }
+    ],
+    "status": "documented",
+    "venue": "여수 진남실내체육관",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "전국투어",
+      "여수"
+    ],
+    "note": "남규리 팬카페에 여수 공연 사흘 뒤 올라온 글을 당시 보도와 관람기로 대조했다. 공연은 오후 7시 30분으로 공지됐다. 다른 멤버의 출연과 선곡은 확인되지 않았다."
+  },
+  {
+    "id": "20060825-seeya-school-festival",
+    "date": "2006-08-25",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · 학교 축제 초청 공연",
+    "program": "학교 축제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "여인의 향기",
+      "구두",
+      "Promise U",
+      "미친 사랑의 노래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "축제 관람기 · 금요일 공연과 네 곡의 제목",
+      "url": "https://cafe.naver.com/shootgoal/297500",
+      "publishedDate": "2006-08-27"
+    },
+    "additionalSources": [
+      {
+        "label": "학교 축제 관람기 · 이틀 전 씨야의 네 곡 무대",
+        "url": "https://cafe.naver.com/teken/23162",
+        "publishedDate": "2006-08-27"
+      }
+    ],
+    "status": "documented",
+    "venue": "",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "학교 축제",
+      "초청 공연"
+    ],
+    "note": "8월 27일 올라온 두 관람 글이 공연일을 각각 금요일과 이틀 전으로 적고 네 곡의 무대를 전했다. 한 글에 네 곡의 제목이 모두 남아 있다. 학교 이름은 확인되지 않았다."
+  },
+  {
+    "id": "20060916-seeya-sg-ilsan",
+    "date": "2006-09-16",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 일산 게스트",
+    "program": "SG워너비 3집 전국투어 · 일산",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "킨텍스 공연 현장 사진 · 세 사람의 무대",
+      "url": "https://m.blog.naver.com/iyhwang95/28874576",
+      "publishedDate": "2006-09-19"
+    },
+    "additionalSources": [
+      {
+        "label": "일산 공연 관람기 · 9월 16일 킨텍스와 예매 티켓",
+        "url": "https://m.blog.naver.com/cmw720921/130008880511",
+        "publishedDate": "2006-09-17"
+      },
+      {
+        "label": "일산 공연 안내 · 날짜와 공연장, 게스트 명단",
+        "url": "https://m.blog.naver.com/decem777/150008444439",
+        "publishedDate": "2006-09-07"
+      },
+      {
+        "label": "9월 17일에 게시된 관람기 · SeeYa와 M2M 언급",
+        "url": "https://m.blog.naver.com/simonblue/20028475356",
+        "publishedDate": "2006-09-17"
+      }
+    ],
+    "status": "documented",
+    "venue": "고양 일산 킨텍스",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "일산"
+    ],
+    "note": "일산 공연장 사진에 세 사람이 함께 노래하는 무대가 남아 있다. 9월 16일 킨텍스 관람 기록과 게스트 명단이 담긴 공연 안내, 이튿날 두 팀을 언급한 관람기를 대조했다."
+  },
+  {
+    "id": "20060923-seeya-sg-changwon",
+    "date": "2006-09-23",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "title": "씨야 · SG워너비 전국투어 창원 게스트",
+    "program": "SG워너비 3집 전국투어 · 창원",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "9월 23일 창원 공연 사진 글 · 씨야 언급",
+      "url": "https://m.blog.naver.com/qhrudrhdwn6/140029459841",
+      "publishedDate": "2006-10-04"
+    },
+    "additionalSources": [
+      {
+        "label": "SG워너비 팬카페 · 창원 공연일 안내",
+        "url": "https://cafe.naver.com/sgwanabe/5340",
+        "publishedDate": "2006-09-12"
+      },
+      {
+        "label": "창원 공연 관람 후기",
+        "url": "https://cafe.naver.com/sgwanabe/5606",
+        "publishedDate": "2006-09-28"
+      },
+      {
+        "label": "스타뉴스 · 광주에서 안양까지 이어지는 투어 순서",
+        "url": "https://m.entertain.naver.com/home/article/108/0000040913",
+        "publishedDate": "2006-08-24"
+      }
+    ],
+    "status": "documented",
+    "venue": "경남 창원",
+    "eventState": "completed",
+    "tags": [
+      "2006",
+      "SG워너비",
+      "게스트",
+      "창원"
+    ],
+    "note": "9월 23일 창원 공연 사진을 공유한 글에서 씨야를 언급했다. SG워너비의 투어 일정과 당시 창원 관람기도 대조했다. 9월 26일 창원 시상식과는 별개의 무대다."
   }
 ]
