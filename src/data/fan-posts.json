@@ -67,6 +67,34 @@
   ],
   "posts": [
     {
+      "id": "DhW8Fo3TjM_",
+      "account": "nam_hee0928",
+      "postedOn": "2026-12-25",
+      "label": "김연지",
+      "kind": "reel"
+    },
+    {
+      "id": "DhWCsHXBHOA",
+      "account": "cup_soohans",
+      "postedOn": "2026-12-25",
+      "label": "김연지",
+      "kind": "reel"
+    },
+    {
+      "id": "DhWCiYNRzkM",
+      "account": "cup_soohans",
+      "postedOn": "2026-12-25",
+      "label": "김연지",
+      "kind": "reel"
+    },
+    {
+      "id": "DhWCa5Vh-zG",
+      "account": "cup_soohans",
+      "postedOn": "2026-12-25",
+      "label": "김연지",
+      "kind": "reel"
+    },
+    {
       "id": "DhVrJQEPgoH",
       "account": "seeya_tree.weathered",
       "postedOn": "2026-12-25",
@@ -78,6 +106,13 @@
       "account": "gyuljam0426",
       "postedOn": "2026-12-25",
       "label": "남규리",
+      "kind": "post"
+    },
+    {
+      "id": "DhVa2SdSBvY",
+      "account": "rora_yeonji",
+      "postedOn": "2026-12-24",
+      "label": "김연지",
       "kind": "post"
     },
     {

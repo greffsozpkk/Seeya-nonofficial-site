@@ -80,7 +80,18 @@ assert.deepEqual(btn.map(x=>x.episode).sort((a,b)=>a-b),Array.from({length:20},(
 assert(archiveDateLabel(btn.find(x=>x.episode===18)).includes('영상 게시일'));
 const articles=rows.filter(x=>x.id.startsWith('v485-'));
 assert(articles.length>=154,'Consolidated historic press records are missing');
-for(const x of articles)assert(archiveDateLabel(x).includes('기사 게시일'));
+// These reports are dated by the verified appearance. Keep the original publication dates.
+const datedReports=new Map([
+ ['v485-news-4d629503882f',['2006-09-17','방송일','2006-09-17']],
+ ['v485-news-859c35986984',['2006-11-12','행사일','2006-11-14']]
+]);
+for(const [id,[date,label,published]] of datedReports){
+ const x=articles.find(row=>row.id===id);
+ assert.equal(x.date,date);
+ assert.equal(x.publishedDate,published);
+ assert(archiveDateLabel(x).includes(label));
+}
+for(const x of articles)if(!datedReports.has(x.id))assert(archiveDateLabel(x).includes('기사 게시일'));
 const seen=new Set();
 const press=getFilteredArchive(rows,{...state,type:'news'});
 for(let page=1;page<=Math.ceil(press.length/9);page++){

@@ -21797,5 +21797,2187 @@
     "separateOccurrences": [
       "20261224-seeya-season-greetings-preorder"
     ]
+  },
+  {
+    "id": "archive-2006-first-year-20261225",
+    "checkedAt": "2026-12-25",
+    "additions": [
+      {
+        "id": "20060102-debut-production",
+        "date": "2006-01-02",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 데뷔 음반 제작 소식",
+        "program": "마이데일리",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "마이데일리 · SG워너비의 프로듀싱 참여",
+          "url": "https://m.entertain.naver.com/home/article/117/0000034007",
+          "publishedDate": "2006-01-02"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "데뷔 준비",
+          "프로듀싱"
+        ],
+        "note": "SG워너비가 GM기획, 차은택 감독과 함께 여성 3인조 씨야의 첫 음반을 준비하고 있다는 소식이 전해졌다."
+      },
+      {
+        "id": "20060215-scent-mv",
+        "date": "2006-02-15",
+        "dateBasis": "release",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「여인의 향기」 뮤직비디오 공개",
+        "program": "케이블 음악 채널",
+        "type": "official",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "The First Mind",
+        "thumbnail": "",
+        "source": {
+          "label": "조이뉴스24 · 뮤직비디오 공개일과 출연진",
+          "url": "https://www.inews24.com/view/192052",
+          "publishedDate": "2006-02-17"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "뮤직비디오",
+          "데뷔"
+        ],
+        "note": "차은택 감독이 연출하고 김민준과 차예련이 출연한 데뷔곡 뮤직비디오가 케이블 음악 채널에서 공개됐다."
+      },
+      {
+        "id": "20060217-first-mind-preview",
+        "date": "2006-02-17",
+        "dateBasis": "release",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 데뷔 앨범 다섯 곡 온라인 선공개",
+        "program": "The First Mind",
+        "type": "official",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기",
+          "구두",
+          "사랑하니까",
+          "Promise U",
+          "접시꽃"
+        ],
+        "album": "The First Mind",
+        "thumbnail": "",
+        "source": {
+          "label": "스타뉴스 · 선공개 곡목",
+          "url": "https://www.starnewskorea.com/music/2006/02/17/2006021710311706805",
+          "publishedDate": "2006-02-17"
+        },
+        "additionalSources": [
+          {
+            "label": "스포츠조선 · 온라인·모바일 공개 안내",
+            "url": "https://m.entertain.naver.com/home/article/076/0000024019",
+            "publishedDate": "2006-02-16"
+          },
+          {
+            "label": "스포츠경향 · 데뷔 앨범 선공개 소식",
+            "url": "https://sports.khan.co.kr/article/200602162129253",
+            "publishedDate": "2006-02-16"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "선공개",
+          "데뷔"
+        ],
+        "note": "정규 1집 발매에 앞서 온라인과 모바일에서 다섯 곡을 먼저 공개했다. 곡명은 당시 발표 자료의 표기를 따랐다."
+      },
+      {
+        "id": "20060220-maxmp3-vote",
+        "date": "2006-02-20",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「여인의 향기」 맥스MP3 신곡 설문 1위",
+        "program": "맥스MP3",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠경향 · 신곡 설문 중간 집계",
+          "url": "https://m.entertain.naver.com/home/article/144/0000008903",
+          "publishedDate": "2006-02-20"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "설문",
+          "맥스MP3"
+        ],
+        "note": "2월 19일 오후 4시 기준 맥스MP3의 신곡 흥행 예측 설문에서 3,460명(85%)이 긍정적으로 답했다. 당시 진행 중이던 투표의 중간 결과다."
+      },
+      {
+        "id": "20060307-joy-debut",
+        "date": "2006-03-07",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 이름에 담은 뜻과 첫 앨범 이야기",
+        "program": "조이뉴스24",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "조이뉴스24 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/111/0000029196",
+          "publishedDate": "2006-03-07"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "남규리·김연지·이보람이 씨야라는 이름에 담은 뜻과 거리에서 자신들의 노래를 처음 들었을 때의 기분을 이야기했다."
+      },
+      {
+        "id": "20060311-lovely-white-day",
+        "date": "2006-03-11",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 바이브·SG워너비 「러블리 화이트데이」 게스트",
+        "program": "2006 러블리 화이트데이 콘서트",
+        "type": "concert",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠경향 · 첫 공연을 돌아본 멤버 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/144/0000011797",
+          "publishedDate": "2006-03-26"
+        },
+        "additionalSources": [
+          {
+            "label": "OSEN · 공연 날짜와 장소",
+            "url": "https://www.osen.co.kr/article/G0603080019",
+            "publishedDate": "2006-03-08"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "게스트",
+          "첫 공연"
+        ],
+        "note": "SBS 인기가요로 방송 데뷔하기 하루 전, 바이브와 SG워너비의 합동 콘서트에 게스트로 섰다. 멤버들은 3월 26일 인터뷰에서 이 공연을 첫 무대로 회상했다.",
+        "venue": "서울 올림픽공원 올림픽홀"
+      },
+      {
+        "id": "20060314-jukeon-scent",
+        "date": "2006-03-14",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「여인의 향기」 쥬크온 첫 10위권 진입",
+        "program": "쥬크온",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "쥬크온 · 3월 14일 첫 10위권 진입",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=132153",
+          "publishedDate": "2006-03-14"
+        },
+        "additionalSources": [
+          {
+            "label": "쥬크온 · 3월 7일 12위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=129865",
+            "publishedDate": "2006-03-07"
+          },
+          {
+            "label": "쥬크온 · 3월 21일 5위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=134278",
+            "publishedDate": "2006-03-21"
+          },
+          {
+            "label": "쥬크온 · 3월 28일 3위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=136190",
+            "publishedDate": "2006-03-28"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "3월 7일 발표에서 12위였던 「여인의 향기」가 14일 8위로 처음 10위 안에 들었다. 21일에는 5위, 28일에는 3위에 올랐다."
+      },
+      {
+        "id": "20060317-star-live",
+        "date": "2006-03-17",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 라이브로 인정받고 싶은 세 멤버",
+        "program": "스타뉴스",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스타뉴스 · 인터뷰",
+          "url": "https://news.nate.com/view/20060317n05266",
+          "publishedDate": "2006-03-17"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "세 멤버가 데뷔 앨범을 준비하며 SG워너비에게 애드리브와 코러스, 화음을 배운 과정을 소개했다."
+      },
+      {
+        "id": "20060320-md-first-stage",
+        "date": "2006-03-20",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 첫 지상파 무대와 세 사람의 목소리",
+        "program": "마이데일리",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "마이데일리 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/117/0000041616",
+          "publishedDate": "2006-03-20"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "세 멤버가 「여인의 향기」로 처음 지상파 무대에 선 경험과 데뷔 초 함께 따라다닌 수식어에 대한 생각을 전했다."
+      },
+      {
+        "id": "20060326-bluecode",
+        "date": "2006-03-26",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 배경음악 주간 순위에 1집 세 곡 진입",
+        "program": "블루코드",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기",
+          "사랑하기 때문에",
+          "Promise U"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠경향 · 배경음악 순위와 멤버 추천곡",
+          "url": "https://m.entertain.naver.com/home/article/144/0000011798",
+          "publishedDate": "2006-03-26"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "3월 17~23일 블루코드 인기 배경음악 집계에서 「여인의 향기」가 3위, 「사랑하기 때문에」가 20위, 「Promise U」가 34위를 기록했다."
+      },
+      {
+        "id": "20060329-hanteo",
+        "date": "2006-03-29",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 한터 음반 판매 주간 3위·월간 6위 보도",
+        "program": "한터차트",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "한국경제TV · 포이보스 소속 가수 음반 판매 동향",
+          "url": "https://n.news.naver.com/mnews/article/004/0000061733",
+          "publishedDate": "2006-03-29"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "한국경제TV가 전한 한터차트 집계에서 씨야의 데뷔 앨범이 주간 3위, 월간 6위에 올랐다."
+      },
+      {
+        "id": "20060403-sg-showcase",
+        "date": "2006-04-03",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · SG워너비 3집 쇼케이스 초대 무대",
+        "program": "SG워너비 3집 쇼케이스",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "마이데일리 · 「여인의 향기」 무대 사진",
+          "url": "https://m.entertain.naver.com/home/article/117/0000043187",
+          "publishedDate": "2006-04-03"
+        },
+        "additionalSources": [
+          {
+            "label": "조이뉴스24 · 초대가수와 공연 현장",
+            "url": "https://www.joynews24.com/view/198497",
+            "publishedDate": "2006-04-04"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "쇼케이스",
+          "초대가수"
+        ],
+        "note": "데뷔 음반 제작과 보컬 지도를 함께한 SG워너비의 쇼케이스에서 「여인의 향기」를 불렀다.",
+        "venue": "서울 성균관대학교 600주년기념관 새천년홀"
+      },
+      {
+        "id": "20060410-synnara",
+        "date": "2006-04-10",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「여인의 향기」 신나라뮤직 4월 둘째 주 2위",
+        "program": "신나라뮤직",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "국민일보 · 4월 둘째 주 박스오피스",
+          "url": "https://m.entertain.naver.com/home/article/005/0000241253",
+          "publishedDate": "2006-04-10"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "국민일보가 소개한 신나라뮤직 4월 둘째 주 순위에서 「여인의 향기」가 바이브의 「그 남자 그 여자」에 이어 2위에 올랐다."
+      },
+      {
+        "id": "20060422-busan-signing",
+        "date": "2006-04-22",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 부산에서 열린 첫 팬사인회 이야기",
+        "program": "부산일보",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "부산일보 · 인터뷰",
+          "url": "https://n.news.naver.com/mnews/article/082/0000089730",
+          "publishedDate": "2006-04-22"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "세 멤버가 3월 부산에서 처음 팬사인회를 열었을 때의 긴장과 팬들에게 받은 응원을 돌아봤다. 4월 22일은 인터뷰가 실린 날이다."
+      },
+      {
+        "id": "20060507-sportschosun-campus",
+        "date": "2006-05-07",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 방송 데뷔 전부터 찾아온 대학 축제 섭외",
+        "program": "스포츠조선",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠조선 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/076/0000030975",
+          "publishedDate": "2006-05-07"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "세 멤버가 방송 데뷔를 앞두고 대학에서 받은 공연 요청과 자신들이 들려주고 싶은 음악을 이야기했다."
+      },
+      {
+        "id": "20060519-mobile-starblog",
+        "date": "2006-05-19",
+        "dateBasis": "release",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · SK텔레콤 모바일 스타블로그 공개",
+        "program": "SK텔레콤 모바일 스타블로그",
+        "type": "official",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "다날 · 모바일 스타블로그 공개 자료",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=152896",
+          "publishedDate": "2006-05-19"
+        },
+        "additionalSources": [
+          {
+            "label": "디지털데일리 · 스타블로그 소개",
+            "url": "https://n.news.naver.com/mnews/article/138/0000009330",
+            "publishedDate": "2006-05-19"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "화보",
+          "모바일"
+        ],
+        "note": "「여인의 향기」를 주제로 압구정 스튜디오와 로데오 거리, 카페 등에서 촬영한 사진을 선보였다. 다날은 약 2천 장으로 구성한 화보라고 소개했다."
+      },
+      {
+        "id": "20060605-jukeon-two",
+        "date": "2006-06-05",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「사랑하기 때문에」와 「여인의 향기」 동시 10위권",
+        "program": "쥬크온",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "사랑하기 때문에",
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "쥬크온 · 6월 첫째 주 인기 순위",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=157541",
+          "publishedDate": "2006-06-05"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "6월 첫째 주 쥬크온에서 「사랑하기 때문에」가 8위, 「여인의 향기」가 10위를 기록했다."
+      },
+      {
+        "id": "20060628-shoes-interview",
+        "date": "2006-06-28",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 세 멤버가 들려주는 「구두」와 첫 방송 이야기",
+        "program": "스포츠조선",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "구두",
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠조선 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/076/0000035177",
+          "publishedDate": "2006-06-28"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "세 멤버가 첫 방송을 마치고 함께 울었던 순간과 「구두」에 담긴 이별의 감정을 소개했다."
+      },
+      {
+        "id": "20060716-gyuri-1682",
+        "date": "2006-07-16",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "남규리 · 1682 콜렉트콜 광고 모델 발탁 보도",
+        "program": "SK텔링크 1682 콜렉트콜",
+        "type": "news",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스타뉴스 · 소속사 계약 발표",
+          "url": "https://www.starnewskorea.com/music/2006/07/16/2006071513474158753",
+          "publishedDate": "2006-07-16"
+        },
+        "additionalSources": [
+          {
+            "label": "스포츠경향 · 광고 모델 선정 배경",
+            "url": "https://sports.khan.co.kr/article/200607171352343/amp",
+            "publishedDate": "2006-07-17"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "광고",
+          "SK텔링크"
+        ],
+        "note": "SK텔링크의 1682 콜렉트콜 광고 모델로 남규리가 발탁됐다. 소속사는 6개월 계약을 맺었다고 밝혔다."
+      },
+      {
+        "id": "20060719-mobile-ost",
+        "date": "2006-07-19",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「미친 사랑의 노래」 이동통신 3사 모바일 공개 보도",
+        "program": "투명인간 최장수 OST",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "마이데일리 · 이동통신 3사 서비스 소식",
+          "url": "https://m.entertain.naver.com/home/article/117/0000054122",
+          "publishedDate": "2006-07-19"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "모바일",
+          "OST"
+        ],
+        "note": "SK텔레콤·KTF·LG텔레콤에서 「미친 사랑의 노래」를 벨소리와 통화연결음으로 선보였다는 소식이 전해졌다."
+      },
+      {
+        "id": "20060723-first-half-sales",
+        "date": "2006-07-23",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 1집 상반기 음반 판매 6위 · 56,584장",
+        "program": "한국음악산업협회",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠경향 · 한국음악산업협회 상반기 결산",
+          "url": "https://m.entertain.naver.com/home/article/144/0000021717",
+          "publishedDate": "2006-07-23"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "한국음악산업협회가 발표한 2006년 상반기 음반 판매 집계에서 씨야의 데뷔 앨범이 56,584장으로 6위를 기록했다."
+      },
+      {
+        "id": "20060725-jukeon-shoes",
+        "date": "2006-07-25",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「구두」 쥬크온 11위 · 「미친 사랑의 노래」 첫 진입",
+        "program": "쥬크온",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "구두",
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "쥬크온 · 7월 25일 순위",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=171687",
+          "publishedDate": "2006-07-25"
+        },
+        "additionalSources": [
+          {
+            "label": "쥬크온 · 6월 20일 진입 기록",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=161715",
+            "publishedDate": "2006-06-20"
+          },
+          {
+            "label": "쥬크온 · 7월 11일 순위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=167642",
+            "publishedDate": "2006-07-11"
+          },
+          {
+            "label": "쥬크온 · 7월 19일 순위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=169732",
+            "publishedDate": "2006-07-19"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "6월 20일 86위로 진입한 「구두」가 7월 11일 16위, 19일 12위, 25일 11위까지 올랐다. 25일에는 「미친 사랑의 노래」도 56위로 진입했다."
+      },
+      {
+        "id": "20060726-ulsan-summer",
+        "date": "2006-07-26",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 울산서머페스티벌 「영스타 스페셜」",
+        "program": "울산MBC 2006 울산서머페스티벌",
+        "type": "concert",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "울산MBC · 「여인의 향기」 36분 49초부터",
+          "url": "https://www.youtube.com/watch?v=xm-Y6fACo2M&t=2209s",
+          "publishedDate": "2022-06-06"
+        },
+        "additionalSources": [
+          {
+            "label": "조이뉴스24 · 영스타 스페셜 공연일",
+            "url": "https://www.joynews24.com/view/wrlted/215886",
+            "publishedDate": "2006-07-24"
+          },
+          {
+            "label": "스타뉴스 · 진행자와 출연진",
+            "url": "https://m.entertain.naver.com/home/article/108/0000038477",
+            "publishedDate": "2006-07-24"
+          }
+        ],
+        "status": "available",
+        "tags": [
+          "2006",
+          "울산",
+          "축제",
+          "울산MBC"
+        ],
+        "note": "울산MBC의 여름 음악 축제에 출연했다. 방송사 공연 모음에서 36분 49초부터 씨야의 「여인의 향기」 무대를 볼 수 있다."
+      },
+      {
+        "id": "20060730-inkigayo-404",
+        "date": "2006-07-30",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · SBS 인기가요 404회 · 미친 사랑의 노래",
+        "program": "SBS 인기가요",
+        "type": "music-show",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SBS · 인기가요 404회 출연진과 선곡",
+          "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006479",
+          "publishedDate": "2006-07-30"
+        },
+        "additionalSources": [
+          {
+            "label": "스타뉴스 · 리믹스와 안무 준비",
+            "url": "https://m.entertain.naver.com/home/article/108/0000038791",
+            "publishedDate": "2006-07-27"
+          },
+          {
+            "label": "뉴시스 · 무대 예고",
+            "url": "https://m.entertain.naver.com/home/article/003/0000140581",
+            "publishedDate": "2006-07-27"
+          }
+        ],
+        "status": "available",
+        "tags": [
+          "2006",
+          "인기가요",
+          "OST"
+        ],
+        "note": "씨야가 SBS 인기가요 404회에서 「투명인간 최장수」의 OST를 선보였다."
+      },
+      {
+        "id": "20060806-inkigayo-405",
+        "date": "2006-08-06",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · SBS 인기가요 405회 · 미친 사랑의 노래",
+        "program": "SBS 인기가요",
+        "type": "music-show",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SBS · 인기가요 405회 출연진과 선곡",
+          "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006480",
+          "publishedDate": "2006-08-06"
+        },
+        "additionalSources": [
+          {
+            "label": "스포츠조선 · 8월 6일 무대 사진",
+            "url": "https://m.entertain.naver.com/home/article/076/0000038496",
+            "publishedDate": "2006-08-07"
+          }
+        ],
+        "status": "available",
+        "tags": [
+          "2006",
+          "인기가요",
+          "OST"
+        ],
+        "note": "서울 등촌동 SBS 공개홀에서 「미친 사랑의 노래」를 댄스 리믹스 버전으로 선보였다."
+      },
+      {
+        "id": "20060811-gyuri-jukeon",
+        "date": "2006-08-11",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "남규리 · 쥬크온 여름 보양식 데이트 설문 1위",
+        "program": "쥬크온",
+        "type": "news",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "쥬크온 · 여름 설문 결과",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=176543",
+          "publishedDate": "2006-08-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "팬 투표",
+          "설문"
+        ],
+        "note": "8월 4~10일 쥬크온이 여름철 보양식을 함께 먹고 싶은 여자 가수를 물었다. 남규리가 응답자의 50%를 얻어 1위에 올랐다."
+      },
+      {
+        "id": "20060816-star-channel",
+        "date": "2006-08-16",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 1집에서 댄스 무대까지 · 세 멤버의 여름 인터뷰",
+        "program": "스포츠조선",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠조선 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/076/0000039342",
+          "publishedDate": "2006-08-16"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "발라드에서 댄스 무대까지 활동 폭을 넓힌 이야기와 멤버별 매력을 담았다. 셋이 함께 찍고 싶은 광고를 묻자 세 사람 모두 삼겹살을 골랐다."
+      },
+      {
+        "id": "20060817-sokcho-finale",
+        "date": "2006-08-17",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 속초 대한민국음악대향연 폐막 공연",
+        "program": "2006 대한민국음악대향연 · 네버엔딩 페스타",
+        "type": "concert",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠조선 · 폐막 공연 현장",
+          "url": "https://m.entertain.naver.com/home/article/076/0000039537",
+          "publishedDate": "2006-08-18"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "속초",
+          "축제"
+        ],
+        "note": "속초에서 엿새간 열린 음악 축제의 마지막 무대 「네버엔딩 페스타」에 슈퍼주니어, 럼블피쉬, 리사 등과 함께 출연했다.",
+        "venue": "강원도 속초 청초호변"
+      },
+      {
+        "id": "20060819-max-four",
+        "date": "2006-08-19",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「미친 사랑의 노래」 맥스차트 4주 연속 1위",
+        "program": "맥스MP3",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "조이뉴스24 · 맥스차트 8월 셋째 주",
+          "url": "https://m.entertain.naver.com/home/article/111/0000041489",
+          "publishedDate": "2006-08-19"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "8월 11~17일 맥스차트에서 「미친 사랑의 노래」가 4주 연속 1위를 기록했다."
+      },
+      {
+        "id": "20060822-jukeon-ost",
+        "date": "2006-08-22",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「미친 사랑의 노래」 쥬크온 2위",
+        "program": "쥬크온",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "쥬크온 · 8월 22일 순위",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=178722",
+          "publishedDate": "2006-08-22"
+        },
+        "additionalSources": [
+          {
+            "label": "쥬크온 · 7월 31일 순위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=173446",
+            "publishedDate": "2006-07-31"
+          },
+          {
+            "label": "쥬크온 · 8월 8일 순위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=175392",
+            "publishedDate": "2006-08-08"
+          },
+          {
+            "label": "쥬크온 · 8월 14일 순위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=177073",
+            "publishedDate": "2006-08-14"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "7월 31일 발표에서 50계단 오른 6위를 기록했다. 8월 8일 4위, 14일 3위, 22일 2위까지 올랐다."
+      },
+      {
+        "id": "20060830-yeonji-remix",
+        "date": "2006-08-30",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "김연지 · 댄스 리믹스 무대에 처음 도전한 소감",
+        "program": "스타뉴스",
+        "type": "interview",
+        "members": [
+          "김연지"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스타뉴스 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/108/0000041546",
+          "publishedDate": "2006-08-30"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "김연지가 「미친 사랑의 노래」 리믹스에 맞춰 안무를 선보이며 느낀 점과 라이브 무대와는 달랐던 립싱크의 어려움을 이야기했다."
+      },
+      {
+        "id": "20060901-skt-six-weeks",
+        "date": "2006-09-01",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「미친 사랑의 노래」 통화연결음 6주 연속 1위",
+        "program": "SBS · SK텔레콤",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SBS · 6주 연속 1위",
+          "url": "https://n.news.naver.com/mnews/article/055/0000078696",
+          "publishedDate": "2006-09-01"
+        },
+        "additionalSources": [
+          {
+            "label": "SBS · 7월 24일부터 열흘째 1위",
+            "url": "https://n.news.naver.com/mnews/article/055/0000076468",
+            "publishedDate": "2006-08-04"
+          },
+          {
+            "label": "SBS · 4주째 1위",
+            "url": "https://n.news.naver.com/mnews/article/055/0000077568",
+            "publishedDate": "2006-08-18"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "SBS가 소개한 SK텔레콤 통화연결음 순위에서 7월 24일 정상에 오른 뒤 8월 마지막 주까지 6주 연속 1위를 지켰다."
+      },
+      {
+        "id": "20060920-anyang-festival",
+        "date": "2006-09-20",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 안양대 제10회 은행목가요제 초청 공연",
+        "program": "안양대학교 은행목가요제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기",
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "연합뉴스 · 창작가요제 현장과 선곡",
+          "url": "https://n.news.naver.com/mnews/article/001/0001907679",
+          "publishedDate": "2006-09-22"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "대학 축제",
+          "안양대학교"
+        ],
+        "note": "안양대 방송국이 진행한 학생 설문에서 절반 가까이가 씨야를 초대하고 싶다고 답했다. 세 멤버는 「여인의 향기」와 「미친 사랑의 노래」를 부르고 팬들을 위해 사진 촬영 시간도 가졌다.",
+        "venue": "안양대학교"
+      },
+      {
+        "id": "20060922-asia-song-festival",
+        "date": "2006-09-22",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 제3회 아시아송 페스티벌 공연·신인상",
+        "program": "2006 아시아송 페스티벌",
+        "type": "concert",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠조선 · 신인가수상 수상",
+          "url": "https://m.entertain.naver.com/home/article/076/0000042663",
+          "publishedDate": "2006-09-22"
+        },
+        "additionalSources": [
+          {
+            "label": "OSEN · 광주 공연 사진",
+            "url": "https://www.osen.co.kr/article/G0609230024",
+            "publishedDate": "2006-09-23"
+          },
+          {
+            "label": "SBS · 아시아송 페스티벌 현장 보도",
+            "url": "https://news.sbs.co.kr/news/endPage.do?cooper=SBSNEWSAMP&news_id=N1000168645&plink=ORI",
+            "publishedDate": "2006-09-23"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "신인상",
+          "수상",
+          "광주"
+        ],
+        "note": "광주월드컵경기장에서 열린 제3회 아시아송 페스티벌에서 무대를 선보이고 신인상을 받았다.",
+        "venue": "광주월드컵경기장"
+      },
+      {
+        "id": "20060922-skt-the-day",
+        "date": "2006-09-22",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "김연지 · 제아와 부른 「The Day」 통화연결음 1위",
+        "program": "SBS · SK텔레콤",
+        "type": "news",
+        "members": [
+          "김연지"
+        ],
+        "songs": [
+          "The Day"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SBS · 9월 넷째 주 순위",
+          "url": "https://n.news.naver.com/mnews/article/055/0000080397",
+          "publishedDate": "2006-09-22"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "김연지와 브라운아이드걸스 제아의 프로젝트곡이 9월 넷째 주 SK텔레콤 통화연결음 순위에서 1위에 올랐다."
+      },
+      {
+        "id": "20060924-inkigayo-412",
+        "date": "2006-09-24",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "김연지 · SBS 인기가요 412회 · The Day",
+        "program": "SBS 인기가요",
+        "type": "music-show",
+        "members": [
+          "김연지"
+        ],
+        "songs": [
+          "The Day"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "SBS · 인기가요 412회 출연진과 선곡",
+          "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006487",
+          "publishedDate": "2006-09-24"
+        },
+        "additionalSources": [],
+        "status": "available",
+        "tags": [
+          "2006",
+          "인기가요",
+          "제아"
+        ],
+        "note": "김연지와 브라운아이드걸스 제아가 지난주에 이어 다시 「The Day」 무대에 섰다."
+      },
+      {
+        "id": "20060924-amp-escape",
+        "date": "2006-09-24",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 록밴드 앰프의 첫 단독 콘서트 게스트",
+        "program": "앰프 · 위대한 탈출",
+        "type": "concert",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래",
+          "구두"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "마이데일리 · 공연 현장과 씨야의 선곡",
+          "url": "https://m.entertain.naver.com/home/article/117/0000061133",
+          "publishedDate": "2006-09-25"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "게스트",
+          "앰프"
+        ],
+        "note": "록밴드 앰프의 첫 단독 콘서트에 초대받아 「미친 사랑의 노래」와 「구두」를 라이브로 불렀다.",
+        "venue": "서울 홍대 앞 롤링홀"
+      },
+      {
+        "id": "20060928-hanyang-festival",
+        "date": "2006-09-28",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 한양대 애한제 초대가수로 참여",
+        "program": "한양대학교 애한제 「비상구」",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "한대신문 · 애한제 현장 취재",
+          "url": "https://www.hynews.ac.kr/news/articleView.html?idxno=1075",
+          "publishedDate": "2006-10-01"
+        },
+        "additionalSources": [
+          {
+            "label": "아이뉴스24 · 9월 28일 축하 공연 생중계 안내",
+            "url": "https://n.news.naver.com/mnews/article/031/0000091256",
+            "publishedDate": "2006-09-27"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "대학 축제",
+          "한양대학교"
+        ],
+        "note": "한양대 가을 축제 마지막 날 초대가수로 참여했다. 한대신문이 씨야의 현장 도착을 전했다.",
+        "venue": "한양대학교 서울캠퍼스"
+      },
+      {
+        "id": "20061002-the-day-interview",
+        "date": "2006-10-02",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "김연지 · 제아와 들려주는 듀엣 결성 이야기",
+        "program": "세계일보",
+        "type": "interview",
+        "members": [
+          "김연지"
+        ],
+        "songs": [
+          "The Day"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "세계일보 · 인터뷰",
+          "url": "https://m.entertain.naver.com/home/article/022/0000186021",
+          "publishedDate": "2006-10-02"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "두 소속사가 함께 프로젝트를 기획한 배경과 김연지·제아가 녹음실에서 처음 호흡을 맞춘 이야기를 나눴다."
+      },
+      {
+        "id": "20061029-namwon-heungbu",
+        "date": "2006-10-29",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 남원 제14회 흥부제 전야제 음악회",
+        "program": "제14회 흥부제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴시스 · 남원 흥부제 개막 현장",
+          "url": "https://n.news.naver.com/mnews/article/003/0000218853",
+          "publishedDate": "2006-10-29"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "지역 축제",
+          "남원"
+        ],
+        "note": "남원에서 열린 흥부제 첫날 음악회에 현숙, 박현빈, 설운도 등과 함께 출연했다.",
+        "venue": "전북 남원시 요천 특설무대"
+      },
+      {
+        "id": "20061104-shanghai",
+        "date": "2006-11-04",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 중국 첫 공연 · Feel the K-POP in Shanghai",
+        "program": "2006 한국 대중음악 쇼케이스",
+        "type": "concert",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠조선 · 씨야 현장 사진과 관객 반응",
+          "url": "https://m.entertain.naver.com/home/article/076/0000045900",
+          "publishedDate": "2006-11-05"
+        },
+        "additionalSources": [
+          {
+            "label": "매일신문 · 상하이 공연 현장",
+            "url": "https://www.imaeil.com/page/view/2006110608215038032",
+            "publishedDate": "2006-11-06"
+          },
+          {
+            "label": "문화관광부 · 행사 일정과 참가 명단",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=195101",
+            "publishedDate": "2006-10-18"
+          },
+          {
+            "label": "상하이저널 · 현지 반응",
+            "url": "https://shanghaibang.com/ne05/2006/11/07/795739/",
+            "publishedDate": "2006-11-07"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "해외 공연",
+          "중국",
+          "상하이"
+        ],
+        "note": "한국 가수 12팀이 참여한 쇼케이스에서 중국 팬들을 처음 만났다. 현장 취재진은 중국 팬들이 멤버들의 이름과 노래를 알고 있었다고 전했다.",
+        "venue": "중국 상하이대무대(上海大舞臺)"
+      },
+      {
+        "id": "20061207-sos-village",
+        "date": "2006-12-07",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · SG워너비와 서울SOS어린이마을 방문",
+        "program": "서울SOS어린이마을",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "OSEN · 겨울옷 전달과 캐럴",
+          "url": "https://www.osen.co.kr/article/G0612070080",
+          "publishedDate": "2006-12-07"
+        },
+        "additionalSources": [
+          {
+            "label": "스타뉴스 · 멤버들과 아이들이 함께한 현장",
+            "url": "https://m.entertain.naver.com/home/article/108/0000051565",
+            "publishedDate": "2006-12-07"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "나눔",
+          "SG워너비"
+        ],
+        "note": "SG워너비와 함께 서울 신월동을 찾아 아이들에게 겨울옷을 선물했다. 아이들과 함께 캐럴을 부르고 놀이를 하며 시간을 보냈다.",
+        "venue": "서울 신월동 서울SOS어린이마을"
+      },
+      {
+        "id": "20061211-sina",
+        "date": "2006-12-11",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 중국 시나닷컴 인터뷰 · 세 목소리가 만나는 과정",
+        "program": "시나닷컴(新浪娱乐)",
+        "type": "interview",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "시나닷컴(新浪娱乐) · 인터뷰",
+          "url": "https://ent.sina.com.cn/y/bn/2006-12-11/14172200.html",
+          "publishedDate": "2006-12-11"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "인터뷰"
+        ],
+        "note": "남규리·김연지·이보람이 화음을 맞추던 연습생 시절과 상하이 공연의 기억을 들려줬다. 중국어로 공개된 인터뷰에는 빅4 콘서트와 다음 앨범 이야기도 담겼다."
+      },
+      {
+        "id": "20061214-am7-rookie",
+        "date": "2006-12-14",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · AM7 음악전문가 설문 「올해의 신인」 공동 2위",
+        "program": "AM7 2006 대중음악 결산",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "문화일보 AM7 · 음악전문가 16인 설문",
+          "url": "https://m.entertain.naver.com/home/article/021/0000174810",
+          "publishedDate": "2006-12-14"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "연말 결산",
+          "설문"
+        ],
+        "note": "음악평론가와 방송 PD 등 16명이 참여한 연말 설문에서 씨야가 두 표를 얻어 하찌와 TJ와 함께 올해의 신인 부문 공동 2위에 올랐다."
+      },
+      {
+        "id": "20061219-tj-karaoke",
+        "date": "2006-12-19",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 「미친 사랑의 노래」 TJ미디어 연간 애창곡 8위",
+        "program": "TJ미디어",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "TJ미디어 · 2006년 노래방 애창곡 순위",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=212957",
+          "publishedDate": "2006-12-19"
+        },
+        "additionalSources": [
+          {
+            "label": "OSEN · 10위까지의 선곡 횟수",
+            "url": "https://www.osen.co.kr/article/G0612190026",
+            "publishedDate": "2006-12-19"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "TJ미디어가 전국 질러넷 반주기 선곡을 집계한 2006년 애창곡 순위에서 906,799회로 8위에 올랐다."
+      },
+      {
+        "id": "20061219-hani-annual",
+        "date": "2006-12-19",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 음반 판매와 디지털 음원 다운로드 모두 10위권",
+        "program": "한겨레 대중음악 결산",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "한겨레 · 2006년 음반과 디지털 음원 시장 비교",
+          "url": "https://m.entertain.naver.com/home/article/028/0000181413",
+          "publishedDate": "2006-12-19"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "연말 결산",
+          "음반·차트"
+        ],
+        "note": "한겨레가 비교한 연말 순위에서 음반 판매와 디지털 음원 다운로드 양쪽 모두 10위 안에 든 가수는 씨야와 SG워너비 두 팀이었다."
+      },
+      {
+        "id": "20061227-ky-karaoke",
+        "date": "2006-12-27",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-25",
+        "updatedAt": "2026-12-25",
+        "title": "씨야 · 금영 연간 애창곡에 「여인의 향기」와 「미친 사랑의 노래」",
+        "program": "금영",
+        "type": "news",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여인의 향기",
+          "미친 사랑의 노래"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "금영 · 2006년 노래방 애창곡 베스트 20",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=214950",
+          "publishedDate": "2006-12-27"
+        },
+        "additionalSources": [],
+        "status": "documented",
+        "tags": [
+          "2006",
+          "음반·차트"
+        ],
+        "note": "1월 1일부터 12월 20일까지 전국 금영 인터넷 반주기에서 「여인의 향기」는 439,969회로 15위, 「미친 사랑의 노래」는 436,500회로 16위를 기록했다."
+      }
+    ],
+    "updates": [
+      {
+        "id": "v485-news-53343a346273",
+        "sources": [
+          {
+            "label": "다날 · 3월 7일 이동통신사와 온라인 반응",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=129794&picno=50933",
+            "publishedDate": "2006-03-07"
+          }
+        ],
+        "noteAppend": "다날이 3월 7일 발표한 자료에도 「여인의 향기」가 이동통신사 벨소리와 통화연결음 차트 상위권에 올랐다는 내용이 담겼다."
+      },
+      {
+        "id": "20060312-inkigayo-debut",
+        "sources": [
+          {
+            "label": "조이뉴스24 · 데뷔 무대 현장",
+            "url": "https://www.joynews24.com/view/195338",
+            "publishedDate": "2006-03-12"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://news.nate.com/view/20060312n03037",
+          "expected": {
+            "note": "씨야가 대중 앞에 처음 선 공식 방송 데뷔 무대."
+          },
+          "values": {
+            "note": "SBS 인기가요 386회에서 오케스트라, 안무팀과 함께 「여인의 향기」를 라이브로 선보이며 지상파에 데뷔했다.",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed"
+          }
+        }
+      },
+      {
+        "id": "v485-news-09ec3324f761",
+        "sources": [],
+        "noteAppend": "세 멤버는 방송 데뷔 하루 전인 3월 11일 바이브와 SG워너비의 「러블리 화이트데이」에서 첫 공연을 했다고 회상했다."
+      },
+      {
+        "id": "20060507-seeya-inkigayo",
+        "sources": [
+          {
+            "label": "OSEN · SG워너비와의 협업 배경",
+            "url": "https://www.osen.co.kr/article/G0604110043",
+            "publishedDate": "2006-04-11"
+          }
+        ]
+      },
+      {
+        "id": "v487-history-004",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 395회 선곡과 출연진",
+            "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006470",
+            "publishedDate": "2006-05-21"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=B_QzklAMkb4",
+          "expected": {
+            "dateStatus": "tentative",
+            "songs": [],
+            "note": "활동 날짜는 잠정입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "songs": [
+              "구두"
+            ],
+            "note": "SBS 인기가요 395회에서 1집 수록곡 「구두」를 불렀다."
+          }
+        }
+      },
+      {
+        "id": "v485-news-54381d2992e2",
+        "sources": [
+          {
+            "label": "스포츠경향 · 광고 연출과 남규리의 소감",
+            "url": "https://sports.khan.co.kr/article/200605222116513",
+            "publishedDate": "2006-05-22"
+          }
+        ],
+        "noteAppend": "「여인의 향기」 뮤직비디오를 맡았던 차은택 감독이 광고 연출에도 참여했다."
+      },
+      {
+        "id": "v485-news-88855e1e1348",
+        "sources": [
+          {
+            "label": "스타뉴스 · OST 활동 소개",
+            "url": "https://www.starnewskorea.com/music/2006/07/15/2006071512301712817",
+            "publishedDate": "2006-07-15"
+          },
+          {
+            "label": "조이뉴스24 · 첫 방송 안내",
+            "url": "https://www.joynews24.com/view/214728",
+            "publishedDate": "2006-07-16"
+          }
+        ]
+      },
+      {
+        "id": "v485-news-5c88913594d1",
+        "sources": [
+          {
+            "label": "마이데일리 · 맥스MP3 다운로드 순위",
+            "url": "https://m.entertain.naver.com/home/article/117/0000053980",
+            "publishedDate": "2006-07-18"
+          },
+          {
+            "label": "스포츠경향 · 7월 21일 순위 보도",
+            "url": "https://m.entertain.naver.com/home/article/144/0000021614",
+            "publishedDate": "2006-07-21"
+          }
+        ],
+        "noteAppend": "「미친 사랑의 노래」는 맥스MP3 다운로드 순위에서도 1위에 올랐다."
+      },
+      {
+        "id": "v487-history-005",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 403회 선곡과 출연진",
+            "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006478",
+            "publishedDate": "2006-07-23"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=h3u4Unjdel0",
+          "expected": {
+            "dateStatus": "tentative",
+            "songs": [],
+            "note": "활동 날짜는 잠정입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "songs": [
+              "미친 사랑의 노래"
+            ],
+            "note": "SBS 인기가요 403회에서 「미친 사랑의 노래」를 선보였다."
+          }
+        }
+      },
+      {
+        "id": "v485-news-5fe892e1783d",
+        "sources": [
+          {
+            "label": "OSEN · 뮤즈 순위와 여성 가수들의 활동",
+            "url": "https://m.entertain.naver.com/home/article/109/0000041744",
+            "publishedDate": "2006-07-25"
+          }
+        ]
+      },
+      {
+        "id": "v485-news-43db9e922c73",
+        "sources": [
+          {
+            "label": "스포츠경향 · 남규리 인터뷰",
+            "url": "https://sports.khan.co.kr/article/200607312201383/amp",
+            "publishedDate": "2006-07-31"
+          }
+        ]
+      },
+      {
+        "id": "v485-news-0a27853fc8bb",
+        "sources": [
+          {
+            "label": "조이뉴스24 · 8월 3일 벅스 순위 보도",
+            "url": "https://www.joynews24.com/view/wrlted/217583",
+            "publishedDate": "2006-08-03"
+          }
+        ],
+        "noteAppend": "8월 3일 보도에 따르면 전주 10위였던 「미친 사랑의 노래」가 백지영의 「사랑 안 해」에 이어 새롭게 정상에 올랐다."
+      },
+      {
+        "id": "v485-news-58468753147c",
+        "sources": [
+          {
+            "label": "연합뉴스 · 벅스 주간 순위",
+            "url": "https://m.entertain.naver.com/home/article/001/0001382137",
+            "publishedDate": "2006-08-12"
+          }
+        ]
+      },
+      {
+        "id": "v485-news-4c10083551fb",
+        "sources": [
+          {
+            "label": "연합뉴스 · 벅스 주간 순위",
+            "url": "https://m.entertain.naver.com/home/article/001/0001387629",
+            "publishedDate": "2006-08-20"
+          }
+        ]
+      },
+      {
+        "id": "v485-news-e935f2835e3e",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 407회 출연진과 선곡",
+            "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006482",
+            "publishedDate": "2006-08-20"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://news.nate.com/view/20060820n03715",
+          "expected": {
+            "songs": []
+          },
+          "values": {
+            "songs": [
+              "미친 사랑의 노래"
+            ]
+          }
+        },
+        "noteAppend": "이날 인기가요 407회에서 씨야가 선보인 곡은 「미친 사랑의 노래」였다."
+      },
+      {
+        "id": "v485-news-5592bcf2f9f6",
+        "sources": [
+          {
+            "label": "연합뉴스 · 8월 넷째 주 순위",
+            "url": "https://m.entertain.naver.com/home/article/001/0001393743",
+            "publishedDate": "2006-08-26"
+          }
+        ],
+        "noteAppend": "같은 주에 「여인의 향기」는 16위, 「구두」는 23위에 올랐다."
+      },
+      {
+        "id": "20060908-to-my-lover",
+        "sources": [
+          {
+            "label": "스포츠경향 · 오프라인 발매와 선주문",
+            "url": "https://m.entertain.naver.com/home/article/144/0000025674",
+            "publishedDate": "2006-09-10"
+          }
+        ],
+        "noteAppend": "9월 8일 정오 기준으로 음반 선주문이 5만 장을 넘었다고 보도됐다."
+      },
+      {
+        "id": "v485-news-ab96bf55a9a9",
+        "sources": [
+          {
+            "label": "뉴시스 · 프로젝트 싱글 모바일 차트 보도",
+            "url": "https://m.entertain.naver.com/home/article/003/0000180993",
+            "publishedDate": "2006-09-15"
+          }
+        ]
+      },
+      {
+        "id": "v485-news-4d629503882f",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 411회 특별 무대",
+            "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000006486",
+            "publishedDate": "2006-09-17"
+          },
+          {
+            "label": "스포츠경향 · 현장 취재",
+            "url": "https://m.entertain.naver.com/home/article/144/0000026295",
+            "publishedDate": "2006-09-17"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://news.nate.com/view/20060917n07216",
+          "expected": {
+            "dateBasis": "article-published",
+            "program": "뉴스엔",
+            "note": "9월 17일 두 사람의 라이브 무대를 다룬 기사."
+          },
+          "values": {
+            "dateBasis": "broadcast",
+            "program": "SBS 인기가요 411회",
+            "note": "김연지와 브라운아이드걸스 제아가 등촌동 SBS 공개홀에서 35인조 오케스트라와 함께 「The Day」를 불렀다.",
+            "publishedDate": "2006-09-17"
+          }
+        }
+      },
+      {
+        "id": "v485-news-80d333b84aa2",
+        "sources": [
+          {
+            "label": "파이낸셜뉴스 · 쥬크온 정상 소식",
+            "url": "https://m.entertain.naver.com/home/article/014/0000247394",
+            "publishedDate": "2006-09-26"
+          },
+          {
+            "label": "쥬크온 · 10월 2일 발표 순위",
+            "url": "https://www.newswire.co.kr/newsRead.php?no=191584",
+            "publishedDate": "2006-10-02"
+          }
+        ],
+        "noteAppend": "첫 주 2위에서 이튿주 정상에 올랐다. 10월 2일 발표에서는 2위를 기록했다."
+      },
+      {
+        "id": "v485-news-859c35986984",
+        "sources": [
+          {
+            "label": "조이뉴스24 · 도쿄 공연 선곡과 합동 무대",
+            "url": "https://www.joynews24.com/view/233314",
+            "publishedDate": "2006-11-13"
+          },
+          {
+            "label": "스타뉴스 · 김연지와 김진호의 듀엣 사진",
+            "url": "https://www.starnewskorea.com/music/2006/11/13/2006111303084852513",
+            "publishedDate": "2006-11-13"
+          },
+          {
+            "label": "스포츠경향 · 도쿄 공연 현장",
+            "url": "https://sports.khan.co.kr/article/200611130944013",
+            "publishedDate": "2006-11-13"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://news.nate.com/view/20061114n16098",
+          "expected": {
+            "date": "2006-11-14",
+            "dateBasis": "article-published",
+            "title": "씨야 · SG워너비 일본 NHK홀 공연 참여 보도",
+            "program": "뉴스엔",
+            "songs": [],
+            "note": "11월 12일 일본 공연을 다룬 기사. 카드 날짜는 공연일이 아닌 게시일입니다."
+          },
+          "values": {
+            "date": "2006-11-12",
+            "dateBasis": "event",
+            "publishedDate": "2006-11-14",
+            "title": "씨야 · SG워너비 도쿄 NHK홀 공연 게스트",
+            "venue": "일본 도쿄 NHK홀",
+            "program": "SG워너비 라이브 인 재팬 2",
+            "songs": [
+              "구두",
+              "여인의 향기",
+              "미친 사랑의 노래"
+            ],
+            "note": "씨야가 SG워너비의 일본 콘서트에 초대받아 「구두」를 함께 불렀다. 당시 보도에는 「여인의 향기」와 「미친 사랑의 노래」도 소개됐다. 스타뉴스 현장 사진에는 김연지와 김진호가 듀엣으로 선 모습이 남아 있다."
+          }
+        }
+      },
+      {
+        "id": "20061201-seoul-music-awards-rookie",
+        "sources": [
+          {
+            "label": "조이뉴스24 · 서울가요대상 신인상 수상 소감",
+            "url": "https://www.joynews24.com/view/236576",
+            "publishedDate": "2006-12-01"
+          },
+          {
+            "label": "OSEN · 이보람과 남규리의 수상 소감",
+            "url": "https://m.entertain.naver.com/home/article/109/0000057208",
+            "publishedDate": "2006-12-01"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.osen.co.kr/article/G0612010132",
+          "expected": {},
+          "values": {
+            "dateBasis": "event",
+            "dateStatus": "confirmed"
+          }
+        }
+      },
+      {
+        "id": "20061214-golden-disc-rookie",
+        "sources": [
+          {
+            "label": "OSEN · 신인상 수상 현장 사진",
+            "url": "https://www.osen.co.kr/article/G0612140099",
+            "publishedDate": "2006-12-14"
+          },
+          {
+            "label": "OSEN · 남규리 수상 소감",
+            "url": "https://m.entertain.naver.com/home/article/109/0000058349",
+            "publishedDate": "2006-12-14"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.starnewskorea.com/music/2006/12/14/2006121419431240698",
+          "expected": {},
+          "values": {
+            "dateBasis": "event",
+            "dateStatus": "confirmed"
+          }
+        }
+      },
+      {
+        "id": "20061223-big4-christmas",
+        "sources": [
+          {
+            "label": "마이데일리 · 남규리와 김연지의 성탄 무대 사진",
+            "url": "https://news.nate.com/view/20061223n03402",
+            "publishedDate": "2006-12-23"
+          },
+          {
+            "label": "마이데일리 · 남규리와 댄서의 무대 사진",
+            "url": "https://news.nate.com/view/20061223n03427",
+            "publishedDate": "2006-12-23"
+          },
+          {
+            "label": "조이뉴스24 · 추가 회차 안내",
+            "url": "https://m.entertain.naver.com/home/article/111/0000050157",
+            "publishedDate": "2006-11-25"
+          },
+          {
+            "label": "조이뉴스24 · 출연료 일부 기부 계획",
+            "url": "https://www.joynews24.com/view/237352",
+            "publishedDate": "2006-12-07"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.chosun.com/site/data/html_dir/2006/11/28/2006112860592.html",
+          "expected": {},
+          "values": {
+            "dateBasis": "event",
+            "dateStatus": "confirmed"
+          }
+        }
+      },
+      {
+        "id": "20061229-sbs-gayo-rookie",
+        "sources": [
+          {
+            "label": "조이뉴스24 · SBS 가요대전 신인상",
+            "url": "https://inews24.com/view/240906",
+            "publishedDate": "2006-12-29"
+          },
+          {
+            "label": "조이뉴스24 · 씨야 무대 사진",
+            "url": "https://www.joynews24.com/view/240897",
+            "publishedDate": "2006-12-29"
+          },
+          {
+            "label": "마이데일리 · 세 멤버의 하트 포즈",
+            "url": "https://news.nate.com/view/20061229n10859",
+            "publishedDate": "2006-12-29"
+          },
+          {
+            "label": "마이데일리 · 남규리 리허설 사진",
+            "url": "https://news.nate.com/view/20061229n10523",
+            "publishedDate": "2006-12-29"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000202762",
+          "expected": {
+            "venue": "일산 킨텍스"
+          },
+          "values": {
+            "dateBasis": "event",
+            "dateStatus": "confirmed",
+            "venue": "경기 고양시 킨텍스"
+          }
+        }
+      }
+    ]
   }
 ]
