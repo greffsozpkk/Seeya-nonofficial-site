@@ -427,6 +427,13 @@
       "description": "이보람, '골때녀' 어시스트→몸사리지 않는 수비 투지 비즈엔터"
     },
     {
+      "title": "‘골때녀’ 이보람, FC발라드림 4강 견인 - bnt뉴스",
+      "source": "bnt뉴스",
+      "pubDate": "2026-10-29T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95Q1pLVEYzd01LdjdKMFJ3cUJCbGJ5MlpuZ2ZpeUViZC1vTTdvSlk2RjR5OU1DV0tCLVBIRm1qeTJha1QtYzIxMUxMblpBdmgtZElOQTJjWVBxUWtWYlduWl9xSkc?oc=5",
+      "description": "‘골때녀’ 이보람, FC발라드림 4강 견인 bnt뉴스"
+    },
+    {
       "title": "'골때녀' 발라드림 조하·이보람·이예지 vs 아나콘다 박지혜·금채림·최지희 - 비즈엔터",
       "source": "비즈엔터",
       "pubDate": "2026-10-28T07:00:00+00:00",
@@ -448,32 +455,32 @@
       "description": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 국제뉴스"
     }
   ],
-  "updatedAt": "2026-12-25T13:57:18.474015+00:00",
-  "lastCheckedAt": "2026-12-25T13:57:18.474015+00:00",
+  "updatedAt": "2026-12-25T22:59:56.581733+00:00",
+  "lastCheckedAt": "2026-12-25T22:59:56.581733+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-25T13:57:18.474015+00:00",
-    "남규리": "2026-12-25T13:57:18.474015+00:00",
-    "김연지": "2026-12-25T13:57:18.474015+00:00",
-    "이보람": "2026-12-25T13:57:18.474015+00:00"
+    "씨야": "2026-12-25T22:59:56.581733+00:00",
+    "남규리": "2026-12-25T22:59:56.581733+00:00",
+    "김연지": "2026-12-25T22:59:56.581733+00:00",
+    "이보람": "2026-12-25T22:59:56.581733+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-25T03:04:09.362595+00:00",
     "남규리": "2026-12-23T15:06:16.896193+00:00",
-    "이보람": "2026-12-25T05:40:54.457663+00:00",
+    "이보람": "2026-12-25T22:59:56.581733+00:00",
     "김연지": "2026-12-24T03:16:18.606548+00:00"
   },
   "categoryStatus": {
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 25,
+      "accepted": 26,
       "changed": false,
       "status": "unchanged"
     },
     "남규리": {
       "queries": 5,
       "succeeded": 5,
-      "accepted": 83,
+      "accepted": 77,
       "changed": false,
       "status": "unchanged"
     },
@@ -487,9 +494,9 @@
     "이보람": {
       "queries": 6,
       "succeeded": 6,
-      "accepted": 11,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 13,
+      "changed": true,
+      "status": "changed"
     }
   }
 }
