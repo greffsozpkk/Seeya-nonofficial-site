@@ -13160,6 +13160,45 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-03&event=activity-discov
  ered-b9fde119d3f21a6c
 END:VEVENT
 BEGIN:VEVENT
+UID:activity-v487-2026-006@seeya-fanpage.com
+DTSTAMP:20261226T150000Z
+LAST-MODIFIED:20261226T150000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:이보람 · 계룡 향적산 봄나들이 축제
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:performance
+LOCATION:
+DESCRIPTION:이보람\n시간 미정\n4월 11일 제4회 계룡 향적산 
+ 봄나들이 개막 축하공연에 이보람이 출연했습니다. 오
+ 후 5시는 개막 축하공연 전체 시작 시각입니다.\n「사랑
+ 의 인사」로 시작해 「원더우먼」과 「여성시대」를 이
+ 어 불렀습니다. 관객의 신청을 받아 「구두」\, 「사랑
+ 이 간다」\, 「미워요」 등도 무반주로 짧게 들려줬습니
+ 다.\n콘서트1열: https://www.youtube.com/watch?v=N4shRucfXj0\n계룡
+ 시문화관광재단 공연 후 보도: https://www.gcfct.org/press_relea
+ se/view/page/1/id/1062\n처키아빠 · 이보람(Lee Bo Ram) 계룡 향
+ 적산 봄나들이 직캠 Full Ver\, 260411: https://www.youtube.com/watc
+ h?v=Nrd6k6oy2Fg\n람보사랑 · [이보람] 계룡 향적산 봄나들이
+  축제 260411 가로직캠(무단복제🚫  재편집 업로드🚫): ht
+ tps://www.youtube.com/watch?v=D-xWT9F3h5g\n땅콩크림샌드 · [이보
+ 람/무반주신청곡] 시장님 요청곡_사랑이 간다: https://www.
+ youtube.com/watch?v=1Jpqv7R2768\n땅콩크림샌드 · [이보람/무반
+ 주신청곡] 구두_씨야: https://www.youtube.com/watch?v=hjnFHgnl_bs\n
+ 땅콩크림샌드 · [이보람/무반주신청곡] 미워요_씨야: htt
+ ps://www.youtube.com/watch?v=ROXbHZpvcGs\n땅콩크림샌드 · [이보람
+ /무반주신청곡] 밤하늘의 별을_경서: https://www.youtube.com/w
+ atch?v=Yzke60swz2E\n계룡시문화관광재단 · 4월 11일 개막 축
+ 하공연 일정과 출연진: https://www.gcfct.org/press_release/view/pa
+ ge/8/id/1061\ndainseok · 이보람 「여성시대」 4월 11일 무대: 
+ https://www.youtube.com/watch?v=F0R632VQDWM\nhttps://seeya-fanpage.com/arc
+ hive/?record=v487-2026-006
+URL:https://seeya-fanpage.com/calendar/?month=2026-04&event=activity-v487-2
+ 026-006
+END:VEVENT
+BEGIN:VEVENT
 UID:activity-v487-2026-010@seeya-fanpage.com
 DTSTAMP:20261002T151925Z
 LAST-MODIFIED:20261002T151925Z
@@ -19430,8 +19469,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261218-gyuri-photozone-gangnam-square@seeya-fanpage.com
-DTSTAMP:20261202T150000Z
-LAST-MODIFIED:20261202T150000Z
+DTSTAMP:20261226T150000Z
+LAST-MODIFIED:20261226T150000Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -19441,12 +19480,11 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:강남스퀘어 (강남역 11번 출구)
-DESCRIPTION:남규리\n시간 미정\n공연 후 버스킹 무대가 포토
- 존으로 운영됩니다. 운영 기간은 2026-12-18~2026-12-26입니다
- .\n#남규리 #첫눈이뭐길래 해시태그로 인증샷을 올린 참
- 여자 중 추첨 선물을 안내했습니다. 포토존 운영 기간이
- 며 남규리가 매일 출연하는 일정이 아닙니다. 세부 운영
-  시간과 별도의 응모 마감 시각은 공지되지 않았습니다.
+DESCRIPTION:남규리\n시간 미정\n12월 18일 남규리의 강남스퀘
+ 어 버스킹이 끝난 뒤 무대가 12월 26일까지 포토존으로 
+ 운영됐습니다.\n#남규리 #첫눈이뭐길래 해시태그와 함께
+  인증샷을 올린 참여자를 대상으로 추첨 선물을 안내했
+ 습니다. 별도의 응모 마감 시각은 공지되지 않았습니다.
  \n남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트: 
  https://www.instagram.com/p/Dge4Ex-k_ER/\nhttps://seeya-fanpage.com/archiv
  e/?record=20261218-gyuri-photozone-gangnam-square
@@ -19943,8 +19981,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261223-yeonji-for-rest-osmanthus@seeya-fanpage.com
-DTSTAMP:20261225T150000Z
-LAST-MODIFIED:20261225T150000Z
+DTSTAMP:20261226T150000Z
+LAST-MODIFIED:20261226T150000Z
 SEQUENCE:1
 DTSTART:20261223T110000Z
 SUMMARY:김연지 · 숲세권 라이브 팬미팅 「은목서」
@@ -19954,77 +19992,79 @@ CATEGORIES:performance
 LOCATION:숲세권 라이브 카인드스퀘어점
 DESCRIPTION:김연지\n20:00 · 공연 시작\n12월 23일 오후 8시 숲
  세권 라이브 카인드스퀘어점에서 김연지가 팬 100명과 
- 함께한 단독 팬미팅입니다. 「어쩌다」로 시작해 팬들
- 의 사연을 읽고 OX 퀴즈와 소원 들어주기\, 편지 낭독을 
- 진행했습니다. 씨야 갤러리 팬들이 제안한 휴대폰 플래
- 시 응원도 펼쳐졌고\, 마지막에는 「우리 다시 만나요」
- 와 「사랑의 인사」를 불렀습니다.\n팬들과 함께한 코너
- 에서는 「그 놈 목소리」를 무반주로 부르고 「핫걸」 
- 안무와 2026년 버전 모닝콜도 선보였습니다.\n김연지는 
- 이튿날 공연 사진과 함께 팬들의 응원에서 위로와 힘을 
- 얻었다는 소감을 전했습니다.\n주최 측은 오후 7시 티켓 
- 부스 오픈\, 7시 30분 관객 입장\, 9시 40분 종료 예정으로 
- 안내했습니다. 현장 굿즈 안내도 함께 볼 수 있습니다. 
- 예매 시작은 12월 10일 오후 8시였으며\, 예매가는 77\,000
- 원\, 현장가는 80\,000원이었습니다.\n공연 전에는 「연지
- 의 작은 정원」 사전 설문을 12월 18일 오후 11시 30분까지
-  받았습니다.\n숲세권 라이브 공식 · 은목서 티켓 오픈 
- 일정 변경: https://www.instagram.com/p/Dgeuuftp4Vy/\n숲세권 라이
- 브·김연지 공식 공동 게시물 · 은목서 공연·예매 안내:
-  https://www.instagram.com/p/DgPbnVypcaz/\n멜론티켓 공식 · 은목
- 서 티켓 오픈·공연 안내: https://ticket.melon.com/csoon/detail.ht
- m?csoonId=13454\n숲세권 라이브 공식 · 은목서 티켓 오픈 D-D
- AY: https://www.instagram.com/p/DgwLpkQpSm9/\n숲세권 라이브·김연
- 지 · 팬미팅 사전 설문 공지: https://www.instagram.com/p/DhAcy8T
- Opz2/\n네이버폼 · 김연지 팬미팅 사전 설문: https://form.nav
- er.com/response/2RnQndfLzxU\n투카로그 · 은목서ㅣ씨야(SEEYA) 김
- 연지 단독 팬미팅 공연: https://www.youtube.com/watch?v=FhrhFWUhQM
- c\n전남일보 · 「은목서」 소개와 공연장 안내 (예매일 
- 변경 전 기사): https://www.jnilbo.com/news/articleView.html?idxno=900
- 00087471\n씨야 갤러리 · 팬들이 제안한 휴대폰 플래시 응
- 원: https://gall.dcinside.com/board/view/?id=seeya&no=262169\n숲세권 
- 라이브 공식 · 은목서 당일 진행 시간표와 굿즈 안내: ht
- tps://www.instagram.com/p/DhRqi2YH18a/\nkyunphg: https://www.youtube.com/w
- atch?v=XsBYjl1uqN8\n제리제이 Jerry.j · 은목서 전체 영상 (1시
- 간 43분 50초): https://www.youtube.com/watch?v=EWHHcS4CtP8\n정아선: 
- https://www.youtube.com/watch?v=1MV3rWq426A\nidori73: https://www.youtube.
- com/watch?v=Jpy-Zk_qWto\n정아선: https://www.youtube.com/watch?v=kPmdeH
- lVJJA\n정아선: https://www.youtube.com/watch?v=p14DLGFyMK8\n정아선: 
- https://www.youtube.com/watch?v=30iuNlprOTc\n거햄: https://www.youtube.c
- om/watch?v=lmirNr0zfgY\n람보사랑: https://www.youtube.com/watch?v=Vq8T
- RuFVvnY\nidori73: https://www.youtube.com/watch?v=Uq7z3JhG8PE\n거햄: htt
- ps://www.youtube.com/watch?v=qj4h7Qti614\n정아선: https://www.youtube.c
- om/watch?v=tZJZeVBDgPc\n정아선: https://www.youtube.com/watch?v=104KIDQ
- wyqc\n정아선: https://www.youtube.com/watch?v=GTzkDbGCM30\n김연지 ·
-  팬미팅 소감과 단체 사진: https://www.instagram.com/p/DhTLTkMk6j
- r/\n전남일보 · 김연지\, 100명과 함께한 숲세권 라이브: h
- ttps://www.jnilbo.com/news/articleView.html?idxno=90000097417\nSPONG · 
- 은목서 어쩌다: https://www.youtube.com/watch?v=ULxZsI6Ta50\nSPONG ·
-  은목서 바람이 불면: https://www.youtube.com/watch?v=UVo51OLRMb8\n
- SPONG · 은목서 어린 날: https://www.youtube.com/watch?v=Z8vyANkHjgo
- \nSPONG · 은목서 노래: https://www.youtube.com/watch?v=Etgu-q6ymxg\n
- SPONG · 은목서 그래\, 너야: https://www.youtube.com/watch?v=7qYakv
- pCTYY\nSPONG · 은목서 우리 다시 만나요: https://www.youtube.com
- /watch?v=f1IKOpIxZEI\nSPONG · 은목서 사랑의 인사: https://www.you
- tube.com/watch?v=GMjE0JaFhis\nSPONG · 은목서 멘트: https://www.youtu
- be.com/watch?v=Wj8Tg6_tgfM\n그사람 · 은목서 · 12월 23일 팬미
- 팅 전체 영상: https://www.youtube.com/watch?v=ALHv8jguZ94\n유튜브
- 매니한 · 은목서 · 어쩌다: https://www.youtube.com/watch?v=mSm90
- wI8N1I\n유튜브매니한 · 은목서 · 바람이 불면: https://www.y
- outube.com/watch?v=ri_svzjhUjQ\n유튜브매니한 · 은목서 · 노래:
-  https://www.youtube.com/watch?v=GeY3GTfti3E\n유튜브매니한 · 은목
- 서 · 그래\, 너야: https://www.youtube.com/watch?v=laRdYm0Z4mY\nkyunp
- hg · 은목서 · 그래\, 너야: https://www.youtube.com/watch?v=vqbvFD
- _UCYA\n유튜브매니한 · 은목서 · 우리 다시 만나요: https:/
- /www.youtube.com/watch?v=yR-HcG2RT6E\nkyunphg · 은목서 · 사랑의 
- 인사: https://www.youtube.com/watch?v=S5sWodj0jY8\n유튜브매니한 ·
-  은목서 · 그 놈 목소리 무반주: https://www.youtube.com/watch?v
- =ZfFoseKdhtI\n유튜브매니한 · 은목서 · 핫걸 댄스: https://ww
- w.youtube.com/watch?v=JKNbZEuOypo\nkyunphg · 은목서 · 김연지의 20
- 26 모닝콜: https://www.youtube.com/watch?v=13oOnC2TTks\n유튜브매니
- 한 · 은목서 · 강아지 귀 모자: https://www.youtube.com/watch?v=
- kUNchKYT2fI\nhttps://seeya-fanpage.com/archive/?record=20261223-yeonji-for
- -rest-osmanthus
+ 함께한 데뷔 20년 만의 첫 단독 팬미팅입니다. 「어쩌다
+ 」로 시작해 팬들의 사연을 읽고 OX 퀴즈와 소원 들어주
+ 기\, 편지 낭독을 진행했습니다. 씨야 갤러리 팬들이 제
+ 안한 휴대폰 플래시 응원도 펼쳐졌고\, 마지막에는 「우
+ 리 다시 만나요」와 「사랑의 인사」를 불렀습니다.\n팬
+ 들과 함께한 코너에서는 「그 놈 목소리」를 무반주로 
+ 부르고 「핫걸」 안무와 2026년 버전 모닝콜도 선보였습
+ 니다.\n김연지는 이튿날 공연 사진과 함께 팬들의 응원
+ 에서 위로와 힘을 얻었다는 소감을 전했습니다.\n주최 
+ 측은 오후 7시 티켓 부스 오픈\, 7시 30분 관객 입장\, 9시 
+ 40분 종료 예정으로 안내했습니다. 현장 굿즈 안내도 함
+ 께 볼 수 있습니다. 예매 시작은 12월 10일 오후 8시였으
+ 며\, 예매가는 77\,000원\, 현장가는 80\,000원이었습니다.\n
+ 공연 전에는 「연지의 작은 정원」 사전 설문을 12월 18
+ 일 오후 11시 30분까지 받았습니다.\n숲세권 라이브 공식 
+ · 은목서 티켓 오픈 일정 변경: https://www.instagram.com/p/Dgeu
+ uftp4Vy/\n숲세권 라이브·김연지 공식 공동 게시물 · 은목
+ 서 공연·예매 안내: https://www.instagram.com/p/DgPbnVypcaz/\n멜
+ 론티켓 공식 · 은목서 티켓 오픈·공연 안내: https://ticket
+ .melon.com/csoon/detail.htm?csoonId=13454\n숲세권 라이브 공식 · 
+ 은목서 티켓 오픈 D-DAY: https://www.instagram.com/p/DgwLpkQpSm9/\n
+ 숲세권 라이브·김연지 · 팬미팅 사전 설문 공지: https://
+ www.instagram.com/p/DhAcy8TOpz2/\n네이버폼 · 김연지 팬미팅 사
+ 전 설문: https://form.naver.com/response/2RnQndfLzxU\n투카로그 · 
+ 은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연: https://www.y
+ outube.com/watch?v=FhrhFWUhQMc\n전남일보 · 「은목서」 소개와 
+ 공연장 안내 (예매일 변경 전 기사): https://www.jnilbo.com/new
+ s/articleView.html?idxno=90000087471\n씨야 갤러리 · 팬들이 제안
+ 한 휴대폰 플래시 응원: https://gall.dcinside.com/board/view/?id=s
+ eeya&no=262169\n숲세권 라이브 공식 · 은목서 당일 진행 시
+ 간표와 굿즈 안내: https://www.instagram.com/p/DhRqi2YH18a/\nkyunphg
+ : https://www.youtube.com/watch?v=XsBYjl1uqN8\n제리제이 Jerry.j · 은
+ 목서 전체 영상 (1시간 43분 50초): https://www.youtube.com/watch?
+ v=EWHHcS4CtP8\n정아선: https://www.youtube.com/watch?v=1MV3rWq426A\nido
+ ri73: https://www.youtube.com/watch?v=Jpy-Zk_qWto\n정아선: https://www.
+ youtube.com/watch?v=kPmdeHlVJJA\n정아선: https://www.youtube.com/watch?
+ v=p14DLGFyMK8\n정아선: https://www.youtube.com/watch?v=30iuNlprOTc\n거
+ 햄: https://www.youtube.com/watch?v=lmirNr0zfgY\n람보사랑: https://ww
+ w.youtube.com/watch?v=Vq8TRuFVvnY\nidori73: https://www.youtube.com/watch?
+ v=Uq7z3JhG8PE\n거햄: https://www.youtube.com/watch?v=qj4h7Qti614\n정아
+ 선: https://www.youtube.com/watch?v=tZJZeVBDgPc\n정아선: https://www.y
+ outube.com/watch?v=104KIDQwyqc\n정아선: https://www.youtube.com/watch?v
+ =GTzkDbGCM30\n김연지 · 팬미팅 소감과 단체 사진: https://www.
+ instagram.com/p/DhTLTkMk6jr/\n전남일보 · 김연지\, 100명과 함께
+ 한 숲세권 라이브: https://www.jnilbo.com/news/articleView.html?idxn
+ o=90000097417\nSPONG · 은목서 어쩌다: https://www.youtube.com/watch
+ ?v=ULxZsI6Ta50\nSPONG · 은목서 바람이 불면: https://www.youtube.c
+ om/watch?v=UVo51OLRMb8\nSPONG · 은목서 어린 날: https://www.youtube
+ .com/watch?v=Z8vyANkHjgo\nSPONG · 은목서 노래: https://www.youtube.c
+ om/watch?v=Etgu-q6ymxg\nSPONG · 은목서 그래\, 너야: https://www.yo
+ utube.com/watch?v=7qYakvpCTYY\nSPONG · 은목서 우리 다시 만나요:
+  https://www.youtube.com/watch?v=f1IKOpIxZEI\nSPONG · 은목서 사랑의
+  인사: https://www.youtube.com/watch?v=GMjE0JaFhis\nSPONG · 은목서 
+ 멘트: https://www.youtube.com/watch?v=Wj8Tg6_tgfM\n그사람 · 은목
+ 서 · 12월 23일 팬미팅 전체 영상: https://www.youtube.com/watch?
+ v=ALHv8jguZ94\n유튜브매니한 · 은목서 · 어쩌다: https://www.y
+ outube.com/watch?v=mSm90wI8N1I\n유튜브매니한 · 은목서 · 바람
+ 이 불면: https://www.youtube.com/watch?v=ri_svzjhUjQ\n유튜브매니
+ 한 · 은목서 · 노래: https://www.youtube.com/watch?v=GeY3GTfti3E\n
+ 유튜브매니한 · 은목서 · 그래\, 너야: https://www.youtube.co
+ m/watch?v=laRdYm0Z4mY\nkyunphg · 은목서 · 그래\, 너야: https://ww
+ w.youtube.com/watch?v=vqbvFD_UCYA\n유튜브매니한 · 은목서 · 우
+ 리 다시 만나요: https://www.youtube.com/watch?v=yR-HcG2RT6E\nkyunphg
+  · 은목서 · 사랑의 인사: https://www.youtube.com/watch?v=S5sWodj
+ 0jY8\n유튜브매니한 · 은목서 · 그 놈 목소리 무반주: http
+ s://www.youtube.com/watch?v=ZfFoseKdhtI\n유튜브매니한 · 은목서 
+ · 핫걸 댄스: https://www.youtube.com/watch?v=JKNbZEuOypo\nkyunphg · 
+ 은목서 · 김연지의 2026 모닝콜: https://www.youtube.com/watch?v=
+ 13oOnC2TTks\n유튜브매니한 · 은목서 · 강아지 귀 모자: http
+ s://www.youtube.com/watch?v=kUNchKYT2fI\n전남일보 · 김연지\, 데
+ 뷔 20년 만에 첫 단독 팬미팅 열었다: https://www.jnilbo.com/ne
+ ws/articleView.html?idxno=90000098622\nhttps://seeya-fanpage.com/archive/?
+ record=20261223-yeonji-for-rest-osmanthus
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  23-yeonji-for-rest-osmanthus
 END:VEVENT
@@ -20159,8 +20199,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261218-gyuri-photozone-gangnam-square-end@seeya-fanpage.com
-DTSTAMP:20261202T150000Z
-LAST-MODIFIED:20261202T150000Z
+DTSTAMP:20261226T150000Z
+LAST-MODIFIED:20261226T150000Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -20170,12 +20210,11 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:강남스퀘어 (강남역 11번 출구)
-DESCRIPTION:남규리\n시간 미정\n공연 후 버스킹 무대가 포토
- 존으로 운영됩니다. 운영 기간은 2026-12-18~2026-12-26입니다
- .\n#남규리 #첫눈이뭐길래 해시태그로 인증샷을 올린 참
- 여자 중 추첨 선물을 안내했습니다. 포토존 운영 기간이
- 며 남규리가 매일 출연하는 일정이 아닙니다. 세부 운영
-  시간과 별도의 응모 마감 시각은 공지되지 않았습니다.
+DESCRIPTION:남규리\n시간 미정\n12월 18일 남규리의 강남스퀘
+ 어 버스킹이 끝난 뒤 무대가 12월 26일까지 포토존으로 
+ 운영됐습니다.\n#남규리 #첫눈이뭐길래 해시태그와 함께
+  인증샷을 올린 참여자를 대상으로 추첨 선물을 안내했
+ 습니다. 별도의 응모 마감 시각은 공지되지 않았습니다.
  \n남규리 공식 · 버스킹 셋리스트·포토존 인증 이벤트: 
  https://www.instagram.com/p/Dge4Ex-k_ER/\nhttps://seeya-fanpage.com/archiv
  e/?record=20261218-gyuri-photozone-gangnam-square
@@ -20184,45 +20223,47 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261226-seeya-hwacheon-lighting@seeya-fanpage.com
-DTSTAMP:20261225T150000Z
-LAST-MODIFIED:20261225T150000Z
+DTSTAMP:20261226T150000Z
+LAST-MODIFIED:20261226T150000Z
 SEQUENCE:1
 DTSTART:20261226T093500Z
 SUMMARY:남규리·김연지 · 화천 산천어축제 선등거리 점등
- 식 축하공연 예정
+ 식 축하공연
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:화천 선등거리 특설무대
 DESCRIPTION:남규리 · 김연지\n18:35 · 축하공연 전체 시작 · 
- 남규리·김연지 개별 시각 미공개\n공식 홈페이지에서 12
- 월 26일 선등거리 특설무대 점등식과 씨야 출연을 확인
- 했습니다. 행사 시작은 오후 6시\, 축하공연 구간은 오후
-  6시 35분부터입니다.\n축하공연 출연진은 임창정·씨야·
- 김수찬이며\, 18:35는 축하공연 전체 시작 시각입니다. 씨
- 야의 개별 출연 순서·시각과 종료 시각은 공개되지 않
- 았습니다.\n춘천MBC 라디오 점등식 특집 공개방송으로 진
- 행되며 행사 내용과 출연진은 변경될 수 있습니다. 현장
-  일정이며 라디오 송출 날짜·시각은 별도 확인이 필요
- 합니다.\n12월 2일 메이저나인(major9_official) 공식 스토리 
- 공지의 갤러리 공유본을 확인했습니다. 이보람은 내부 
- 일정으로 불참한다고 안내하여 출연 멤버를 남규리·김
- 연지로 정정했습니다. 공식 스토리 공유본과 12월 2일 갱
- 신된 일정표를 근거로 하며\, 스토리 원문은 상시 보존 
- 링크가 아닙니다.\n가요열차tv에서 현장 생중계를 예고
- 했습니다. 유튜브 중계 시작 시각과 남규리·김연지의 
- 무대 시작 시각은 다를 수 있습니다.\n화천 산천어축제 
- 공식 · 선등거리 점등식 일정표: https://www.narafestival.com/0
- 1_icenara/?wr_id=70\n씨야 갤러리 · 공식 점등식 안내 공유: h
- ttps://gall.dcinside.com/board/view/?id=seeya&no=261441\n씨야 갤러리 
- · 메이저나인 공식 스토리 이보람 불참 공지 공유: https:
- //gall.dcinside.com/board/view/?id=seeya&no=261460\n로컬엠뉴스 · 화
- 천 선등거리 점등식과 축하공연 안내: https://www.localm.kr/b
- bs/board.php?bo_table=news&wr_id=5401\n국제뉴스 · 화천 선등거리
-  점등식과 초대가수 공연 시간: https://www.gukjenews.com/news/a
- rticleView.html?idxno=3780466\n가요열차tv(GTStv) · 화천 선등거
- 리 점등식 현장 생중계 예고 (비공식): https://www.youtube.com
- /watch?v=cds2y0-Tb7A\nhttps://seeya-fanpage.com/archive/?record=20261226-s
+ 씨야 개별 출연 시각 아님\n12월 26일 강원 화천 선등거리
+  특설무대에서 열린 산천어축제 선등거리 점등식에 남
+ 규리와 김연지가 씨야로 출연했습니다. 이보람은 소속
+ 사가 사전에 안내한 내부 일정으로 함께하지 못했습니
+ 다.\n두 사람의 축하공연 전체 영상과 「봄처럼 그댄」 
+ 무대 일부를 볼 수 있습니다. 오후 6시 35분은 축하공연 
+ 전체의 시작 시각입니다. 춘천MBC 라디오 특집 공개방송
+ 으로 진행됐으며 라디오 송출 일시는 별도입니다.\n화천
+  산천어축제 공식 · 선등거리 점등식 일정표: https://www.n
+ arafestival.com/01_icenara/?wr_id=70\nK-SINGER TV · 씨야 화천 축하
+ 공연 전체 영상 (25분 20초): https://www.youtube.com/watch?v=VAYlXr
+ oz5n0\nK-SINGER TV · 씨야 화천 축하공연 전체 영상 (24분 10
+ 초): https://www.youtube.com/watch?v=E-awB400md4\n특별한강원 · 씨
+ 야 선등거리 축하공연 현장: https://www.youtube.com/watch?v=T7Y_
+ vjt7h80\nkyunphg · 남규리 「봄처럼 그댄」 라이브: https://ww
+ w.youtube.com/watch?v=7h397Nq7Ebo\n좋은 아빠가 되고 싶다. · 남
+ 규리 화천 선등거리 무대: https://www.youtube.com/watch?v=LtV_zXD
+ iiGg\n더문화tv · 남규리 선등거리 점등식 현장: https://www.
+ youtube.com/watch?v=DTCJV_Q-pds\n씨야 갤러리 · 공식 점등식 안
+ 내 공유: https://gall.dcinside.com/board/view/?id=seeya&no=261441\n씨
+ 야 갤러리 · 메이저나인 공식 스토리 이보람 불참 공지 
+ 공유: https://gall.dcinside.com/board/view/?id=seeya&no=261460\n로컬
+ 엠뉴스 · 화천 선등거리 점등식과 축하공연 안내: https:/
+ /www.localm.kr/bbs/board.php?bo_table=news&wr_id=5401\n국제뉴스 · 화
+ 천 선등거리 점등식과 초대가수 공연 시간: https://www.gukj
+ enews.com/news/articleView.html?idxno=3780466\n가요열차tv(GTStv) · 
+ 선등거리 점등식 전체 중계 다시보기 (비공식): https://www
+ .youtube.com/watch?v=cds2y0-Tb7A\n강릉뉴스 · 선등거리 점등식
+ 과 씨야 축하공연 안내: https://www.gangneungnews.kr/news/articleV
+ iew.html?idxno=71398\nhttps://seeya-fanpage.com/archive/?record=20261226-s
  eeya-hwacheon-lighting
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  26-seeya-hwacheon-lighting
