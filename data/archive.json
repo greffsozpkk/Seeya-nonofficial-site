@@ -45060,7 +45060,7 @@
     "id": "v485-news-93271c43a461",
     "date": "2011-01-31",
     "addedAt": "2026-09-12",
-    "title": "씨야 · 내겐 너무 멋진 그대 엠넷 주간 1위",
+    "title": "씨야 · 내겐 너무 멋진 그대 엠넷 주간 1위·몽키3 2위",
     "program": "OSEN",
     "type": "news",
     "members": [
@@ -45077,15 +45077,22 @@
       "label": "기사 읽기 · OSEN",
       "url": "https://m.news.nate.com/view/20110131n20237"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "TV리포트 · 몽키3 집계 기간과 순위",
+        "url": "https://m.entertain.naver.com/home/article/213/0000077155",
+        "publishedDate": "2011-01-31"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
       "음반·차트"
     ],
-    "note": "2011년 1월 마지막 주 엠넷닷컴 차트 결과를 전한 기사.",
+    "note": "「내겐 너무 멋진 그대」가 1월 마지막 주 엠넷닷컴에서 1위, 몽키3 주간차트(1월 24~30일)에서 2위를 기록했다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "v485-news-c75a5fa09a87",
@@ -45139,9 +45146,10 @@
     "tags": [
       "인터뷰"
     ],
-    "note": "인기가요 현장에서 두 멤버가 진행한 전화 인터뷰입니다.",
+    "note": "인기가요 현장에서 김연지와 이보람이 전화로 사전 녹화 때의 심정과 기억에 남는 곡을 이야기했다. 두 사람은 다시 함께 무대에 서고 싶다는 뜻도 전했다.",
     "dateStatus": "confirmed",
-    "dateBasis": "interview"
+    "dateBasis": "interview",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "20110130-sbs-inkigayo-goodbye",
@@ -45174,7 +45182,7 @@
       "고별무대",
       "원년멤버"
     ],
-    "note": "SBS 인기가요의 Goodbye Special. 원년 멤버 세 사람의 공식 마지막 음악방송 무대.",
+    "note": "원년 멤버의 마지막 음악방송이었다. 「The Last」에 이어 「내겐 너무 멋진 그대」를 부르던 세 사람은 곡 후반부에 눈물을 보였고 객석에서는 응원이 이어졌다.",
     "stageKind": "고별무대",
     "additionalSources": [
       {
@@ -45194,9 +45202,21 @@
         "label": "이재은 · 인기가요 606회 2011.01.30 씨야",
         "url": "https://www.youtube.com/watch?v=iZxplHVOFmk",
         "publishedDate": "2020-03-18"
+      },
+      {
+        "label": "스포츠조선 · 마지막 곡과 객석 반응",
+        "url": "https://m.entertain.naver.com/home/article/076/0002078644",
+        "publishedDate": "2011-01-30"
+      },
+      {
+        "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006680",
+        "label": "SBS 인기가요 · 1월 30일 방송"
       }
     ],
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-26",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed"
   },
   {
     "id": "20110130-inkigayo-last-stage",
@@ -45264,14 +45284,23 @@
       "See You Again",
       "원년멤버"
     ],
-    "note": "쇼! 음악중심에서 선보인 The Last 고별 무대입니다.",
+    "note": "쇼! 음악중심에서 「The Last」와 「내겐 너무 멋진 그대」 두 곡을 불렀다. MBC가 공개한 보관 영상은 「The Last」 무대다.",
     "stageKind": "고별무대",
     "additionalSources": [
       {
         "label": "공식 영상",
         "url": "https://www.youtube.com/watch?v=KsqChvjaI6w"
+      },
+      {
+        "label": "스타뉴스 · 음악중심 고별 무대 두 곡",
+        "url": "https://m.entertain.naver.com/home/article/108/0002066852",
+        "publishedDate": "2011-01-29"
       }
-    ]
+    ],
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "20110128-kbs-musicbank-goodbye",
@@ -45304,14 +45333,28 @@
       "See You Again",
       "원년멤버"
     ],
-    "note": "마지막 활동 주간에 원년 멤버 세 사람이 함께한 뮤직뱅크 고별 무대입니다.",
+    "note": "고별 활동 둘째 날, 남규리·김연지·이보람이 뮤직뱅크에서 신곡 「The Last」와 「내겐 너무 멋진 그대」를 선보였다.",
     "stageKind": "고별무대",
     "additionalSources": [
       {
         "label": "공식 무대 모음 · 해당 구간",
         "url": "https://www.youtube.com/watch?v=Cu2s2DCmK6A&t=4873s"
+      },
+      {
+        "label": "스포츠투데이 · 뮤직뱅크 두 곡과 작곡진",
+        "url": "https://m.entertain.naver.com/home/article/277/0002540348",
+        "publishedDate": "2011-01-28"
+      },
+      {
+        "label": "뮤직뱅크 · 고별 무대 방송 기사",
+        "url": "https://m.entertain.naver.com/home/article/081/0002156887",
+        "publishedDate": "2011-01-28"
       }
-    ]
+    ],
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "20110127-mnet-mcountdown-goodbye",
@@ -45343,8 +45386,25 @@
       "See You Again",
       "원년멤버"
     ],
-    "note": "원년 멤버 세 사람이 함께 시작한 마지막 음악방송 주간의 첫 고별 무대.",
-    "stageKind": "고별무대"
+    "note": "저녁 6시 엠카운트다운에서 원년 멤버 세 사람이 고별 활동을 시작했다. 「The Last」에 이어 의상을 바꿔 입고 「내겐 너무 멋진 그대」를 불렀다.",
+    "stageKind": "고별무대",
+    "venue": "서울 상암동 CJ E&M센터",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed",
+    "updatedAt": "2026-12-26",
+    "additionalSources": [
+      {
+        "label": "뉴스엔 · 상암동 고별 무대 현장 사진",
+        "url": "https://www.newsen.com/news_view.php?uid=201101272020251002",
+        "publishedDate": "2011-01-27"
+      },
+      {
+        "label": "경향신문 · 첫 무대를 마친 소감",
+        "url": "https://www.khan.co.kr/article/201101281440391",
+        "publishedDate": "2011-01-28"
+      }
+    ]
   },
   {
     "id": "v485-news-0eeea40e171e",
@@ -45365,15 +45425,22 @@
       "label": "기사 읽기 · 스포츠투데이",
       "url": "https://view.asiae.co.kr/article/2011012411543190929"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 원년 멤버 고별 방송 예고",
+        "url": "https://www.joynews24.com/view/545325",
+        "publishedDate": "2011-01-24"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
       "방송"
     ],
-    "note": "고별 앨범 발표 후 함께할 방송 무대를 예고한 기사.",
+    "note": "소속사는 1월 27일 엠카운트다운을 시작으로 30일 인기가요까지 원년 멤버 세 명이 나흘간 음악방송에 출연한다고 밝혔다.",
     "dateStatus": "confirmed",
-    "dateBasis": "article-published"
+    "dateBasis": "article-published",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "20110121-see-you-again",
@@ -45417,7 +45484,7 @@
       "마지막 앨범",
       "베스트"
     ],
-    "note": "",
+    "note": "1월 21일 음원으로 공개된 고별 앨범은 15트랙으로 구성됐다. 신곡 「The Last」는 조영수, 「내겐 너무 멋진 그대」는 김도훈과 이상호가 작곡했다.",
     "releaseType": "베스트",
     "genre": "발라드, 댄스/팝, 알앤비/소울",
     "style": "발라드, 댄스 팝, 알앤비",
@@ -45429,6 +45496,16 @@
     "titleTracks": [
       "내겐 너무 멋진 그대",
       "The Last"
+    ],
+    "dateStatus": "confirmed",
+    "dateBasis": "release",
+    "updatedAt": "2026-12-26",
+    "additionalSources": [
+      {
+        "label": "고별 앨범 · 음원 공개일과 신곡 제작진",
+        "url": "https://m.entertain.naver.com/home/article/009/0002395325",
+        "publishedDate": "2011-01-20"
+      }
     ]
   },
   {
@@ -46254,16 +46331,25 @@
       {
         "label": "Kim Yeonji - Topic · 유통사 제공 음원",
         "url": "https://www.youtube.com/watch?v=XdIZaGitYGs"
+      },
+      {
+        "url": "https://music.bugs.co.kr/album/217533",
+        "label": "벅스 · 우리 다시 만나요 발매 정보"
+      },
+      {
+        "label": "뉴스엔 · 김연지 솔로곡 발표와 차트 반응",
+        "url": "https://www.newsen.com/news_view.php?uid=201002230933491002",
+        "publishedDate": "2010-02-23"
       }
     ],
     "status": "available",
     "tags": [
       "기사"
     ],
-    "note": "조영수 All Star 프로젝트 선공개 솔로곡을 소개한 기사입니다. 유통사 제공 음원도 함께 볼 수 있습니다.",
+    "note": "조영수 올스타 프로젝트로 발표한 김연지의 첫 솔로곡이다. 벅스는 2월 18일을 발매일로, 뉴스엔은 19일을 발표일로 전했다. 공개 직후 싸이월드 급상승 음원차트 1위에 올랐다.",
     "dateStatus": "confirmed",
     "dateBasis": "article-published",
-    "updatedAt": "2026-11-15"
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "v480-stage-026",
@@ -46997,18 +47083,25 @@
       "label": "기사 읽기 · iMBC",
       "url": "https://enews.imbc.com/News/ViewAmp/6382"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "온게임넷 · 한영의 락유 6회 편성 예고",
+        "url": "https://m.entertain.naver.com/home/article/117/0002053074",
+        "publishedDate": "2009-12-24"
+      }
+    ],
     "status": "available",
     "tags": [
       "기사",
       "방송"
     ],
-    "note": "뮤직 토크쇼에서 선보일 그놈 목소리 라이브와 게임 연주를 소개한 기사.",
+    "note": "온게임넷은 12월 27일 밤 9시 「한영의 락유」 6회에 씨야가 출연한다고 예고했다. 「그 놈 목소리」 라이브와 게임 연주, 좋아하는 목소리로 성시경을 꼽은 이야기를 소개했다.",
     "dateStatus": "confirmed",
     "dateBasis": "article-published",
     "collaborators": [
       "수미"
-    ]
+    ],
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "v482-event-015",
@@ -47503,6 +47596,11 @@
         "label": "화질중시채널 · 씨야 (See Ya) - 그 놈 목소리 (인기가요 2009.11.15)",
         "url": "https://www.youtube.com/watch?v=HGePaQk_wto",
         "publishedDate": "2020-11-29"
+      },
+      {
+        "label": "뉴스엔 · 인기가요 출연진과 선곡",
+        "url": "https://www.newsen.com/news_view.php?uid=200911151657081002",
+        "publishedDate": "2009-11-15"
       }
     ],
     "status": "available",
@@ -47510,8 +47608,8 @@
       "무대",
       "라이브"
     ],
-    "note": "",
-    "updatedAt": "2026-11-24"
+    "note": "3.5집 활동 중 김연지·이보람·수미가 「그 놈 목소리」로 인기가요에 출연했다.",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "20091114-mbc-musiccore-his-voice",
@@ -47660,6 +47758,11 @@
         "label": "스타뉴스 · 20시 45분 오~굿! 콘서트 무대",
         "url": "https://m.entertain.naver.com/home/article/108/0002006967",
         "publishedDate": "2009-11-12"
+      },
+      {
+        "label": "뉴스인사이드 · 12일 잠실 무대 현장 사진",
+        "url": "https://www.newsinside.kr/news/articleView.html?idxno=68627",
+        "publishedDate": "2009-11-13"
       }
     ],
     "status": "documented",
@@ -47889,8 +47992,8 @@
       "무대",
       "라이브"
     ],
-    "note": "",
-    "updatedAt": "2026-12-20"
+    "note": "수미가 합류한 씨야의 「그 놈 목소리」 인기가요 컴백 무대다.",
+    "updatedAt": "2026-12-26"
   },
   {
     "id": "v485-news-5274e193a3d3",
@@ -47954,6 +48057,11 @@
       {
         "label": "MBC 쇼! 음악중심 186회 · 방송일과 선곡표",
         "url": "https://playvod.imbc.com/Templete/VodView?bid=1000788100210100000"
+      },
+      {
+        "label": "뉴스엔 · 음악중심 출연진과 선곡",
+        "url": "https://www.newsen.com/news_view.php?uid=200910311702301002",
+        "publishedDate": "2009-10-31"
       }
     ],
     "status": "available",
@@ -47961,7 +48069,7 @@
       "무대",
       "라이브"
     ],
-    "note": "",
+    "note": "김연지·이보람·수미가 3.5집 타이틀곡 「그 놈 목소리」로 쇼! 음악중심에 출연했다.",
     "dateBasis": "broadcast",
     "publishedDate": "2012-02-04",
     "updatedAt": "2026-12-26"
@@ -48069,7 +48177,8 @@
     "type": "album",
     "members": [
       "김연지",
-      "이보람"
+      "이보람",
+      "이수미"
     ],
     "songs": [
       "그 놈 목소리",
@@ -48090,7 +48199,7 @@
       "미니앨범",
       "EP(미니)"
     ],
-    "note": "",
+    "note": "김연지·이보람과 새 멤버 수미가 함께한 3.5집이다. 10월 26일 타이틀곡 「그 놈 목소리」 뮤직비디오도 공개됐다.",
     "releaseType": "EP(미니)",
     "genre": "댄스/팝",
     "style": "댄스 팝",
@@ -48107,9 +48216,16 @@
         "label": "dignsms3 · 씨야SeeYa 그 놈 목소리MV",
         "url": "https://www.youtube.com/watch?v=c9r3aJrwgQA",
         "publishedDate": "2009-11-09"
+      },
+      {
+        "url": "https://www.allkpop.com/article/2009/10/seeya-releases-his-voice-mv",
+        "label": "allkpop · 새 멤버와 뮤직비디오 공개",
+        "publishedDate": "2009-10-26"
       }
     ],
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-26",
+    "dateStatus": "confirmed",
+    "dateBasis": "release"
   },
   {
     "id": "v483-interview-009",
@@ -51872,7 +51988,7 @@
     "id": "20080221-seeya-bobpers",
     "date": "2008-02-21",
     "addedAt": "2026-09-20",
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-26",
     "title": "씨야 · Mnet 밥퍼스 1회",
     "program": "Mnet 밥퍼스 1회",
     "type": "variety",
@@ -51893,18 +52009,24 @@
       {
         "label": "OSEN · 첫 녹화·방송 안내",
         "url": "https://www.osen.co.kr/article/G0802190052"
+      },
+      {
+        "label": "데일리안 · 첫 녹화와 방송 편성",
+        "url": "https://m.entertain.naver.com/home/article/119/0001939866",
+        "publishedDate": "2008-02-19"
       }
     ],
     "status": "available",
     "tags": [
       "Mnet 밥퍼스 1회"
     ],
-    "note": "다이나믹 듀오와 식사를 하며 이야기를 나눈 씨야의 출연분입니다.",
+    "note": "2월 14일 녹화에서 씨야가 다이나믹 듀오와 식사를 하며 이야기를 나눴다. 첫 회는 21일 저녁 7시 Mnet에서 방송됐다.",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
     "publishedDate": "2020-02-27",
     "episode": 1,
-    "recordedDate": "2008-02-14"
+    "recordedDate": "2008-02-14",
+    "venue": "서울 등촌동 88체육관"
   },
   {
     "id": "20080217-gyuri-einstein",
@@ -69943,7 +70065,7 @@
     "id": "20100806-yeonji-zia-time",
     "date": "2010-08-06",
     "addedAt": "2026-11-15",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-26",
     "title": "김연지 · 시간아 부탁할게 (Feat. 씨야 연지)",
     "program": "지아 · Difference",
     "type": "album",
@@ -69963,6 +70085,10 @@
       {
         "label": "음원·음반 정보",
         "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80167842"
+      },
+      {
+        "url": "https://music.bugs.co.kr/album/232853",
+        "label": "벅스 · 지아 Difference 수록곡과 참여진"
       }
     ],
     "status": "available",
@@ -69972,7 +70098,7 @@
       "김연지",
       "활동 기록"
     ],
-    "note": "지아의 곡에 김연지가 피처링으로 참여했습니다.",
+    "note": "김연지가 지아의 앨범 「Difference」 수록곡 「시간아 부탁할게」에 피처링으로 참여했다.",
     "releaseType": "피처링"
   },
   {
@@ -82853,10 +82979,10 @@
   },
   {
     "id": "20091126-seeya-rainbow",
-    "date": "2009-11-26",
+    "date": "2009-11-23",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
-    "title": "김연지·이보람 · 희망나눔콘서트 무지개",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 희망나눔콘서트 무지개",
     "program": "희망나눔콘서트 무지개",
     "type": "concert",
     "members": [
@@ -82873,19 +82999,31 @@
       "url": "https://www.youtube.com/watch?v=yk87N9b_z0s",
       "publishedDate": "2020-11-29"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "관객 후기 · 잠실실내체육관과 씨야 출연",
+        "url": "https://m.blog.naver.com/kid9489350/90074601644",
+        "publishedDate": "2009-11-23"
+      },
+      {
+        "label": "스포츠조선 T-뉴스 전재 · 23일 잠실 공연",
+        "url": "https://m.blog.naver.com/hyween18/130074510985",
+        "publishedDate": "2009-11-27"
+      }
+    ],
     "status": "available",
-    "dateStatus": "tentative",
+    "dateStatus": "confirmed",
     "dateBasis": "event",
     "eventState": "completed",
     "tags": [
       "2009"
     ],
     "calendar": {
-      "enabled": false
+      "enabled": true
     },
-    "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
-    "publishedDate": "2020-11-29"
+    "note": "11월 23일 잠실 공연을 다녀온 관객이 씨야와 엠블랙 등 출연진을 기록했다. 공연일은 당시 보도와 후기를 따랐다. 보관 영상 제목의 26일은 방송일인지 확인되지 않았다.",
+    "publishedDate": "2020-11-29",
+    "venue": "서울 잠실실내체육관"
   },
   {
     "id": "20201128-gyuri-on-off-nov",
@@ -83549,6 +83687,11 @@
         "label": "스포츠칸 · 청주대 공연과 10월 16일 방송 안내",
         "url": "https://m.entertain.naver.com/home/article/144/0000079829",
         "publishedDate": "2008-10-12"
+      },
+      {
+        "url": "https://cafe.naver.com/kimgoodhapp/13631",
+        "label": "청주대 관람 후기 · HCN과 Mnet 공동 공연 (공개 검색 발췌)",
+        "publishedDate": "2008-10-09"
       }
     ],
     "status": "available",
@@ -83561,7 +83704,7 @@
     "calendar": {
       "enabled": true
     },
-    "note": "청주대학교 종합운동장에서 열린 가을 특집 M 슈퍼콘서트에서 이보람과 이홍기가 영화 「연풍연가」의 주제곡을 함께 불렀다. 10월 16일은 Mnet 방송일이다.",
+    "note": "10월 8일 청주대학교에서 열린 HCN·Mnet 공연에서 이보람과 FT아일랜드 이홍기가 영화 「연풍연가」의 주제곡 「우리 사랑 이대로」를 불렀다. 10월 16일 Mnet에서 방송됐다.",
     "publishedDate": "2022-11-02",
     "venue": "청주대학교 종합운동장"
   },
@@ -83593,6 +83736,16 @@
         "label": "스포츠칸 · 씨야 출연과 10월 16일 방송 안내",
         "url": "https://m.entertain.naver.com/home/article/144/0000079829",
         "publishedDate": "2008-10-12"
+      },
+      {
+        "label": "동방신기 당시 일정 · 청주 특집 녹화",
+        "url": "https://m.blog.naver.com/jungmin5070/70035983792",
+        "publishedDate": "2008-10-15"
+      },
+      {
+        "url": "https://cafe.naver.com/namkyulee/90661",
+        "label": "남규리 팬카페 · 청주대 행사 안내 (공개 검색 발췌)",
+        "publishedDate": "2008-10-07"
       }
     ],
     "status": "available",
@@ -83605,7 +83758,7 @@
     "calendar": {
       "enabled": true
     },
-    "note": "청주대학교 종합운동장에서 열린 가을 특집 M 슈퍼콘서트에서 씨야가 「Hot Girl」을 선보였다. 현장 기사에 안내된 방송일과 보관 자료의 날짜가 일치한다.",
+    "note": "10월 8일 청주대학교 운동장에서 녹화한 가을 특집 M 슈퍼콘서트에서 씨야가 「Hot Girl」을 선보였다. Mnet 방송일은 10월 16일이다.",
     "publishedDate": "2022-11-07",
     "venue": "청주대학교 종합운동장"
   },
@@ -92006,6 +92159,11 @@
         "label": "뉴시스 · 88체육관 현장",
         "url": "https://m.entertain.naver.com/home/article/003/0002343592",
         "publishedDate": "2008-10-23"
+      },
+      {
+        "label": "마이데일리 · 등촌동 공개 생방송 현장",
+        "url": "https://m.entertain.naver.com/home/article/117/0001986991",
+        "publishedDate": "2008-10-23"
       }
     ],
     "status": "documented",
@@ -92736,7 +92894,7 @@
     "addedAt": "2026-12-26",
     "updatedAt": "2026-12-26",
     "title": "씨야 · CMB 친친 청소년가요제 초청공연",
-    "program": "2008 CMB 친친 청소년가요제",
+    "program": "제7회 CMB 친친 청소년가요제",
     "type": "event",
     "members": [
       "남규리",
@@ -92756,6 +92914,21 @@
         "label": "MBN · 청소년가요제 축하 무대",
         "url": "https://n.news.naver.com/mnews/article/057/0000086532?sid=103",
         "publishedDate": "2008-09-08"
+      },
+      {
+        "label": "머니투데이 · 케이블 생중계와 재방송 편성",
+        "url": "https://n.news.naver.com/mnews/article/008/0002030391?sid=101",
+        "publishedDate": "2008-09-05"
+      },
+      {
+        "label": "충청투데이 · 본선 결과와 축하공연",
+        "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=288845",
+        "publishedDate": "2008-09-07"
+      },
+      {
+        "label": "친친가요제 · 전국 생방송 일정",
+        "url": "https://n.news.naver.com/mnews/article/277/0002025727?sid=103",
+        "publishedDate": "2008-09-05"
       }
     ],
     "status": "documented",
@@ -92765,7 +92938,7 @@
       "2008",
       "2008 CMB 친친 청소년가요제"
     ],
-    "note": "국내외 청소년이 참여한 가요제에 씨야가 초대 가수로 출연했다. 같은 날 용운동에서 열린 팩맨 페스티벌과 별개의 공연이다."
+    "note": "대전 CMB엑스포아트홀에서 열린 본선 축하 무대에 올랐다. CMB 계열사와 TVB코리아·MBC에브리원·투니버스·CNTV가 생중계 편성을, YTN스타·ETN은 재방송을 예고했다. 같은 날 용운동 팩맨 페스티벌과 별개의 공연이다."
   },
   {
     "id": "20080926-seeya-naepo",
@@ -93295,5 +93468,798 @@
       "2010 올레 KT U리그 왕중왕전"
     ],
     "note": "경희대와 연세대가 맞붙은 대학축구 결승전에서 씨야가 축하공연을 했다. 경기와 공연은 11월 5일에 열렸다."
+  },
+  {
+    "id": "20080308-seeya-kcm-kingdom",
+    "date": "2008-03-08",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · KCM 단독 콘서트 게스트",
+    "program": "더 킹덤 오브 콘서트",
+    "type": "concert",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴스엔 · 3월 8일 공연과 게스트",
+      "url": "https://www.newsen.com/news_view.php?uid=200803111225081002",
+      "publishedDate": "2008-03-11"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "eventState": "completed",
+    "tags": [
+      "2008",
+      "더 킹덤 오브 콘서트"
+    ],
+    "note": "KCM의 정규 4집 발매 기념 콘서트에 씨야가 앤디, 박화요비 등과 함께 게스트로 참여했다."
+  },
+  {
+    "id": "20080325-gyuri-x-boyfriend",
+    "date": "2008-03-25",
+    "dateBasis": "recording",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 추적! 엑스보이프렌드 녹화",
+    "program": "Mnet 추적! 엑스보이프렌드",
+    "type": "variety",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "연합뉴스 · 남규리 녹화 현장",
+      "url": "https://m.entertain.naver.com/home/article/001/0002015175",
+      "publishedDate": "2008-03-25"
+    },
+    "additionalSources": [
+      {
+        "label": "연합뉴스 · 세 출연자의 상담 모습",
+        "url": "https://m.entertain.naver.com/home/article/001/0002015246",
+        "publishedDate": "2008-03-25"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 상암동 DMS",
+    "eventState": "completed",
+    "tags": [
+      "2008",
+      "Mnet 추적! 엑스보이프렌드"
+    ],
+    "note": "남규리가 SS501의 김형준·허영생과 함께 사연을 듣고 상담하는 녹화에 참여했다."
+  },
+  {
+    "id": "20080813-gyuri-gag-concert",
+    "date": "2008-08-13",
+    "dateBasis": "recording",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 개그콘서트 봉숭아학당 녹화",
+    "program": "KBS 개그콘서트",
+    "type": "variety",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "개그콘서트 · 방청석 현장",
+      "url": "https://m.entertain.naver.com/home/article/108/0001954752",
+      "publishedDate": "2008-08-14"
+    },
+    "additionalSources": [
+      {
+        "label": "봉숭아학당 · 녹화일과 영화 홍보",
+        "url": "https://m.entertain.naver.com/home/article/117/0001970490",
+        "publishedDate": "2008-08-16"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 여의도 KBS 신관 공개홀",
+    "eventState": "completed",
+    "tags": [
+      "2008",
+      "KBS 개그콘서트"
+    ],
+    "note": "영화 「고死: 피의 중간고사」에 출연한 남규리가 교복 차림으로 방청석에 앉아 왕비호와 만났다. 김건모도 이날 녹화에 참석했다."
+  },
+  {
+    "id": "20081002-seeya-hotgirl-joy",
+    "date": "2008-10-02",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 3집 Hot Girl 영상 인터뷰",
+    "program": "조이뉴스24",
+    "type": "interview",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [
+      "Hot Girl"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "조이뉴스24 · 3집 영상 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/111/0000118288",
+      "publishedDate": "2008-10-02"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2008",
+      "조이뉴스24"
+    ],
+    "note": "세 멤버가 3집에서 시도한 인형 콘셉트와 타이틀곡 「Hot Girl」을 소개했다.",
+    "calendar": {
+      "enabled": false
+    }
+  },
+  {
+    "id": "20081008-seeya-gapyeong-eve",
+    "date": "2008-10-08",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 가평군민의 날 전야제",
+    "program": "제41회 가평군민의 날 축하 전야제",
+    "type": "event",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "가평군민의 날 씨야 · 현장 팬 기록",
+      "url": "https://m.blog.naver.com/songin2345/50036007349",
+      "publishedDate": "2008-10-09"
+    },
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 전야제 개최일",
+        "url": "https://n.news.naver.com/mnews/article/003/0002310279",
+        "publishedDate": "2008-10-03"
+      },
+      {
+        "url": "https://cafe.naver.com/namkyulee/90362",
+        "label": "남규리 팬카페 · 전야제 일정 (공개 검색 발췌)"
+      },
+      {
+        "url": "https://cafe.naver.com/wheethme/4002",
+        "label": "휘성 팬카페 · 경기라디오 공개방송 출연진 (공개 검색 발췌)"
+      }
+    ],
+    "status": "documented",
+    "venue": "경기 가평종합운동장 보조경기장",
+    "eventState": "completed",
+    "tags": [
+      "2008",
+      "제41회 가평군민의 날 축하 전야제"
+    ],
+    "note": "가평군민의 날을 하루 앞두고 열린 경기라디오 공개방송에 씨야가 출연했다. 이날 청주대학교에서 진행된 녹화와는 별도 일정이다."
+  },
+  {
+    "id": "20091029-seeya-rebloom-tnews",
+    "date": "2009-10-29",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 3.5집 Rebloom 안무 연습 인터뷰",
+    "program": "스포츠조선 T-뉴스",
+    "type": "interview",
+    "members": [
+      "김연지",
+      "이보람",
+      "이수미"
+    ],
+    "songs": [
+      "그 놈 목소리"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠조선 · 연습실 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/076/0002009457",
+      "publishedDate": "2009-10-29"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2009",
+      "스포츠조선 T-뉴스"
+    ],
+    "note": "김연지·이보람·수미가 새 안무에 적응한 과정과 하루 6~8시간을 들인 컴백 연습 이야기를 전했다.",
+    "calendar": {
+      "enabled": false
+    }
+  },
+  {
+    "id": "20091127-seeya-musicbank-his-voice",
+    "date": "2009-11-27",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 뮤직뱅크 — 그 놈 목소리",
+    "program": "KBS 뮤직뱅크",
+    "type": "music-show",
+    "members": [
+      "김연지",
+      "이보람",
+      "이수미"
+    ],
+    "songs": [
+      "그 놈 목소리"
+    ],
+    "album": "Rebloom",
+    "thumbnail": "",
+    "source": {
+      "label": "뮤직뱅크 · 11월 27일 출연 명단",
+      "url": "https://m.entertain.naver.com/home/article/015/0002164574",
+      "publishedDate": "2009-11-27"
+    },
+    "additionalSources": [
+      {
+        "label": "11월 27일 방송 현장 기사",
+        "url": "https://m.entertain.naver.com/home/article/015/0002164612",
+        "publishedDate": "2009-11-27"
+      },
+      {
+        "url": "https://www.nautiljon.com/emissions_tv/music%2Bbank/music%2Bbank%2Bn%C2%B0535%2C1778.html",
+        "label": "Nautiljon · 뮤직뱅크 535회 선곡표"
+      }
+    ],
+    "status": "documented",
+    "eventState": "completed",
+    "tags": [
+      "2009",
+      "KBS 뮤직뱅크"
+    ],
+    "note": "김연지·이보람·수미가 뮤직뱅크 535회에서 「그 놈 목소리」를 불렀다."
+  },
+  {
+    "id": "20091204-seeya-musicbank-his-voice",
+    "date": "2009-12-04",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 뮤직뱅크 — 그 놈 목소리",
+    "program": "KBS 뮤직뱅크",
+    "type": "music-show",
+    "members": [
+      "김연지",
+      "이보람",
+      "이수미"
+    ],
+    "songs": [
+      "그 놈 목소리"
+    ],
+    "album": "Rebloom",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴스엔 · 뮤직뱅크 출연 멤버와 곡명",
+      "url": "https://www.newsen.com/news_view.php?uid=200912041845211001",
+      "publishedDate": "2009-12-04"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "eventState": "completed",
+    "tags": [
+      "2009",
+      "KBS 뮤직뱅크"
+    ],
+    "note": "환희가 일일 진행을 맡은 뮤직뱅크에서 세 멤버가 「그 놈 목소리」 무대를 선보였다."
+  },
+  {
+    "id": "20091204-seeya-eunpyeong-hope",
+    "date": "2009-12-04",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 은평천사원과 함께하는 희망 콘서트",
+    "program": "은평천사원과 함께하는 희망 콘서트",
+    "type": "concert",
+    "members": [
+      "김연지",
+      "이보람",
+      "이수미"
+    ],
+    "songs": [
+      "그 놈 목소리",
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "12월 4일 공연 · 관람 후기와 현장 사진",
+      "url": "https://m.blog.naver.com/obvan/100094804396",
+      "publishedDate": "2009-12-07"
+    },
+    "additionalSources": [
+      {
+        "label": "서수남 공식 블로그 · 일시와 출연진",
+        "url": "https://m.blog.naver.com/suhsoonam/140095388570",
+        "publishedDate": "2009-11-21"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 연세대학교 백주년기념관",
+    "eventState": "completed",
+    "tags": [
+      "2009",
+      "은평천사원과 함께하는 희망 콘서트"
+    ],
+    "note": "아프리카 어린이들을 돕기 위한 공연에 참여했다. 현장 사진을 남긴 관객은 씨야의 「그 놈 목소리」와 「사랑의 인사」 무대를 소개했다."
+  },
+  {
+    "id": "20091218-seeya-musicbank-his-voice",
+    "date": "2009-12-18",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 뮤직뱅크 — 그 놈 목소리",
+    "program": "KBS 뮤직뱅크",
+    "type": "music-show",
+    "members": [
+      "김연지",
+      "이보람",
+      "이수미"
+    ],
+    "songs": [
+      "그 놈 목소리"
+    ],
+    "album": "Rebloom",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴스엔 · 생방송 장소와 출연 명단",
+      "url": "https://www.newsen.com/news_view.php?uid=200912181952521002",
+      "publishedDate": "2009-12-18"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "서울 여의도 KBS 신관 공개홀",
+    "eventState": "completed",
+    "tags": [
+      "2009",
+      "KBS 뮤직뱅크"
+    ],
+    "note": "여의도 KBS 신관 공개홀에서 생방송으로 진행된 무대에서 세 멤버가 「그 놈 목소리」를 불렀다."
+  },
+  {
+    "id": "20100126-yeonji-boram-mozart",
+    "date": "2010-01-26",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "김연지·이보람 · 뮤지컬 모차르트! 관람",
+    "program": "뮤지컬 모차르트!",
+    "type": "event",
+    "members": [
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스타뉴스 · 26일 응원 관람",
+      "url": "https://m.entertain.naver.com/home/article/108/0002016948",
+      "publishedDate": "2010-01-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "서울 세종문화회관",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "뮤지컬 모차르트!"
+    ],
+    "note": "김연지와 이보람이 시아준수를 응원하기 위해 공연을 관람했다. 두 사람은 관객으로 함께했다."
+  },
+  {
+    "id": "20100320-gyuri-life-first",
+    "date": "2010-03-20",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 인생은 아름다워 첫 방송",
+    "program": "SBS 인생은 아름다워",
+    "type": "other",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인생은 아름다워 1회",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/beautifullife/22000070117",
+      "publishedDate": "2010-03-20"
+    },
+    "additionalSources": [
+      {
+        "label": "뉴시스 · 첫 방송과 초롱 역 소감",
+        "url": "https://m.entertain.naver.com/home/article/003/0003147596",
+        "publishedDate": "2010-03-22"
+      },
+      {
+        "label": "뉴스엔 · 드라마 데뷔와 첫 방송 소감",
+        "url": "https://www.newsen.com/news_view.php?uid=201003221004521001",
+        "publishedDate": "2010-03-22"
+      }
+    ],
+    "status": "documented",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "SBS 인생은 아름다워"
+    ],
+    "note": "남규리가 제주도 대가족의 막내딸 양초롱 역으로 출연한 주말드라마가 첫선을 보였다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast"
+    }
+  },
+  {
+    "id": "20100406-gyuri-chinjung-eomma-premiere",
+    "date": "2010-04-06",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 친정엄마 VIP 시사회",
+    "program": "영화 친정엄마",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "친정엄마 · 시사회 포토월",
+      "url": "https://m.entertain.naver.com/home/article/015/0002219849",
+      "publishedDate": "2010-04-06"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "서울 왕십리 CGV",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "영화 친정엄마"
+    ],
+    "note": "남규리가 영화 「친정엄마」 VIP 시사회에 참석했다."
+  },
+  {
+    "id": "20100525-boram-coffee-house",
+    "date": "2010-05-25",
+    "dateBasis": "release",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "이보람 · 우유보다 커피 음원 공개",
+    "program": "SBS 커피하우스 OST Part.3",
+    "type": "official",
+    "members": [
+      "이보람"
+    ],
+    "songs": [
+      "우유보다 커피"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "url": "https://music.bugs.co.kr/album/223936",
+      "label": "벅스 · 커피하우스 Part.3 참여진과 발매일"
+    },
+    "additionalSources": [
+      {
+        "label": "조이뉴스24 · 드라마 삽입곡과 가창자",
+        "url": "https://m.entertain.naver.com/home/article/111/0000189073",
+        "publishedDate": "2010-05-24"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2010",
+      "SBS 커피하우스 OST Part.3"
+    ],
+    "note": "이보람이 티아라 효민·지연과 함께 부른 강승연의 테마곡이다. 이후 소연·효민과 함께한 음악방송 무대와 음원 참여진이 다르다.",
+    "collaborators": [
+      "효민",
+      "지연"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "release"
+    }
+  },
+  {
+    "id": "20100720-seeya-boryeong-mud",
+    "date": "2010-07-20",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 보령 한여름 밤의 머드콘서트",
+    "program": "제13회 보령머드축제",
+    "type": "concert",
+    "members": [
+      "김연지",
+      "이보람",
+      "이수미"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "티브이데일리 · 씨야 무대 사진",
+      "url": "https://tvdaily.co.kr/read.php3?aid=127962515774311017",
+      "publishedDate": "2010-07-20"
+    },
+    "additionalSources": [
+      {
+        "label": "티브이데일리 · 김연지 현장 사진",
+        "url": "https://tvdaily.co.kr/read.php3?aid=127962927674339017",
+        "publishedDate": "2010-07-20"
+      },
+      {
+        "label": "티브이데일리 · 축제 공연 안내",
+        "url": "https://tvdaily.co.kr/read.php3?aid=127962037974296002",
+        "publishedDate": "2010-07-20"
+      }
+    ],
+    "status": "documented",
+    "venue": "충남 보령 대천해수욕장 머드광장",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "제13회 보령머드축제"
+    ],
+    "note": "씨야가 대천해수욕장에서 열린 머드콘서트에 올랐다. 당시 보도 사진에 세 멤버의 무대와 김연지가 노래하는 모습이 남아 있다."
+  },
+  {
+    "id": "20101101-gyuri-life-newsen",
+    "date": "2010-11-01",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 인생은 아름다워 촬영 이야기",
+    "program": "뉴스엔 김범석의 완소 인터뷰",
+    "type": "interview",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "뉴스엔 · 남규리 인터뷰",
+      "url": "https://www.newsen.com/news_view.php?uid=201011011233041001",
+      "publishedDate": "2010-11-01"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2010",
+      "뉴스엔 김범석의 완소 인터뷰"
+    ],
+    "note": "드라마 종영을 앞두고 막내로 촬영장에 적응한 과정과 초롱을 연기하며 달라진 점을 이야기했다.",
+    "calendar": {
+      "enabled": false
+    }
+  },
+  {
+    "id": "20101107-gyuri-life-finale",
+    "date": "2010-11-07",
+    "dateBasis": "broadcast",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 인생은 아름다워 마지막 방송",
+    "program": "SBS 인생은 아름다워",
+    "type": "other",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 인생은 아름다워 63회",
+      "url": "https://programs.sbs.co.kr/programTemplate/amp/vod/beautifullife/22000070179",
+      "publishedDate": "2010-11-07"
+    },
+    "additionalSources": [
+      {
+        "label": "종영 기사 · 남규리의 재발견",
+        "url": "https://m.entertain.naver.com/home/article/277/0002485462",
+        "publishedDate": "2010-11-07"
+      },
+      {
+        "label": "남규리 종영 인터뷰 · 초롱을 연기한 소감",
+        "url": "https://m.entertain.naver.com/home/article/277/0002485461",
+        "publishedDate": "2010-11-07"
+      }
+    ],
+    "status": "documented",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "SBS 인생은 아름다워"
+    ],
+    "note": "양초롱 역으로 출연한 「인생은 아름다워」가 63회로 막을 내렸다. 남규리는 종영 인터뷰에서 시청자들이 목소리로 초롱을 알아본 일화를 전했다.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast"
+    }
+  },
+  {
+    "id": "20101108-gyuri-edaily-interview",
+    "date": "2010-11-08",
+    "dateBasis": "article-published",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 배우 전향과 예능 출연에 대한 인터뷰",
+    "program": "이데일리 SPN",
+    "type": "interview",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "이데일리 · 남규리 인터뷰",
+      "url": "https://m.entertain.naver.com/home/article/018/0002336555",
+      "publishedDate": "2010-11-08"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "tags": [
+      "2010",
+      "이데일리 SPN"
+    ],
+    "note": "남규리가 드라마 출연을 마친 소감과 예능 프로그램 출연에 느꼈던 부담을 밝혔다.",
+    "calendar": {
+      "enabled": false
+    }
+  },
+  {
+    "id": "20101109-gyuri-festival-premiere",
+    "date": "2010-11-09",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 페스티발 VIP 시사회",
+    "program": "영화 페스티발",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "티브이데일리 · 시사회 현장 사진",
+      "url": "https://tvdaily.co.kr/read.php3?aid=1289302658101698017",
+      "publishedDate": "2010-11-09"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "venue": "서울 왕십리 CGV",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "영화 페스티발"
+    ],
+    "note": "남규리가 영화 「페스티발」 VIP 시사회에 참석했다."
+  },
+  {
+    "id": "20101202-gyuri-sweet-touch",
+    "date": "2010-12-02",
+    "dateBasis": "event",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "남규리 · 박시연 Sweet TOUCH 쇼케이스 참석",
+    "program": "Sweet TOUCH 쇼케이스",
+    "type": "event",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "티브이데일리 · 남규리 현장 사진",
+      "url": "https://tvdaily.co.kr/read.php3?aid=1291290166108818017",
+      "publishedDate": "2010-12-02"
+    },
+    "additionalSources": [
+      {
+        "label": "티브이데일리 · 쇼케이스 영상 기사",
+        "url": "https://tvdaily.co.kr/read.php3?aid=1291297247108856003",
+        "publishedDate": "2010-12-02"
+      }
+    ],
+    "status": "documented",
+    "venue": "서울 역삼동 리츠칼튼호텔 에덴 클럽",
+    "eventState": "completed",
+    "tags": [
+      "2010",
+      "Sweet TOUCH 쇼케이스"
+    ],
+    "note": "남규리가 박시연의 쇼케이스를 응원하기 위해 행사장을 찾았다."
+  },
+  {
+    "id": "20110120-seeya-reunion-photo",
+    "date": "2011-01-20",
+    "dateBasis": "release",
+    "dateStatus": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "씨야 · 고별 앨범 원년 멤버 사진 공개",
+    "program": "See You Again",
+    "type": "official",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "스포츠조선 · 소속사 제공 단체 사진",
+      "url": "https://m.entertain.naver.com/home/article/076/0002075811",
+      "publishedDate": "2011-01-20"
+    },
+    "additionalSources": [
+      {
+        "label": "스타뉴스 · 세 멤버 재회 사진과 방송 일정",
+        "url": "https://m.entertain.naver.com/home/article/108/0002065592",
+        "publishedDate": "2011-01-20"
+      }
+    ],
+    "status": "documented",
+    "tags": [
+      "2011",
+      "See You Again"
+    ],
+    "note": "코어콘텐츠미디어가 고별 앨범 발표를 하루 앞두고 남규리·김연지·이보람이 다시 모인 사진을 공개했다.",
+    "calendar": {
+      "enabled": false
+    }
   }
 ]
