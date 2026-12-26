@@ -77,3 +77,15 @@ for(const patch of latest.updates.filter(p=>p.correction?.values.source)){
  assert.deepEqual(applyContent([edited],earlier).rows.find(r=>r.id===fixture.id).source,edited.source,'Keep manager-selected primary source');
 }
 console.log('PASS: completed event recording promotion retains announcement and newer manager choice.');
+
+// Keep the original shared URL while moving a video entry to the verified performance date.
+const baekmaId='20061119-ssu-baekma-video';
+const baekma=result.rows.filter(row=>row.id===baekmaId);
+assert.equal(baekma.length,1);
+assert.deepEqual([baekma[0].type,baekma[0].date,baekma[0].dateBasis,baekma[0].publishedDate],['event','2006-10-11','event','2006-11-19']);
+const campusEvents=require('../src/shared/calendar-data').buildEvents(baekma);
+assert.deepEqual(campusEvents.map(e=>[e.date,e.type]),[['2006-10-11','performance']]);
+const priorBaekma=batches.flatMap(b=>b.additions).find(row=>row.id===baekmaId);
+const baekmaPatch=batches.flatMap(b=>b.updates).find(p=>p.id===baekmaId&&p.correction?.values?.type==='event');
+const manuallyEdited={...priorBaekma,type:'concert'};
+assert.equal(correctRecord(manuallyEdited,baekmaPatch.correction,'2026-12-25'),manuallyEdited);
