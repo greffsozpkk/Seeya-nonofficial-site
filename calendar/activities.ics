@@ -1429,8 +1429,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2008-08&event=activity-200808
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-v481-archive-009@seeya-fanpage.com
-DTSTAMP:20261205T081351Z
-LAST-MODIFIED:20261205T081351Z
+DTSTAMP:20261226T062652Z
+LAST-MODIFIED:20261226T062652Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20080828
 DTEND;VALUE=DATE:20080829
@@ -1447,8 +1447,9 @@ DESCRIPTION:남규리\n시간 미정\n공식 영상: https://www.youtube.co
  ube.com/watch?v=OKkqmLjYSjI\n공식 영상: https://www.youtube.com/watch?
  v=qWzJEjXzruE\n공식 영상: https://www.youtube.com/watch?v=80BVHPaYTf0\
  n공식 영상: https://www.youtube.com/watch?v=6eBQefDV7Bs\nMBCentertainm
- ent: https://www.youtube.com/watch?v=6oJt8kzL-yA\nhttps://seeya-fanpage.co
- m/archive/?record=v481-archive-009
+ ent: https://www.youtube.com/watch?v=6oJt8kzL-yA\nMBCentertainment: https:
+ //www.youtube.com/watch?v=32sXDIKRV7c\nhttps://seeya-fanpage.com/archive/?
+ record=v481-archive-009
 URL:https://seeya-fanpage.com/calendar/?month=2008-08&event=activity-v481-a
  rchive-009
 END:VEVENT
@@ -9315,8 +9316,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-09&event=activity-202609
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20260919-daegu-national-song-festival@seeya-fanpage.com
-DTSTAMP:20261219T150000Z
-LAST-MODIFIED:20261219T150000Z
+DTSTAMP:20261226T062652Z
+LAST-MODIFIED:20261226T062652Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
@@ -9348,9 +9349,9 @@ DESCRIPTION:남규리 · 김연지 · 이보람\n시간 미정\n9월 19일
  tch?v=BUHh-fP6Lkw\n강피디와 함께하는 팔도여행: https://www.you
  tube.com/watch?v=Wqlw7a0HkjE\n강피디와 함께하는 팔도여행: http
  s://www.youtube.com/watch?v=bwfLDRrj7sw\n파워레프트 · 2026 대구 
- 전국 가요제 (씨야): https://www.youtube.com/watch?v=l-2Hwd9yaT8\nht
- tps://seeya-fanpage.com/archive/?record=20260919-daegu-national-song-festi
- val
+ 전국 가요제 (씨야): https://www.youtube.com/watch?v=l-2Hwd9yaT8\n
+ 땅콩크림샌드: https://www.youtube.com/watch?v=w2jRRAddj7k\nhttps://s
+ eeya-fanpage.com/archive/?record=20260919-daegu-national-song-festival
 URL:https://seeya-fanpage.com/calendar/?month=2026-09&event=activity-202609
  19-daegu-national-song-festival
 END:VEVENT
