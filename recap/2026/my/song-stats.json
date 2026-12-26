@@ -1,5 +1,5 @@
 {
-  "until": "2026-12-24",
+  "until": "2026-12-25",
   "songs": [
     {
       "id": "song-YKW0KSHTF1k",
@@ -841,6 +841,30 @@
     }
   ],
   "activities": [
+    {
+      "id": "20261225-boram-six-1700",
+      "date": "2026-12-25",
+      "title": "이보람 · 식스 더 뮤지컬 · 12월 25일 17:00 출연",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
+      "id": "20261225-boram-six-2030",
+      "date": "2026-12-25",
+      "title": "이보람 · 식스 더 뮤지컬 · 12월 25일 20:30 출연",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
+      "id": "20261225-gyuri-first-snow-look-vote",
+      "date": "2026-12-25",
+      "title": "남규리 · 「첫눈이 뭐길래」 뮤직비디오 의상 투표 10~12",
+      "members": [
+        "남규리"
+      ]
+    },
     {
       "id": "20261224-seeya-season-greetings-preorder",
       "date": "2026-12-24",
@@ -4565,6 +4589,10 @@
     }
   ],
   "videos": [
+    {"video":"f0GvtsCWnPE","record":"20261225-boram-six-1700","date":"2026-12-25","title":"12월 25일 17시 이보람 시모어 커튼콜","source":"🐿람보바라기 · 12월 25일 17시 이보람 시모어 커튼콜"},
+    {"video":"vufV_bucKCU","record":"20261225-boram-six-1700","date":"2026-12-25","title":"17시 싱어롱 데이 커튼콜 · The Mega SIX + Playout","source":"누노씨 · 17시 싱어롱 데이 커튼콜 · The Mega SIX + Playout"},
+    {"video":"F9iF6YIa7Y0","record":"20261225-boram-six-1700","date":"2026-12-25","title":"이보람 크리스마스 커튼콜","source":"땅콩크림샌드 · 이보람 크리스마스 커튼콜"},
+    {"video":"E91XR-asQdM","record":"20261225-boram-six-1700","date":"2026-12-25","title":"12월 25일 첫 공연 커튼콜","source":"김차니즘 · 12월 25일 첫 공연 커튼콜"},
     {"video":"FhrhFWUhQMc","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연","source":"투카로그 · 은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연"},
     {"video":"XsBYjl1uqN8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"kyunphg"},
     {"video":"EWHHcS4CtP8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 전체 영상 (1시간 43분 50초)","source":"제리제이 Jerry.j · 은목서 전체 영상 (1시간 43분 50초)"},
@@ -4587,6 +4615,18 @@
     {"video":"7qYakvpCTYY","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 그래, 너야","source":"SPONG · 은목서 그래, 너야"},
     {"video":"f1IKOpIxZEI","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 우리 다시 만나요","source":"SPONG · 은목서 우리 다시 만나요"},
     {"video":"GMjE0JaFhis","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 사랑의 인사","source":"SPONG · 은목서 사랑의 인사"},
+    {"video":"ALHv8jguZ94","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 12월 23일 팬미팅 전체 영상","source":"그사람 · 은목서 · 12월 23일 팬미팅 전체 영상"},
+    {"video":"mSm90wI8N1I","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 어쩌다","source":"유튜브매니한 · 은목서 · 어쩌다"},
+    {"video":"ri_svzjhUjQ","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 바람이 불면","source":"유튜브매니한 · 은목서 · 바람이 불면"},
+    {"video":"GeY3GTfti3E","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 노래","source":"유튜브매니한 · 은목서 · 노래"},
+    {"video":"laRdYm0Z4mY","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 그래, 너야","source":"유튜브매니한 · 은목서 · 그래, 너야"},
+    {"video":"vqbvFD_UCYA","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 그래, 너야","source":"kyunphg · 은목서 · 그래, 너야"},
+    {"video":"yR-HcG2RT6E","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 우리 다시 만나요","source":"유튜브매니한 · 은목서 · 우리 다시 만나요"},
+    {"video":"S5sWodj0jY8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 사랑의 인사","source":"kyunphg · 은목서 · 사랑의 인사"},
+    {"video":"ZfFoseKdhtI","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 그 놈 목소리 무반주","source":"유튜브매니한 · 은목서 · 그 놈 목소리 무반주"},
+    {"video":"JKNbZEuOypo","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 핫걸 댄스","source":"유튜브매니한 · 은목서 · 핫걸 댄스"},
+    {"video":"13oOnC2TTks","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 김연지의 2026 모닝콜","source":"kyunphg · 은목서 · 김연지의 2026 모닝콜"},
+    {"video":"kUNchKYT2fI","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 · 강아지 귀 모자","source":"유튜브매니한 · 은목서 · 강아지 귀 모자"},
     {"video":"Xu5NUOCp3gk","record":"20261222-boram-six-2000","date":"2026-12-22","title":"12월 22일 식스 커튼콜 직캠","source":"달팽이 · 12월 22일 식스 커튼콜 직캠"},
     {"video":"88nFFnC2bvM","record":"20261220-gyuri-havy-christmas","date":"2026-12-20","title":"크리스마스에 온 선물 · 남규리와 김용준","source":"하비 Havy · 크리스마스에 온 선물 · 남규리와 김용준"},
     {"video":"qmpJqMokMRc","record":"20261219-boram-six-1700","date":"2026-12-19","title":"오후 5시 공연 커튼콜 직캠","source":"제리제이 Jerry.j · 오후 5시 공연 커튼콜 직캠"},
@@ -4639,6 +4679,10 @@
     {"video":"b5cJHkLK2YY","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"🤍 날개옷이 흘러내린 천사 | 첫눈이 뭐길래","source":"MD's clip · 🤍 날개옷이 흘러내린 천사 | 첫눈이 뭐길래"},
     {"video":"NbX4AHPNTvo","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"#남규리 💖 #씨야 - #신곡공개 #첫눈이뭐길래 🎙️ #강남버스킹 (2026/12/18)","source":"견우미디어 💓 KyonuMedia · #남규리 💖 #씨야 - #신곡공개 #첫눈이뭐길래 🎙️ #강남버스킹 (2026/12/18)"},
     {"video":"DZZFebaNR7g","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남아트 게릴라 콘서트 공식 안내","source":"강남구 · 강남아트 게릴라 콘서트 공식 안내"},
+    {"video":"AudoZZTYF_4","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남스퀘어 · 사랑의 인사","source":"비몽 BIMONG · 강남스퀘어 · 사랑의 인사"},
+    {"video":"Q2tROAYfBzM","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남스퀘어 · 첫눈이 뭐길래","source":"비몽 BIMONG · 강남스퀘어 · 첫눈이 뭐길래"},
+    {"video":"TnhSz8Lj5e8","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남스퀘어 · 남규리와 팬들의 대화","source":"비몽 BIMONG · 강남스퀘어 · 남규리와 팬들의 대화"},
+    {"video":"xrpo0RmKCaY","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남스퀘어 · 사랑의 인사","source":"Hot Issue🎤 · 강남스퀘어 · 사랑의 인사"},
     {"video":"0jpF_LPBRsY","record":"20261217-boram-six-2000","date":"2026-12-17","title":"식스 12월 17일 20시 커튼콜","source":"미지의세계 · 식스 12월 17일 20시 커튼콜"},
     {"video":"lHbMcfsP0Bk","record":"20261217-boram-six-2000","date":"2026-12-17","title":"12월 17일 시모어 이보람과 밴드 엔딩","source":"늦덕보람 · 12월 17일 시모어 이보람과 밴드 엔딩"},
     {"video":"Fj0ItKbjIjk","record":"20261217-boram-six-2000","date":"2026-12-17","title":"뮤지컬 식스 SIX 커튼콜 - 손승연 김지우 이보람 최현선 김려원 유주혜 (261217)","source":"znzo_mu · 뮤지컬 식스 SIX 커튼콜 - 손승연 김지우 이보람 최현선 김려원 유주혜 (261217)"},
@@ -4827,6 +4871,7 @@
     {"video":"pvjP7MFPSuQ","record":"20261211-gyuri-coex-busking-clips","date":"2026-12-11","title":"🤍첫눈이뭐길래","source":"MD's clip · 🤍첫눈이뭐길래"},
     {"video":"-RxsnoBzVro","record":"20261211-gyuri-coex-busking-clips","date":"2026-12-11","title":"🤍남규리가 전합니다 사랑의 인사","source":"MD's clip · 🤍남규리가 전합니다 사랑의 인사"},
     {"video":"yWsdXOHVUd8","record":"20261211-gyuri-coex-busking-clips","date":"2026-12-11","title":"#남규리 🩵 #씨야 - #lastchristmas 🎙️ #코엑스버스킹 (2026/12/11)","source":"견우미디어 💓 KyonuMedia · #남규리 🩵 #씨야 - #lastchristmas 🎙️ #코엑스버스킹 (2026/12/11)"},
+    {"video":"NZAUhVeUlnE","record":"20261211-gyuri-coex-busking-clips","date":"2026-12-11","title":"코엑스 · Last Christmas, Holly Jolly Christmas","source":"신짱캠 · 코엑스 · Last Christmas, Holly Jolly Christmas"},
     {"video":"sJ8O3BZPeNU","record":"20261210-gyuri-kbs-gayo","date":"2026-12-10","title":"남규리 · 폴킴의 가요광장 · 가광 초대석, 너를 만나","source":"KBS CoolFM"},
     {"video":"UO1EYIsxvmk","record":"20261210-gyuri-kbs-gayo","date":"2026-12-10","title":"라이브 한 소절 모음","source":"KBS CoolFM 공식 · 라이브 한 소절 모음"},
     {"video":"HahsdkuwsJU","record":"20261207-boram-kbs-volume","date":"2026-12-07","title":"김지우·이보람·효정 SIX 풀 라이브","source":"KBS CoolFM 공식 · 김지우·이보람·효정 SIX 풀 라이브"},
@@ -6564,6 +6609,7 @@
     {"video":"z4ts_YgE7LA","record":"v487-2026-008","date":"2026-05-09","title":"이보람(Lee Bo Ram) 세로직캠 Full Ver, 260509 가평 GSL 뮤직 페스티벌","source":"제리제이 Jerry.j · 이보람(Lee Bo Ram) 세로직캠 Full Ver, 260509 가평 GSL 뮤직 페스티벌"},
     {"video":"jRnQ3gJvj8I","record":"v487-2026-008","date":"2026-05-09","title":"이보람 - 결혼할까요(가평 G-SL 뮤직페스티벌)","source":"유튜브매니한 · 이보람 - 결혼할까요(가평 G-SL 뮤직페스티벌)"},
     {"video":"0KeX1fZaLn0","record":"v487-2026-008","date":"2026-05-09","title":"[4K/직캠] 씨야 이보람(イ・ボラム) - 가평을 뒤흔든 전율의 라이브! 가평 GSL 뮤직 페스티벌 Live","source":"콘서트1열 · [4K/직캠] 씨야 이보람(イ・ボラム) - 가평을 뒤흔든 전율의 라이브! 가평 GSL 뮤직 페스티벌 Live"},
+    {"video":"hhiF9hKK-Bg","record":"v487-2026-008","date":"2026-05-09","title":"가평 G-SL · 이보람 「사랑의 인사」","source":"세레나 파인(Serena Fine) · 가평 G-SL · 이보람 「사랑의 인사」"},
     {"video":"6rma1tsxX9I","record":"20260502-boram-sparkle-busan","date":"2026-05-02","title":"2026.05.02(토) 오후6시🔸️이보람 단독 콘서트: SPARKLE -부산","source":"🐿람보바라기 · 2026.05.02(토) 오후6시🔸️이보람 단독 콘서트: SPARKLE -부산"},
     {"video":"tUjFXoNScAE","record":"20260502-boram-sparkle-busan","date":"2026-05-02","title":"이보람 단독 콘서트","source":"공연1분 · 이보람 단독 콘서트"},
     {"video":"Pt4AWaGFVbM","record":"20260502-boram-sparkle-busan","date":"2026-05-02","title":"이보람 - BANG BANG 댄스람 2탄 (SPARKLE 부산콘서트)","source":"유튜브매니한 · 이보람 - BANG BANG 댄스람 2탄 (SPARKLE 부산콘서트)"},
