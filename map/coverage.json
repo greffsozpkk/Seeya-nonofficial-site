@@ -1,10 +1,10 @@
 {
   "summary": {
-    "records": 196,
-    "venues": 158,
-    "linked": 124,
-    "pending": 72,
-    "unreviewed": 0
+    "records": 336,
+    "venues": 260,
+    "linked": 132,
+    "pending": 71,
+    "unreviewed": 133
   },
   "rows": [
     {
@@ -878,12 +878,45 @@
       "status": "linked"
     },
     {
+      "recordId": "20110127-mnet-mcountdown-goodbye",
+      "title": "씨야 Goodbye Stage · 첫 무대",
+      "venue": "서울 상암동 CJ E&M센터",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "v485-news-5c040a4e1e45",
+      "title": "씨야 · 이민호 팬미팅 오프닝 축하공연",
+      "venue": "경희대학교 평화의전당",
+      "placeIds": [
+        "khu-grand-peace-palace"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "v483-interview-012",
+      "title": "씨야 · 원더우먼 촬영 현장 인터뷰",
+      "venue": "경기 고양 일산 아트하우스",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "v482-event-015",
       "title": "씨야 · 2009 푸른세대를 위한 열린음악회",
       "venue": "의정부체육관",
       "placeIds": [],
       "status": "pending",
       "reason": "시설의 정확한 위치·주소를 추가 확인한 뒤 연결합니다."
+    },
+    {
+      "recordId": "v481-archive-025",
+      "title": "씨야 · 오~굿! 콘서트",
+      "venue": "서울 잠실실내체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "v482-event-009",
@@ -894,12 +927,28 @@
       "reason": "시설의 정확한 위치·주소를 추가 확인한 뒤 연결합니다."
     },
     {
+      "recordId": "v487-history-012",
+      "title": "김연지·이보람 · 엠카운트다운 — 여성시대·구두",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "v482-event-012",
       "title": "남규리 · 보브 팬사인회",
       "venue": "인천국제공항 출국장 3층 신세계백화점",
       "placeIds": [],
       "status": "pending",
       "reason": "당시 매장의 터미널·정확한 위치를 확인합니다."
+    },
+    {
+      "recordId": "v485-news-6bef923475de",
+      "title": "김연지·이보람 · 엠카운트다운 — 영원한 사랑",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "20090308-seeya-sadder-movie-concert",
@@ -911,12 +960,21 @@
       "status": "linked"
     },
     {
+      "recordId": "v487-history-015",
+      "title": "씨야 · 2008 농심 사랑나눔 콘서트",
+      "venue": "서울 올림픽공원 체조경기장",
+      "placeIds": [
+        "kspo-dome"
+      ],
+      "status": "linked"
+    },
+    {
       "recordId": "v482-event-013",
       "title": "씨야 · 고사: 피의 중간고사 · 선상 호러파티",
-      "venue": "한강시민공원 잠원지구 선상 레스토랑",
+      "venue": "한강시민공원 잠원지구 프라디아",
       "placeIds": [],
-      "status": "pending",
-      "reason": "당시 시설 명칭과 현재 위치의 대응을 추가 확인합니다."
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "v482-event-006",
@@ -925,6 +983,30 @@
       "placeIds": [],
       "status": "pending",
       "reason": "시설의 정확한 위치·주소를 추가 확인한 뒤 연결합니다."
+    },
+    {
+      "recordId": "20080419-seeya-gyeongbuk",
+      "title": "씨야 · 2008 미스경북 선발대회 축하무대 — 그래도 좋아",
+      "venue": "경북 경주 황성공원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080303-seeya-tax-service",
+      "title": "씨야 · 일일 명예민원봉사실장 위촉 현장",
+      "venue": "서울 남대문세무서",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080221-seeya-bobpers",
+      "title": "씨야 · Mnet 밥퍼스 1회",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "20080131-seoul-music-awards-bonsang",
@@ -943,6 +1025,22 @@
       "reason": "당시 시설 명칭과 현재 위치의 대응을 추가 확인합니다."
     },
     {
+      "recordId": "v485-news-4b2a3cadad7b",
+      "title": "씨야 · 크리스마스 빅4 콘서트 특별 무대",
+      "venue": "서울 잠실실내체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "v485-news-a1e8b4dec3ed",
+      "title": "씨야 · 2007 KBS 연예대상 축하 공연",
+      "venue": "서울 여의도 KBS 별관 공개홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "20071215-first-concert-busan",
       "title": "씨야 1st Concert – 女神 · BUSAN",
       "venue": "부산 KBS홀",
@@ -950,6 +1048,14 @@
         "kbs-busan-hall"
       ],
       "status": "linked"
+    },
+    {
+      "recordId": "v487-history-017",
+      "title": "씨야 · 위문열차 — 52사단",
+      "venue": "경기 광명시 육군 제52사단",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "20071208-first-concert-daegu",
@@ -986,12 +1092,36 @@
       "status": "linked"
     },
     {
+      "recordId": "v481-archive-028",
+      "title": "씨야 · 2007 생명콘서트",
+      "venue": "서울 동성고등학교 대강당",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "v482-event-001",
       "title": "씨야 · 정보통신윤리 홍보대사 위촉식",
       "venue": "정보통신윤리위원회 e클린 홀",
       "placeIds": [],
       "status": "pending",
       "reason": "당시 시설 명칭과 현재 위치의 대응을 추가 확인합니다."
+    },
+    {
+      "recordId": "v480-stage-032",
+      "title": "씨야 · 결혼할까요",
+      "venue": "천안종합운동장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070916-seeya-radio-mr",
+      "title": "씨야 · 「Mr.라디오」 첫 공개방송 Cool Concert 인천",
+      "venue": "인천 서구 서곶근린공원 야외무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "v482-event-007",
@@ -1002,13 +1132,29 @@
       "reason": "시설의 정확한 위치·주소를 추가 확인한 뒤 연결합니다."
     },
     {
+      "recordId": "20070830-seeya-mcount",
+      "title": "씨야 · 엠카운트다운 · 결혼할까요",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "v482-event-014",
-      "title": "씨야 · 경남 e-스포츠대회 · 축하공연",
-      "venue": "창원실내체육관",
+      "title": "씨야 · 경남-STX컵 마스터즈 2007 축하 공연",
+      "venue": "창원체육관",
       "placeIds": [
         "changwon-gym"
       ],
       "status": "linked"
+    },
+    {
+      "recordId": "20070816-seeya-mcount",
+      "title": "씨야 · 엠카운트다운 · 결혼할까요",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "20070811-cj-korea-big4-lasvegas",
@@ -1037,6 +1183,22 @@
       "status": "linked"
     },
     {
+      "recordId": "v485-news-5221f5e2e956",
+      "title": "씨야 · 서울 SOS어린이마을 기부금 전달과 봉사 활동",
+      "venue": "서울 양천구 신월동 SOS어린이마을",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070705-seeya-mcount-lovegreeting-win",
+      "title": "씨야 · Mnet 엠카운트다운 「사랑의 인사」 1위",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "v482-event-002",
       "title": "씨야 · 저작권 홍보대사 위촉식",
       "venue": "서울 소공동 롯데호텔 에메랄드룸",
@@ -1054,9 +1216,25 @@
       "reason": "시설의 정확한 위치·주소를 추가 확인한 뒤 연결합니다."
     },
     {
+      "recordId": "v485-news-4005184fe592",
+      "title": "씨야 · 영화 「못말리는 결혼」 VIP 시사회 참석",
+      "venue": "롯데시네마 건대입구점",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "v485-news-3f2d73537ddc",
+      "title": "남규리 · 영화 「못말리는 결혼」 OST 「깊은 밤을 날아서」 녹음",
+      "venue": "서울 삼성동 녹음실",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "20061229-sbs-gayo-rookie",
       "title": "2006 SBS 가요대전 신인상",
-      "venue": "일산 킨텍스",
+      "venue": "경기 고양시 킨텍스",
       "placeIds": [],
       "status": "pending",
       "reason": "제1·제2전시장 중 실제 행사장을 확인한 뒤 기존 핀에 연결합니다."
@@ -1097,6 +1275,14 @@
       "status": "linked"
     },
     {
+      "recordId": "v485-news-859c35986984",
+      "title": "씨야 · SG워너비 도쿄 NHK홀 공연 게스트",
+      "venue": "일본 도쿄 NHK홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "v482-event-008",
       "title": "씨야 · 익산대학 비전21 · 시민과 함께 하는 축제",
       "venue": "국립 익산대학",
@@ -1112,6 +1298,14 @@
         "olympic-main-stadium"
       ],
       "status": "linked"
+    },
+    {
+      "recordId": "20060316-seeya-mcount",
+      "title": "씨야 · Mnet 엠카운트다운 · 구두 / 여인의 향기",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     },
     {
       "recordId": "20060312-inkigayo-debut",
@@ -1704,6 +1898,94 @@
       "status": "linked"
     },
     {
+      "recordId": "20100610-boram-mcount-coffee",
+      "title": "이보람·소연·효민 · 엠카운트다운 — 우유보다 커피",
+      "venue": "서울 상암동 CJ E&M센터",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20100527-boram-mcount-coffee",
+      "title": "이보람 · 엠카운트다운 · 티아라 소연·효민과 함께한 무대",
+      "venue": "서울 상암동 CJ E&M 센터",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060929-seeya-gwangju-womens",
+      "title": "씨야 · 광주여대 축제",
+      "venue": "광주여자대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070530-seeya-campus-shoes",
+      "title": "씨야 · 경성대학교 축제",
+      "venue": "부산 경성대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20101001-seeya-peace",
+      "title": "김연지·이보람 · 국군방송 위문열차 2500회 특집공연",
+      "venue": "서울 전쟁기념관 평화의 광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070827-seeya-seoul-drama",
+      "title": "씨야 · 2007 서울드라마어워즈 전야제 축하 무대",
+      "venue": "서울광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071009-seeya-chungjang",
+      "title": "씨야 · 제4회 광주 충장로축제 개막 축하 공연",
+      "venue": "광주 옛 전남도청 앞 특설무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071018-seeya-jeongdong",
+      "title": "씨야 · 제9회 정동문화축제 점심 공연",
+      "venue": "서울 정동길 분수대 광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091126-seeya-rainbow",
+      "title": "씨야 · 희망나눔콘서트 무지개",
+      "venue": "서울 잠실실내체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081016-boram-super-concert",
+      "title": "이보람 · 슈퍼 콘서트 · 이홍기와 함께한 무대",
+      "venue": "청주대학교 종합운동장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081016-seeya-super-concert",
+      "title": "씨야 · M Super Concert · Hot Girl",
+      "venue": "청주대학교 종합운동장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
       "recordId": "20261220-gyuri-havy-christmas",
       "title": "남규리·김용준 · 하비 드라이브앤라이브 크리스마스 특집",
       "venue": "부엉이산장 압구정로데오",
@@ -1718,6 +2000,852 @@
       "placeIds": [],
       "status": "pending",
       "reason": "2026-12-21 주최 측 공지로 2027년 1월 14일 이보람 초청 공연 장소를 확인했습니다. 주소와 좌표를 대조한 뒤 지도에 연결합니다."
+    },
+    {
+      "recordId": "20060311-lovely-white-day",
+      "title": "씨야 · 바이브·SG워너비 「러블리 화이트데이」 게스트",
+      "venue": "서울 올림픽공원 올림픽홀",
+      "placeIds": [
+        "olympic-hall"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20060403-sg-showcase",
+      "title": "씨야 · SG워너비 3집 쇼케이스 초대 무대",
+      "venue": "서울 성균관대학교 600주년기념관 새천년홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060817-sokcho-finale",
+      "title": "씨야 · 속초 대한민국음악대향연 폐막 공연",
+      "venue": "강원도 속초 청초호변",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060920-anyang-festival",
+      "title": "씨야 · 안양대 제10회 은행목가요제 초청 공연",
+      "venue": "안양대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060922-asia-song-festival",
+      "title": "씨야 · 제3회 아시아송 페스티벌 공연·신인상",
+      "venue": "광주월드컵경기장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060924-amp-escape",
+      "title": "씨야 · 록밴드 앰프의 첫 단독 콘서트 게스트",
+      "venue": "서울 홍대 앞 롤링홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060928-hanyang-festival",
+      "title": "씨야 · 한양대 애한제 초대가수로 참여",
+      "venue": "한양대학교 서울캠퍼스 노천극장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061029-namwon-heungbu",
+      "title": "씨야 · 남원 제14회 흥부제 전야제 음악회",
+      "venue": "전북 남원시 요천 특설무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061104-shanghai",
+      "title": "씨야 · 중국 첫 공연 · Feel the K-POP in Shanghai",
+      "venue": "중국 상하이대무대(上海大舞臺)",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061207-sos-village",
+      "title": "씨야 · SG워너비와 서울SOS어린이마을 방문",
+      "venue": "서울 신월동 서울SOS어린이마을",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060406-dongeui-spring",
+      "title": "씨야 · 첫 대학 축제 무대, 동의대 「봄의 향연」",
+      "venue": "부산 동의대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060508-hanyang-byeolmang",
+      "title": "씨야 · 한양대 안산배움터 별망제 전야제",
+      "venue": "한양대학교 안산캠퍼스 노천극장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060513-jang-yunjung-guest",
+      "title": "씨야 · 장윤정 서울 콘서트 초대 무대",
+      "venue": "서울 올림픽공원 올림픽홀",
+      "placeIds": [
+        "olympic-hall"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20060517-kyungnam-hanma",
+      "title": "씨야 · 경남대 개교 60주년 한마대동제",
+      "venue": "경남대학교 대운동장 특설무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060809-pohang-star-uljin",
+      "title": "씨야 · 포항MBC 「별이 빛나는 밤에」 울진 공개방송",
+      "venue": "울진 엑스포공원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060831-mcount-duo",
+      "title": "김연지·이보람 · 두 사람이 꾸민 엠카운트다운 무대",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060914-mcount-the-day",
+      "title": "김연지 · 제아와 함께한 엠카운트다운 「The Day」",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061119-ssu-baekma-video",
+      "title": "씨야 · 숭실대 백마가요제 3부 초대 무대",
+      "venue": "숭실대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061222-mbc-noon-love",
+      "title": "씨야 · 정선희의 정오의 희망곡 「사랑의 콘서트」",
+      "venue": "삼성서울병원 대강당",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060801-haeundae-kbs-happyfm",
+      "title": "씨야 · 부산바다축제 개막식 「싱싱한 12시」 공개방송",
+      "venue": "부산 해운대해수욕장 특설무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060912-kyungnam-hanma-notice",
+      "title": "씨야 · 경남대 개교 60주년 한마콘서트",
+      "venue": "창원실내체육관",
+      "placeIds": [
+        "changwon-gym"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20070215-mcount-miwoyo",
+      "title": "씨야 · Mnet 엠카운트다운 · 미워요",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070219-wkbl-all-star",
+      "title": "씨야 · 여자프로농구 겨울리그 올스타전 축하 공연",
+      "venue": "용인시실내체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070423-wedding-party",
+      "title": "씨야 · 영화 「못말리는 결혼」 피로연 이벤트",
+      "venue": "서울 압구정동 주주클럽",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070517-school-visit",
+      "title": "남규리 · 하석진과 미래산업과학고 방문",
+      "venue": "서울 노원구 미래산업과학고등학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070615-fradia",
+      "title": "씨야 · 한강 잠원지구 프라디아 오픈 파티 참석",
+      "venue": "서울 한강시민공원 잠원지구",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070627-guri-military",
+      "title": "씨야 · 경기도 구리 군부대 깜짝 위문 공연",
+      "venue": "경기도 구리시 군부대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070630-uclean",
+      "title": "씨야 · 서울광장 U클린 콘서트",
+      "venue": "서울광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070725-mbc-starry-night",
+      "title": "씨야 · 「그 해 여름, 별밤과 만나다」 공개방송",
+      "venue": "중앙대학교 아트센터 대극장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070907-korea-drama-festival",
+      "title": "씨야 · 코리아드라마페스티벌 「아시아의 연인 이동건」 초대 무대",
+      "venue": "경남 진주",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071021-hallyu-fashion",
+      "title": "씨야 · 한류패션페스티벌 참석과 남규리의 런웨이",
+      "venue": "서울광장 특설무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071109-beyonce-seoul",
+      "title": "씨야 · 비욘세 첫 내한 공연 관람",
+      "venue": "서울 올림픽공원 체조경기장",
+      "placeIds": [
+        "kspo-dome"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20071221-siheung-youth",
+      "title": "씨야 · 시흥 청소년을 위한 꿈·사랑 대축제",
+      "venue": "시흥시체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071229-sbs-gayo",
+      "title": "씨야 · 2007 SBS 가요대전 무대",
+      "venue": "서울 장충체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071230-kbs-year-rehearsal",
+      "title": "씨야 · KBS 가요대축제 「드림걸스」 무대와 리허설",
+      "venue": "서울 여의도 KBS홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070505-yeoncheon-opening",
+      "title": "씨야 · 제15회 연천 전곡리 구석기 축제 개막 특별공연",
+      "venue": "경기 연천군 전곡리 선사유적지",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070514-hanbat-80th",
+      "title": "씨야 · 한밭대학교 개교 80주년 기념 축하음악회",
+      "venue": "대전 한밭대학교 대운동장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070601-miss-gangwon-wonju",
+      "title": "씨야 · 2007 미스강원 선발대회 축하 공연",
+      "venue": "원주 치악체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070704-summer-big4-charity-auction",
+      "title": "씨야 · 서머 빅4 콘서트 자선 경매",
+      "venue": "서울 강남구 청담동",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070714-peace-cup-daegu",
+      "title": "씨야 · 피스컵 코리아 대구 경기 하프타임 공연",
+      "venue": "대구월드컵경기장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070901-tbs-happy-seoul",
+      "title": "씨야 · 제7회 tbs 음악축제 「행복콘서트 서울」",
+      "venue": "서울월드컵경기장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071003-daegu-athletics",
+      "title": "씨야 · 대구국제육상경기대회 식후 공연",
+      "venue": "대구월드컵경기장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071028-kra-autumn",
+      "title": "씨야 · 부산경남경마공원 가을문화축제 슈퍼콘서트",
+      "venue": "부산경남경마공원 승리의 광장 일대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070521-seeya-heart-concert",
+      "title": "씨야 · M 슈퍼콘서트 「아름다운 동행」",
+      "venue": "서울 장충체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070526-seeya-yangcheon",
+      "title": "씨야 · 양천구민의 날 기념 열린음악회",
+      "venue": "서울 양천공원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20070828-seeya-hongcheon-military",
+      "title": "씨야 · 국군방송 위문열차 · 홍천 11사단",
+      "venue": "홍천종합운동장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071031-seeya-workers-art",
+      "title": "씨야 · 제28회 근로자문화예술대상 시상식 축하공연",
+      "venue": "서울 여의도 KBS홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20071118-seeya-everland-radio",
+      "title": "씨야 · MC몽의 동고동락 수험생 특집 공개방송",
+      "venue": "용인 에버랜드 그랜드 스테이지",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060701-seeya-sg-seoul-day1",
+      "title": "씨야 · SG워너비 전국투어 서울 첫날 게스트",
+      "venue": "서울 올림픽공원 올림픽홀",
+      "placeIds": [
+        "olympic-hall"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20060702-seeya-sg-seoul-day2",
+      "title": "씨야 · SG워너비 전국투어 서울 둘째 날 게스트",
+      "venue": "서울 올림픽공원 올림픽홀",
+      "placeIds": [
+        "olympic-hall"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20060708-seeya-sg-bucheon",
+      "title": "씨야 · SG워너비 전국투어 부천 게스트",
+      "venue": "경기 부천",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060715-seeya-sg-daegu",
+      "title": "씨야 · SG워너비 전국투어 대구 게스트",
+      "venue": "대구 호텔인터불고",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060722-seeya-sg-cheonan",
+      "title": "씨야 · SG워너비 전국투어 천안 게스트",
+      "venue": "천안 남서울대학교 성암문화체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060729-seeya-sg-jeju",
+      "title": "씨야 · SG워너비 전국투어 제주 게스트",
+      "venue": "제주 한라체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060812-seeya-sg-wonju",
+      "title": "씨야 · SG워너비 전국투어 원주 게스트",
+      "venue": "원주 치악체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060920-seeya-hoseo",
+      "title": "씨야 · 호서대학교 축제",
+      "venue": "호서대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060921-seeya-yeoju",
+      "title": "씨야 · 여주대 용마축제",
+      "venue": "경기 여주대학",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060930-seeya-seonunsa",
+      "title": "씨야 · 고창 선운사 제3회 산사음악회",
+      "venue": "전북 고창 선운사",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061014-seeya-bexco-cj",
+      "title": "씨야 · 부산 벡스코 CJ 페스티벌",
+      "venue": "부산 벡스코",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061031-seeya-entertainment-awards",
+      "title": "씨야 · 제13회 대한민국 연예예술상 그룹가수상 수상",
+      "venue": "서울 어린이대공원 돔아트홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20061210-seeya-sedaily",
+      "title": "씨야 · 제9회 기업인을 위한 송년음악회",
+      "venue": "서울 여의도 KBS홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060527-seeya-sg-seongnam",
+      "title": "씨야 · SG워너비 전국투어 성남 게스트",
+      "venue": "경기 성남",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060603-seeya-sg-jeonju",
+      "title": "씨야 · SG워너비 전국투어 전주 게스트",
+      "venue": "전주 한국소리문화의전당 야외극장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060610-seeya-sg-busan",
+      "title": "씨야 · SG워너비 전국투어 부산 게스트",
+      "venue": "KBS부산홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060630-seeya-sg-uijeongbu",
+      "title": "씨야 · SG워너비 전국투어 의정부 게스트",
+      "venue": "의정부 경민대학교 실내체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060926-seeya-changwon-ceremony",
+      "title": "씨야 · 창원 시상식 축하 무대",
+      "venue": "경남 창원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060624-seeya-sg-yeosu",
+      "title": "남규리 · SG워너비 전국투어 여수 공연 현장",
+      "venue": "여수 진남실내체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060916-seeya-sg-ilsan",
+      "title": "씨야 · SG워너비 전국투어 일산 게스트",
+      "venue": "고양 일산 킨텍스",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060923-seeya-sg-changwon",
+      "title": "씨야 · SG워너비 전국투어 창원 게스트",
+      "venue": "경남 창원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060522-seeya-gangneung-univ",
+      "title": "씨야 · 강릉대학교 축제 초청 공연",
+      "venue": "강릉대학교",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20060525-seeya-changwon-college-photos",
+      "title": "씨야 · 창원전문대학 제28회 아람대동제 현장 자료",
+      "venue": "창원전문대학",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081023-seeya-mcount-that-person",
+      "title": "씨야 · 엠카운트다운 — 그 사람",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081030-seeya-mcount-hot-girl",
+      "title": "씨야 · 엠카운트다운 — Hot Girl",
+      "venue": "서울 등촌동 88체육관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081101-seeya-uclean",
+      "title": "씨야 · U클린 콘서트 「2008 아름다운 디지털 세상」",
+      "venue": "서울광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081211-seeya-kimchi-sharing",
+      "title": "씨야 · 기아대책과 아시아나항공 사랑의 김장 나눔",
+      "venue": "서울 개화동 지온보육원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081211-seeya-golden-glove",
+      "title": "씨야 · 2008 프로야구 골든글러브 시상식 축하공연",
+      "venue": "서울 코엑스 오디토리움",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090223-seeya-beyond-the-dream",
+      "title": "씨야 · 파워보컬 자선 콘서트 Beyond the Dream",
+      "venue": "서울 광장동 멜론악스홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090507-seeya-mcount-women",
+      "title": "김연지·이보람 · 엠카운트다운 — 여성시대",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090521-seeya-mcount-women",
+      "title": "김연지·이보람 · 엠카운트다운 — 여성시대",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090611-boram-mcount-kim-jongwook",
+      "title": "이보람 · 김종욱과 엠카운트다운 — 척하면 척",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090618-seeya-mcount-women",
+      "title": "김연지·이보람 · 엠카운트다운 — 여성시대",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091105-seeya-mcount-his-voice",
+      "title": "씨야 · 엠카운트다운 — 그 놈 목소리",
+      "venue": "서울 상암동 누리꿈스퀘어",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091106-seeya-musicbank",
+      "title": "씨야 · 뮤직뱅크 출연",
+      "venue": "서울 여의도 KBS 신관 공개홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091223-seeya-game-awards",
+      "title": "씨야 · 2009 대한민국 게임대상 축하공연",
+      "venue": "서울 코엑스 그랜드볼룸",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20101203-seeya-announcer-awards",
+      "title": "김연지·이보람 · 한국아나운서대상 축하공연",
+      "venue": "서울 여의도 63빌딩 주니퍼룸",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080726-seeya-hantan",
+      "title": "씨야 · 철원 한탄강 레포츠축제 개막 축하공연",
+      "venue": "강원 철원 고석정 광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080906-seeya-pacman",
+      "title": "씨야 · 대전 대학로 팩맨 페스티벌 초청공연",
+      "venue": "대전 동구 용운동 대학로 공원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080906-seeya-cmb-chinchin",
+      "title": "씨야 · CMB 친친 청소년가요제 초청공연",
+      "venue": "대전 CMB엑스포아트홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080926-seeya-naepo",
+      "title": "씨야 · 홍성 내포사랑 큰축제 개막공연",
+      "venue": "충남 홍성 홍주성 특설무대",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081017-seeya-kyunghee-peace",
+      "title": "씨야 · 경희대학교 국제캠퍼스 평화콘서트",
+      "venue": "경기 용인 경희대학교 국제캠퍼스 평화노천극장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081101-seeya-forest-e-concert",
+      "title": "씨야 · 서울숲 행복한 E콘서트",
+      "venue": "서울 뚝섬 서울숲",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090625-women-mcount-yongin",
+      "title": "김연지·이보람 · 엠카운트다운 상반기 결산 — 여성시대",
+      "venue": "경기 용인 죽전 레스피아공원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20090625-boram-mcount-yongin",
+      "title": "이보람 · 김종욱과 엠카운트다운 상반기 결산 — 척하면 척",
+      "venue": "경기 용인 죽전 레스피아공원",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091112-seeya-cultwo",
+      "title": "씨야 · 두시탈출 컬투쇼 — 그 놈 목소리·사랑의 인사",
+      "venue": "서울 목동 SBS 사옥",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20101105-seeya-uleague",
+      "title": "씨야 · 대학축구 U리그 왕중왕전 결승 축하공연",
+      "venue": "경기 용인 경희대학교 국제캠퍼스 대운동장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080325-gyuri-x-boyfriend",
+      "title": "남규리 · 추적! 엑스보이프렌드 녹화",
+      "venue": "서울 상암동 DMS",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20080813-gyuri-gag-concert",
+      "title": "남규리 · 개그콘서트 봉숭아학당 녹화",
+      "venue": "서울 여의도 KBS 신관 공개홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20081008-seeya-gapyeong-eve",
+      "title": "씨야 · 가평군민의 날 전야제",
+      "venue": "경기 가평종합운동장 보조경기장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091204-seeya-eunpyeong-hope",
+      "title": "씨야 · 은평천사원과 함께하는 희망 콘서트",
+      "venue": "서울 연세대학교 백주년기념관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20091218-seeya-musicbank-his-voice",
+      "title": "씨야 · 뮤직뱅크 — 그 놈 목소리",
+      "venue": "서울 여의도 KBS 신관 공개홀",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20100126-yeonji-boram-mozart",
+      "title": "김연지·이보람 · 뮤지컬 모차르트! 관람",
+      "venue": "서울 세종문화회관",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20100406-gyuri-chinjung-eomma-premiere",
+      "title": "남규리 · 친정엄마 VIP 시사회",
+      "venue": "서울 왕십리 CGV",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20100720-seeya-boryeong-mud",
+      "title": "씨야 · 보령 한여름 밤의 머드콘서트",
+      "venue": "충남 보령 대천해수욕장 머드광장",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20101109-gyuri-festival-premiere",
+      "title": "남규리 · 페스티발 VIP 시사회",
+      "venue": "서울 왕십리 CGV",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
+    },
+    {
+      "recordId": "20101202-gyuri-sweet-touch",
+      "title": "남규리 · 박시연 Sweet TOUCH 쇼케이스 참석",
+      "venue": "서울 역삼동 리츠칼튼호텔 에덴 클럽",
+      "placeIds": [],
+      "status": "unreviewed",
+      "reason": "새 장소의 위치와 연결을 확인해 주세요."
     }
   ]
 }
