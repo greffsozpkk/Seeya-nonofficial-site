@@ -18385,7 +18385,15 @@
     "members": [
       "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "사랑의 인사",
+      "처음 그 자리에",
+      "지금 술 한잔했어",
+      "그때 그 순간 그대로",
+      "당신을 위하여",
+      "원더우먼",
+      "여성시대"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -18426,6 +18434,15 @@
         "label": "땅콩크림샌드 · [이보람/무반주신청곡] 밤하늘의 별을_경서",
         "url": "https://www.youtube.com/watch?v=Yzke60swz2E",
         "publishedDate": "2026-04-13"
+      },
+      {
+        "label": "계룡시문화관광재단 · 4월 11일 개막 축하공연 일정과 출연진",
+        "url": "https://www.gcfct.org/press_release/view/page/8/id/1061"
+      },
+      {
+        "label": "dainseok · 이보람 「여성시대」 4월 11일 무대",
+        "url": "https://www.youtube.com/watch?v=F0R632VQDWM",
+        "publishedDate": "2026-12-26"
       }
     ],
     "status": "available",
@@ -18433,11 +18450,12 @@
       "2026",
       "활동 기록"
     ],
-    "note": "계룡 향적산 봄나들이 축제 출연입니다. 행사 날짜는 잠정입니다.",
-    "dateStatus": "tentative",
+    "note": "4월 11일 제4회 계룡 향적산 봄나들이 개막 축하공연에 이보람이 출연했습니다. 오후 5시는 개막 축하공연 전체 시작 시각입니다.\n「사랑의 인사」로 시작해 「원더우먼」과 「여성시대」를 이어 불렀습니다. 관객의 신청을 받아 「구두」, 「사랑이 간다」, 「미워요」 등도 무반주로 짧게 들려줬습니다.",
+    "dateStatus": "confirmed",
     "dateBasis": "event",
     "publishedDate": "2026-04-13",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-27",
+    "eventState": "completed"
   },
   {
     "id": "20260411-seeya-bae-ten",
@@ -72254,7 +72272,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "songs": [
       "어쩌다",
       "바람이 불면",
@@ -72504,6 +72522,11 @@
         "label": "유튜브매니한 · 은목서 · 강아지 귀 모자",
         "url": "https://www.youtube.com/watch?v=kUNchKYT2fI",
         "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "전남일보 · 김연지, 데뷔 20년 만에 첫 단독 팬미팅 열었다",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098622",
+        "publishedDate": "2026-12-26"
       }
     ],
     "status": "available",
@@ -72530,7 +72553,7 @@
       "publishedDate": "2026-12-03"
     },
     "venue": "숲세권 라이브 카인드스퀘어점",
-    "note": "12월 23일 오후 8시 숲세권 라이브 카인드스퀘어점에서 김연지가 팬 100명과 함께한 단독 팬미팅입니다. 「어쩌다」로 시작해 팬들의 사연을 읽고 OX 퀴즈와 소원 들어주기, 편지 낭독을 진행했습니다. 씨야 갤러리 팬들이 제안한 휴대폰 플래시 응원도 펼쳐졌고, 마지막에는 「우리 다시 만나요」와 「사랑의 인사」를 불렀습니다.\n팬들과 함께한 코너에서는 「그 놈 목소리」를 무반주로 부르고 「핫걸」 안무와 2026년 버전 모닝콜도 선보였습니다.\n김연지는 이튿날 공연 사진과 함께 팬들의 응원에서 위로와 힘을 얻었다는 소감을 전했습니다.\n주최 측은 오후 7시 티켓 부스 오픈, 7시 30분 관객 입장, 9시 40분 종료 예정으로 안내했습니다. 현장 굿즈 안내도 함께 볼 수 있습니다. 예매 시작은 12월 10일 오후 8시였으며, 예매가는 77,000원, 현장가는 80,000원이었습니다.\n공연 전에는 「연지의 작은 정원」 사전 설문을 12월 18일 오후 11시 30분까지 받았습니다.",
+    "note": "12월 23일 오후 8시 숲세권 라이브 카인드스퀘어점에서 김연지가 팬 100명과 함께한 데뷔 20년 만의 첫 단독 팬미팅입니다. 「어쩌다」로 시작해 팬들의 사연을 읽고 OX 퀴즈와 소원 들어주기, 편지 낭독을 진행했습니다. 씨야 갤러리 팬들이 제안한 휴대폰 플래시 응원도 펼쳐졌고, 마지막에는 「우리 다시 만나요」와 「사랑의 인사」를 불렀습니다.\n팬들과 함께한 코너에서는 「그 놈 목소리」를 무반주로 부르고 「핫걸」 안무와 2026년 버전 모닝콜도 선보였습니다.\n김연지는 이튿날 공연 사진과 함께 팬들의 응원에서 위로와 힘을 얻었다는 소감을 전했습니다.\n주최 측은 오후 7시 티켓 부스 오픈, 7시 30분 관객 입장, 9시 40분 종료 예정으로 안내했습니다. 현장 굿즈 안내도 함께 볼 수 있습니다. 예매 시작은 12월 10일 오후 8시였으며, 예매가는 77,000원, 현장가는 80,000원이었습니다.\n공연 전에는 「연지의 작은 정원」 사전 설문을 12월 18일 오후 11시 30분까지 받았습니다.",
     "calendar": {
       "enabled": true,
       "type": "performance",
@@ -74584,15 +74607,17 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-26",
-    "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연 예정",
+    "updatedAt": "2026-12-27",
+    "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
     "members": [
       "남규리",
       "김연지"
     ],
-    "songs": [],
+    "songs": [
+      "봄처럼 그댄"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -74600,6 +74625,36 @@
       "url": "https://www.narafestival.com/01_icenara/?wr_id=70"
     },
     "additionalSources": [
+      {
+        "label": "K-SINGER TV · 씨야 화천 축하공연 전체 영상 (25분 20초)",
+        "url": "https://www.youtube.com/watch?v=VAYlXroz5n0",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "K-SINGER TV · 씨야 화천 축하공연 전체 영상 (24분 10초)",
+        "url": "https://www.youtube.com/watch?v=E-awB400md4",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "특별한강원 · 씨야 선등거리 축하공연 현장",
+        "url": "https://www.youtube.com/watch?v=T7Y_vjt7h80",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "kyunphg · 남규리 「봄처럼 그댄」 라이브",
+        "url": "https://www.youtube.com/watch?v=7h397Nq7Ebo",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "좋은 아빠가 되고 싶다. · 남규리 화천 선등거리 무대",
+        "url": "https://www.youtube.com/watch?v=LtV_zXDiiGg",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "더문화tv · 남규리 선등거리 점등식 현장",
+        "url": "https://www.youtube.com/watch?v=DTCJV_Q-pds",
+        "publishedDate": "2026-12-27"
+      },
       {
         "label": "씨야 갤러리 · 공식 점등식 안내 공유",
         "url": "https://gall.dcinside.com/board/view/?id=seeya&no=261441",
@@ -74620,30 +74675,37 @@
         "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780466"
       },
       {
-        "label": "가요열차tv(GTStv) · 화천 선등거리 점등식 현장 생중계 예고 (비공식)",
+        "label": "가요열차tv(GTStv) · 선등거리 점등식 전체 중계 다시보기 (비공식)",
         "url": "https://www.youtube.com/watch?v=cds2y0-Tb7A",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "강릉뉴스 · 선등거리 점등식과 씨야 축하공연 안내",
+        "url": "https://www.gangneungnews.kr/news/articleView.html?idxno=71398",
         "publishedDate": "2026-12-26"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "tags": [
       "2026",
-      "예정"
+      "화천",
+      "산천어축제",
+      "선등거리"
     ],
-    "note": "공식 홈페이지에서 12월 26일 선등거리 특설무대 점등식과 씨야 출연을 확인했습니다. 행사 시작은 오후 6시, 축하공연 구간은 오후 6시 35분부터입니다.\n축하공연 출연진은 임창정·씨야·김수찬이며, 18:35는 축하공연 전체 시작 시각입니다. 씨야의 개별 출연 순서·시각과 종료 시각은 공개되지 않았습니다.\n춘천MBC 라디오 점등식 특집 공개방송으로 진행되며 행사 내용과 출연진은 변경될 수 있습니다. 현장 일정이며 라디오 송출 날짜·시각은 별도 확인이 필요합니다.\n12월 2일 메이저나인(major9_official) 공식 스토리 공지의 갤러리 공유본을 확인했습니다. 이보람은 내부 일정으로 불참한다고 안내하여 출연 멤버를 남규리·김연지로 정정했습니다. 공식 스토리 공유본과 12월 2일 갱신된 일정표를 근거로 하며, 스토리 원문은 상시 보존 링크가 아닙니다.\n가요열차tv에서 현장 생중계를 예고했습니다. 유튜브 중계 시작 시각과 남규리·김연지의 무대 시작 시각은 다를 수 있습니다.",
+    "note": "12월 26일 강원 화천 선등거리 특설무대에서 열린 산천어축제 선등거리 점등식에 남규리와 김연지가 씨야로 출연했습니다. 이보람은 소속사가 사전에 안내한 내부 일정으로 함께하지 못했습니다.\n두 사람의 축하공연 전체 영상과 「봄처럼 그댄」 무대 일부를 볼 수 있습니다. 오후 6시 35분은 축하공연 전체의 시작 시각입니다. 춘천MBC 라디오 특집 공개방송으로 진행됐으며 라디오 송출 일시는 별도입니다.",
     "venue": "화천 선등거리 특설무대",
     "calendar": {
       "enabled": true,
       "type": "performance",
       "time": "18:35",
-      "timeLabel": "축하공연 전체 시작 · 남규리·김연지 개별 시각 미공개",
+      "timeLabel": "축하공연 전체 시작 · 씨야 개별 출연 시각 아님",
       "sequence": 1
     },
     "homeActions": {
-      "watch": "https://www.youtube.com/watch?v=cds2y0-Tb7A"
+      "watch": "https://www.youtube.com/watch?v=VAYlXroz5n0"
     }
   },
   {
@@ -74899,7 +74961,7 @@
     "id": "20261218-gyuri-photozone-gangnam-square",
     "date": "2026-12-18",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-27",
     "title": "남규리 · 강남아트 버스킹 무대 포토존 · 강남스퀘어",
     "program": "",
     "type": "event",
@@ -74921,10 +74983,10 @@
     "tags": [
       "2026"
     ],
-    "note": "공연 후 버스킹 무대가 포토존으로 운영됩니다. 운영 기간은 2026-12-18~2026-12-26입니다.\n#남규리 #첫눈이뭐길래 해시태그로 인증샷을 올린 참여자 중 추첨 선물을 안내했습니다. 포토존 운영 기간이며 남규리가 매일 출연하는 일정이 아닙니다. 세부 운영 시간과 별도의 응모 마감 시각은 공지되지 않았습니다.",
+    "note": "12월 18일 남규리의 강남스퀘어 버스킹이 끝난 뒤 무대가 12월 26일까지 포토존으로 운영됐습니다.\n#남규리 #첫눈이뭐길래 해시태그와 함께 인증샷을 올린 참여자를 대상으로 추첨 선물을 안내했습니다. 별도의 응모 마감 시각은 공지되지 않았습니다.",
     "endDate": "2026-12-26",
     "venue": "강남스퀘어 (강남역 11번 출구)",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "performance",
@@ -94470,5 +94532,190 @@
     "calendar": {
       "enabled": false
     }
+  },
+  {
+    "id": "20261226-gyuri-first-snow-look-vote",
+    "date": "2026-12-26",
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "title": "남규리 · 「첫눈이 뭐길래」 뮤직비디오 의상 투표 13~15",
+    "program": "남규리의 귤멍",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "첫눈이 뭐길래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리의 귤멍 · 13 옷장 속 사연있는 꼬마룩",
+      "url": "https://www.youtube.com/watch?v=q9Op2lZIgfw",
+      "publishedDate": "2026-12-26"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 14 나홀로 집에 파티룩",
+        "url": "https://www.youtube.com/watch?v=wBlWqyFnDBY",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "남규리의 귤멍 · 15 사실은 첫눈을 기다리던 데이트룩",
+        "url": "https://www.youtube.com/watch?v=JV64HIKgylg",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "남규리의 귤멍 · 첫눈룩 투표 방법과 공개 일정",
+        "url": "https://www.youtube.com/post/UgkxBwtbuxJUDaeGp56-SwQQKePWoECDSUqe"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-12-26",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=q9Op2lZIgfw"
+    },
+    "tags": [
+      "2026",
+      "귤멍",
+      "의상 투표"
+    ],
+    "note": "다섯 번째 첫눈룩 영상으로 옷장 속 꼬마룩, 나홀로 집에 파티룩, 데이트룩을 공개했습니다. 12월 22일부터 하루 세 편씩, 뮤직비디오에 등장한 15가지 착장을 모두 공개했습니다. 마음에 드는 영상에 좋아요를 눌러 투표하는 방식입니다."
+  },
+  {
+    "id": "20261104-yeonji-gasucall-love-greeting",
+    "date": "2026-11-04",
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "title": "김연지 · 「사랑의 인사」 축가 영상 공개 · 여의도 페어몬트 앰배서더",
+    "program": "배기성의 가수콜",
+    "type": "video",
+    "members": [
+      "김연지"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "가수콜 · 김연지 「사랑의 인사」 축가 영상 · 여의도 페어몬트 앰배서더",
+      "url": "https://www.youtube.com/watch?v=1OjOXlLBgUQ",
+      "publishedDate": "2026-11-04"
+    },
+    "additionalSources": [
+      {
+        "label": "가수콜 · 김연지 「사랑의 인사」 축가 짧은 영상",
+        "url": "https://www.youtube.com/watch?v=VHvRwi6XQCc",
+        "publishedDate": "2026-11-04"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-11-04",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=1OjOXlLBgUQ"
+    },
+    "tags": [
+      "2026",
+      "축가",
+      "가수콜"
+    ],
+    "note": "배기성의 가수콜에서 김연지가 「사랑의 인사」를 축가로 부르는 영상을 공개했습니다. 기록 날짜는 영상 공개일이며 실제 예식일은 공개되지 않았습니다."
+  },
+  {
+    "id": "20261225-yeonji-gasucall-love-greeting",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "title": "김연지 · 「사랑의 인사」 축가 영상 공개 · 웨스틴 조선",
+    "program": "배기성의 가수콜",
+    "type": "video",
+    "members": [
+      "김연지"
+    ],
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "가수콜 · 김연지 「사랑의 인사」 축가 영상 · 웨스틴 조선",
+      "url": "https://www.youtube.com/watch?v=ra8nPahF1lc",
+      "publishedDate": "2026-12-25"
+    },
+    "additionalSources": [
+      {
+        "label": "가수콜 · 김연지 「사랑의 인사」 축가 짧은 영상",
+        "url": "https://www.youtube.com/watch?v=mnY7_IJgJyk",
+        "publishedDate": "2026-12-26"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-12-25",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=ra8nPahF1lc"
+    },
+    "tags": [
+      "2026",
+      "축가",
+      "가수콜"
+    ],
+    "note": "배기성의 가수콜에서 김연지가 「사랑의 인사」를 축가로 부르는 영상을 공개했습니다. 기록 날짜는 영상 공개일이며 실제 예식일은 공개되지 않았습니다."
+  },
+  {
+    "id": "20261225-boram-poem-reading",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "title": "이보람 · 나태주 시 「바로 말해요」 낭송",
+    "program": "두손모음",
+    "type": "video",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "두손모음 · 이보람이 읽어주는 나태주 시 「바로 말해요」",
+      "url": "https://www.youtube.com/watch?v=e5TcZcjPp3M",
+      "publishedDate": "2026-12-25"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-12-25",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=e5TcZcjPp3M"
+    },
+    "tags": [
+      "2026",
+      "시 낭송",
+      "두손모음"
+    ],
+    "note": "두손모음에서 이보람이 나태주 시인의 「바로 말해요」를 낭송하는 짧은 영상을 공개했습니다."
   }
 ]
