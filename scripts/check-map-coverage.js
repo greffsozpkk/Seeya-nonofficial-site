@@ -16,6 +16,16 @@ assert.deepEqual(placeIdsForRecord({...fixture,hidden:true}),[]);
 assert.deepEqual(placeIdsForRecord({...fixture,mergedInto:'parent'}),[]);
 assert.deepEqual(placeIdsForRecord({...fixture,venue:'경희대학교 평화의전당 인근 식당'}),[]);
 assert.equal(coverage([{...fixture,venue:'새로 생긴 공연장'}],config.places,pending).summary.unreviewed,1);
+// Keep similarly named studios and campuses separate. Only confirmed early events use Hall 1.
+for(const [venue,id] of [
+ ['서울 등촌동 88체육관','kbs-arena'],['서울 여의도 KBS홀','kbs-hall'],
+ ['서울 여의도 KBS 신관 공개홀','kbs-new-building'],['서울 여의도 KBS 별관 공개홀','kbs-annex'],
+ ['청주대학교 종합운동장','cju-stadium'],['청주대학교 석우문화체육관','cju-seokwoo']
+])assert.deepEqual(placeIdsForRecord({...fixture,venue}),[id]);
+for(const venue of ['일산 킨텍스','고양 일산 킨텍스','경기 고양시 킨텍스','부산 벡스코']){
+ assert.deepEqual(placeIdsForRecord({...fixture,venue}),[]);
+}
+assert.deepEqual(placeIdsForRecord(archive.find(r=>r.id==='20061229-sbs-gayo-rookie')),['kintex-first']);
 const rows=resolvePlaces(config,[...archive,fixture]);
 assert(rows.find(p=>p.id==='khu-grand-peace-palace').records.some(r=>r.id===fixture.id));
 assert(detail(rows.find(p=>p.id==='khu-grand-peace-palace')).includes('/archive/?record=future-fixture'));

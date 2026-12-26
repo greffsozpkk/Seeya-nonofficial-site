@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   "places": [
     {
@@ -5535,6 +5535,2675 @@
       "story": "김연지가 인스타그램 스토리에 당옥을 태그하고 과일 빙수 사진을 올렸습니다. 과일을 손질한 솜씨에 감탄하며 빙수가 고급스럽다고 칭찬했습니다.",
       "group": "",
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "children-park",
+      "name": "서울어린이대공원",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 광진구",
+      "address": "서울특별시 광진구 서울어린이대공원",
+      "coordinates": [
+        37.5489415,
+        127.0820154
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/202365904",
+      "coordinateSource": "https://www.openstreetmap.org/way/202365904",
+      "archiveOnly": true,
+      "recordId": "20261003-boram-artforrest-six",
+      "story": "숲속의무대와 옛 돔아트홀은 서로 다른 무대입니다. 두 행사 모두 공원 대표 위치로 안내합니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "bitmaru",
+      "name": "빛마루방송지원센터",
+      "region": "경기",
+      "city": "고양",
+      "locality": "경기도 고양시",
+      "address": "경기도 고양시 일산동구 태극로 60",
+      "coordinates": [
+        37.6605085,
+        126.7554293
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/653709266",
+      "coordinateSource": "https://www.openstreetmap.org/way/653709266",
+      "archiveOnly": true,
+      "recordId": "20260929-gyuri-ena-kpopup-24",
+      "story": "2026.09.29 · 남규리 · ENA 케이팝업 차트쇼 24회 · 우리 사랑 그런 거 해요 Part.2"
+    },
+    {
+      "id": "duryu-amphi",
+      "name": "두류공원 코오롱 야외음악당",
+      "region": "대구",
+      "city": "대구",
+      "locality": "대구광역시 달서구",
+      "address": "대구광역시 달서구 야외음악당로 180",
+      "coordinates": [
+        35.8510171,
+        128.556091
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://access.visitkorea.or.kr/ms/detail.do?cotId=459a3b65-715f-4ad3-98a0-ada4c6712e12",
+      "coordinateSource": "https://www.openstreetmap.org/way/221345740",
+      "archiveOnly": true,
+      "recordId": "20260919-daegu-national-song-festival",
+      "story": "두류공원 안의 야외 공연장입니다."
+    },
+    {
+      "id": "april19",
+      "name": "국립4·19민주묘지",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 강북구",
+      "address": "서울특별시 강북구 국립4·19민주묘지",
+      "coordinates": [
+        37.6485147,
+        127.0073603
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/5617237",
+      "coordinateSource": "https://www.openstreetmap.org/relation/5617237",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row74",
+      "story": "녹화 장소는 주차장입니다. 핀은 시설 전체의 대표 위치입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "songdo-moonlight",
+      "name": "송도달빛축제공원",
+      "region": "인천",
+      "city": "인천",
+      "locality": "인천광역시 연수구",
+      "address": "인천광역시 연수구 송도달빛축제공원",
+      "coordinates": [
+        37.4060619,
+        126.6371645
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/376714835",
+      "coordinateSource": "https://www.openstreetmap.org/way/376714835",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row42",
+      "story": "2026.07.11 · 씨야 · 인천 타임캡슐 콘서트 출연",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "riverside-hotel",
+      "name": "더 리버사이드 호텔",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 서초구",
+      "address": "서울특별시 서초구 강남대로107길 6",
+      "coordinates": [
+        37.5185405,
+        127.0179677
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1193574792",
+      "coordinateSource": "https://www.openstreetmap.org/way/1193574792",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row35",
+      "story": "몽블랑홀에서 열린 학술대회 관련 기록입니다."
+    },
+    {
+      "id": "konkuk-millennium",
+      "name": "건국대학교 새천년관",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 광진구",
+      "address": "서울특별시 광진구 능동로 120 새천년관",
+      "coordinates": [
+        37.5435675,
+        127.0774647
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/372481901",
+      "coordinateSource": "https://www.openstreetmap.org/way/372481901",
+      "archiveOnly": true,
+      "recordId": "v491-damda",
+      "story": "대공연장이 있는 서울캠퍼스 새천년관입니다."
+    },
+    {
+      "id": "gwanghwamun-square",
+      "name": "광화문광장",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 종로구",
+      "address": "서울특별시 종로구 광화문광장",
+      "coordinates": [
+        37.5727402,
+        126.9767418
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/5672803",
+      "coordinateSource": "https://www.openstreetmap.org/relation/5672803",
+      "archiveOnly": true,
+      "recordId": "v491-culture-boram2023",
+      "story": "놀이마당에서 열린 공연의 기록입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "charlotte-theater",
+      "name": "샤롯데씨어터",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 송파구",
+      "address": "서울특별시 송파구 샤롯데씨어터",
+      "coordinates": [
+        37.5105943,
+        127.0996797
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/node/3628325276",
+      "coordinateSource": "https://www.openstreetmap.org/node/3628325276",
+      "archiveOnly": true,
+      "recordId": "v491-marie2021",
+      "story": "2021.07.13 · 김연지 — 뮤지컬 마리 앙투아네트"
+    },
+    {
+      "id": "yongsan-ipark",
+      "name": "용산역 아이파크몰",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 용산구",
+      "address": "서울특별시 용산구 한강대로23길 55",
+      "coordinates": [
+        37.5297997,
+        126.9646264
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/210309806",
+      "coordinateSource": "https://www.openstreetmap.org/way/210309806",
+      "archiveOnly": true,
+      "recordId": "20180525-gyuri-dejavu-screening",
+      "story": "CGV 용산아이파크몰에서 열린 영화 행사 기록입니다."
+    },
+    {
+      "id": "lotte-konkuk",
+      "name": "롯데시네마 건대입구",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 광진구",
+      "address": "서울특별시 광진구 아차산로 272 스타시티몰",
+      "coordinates": [
+        37.5385265,
+        127.0729845
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/174699443",
+      "coordinateSource": "https://www.openstreetmap.org/way/174699443",
+      "archiveOnly": true,
+      "recordId": "v490-dejavu-press",
+      "story": "영화 행사가 열린 스타시티몰 건물입니다."
+    },
+    {
+      "id": "busan-cinema-center",
+      "name": "영화의전당",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산광역시 해운대구",
+      "address": "부산광역시 해운대구 수영강변대로 120",
+      "coordinates": [
+        35.1712188,
+        129.1266587
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/node/5478364332",
+      "coordinateSource": "https://www.openstreetmap.org/node/5478364332",
+      "archiveOnly": true,
+      "recordId": "v490-biff2013",
+      "story": "부산국제영화제 개막식이 열린 영화의전당 일대입니다. 하늘연극장 공연과 별도로 표시합니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "nuritkum",
+      "name": "누리꿈스퀘어",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 마포구",
+      "address": "서울특별시 마포구 누리꿈스퀘어",
+      "coordinates": [
+        37.5791443,
+        126.8902609
+      ],
+      "category": "방송시설",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/691116441",
+      "coordinateSource": "https://www.openstreetmap.org/way/691116441",
+      "archiveOnly": true,
+      "recordId": "v487-history-012",
+      "story": "방송 녹화와 무대가 열린 상암동 누리꿈스퀘어입니다.",
+      "note": "방송 시설은 공개 녹화 등 사전에 안내된 일정에만 출입할 수 있습니다."
+    },
+    {
+      "id": "incheon-t1",
+      "name": "인천국제공항 제1여객터미널",
+      "region": "인천",
+      "city": "인천",
+      "locality": "인천광역시 중구",
+      "address": "인천광역시 중구 공항로 271",
+      "coordinates": [
+        37.4496448,
+        126.4508598
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/3917466",
+      "coordinateSource": "https://www.openstreetmap.org/relation/3917466",
+      "archiveOnly": true,
+      "recordId": "v482-event-012",
+      "story": "팬사인회 당시 출국장 안의 매장 위치를 터미널 단위로 표시했습니다. 출국장은 항공권과 출국 절차가 필요한 구역입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "fradia",
+      "name": "프라디아",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 서초구",
+      "address": "서울특별시 서초구 프라디아",
+      "coordinates": [
+        37.5192318,
+        127.007852
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/697678245",
+      "coordinateSource": "https://www.openstreetmap.org/way/697678245",
+      "archiveOnly": true,
+      "recordId": "v482-event-013",
+      "story": "잠원한강공원 수상 행사장입니다."
+    },
+    {
+      "id": "hwangseong-park",
+      "name": "황성공원",
+      "region": "경북",
+      "city": "경주",
+      "locality": "경상북도 경주시",
+      "address": "경상북도 경주시 황성공원",
+      "coordinates": [
+        35.8604621,
+        129.2125841
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/545261145",
+      "coordinateSource": "https://www.openstreetmap.org/way/545261145",
+      "archiveOnly": true,
+      "recordId": "20080419-seeya-gyeongbuk",
+      "story": "2008.04.19 · 씨야 · 2008 미스경북 선발대회 축하무대 — 그래도 좋아",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "kbs-arena",
+      "name": "KBS아레나 (옛 88체육관)",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 강서구",
+      "address": "서울특별시 강서구 공항대로 376",
+      "coordinates": [
+        37.5567968,
+        126.8479216
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.kbsarena.com/info/directions",
+      "coordinateSource": "https://www.openstreetmap.org/node/12377551001",
+      "archiveOnly": true,
+      "recordId": "20080221-seeya-bobpers",
+      "story": "당시 방송 자료에 등촌동 88체육관으로 나오는 공연장입니다. SBS 등촌동 공개홀과는 다른 시설입니다."
+    },
+    {
+      "id": "kbs-annex",
+      "name": "KBS 별관",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 영등포구",
+      "address": "서울특별시 영등포구 KBS 별관",
+      "coordinates": [
+        37.5184234,
+        126.9296646
+      ],
+      "category": "방송시설",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/681800131",
+      "coordinateSource": "https://www.openstreetmap.org/way/681800131",
+      "archiveOnly": true,
+      "recordId": "v485-news-a1e8b4dec3ed",
+      "story": "여의도 본관·신관과 떨어진 별관 공개홀입니다.",
+      "note": "방송 시설은 공개 녹화 등 사전에 안내된 일정에만 출입할 수 있습니다."
+    },
+    {
+      "id": "daegu-concert-house",
+      "name": "대구콘서트하우스 (옛 대구시민회관)",
+      "region": "대구",
+      "city": "대구",
+      "locality": "대구광역시 중구",
+      "address": "대구광역시 중구 대구콘서트하우스",
+      "coordinates": [
+        35.875813,
+        128.5938954
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/526175991",
+      "coordinateSource": "https://www.openstreetmap.org/way/526175991",
+      "archiveOnly": true,
+      "recordId": "20071208-first-concert-daegu",
+      "story": "대구시민회관 대극장 시절의 공연 기록입니다."
+    },
+    {
+      "id": "yes24-live",
+      "name": "예스24 라이브홀 (옛 멜론 악스홀)",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 광진구",
+      "address": "서울특별시 광진구 구천면로 20",
+      "coordinates": [
+        37.5457326,
+        127.1080503
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.yes24livehall.com/ko/guide/",
+      "coordinateSource": "https://www.openstreetmap.org/node/13805210169",
+      "archiveOnly": true,
+      "recordId": "20071123-first-concert-seoul",
+      "story": "광장동 멜론 악스홀로 불리던 시기의 무대입니다."
+    },
+    {
+      "id": "dongsung-school",
+      "name": "동성고등학교",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 종로구",
+      "address": "서울특별시 종로구 대학로 156",
+      "coordinates": [
+        37.5849896,
+        127.0030557
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/487951097",
+      "coordinateSource": "https://www.openstreetmap.org/way/487951097",
+      "archiveOnly": true,
+      "recordId": "v481-archive-028",
+      "story": "대강당에서 열린 생명콘서트 기록입니다. 학교는 일반 관람 시설이 아닙니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "cheonan-stadium",
+      "name": "천안종합운동장",
+      "region": "충남",
+      "city": "천안",
+      "locality": "충청남도 천안시",
+      "address": "충청남도 천안시 천안종합운동장",
+      "coordinates": [
+        36.8187419,
+        127.1151404
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/85123447",
+      "coordinateSource": "https://www.openstreetmap.org/way/85123447",
+      "archiveOnly": true,
+      "recordId": "v480-stage-032",
+      "story": "2007.09.16 · 씨야 · 결혼할까요",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "seogot-park",
+      "name": "서곶근린공원",
+      "region": "인천",
+      "city": "인천",
+      "locality": "인천광역시 서구",
+      "address": "인천광역시 서구 서곶근린공원",
+      "coordinates": [
+        37.5469097,
+        126.6798177
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/386103185",
+      "coordinateSource": "https://www.openstreetmap.org/way/386103185",
+      "archiveOnly": true,
+      "recordId": "20070916-seeya-radio-mr",
+      "story": "야외무대 공개방송이 열린 공원입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "caesars-colosseum",
+      "name": "시저스 팰리스 더 콜로세움",
+      "region": "미국",
+      "city": "라스베이거스",
+      "locality": "미국 라스베이거스",
+      "address": "미국 라스베이거스 The Colosseum at Caesars Palace",
+      "coordinates": [
+        36.1178973,
+        -115.1748944
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "US",
+      "addressSource": "https://www.openstreetmap.org/way/34000314",
+      "coordinateSource": "https://www.openstreetmap.org/way/34000314",
+      "archiveOnly": true,
+      "recordId": "20070811-cj-korea-big4-lasvegas",
+      "story": "2007.08.11 · CJ Korea Big4 Concert · LAS VEGAS"
+    },
+    {
+      "id": "kintex-first",
+      "name": "킨텍스 제1전시장",
+      "region": "경기",
+      "city": "고양",
+      "locality": "경기도 고양시",
+      "address": "경기도 고양시 킨텍스 제1전시장",
+      "coordinates": [
+        37.6690002,
+        126.7455087
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsCode=1090&q_bbscttSn=20250321153614295&q_estnColumn1=Y",
+      "coordinateSource": "https://www.openstreetmap.org/way/264042512",
+      "archiveOnly": true,
+      "recordId": "20061201-seoul-music-awards-rookie",
+      "story": "2006년 일산 공연 당시에는 제1전시장만 운영했습니다. 제2전시장은 2011년에 문을 열었습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "nhk-hall",
+      "name": "NHK홀",
+      "region": "일본",
+      "city": "도쿄",
+      "locality": "일본 도쿄",
+      "address": "일본 도쿄 시부야구 NHK홀",
+      "coordinates": [
+        35.6665627,
+        139.6970195
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "JP",
+      "addressSource": "https://www.openstreetmap.org/way/102123743",
+      "coordinateSource": "https://www.openstreetmap.org/way/102123743",
+      "archiveOnly": true,
+      "recordId": "v485-news-859c35986984",
+      "story": "2006.11.12 · 씨야 · SG워너비 도쿄 NHK홀 공연 게스트"
+    },
+    {
+      "id": "iksan-campus",
+      "name": "전북대학교 특성화캠퍼스",
+      "region": "전북",
+      "city": "익산",
+      "locality": "전북특별자치도 익산시",
+      "address": "전북특별자치도 익산시 고봉로 79",
+      "coordinates": [
+        35.9423081,
+        126.9608971
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/777048285",
+      "coordinateSource": "https://www.openstreetmap.org/way/777048285",
+      "archiveOnly": true,
+      "recordId": "v482-event-008",
+      "story": "국립 익산대학 시절의 공연 기록입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "gonjiam-ceramics",
+      "name": "곤지암도자공원",
+      "region": "경기",
+      "city": "광주",
+      "locality": "경기도 광주시",
+      "address": "경기도 광주시 곤지암도자공원",
+      "coordinates": [
+        37.3499896,
+        127.3302729
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/797557106",
+      "coordinateSource": "https://www.openstreetmap.org/way/797557106",
+      "archiveOnly": true,
+      "recordId": "20261015-boram-vocational-rehab",
+      "story": "2026.10.15 · 이보람 · 제18회 장애인 직업재활의 날 기념식 축하공연",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "halla-arboretum",
+      "name": "한라수목원",
+      "region": "제주",
+      "city": "제주",
+      "locality": "제주특별자치도 제주시",
+      "address": "제주특별자치도 제주시 한라수목원",
+      "coordinates": [
+        33.4697306,
+        126.4925885
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/371634710",
+      "coordinateSource": "https://www.openstreetmap.org/way/371634710",
+      "archiveOnly": true,
+      "recordId": "20230617-yeonji-jeju-today",
+      "story": "2023.06.17 · 김연지 · 제주 문화콘서트 오늘",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "park-soogeun",
+      "name": "박수근미술관",
+      "region": "강원",
+      "city": "양구",
+      "locality": "강원특별자치도 양구군",
+      "address": "강원특별자치도 양구군 박수근미술관",
+      "coordinates": [
+        38.0963521,
+        127.981444
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/node/368725279",
+      "coordinateSource": "https://www.openstreetmap.org/node/368725279",
+      "archiveOnly": true,
+      "recordId": "20231007-seeya-gangwon-music-trip",
+      "story": "2023.10.07 · 김연지·이보람 · 강원 음악 여행 「나랑, 노랑」"
+    },
+    {
+      "id": "jinju-mbc-convention",
+      "name": "진주 MBC컨벤션",
+      "region": "경남",
+      "city": "진주",
+      "locality": "경상남도 진주시",
+      "address": "경상남도 진주시 동진로 415 진주종합경기장 내",
+      "coordinates": [
+        35.1828959,
+        128.1358265
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://pf.kakao.com/_MfZYxb",
+      "coordinateSource": "https://www.openstreetmap.org/way/461114452",
+      "archiveOnly": true,
+      "recordId": "20270122-boram-sebayeo-jinju",
+      "story": "진주종합경기장 안에 있는 행사장입니다. 이보람의 진주 공연은 1층 대연회장으로 안내됐습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "kwu",
+      "name": "광주여자대학교",
+      "region": "광주",
+      "city": "광주",
+      "locality": "광주광역시 광산구",
+      "address": "광주광역시 광산구 광주여자대학교",
+      "coordinates": [
+        35.1636745,
+        126.7971152
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/472475877",
+      "coordinateSource": "https://www.openstreetmap.org/way/472475877",
+      "archiveOnly": true,
+      "recordId": "20060929-seeya-gwangju-womens",
+      "story": "2006.09.29 · 씨야 · 광주여대 축제",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "kyungsung",
+      "name": "경성대학교",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산광역시 남구",
+      "address": "부산광역시 남구 경성대학교",
+      "coordinates": [
+        35.1406677,
+        129.0980445
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/420009893",
+      "coordinateSource": "https://www.openstreetmap.org/way/420009893",
+      "archiveOnly": true,
+      "recordId": "20070530-seeya-campus-shoes",
+      "story": "2007.05.30 · 씨야 · 경성대학교 축제",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "war-memorial",
+      "name": "전쟁기념관",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 용산구",
+      "address": "서울특별시 용산구 이태원로 29",
+      "coordinates": [
+        37.5363041,
+        126.9770498
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/229891123",
+      "coordinateSource": "https://www.openstreetmap.org/way/229891123",
+      "archiveOnly": true,
+      "recordId": "20101001-seeya-peace",
+      "story": "평화의 광장에서 진행된 공연 기록입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "seoul-plaza",
+      "name": "서울광장",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 중구",
+      "address": "서울특별시 중구 서울광장",
+      "coordinates": [
+        37.5656223,
+        126.9779906
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/370019676",
+      "coordinateSource": "https://www.openstreetmap.org/way/370019676",
+      "archiveOnly": true,
+      "recordId": "20070827-seeya-seoul-drama",
+      "story": "서울시청 앞 광장에 설치한 특설무대의 기록을 모았습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "may18-square",
+      "name": "5·18민주광장",
+      "region": "광주",
+      "city": "광주",
+      "locality": "광주광역시 동구",
+      "address": "광주광역시 동구 금남로 245 일대",
+      "coordinates": [
+        35.1474511,
+        126.9197906
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/19102230",
+      "coordinateSource": "https://www.openstreetmap.org/relation/19102230",
+      "archiveOnly": true,
+      "recordId": "20071009-seeya-chungjang",
+      "story": "옛 전남도청 앞 충장로축제 특설무대가 설치된 광장입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "cju-stadium",
+      "name": "청주대학교 종합운동장",
+      "region": "충북",
+      "city": "청주",
+      "locality": "충청북도 청주시",
+      "address": "충청북도 청주시 청원구 대성로 298 종합운동장",
+      "coordinates": [
+        36.6544365,
+        127.4959249
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/431113163",
+      "coordinateSource": "https://www.openstreetmap.org/way/431113163",
+      "archiveOnly": true,
+      "recordId": "20081016-boram-super-concert",
+      "story": "가을 특집 M 슈퍼콘서트가 열린 운동장입니다. 같은 학교 안의 석우문화체육관과 구분합니다."
+    },
+    {
+      "id": "skku-600",
+      "name": "성균관대학교 600주년기념관",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 종로구",
+      "address": "서울특별시 종로구 성균관로 25-2 600주년기념관",
+      "coordinates": [
+        37.5874778,
+        126.9945867
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/415700715",
+      "coordinateSource": "https://www.openstreetmap.org/way/415700715",
+      "archiveOnly": true,
+      "recordId": "20060403-sg-showcase",
+      "story": "새천년홀이 있는 인문사회과학캠퍼스 건물입니다."
+    },
+    {
+      "id": "cheongcho-lake",
+      "name": "청초호 일대",
+      "region": "강원",
+      "city": "속초",
+      "locality": "강원특별자치도 속초시",
+      "address": "강원특별자치도 속초시 청초호 일대",
+      "coordinates": [
+        38.196527,
+        128.5878049
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1476373296",
+      "coordinateSource": "https://www.openstreetmap.org/way/1476373296",
+      "archiveOnly": true,
+      "recordId": "20060817-sokcho-finale",
+      "story": "청초호변 음악 축제 기록으로, 야외무대 위치는 확인되지 않았습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "anyang-univ",
+      "name": "안양대학교 안양캠퍼스",
+      "region": "경기",
+      "city": "안양",
+      "locality": "경기도 안양시",
+      "address": "경기도 안양시 만안구 삼덕로37번길 22",
+      "coordinates": [
+        37.391456,
+        126.919761
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/379904069",
+      "coordinateSource": "https://www.openstreetmap.org/way/379904069",
+      "archiveOnly": true,
+      "recordId": "20060920-anyang-festival",
+      "story": "2006.09.20 · 씨야 · 안양대 제10회 은행목가요제 초청 공연",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "gwangju-stadium",
+      "name": "광주월드컵경기장",
+      "region": "광주",
+      "city": "광주",
+      "locality": "광주광역시 서구",
+      "address": "광주광역시 서구 금화로 240",
+      "coordinates": [
+        35.1337014,
+        126.8749873
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/175913218",
+      "coordinateSource": "https://www.openstreetmap.org/way/175913218",
+      "archiveOnly": true,
+      "recordId": "20060922-asia-song-festival",
+      "story": "2006.09.22 · 씨야 · 제3회 아시아송 페스티벌 공연·신인상"
+    },
+    {
+      "id": "rolling-hall",
+      "name": "롤링홀",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 마포구",
+      "address": "서울특별시 마포구 어울마당로 35",
+      "coordinates": [
+        37.5484886,
+        126.9201356
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/node/13805210093",
+      "coordinateSource": "https://www.openstreetmap.org/node/13805210093",
+      "archiveOnly": true,
+      "recordId": "20060924-amp-escape",
+      "story": "2006.09.24 · 씨야 · 록밴드 앰프의 첫 단독 콘서트 게스트"
+    },
+    {
+      "id": "hanyang-amphi",
+      "name": "한양대학교 서울캠퍼스 노천극장",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 성동구",
+      "address": "서울특별시 성동구 왕십리로 222 노천극장",
+      "coordinates": [
+        37.5555196,
+        127.0452537
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/605156372",
+      "coordinateSource": "https://www.openstreetmap.org/way/605156372",
+      "archiveOnly": true,
+      "recordId": "20060928-hanyang-festival",
+      "story": "2006.09.28 · 씨야 · 한양대 애한제 초대가수로 참여"
+    },
+    {
+      "id": "shanghai-indoor",
+      "name": "상하이대무대 (上海体育馆)",
+      "region": "중국",
+      "city": "상하이",
+      "locality": "중국 상하이",
+      "address": "중국 상하이 쉬후이구 上海体育馆",
+      "coordinates": [
+        31.1833129,
+        121.4337072
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "CN",
+      "addressSource": "https://www.openstreetmap.org/way/47229124",
+      "coordinateSource": "https://www.openstreetmap.org/way/47229124",
+      "archiveOnly": true,
+      "recordId": "20061104-shanghai",
+      "story": "상하이대무대라는 이름으로 공연을 열던 실내 체육관입니다."
+    },
+    {
+      "id": "erica-amphi",
+      "name": "한양대학교 ERICA 노천극장",
+      "region": "경기",
+      "city": "안산",
+      "locality": "경기도 안산시",
+      "address": "경기도 안산시 상록구 한양대학로 55 노천극장",
+      "coordinates": [
+        37.29734,
+        126.8394489
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1471504916",
+      "coordinateSource": "https://www.openstreetmap.org/way/1471504916",
+      "archiveOnly": true,
+      "recordId": "20060508-hanyang-byeolmang",
+      "story": "안산캠퍼스 축제가 열린 야외 공연장입니다."
+    },
+    {
+      "id": "kyungnam-campus",
+      "name": "경남대학교",
+      "region": "경남",
+      "city": "창원",
+      "locality": "경상남도 창원시",
+      "address": "경상남도 창원시 경남대학교",
+      "coordinates": [
+        35.1815321,
+        128.5540243
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/977830839",
+      "coordinateSource": "https://www.openstreetmap.org/way/977830839",
+      "archiveOnly": true,
+      "recordId": "20060517-kyungnam-hanma",
+      "story": "마산합포구 캠퍼스 대운동장에 설치한 특설무대의 기록입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "wangpicheon",
+      "name": "왕피천공원 (옛 울진엑스포공원)",
+      "region": "경북",
+      "city": "울진",
+      "locality": "경상북도 울진군",
+      "address": "경상북도 울진군 왕피천공원",
+      "coordinates": [
+        36.9698996,
+        129.404765
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/528637449",
+      "coordinateSource": "https://www.openstreetmap.org/way/528637449",
+      "archiveOnly": true,
+      "recordId": "20060809-pohang-star-uljin",
+      "story": "2006.08.09 · 씨야 · 포항MBC 「별이 빛나는 밤에」 울진 공개방송",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "soongsil-campus",
+      "name": "숭실대학교",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 동작구",
+      "address": "서울특별시 동작구 상도로 369",
+      "coordinates": [
+        37.4961117,
+        126.9573379
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/19035920",
+      "coordinateSource": "https://www.openstreetmap.org/relation/19035920",
+      "archiveOnly": true,
+      "recordId": "20061119-ssu-baekma-video",
+      "story": "2006.10.11 · 씨야 · 숭실대 백마가요제 3부 초대 무대",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "mirae-school",
+      "name": "미래산업과학고등학교",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 노원구",
+      "address": "서울특별시 노원구 미래산업과학고등학교",
+      "coordinates": [
+        37.6590153,
+        127.0789702
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/380640726",
+      "coordinateSource": "https://www.openstreetmap.org/way/380640726",
+      "archiveOnly": true,
+      "recordId": "20070517-school-visit",
+      "story": "학교 방문 행사 기록입니다. 학교는 일반 관람 시설이 아닙니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "cau-seoul",
+      "name": "중앙대학교 서울캠퍼스",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 동작구",
+      "address": "서울특별시 동작구 중앙대학교 서울캠퍼스",
+      "coordinates": [
+        37.5043853,
+        126.9567551
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/284355223",
+      "coordinateSource": "https://www.openstreetmap.org/way/284355223",
+      "archiveOnly": true,
+      "recordId": "20070725-mbc-starry-night",
+      "story": "아트센터 대극장 공연 기록을 흑석동 캠퍼스에 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "siheung-gym",
+      "name": "시흥시체육관",
+      "region": "경기",
+      "city": "시흥",
+      "locality": "경기도 시흥시",
+      "address": "경기도 시흥시 서해안로 1589",
+      "coordinates": [
+        37.4477126,
+        126.7848398
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/476283569",
+      "coordinateSource": "https://www.openstreetmap.org/way/476283569",
+      "archiveOnly": true,
+      "recordId": "20071221-siheung-youth",
+      "story": "2007.12.21 · 씨야 · 시흥 청소년을 위한 꿈·사랑 대축제"
+    },
+    {
+      "id": "jangchung-gym",
+      "name": "장충체육관",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 중구",
+      "address": "서울특별시 중구 동호로 241",
+      "coordinates": [
+        37.5581712,
+        127.0067959
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/261343879",
+      "coordinateSource": "https://www.openstreetmap.org/way/261343879",
+      "archiveOnly": true,
+      "recordId": "20071229-sbs-gayo",
+      "story": "2007.12.29 · 씨야 · 2007 SBS 가요대전 무대"
+    },
+    {
+      "id": "kbs-hall",
+      "name": "KBS홀",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 영등포구",
+      "address": "서울특별시 영등포구 여의공원로 13",
+      "coordinates": [
+        37.5252286,
+        126.9167263
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/node/13805210034",
+      "coordinateSource": "https://www.openstreetmap.org/node/13805210034",
+      "archiveOnly": true,
+      "recordId": "20071230-kbs-year-rehearsal",
+      "story": "여의도 본관의 KBS홀입니다. 신관 공개홀 및 별관과 구분합니다."
+    },
+    {
+      "id": "jeongok",
+      "name": "연천 전곡리 유적",
+      "region": "경기",
+      "city": "연천",
+      "locality": "경기도 연천군",
+      "address": "경기도 연천군 연천 전곡리 유적",
+      "coordinates": [
+        38.0134364,
+        127.0605901
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/470092538",
+      "coordinateSource": "https://www.openstreetmap.org/way/470092538",
+      "archiveOnly": true,
+      "recordId": "20070505-yeoncheon-opening",
+      "story": "2007.05.05 · 씨야 · 제15회 연천 전곡리 구석기 축제 개막 특별공연",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "hanbat-campus",
+      "name": "국립한밭대학교",
+      "region": "대전",
+      "city": "대전",
+      "locality": "대전광역시 유성구",
+      "address": "대전광역시 유성구 동서대로 125",
+      "coordinates": [
+        36.3502454,
+        127.3021047
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/74273291",
+      "coordinateSource": "https://www.openstreetmap.org/way/74273291",
+      "archiveOnly": true,
+      "recordId": "20070514-hanbat-80th",
+      "story": "교내 대운동장 축제 기록입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "chiak-gym",
+      "name": "치악체육관",
+      "region": "강원",
+      "city": "원주",
+      "locality": "강원특별자치도 원주시",
+      "address": "강원특별자치도 원주시 치악체육관",
+      "coordinates": [
+        37.3385507,
+        127.9407695
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/486759989",
+      "coordinateSource": "https://www.openstreetmap.org/way/486759989",
+      "archiveOnly": true,
+      "recordId": "20070601-miss-gangwon-wonju",
+      "story": "2007.06.01 · 씨야 · 2007 미스강원 선발대회 축하 공연"
+    },
+    {
+      "id": "daegu-stadium",
+      "name": "대구스타디움 (옛 대구월드컵경기장)",
+      "region": "대구",
+      "city": "대구",
+      "locality": "대구광역시 수성구",
+      "address": "대구광역시 수성구 대구스타디움",
+      "coordinates": [
+        35.8297759,
+        128.6901259
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/32500418",
+      "coordinateSource": "https://www.openstreetmap.org/way/32500418",
+      "archiveOnly": true,
+      "recordId": "20070714-peace-cup-daegu",
+      "story": "2007.07.14 · 씨야 · 피스컵 코리아 대구 경기 하프타임 공연"
+    },
+    {
+      "id": "seoul-stadium",
+      "name": "서울월드컵경기장",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 마포구",
+      "address": "서울특별시 마포구 월드컵로 240",
+      "coordinates": [
+        37.5682692,
+        126.897245
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/168102974",
+      "coordinateSource": "https://www.openstreetmap.org/way/168102974",
+      "archiveOnly": true,
+      "recordId": "20070901-tbs-happy-seoul",
+      "story": "2007.09.01 · 씨야 · 제7회 tbs 음악축제 「행복콘서트 서울」"
+    },
+    {
+      "id": "yangcheon-park",
+      "name": "양천공원",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 양천구",
+      "address": "서울특별시 양천구 양천공원",
+      "coordinates": [
+        37.517977,
+        126.8682617
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/465828996",
+      "coordinateSource": "https://www.openstreetmap.org/way/465828996",
+      "archiveOnly": true,
+      "recordId": "20070526-seeya-yangcheon",
+      "story": "2007.05.26 · 씨야 · 양천구민의 날 기념 열린음악회",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "hongcheon-stadium",
+      "name": "홍천종합운동장",
+      "region": "강원",
+      "city": "홍천",
+      "locality": "강원특별자치도 홍천군",
+      "address": "강원특별자치도 홍천군 태학여내길 27",
+      "coordinates": [
+        37.7093699,
+        127.9063028
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1021316375",
+      "coordinateSource": "https://www.openstreetmap.org/way/1021316375",
+      "archiveOnly": true,
+      "recordId": "20070828-seeya-hongcheon-military",
+      "story": "2007.08.28 · 씨야 · 국군방송 위문열차 · 홍천 11사단",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "everland",
+      "name": "에버랜드",
+      "region": "경기",
+      "city": "용인",
+      "locality": "경기도 용인시",
+      "address": "경기도 용인시 처인구 포곡읍 에버랜드로 199",
+      "coordinates": [
+        37.2920086,
+        127.2035439
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1583862065",
+      "coordinateSource": "https://www.openstreetmap.org/way/1583862065",
+      "archiveOnly": true,
+      "recordId": "20071118-seeya-everland-radio",
+      "story": "그랜드 스테이지가 있던 테마파크입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "interburgo-daegu",
+      "name": "호텔인터불고 대구",
+      "region": "대구",
+      "city": "대구",
+      "locality": "대구광역시 수성구",
+      "address": "대구광역시 수성구 호텔인터불고 대구",
+      "coordinates": [
+        35.8738926,
+        128.6604947
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/311704010",
+      "coordinateSource": "https://www.openstreetmap.org/way/311704010",
+      "archiveOnly": true,
+      "recordId": "20060715-seeya-sg-daegu",
+      "story": "2006.07.15 · 씨야 · SG워너비 전국투어 대구 게스트"
+    },
+    {
+      "id": "nsu-gym",
+      "name": "남서울대학교 성암문화체육관",
+      "region": "충남",
+      "city": "천안",
+      "locality": "충청남도 천안시",
+      "address": "충청남도 천안시 남서울대학교 성암문화체육관",
+      "coordinates": [
+        36.9097939,
+        127.146977
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/185632259",
+      "coordinateSource": "https://www.openstreetmap.org/way/185632259",
+      "archiveOnly": true,
+      "recordId": "20060722-seeya-sg-cheonan",
+      "story": "2006.07.22 · 씨야 · SG워너비 전국투어 천안 게스트"
+    },
+    {
+      "id": "halla-gym",
+      "name": "한라체육관",
+      "region": "제주",
+      "city": "제주",
+      "locality": "제주특별자치도 제주시",
+      "address": "제주특별자치도 제주시 한라체육관",
+      "coordinates": [
+        33.4974447,
+        126.5154494
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/372348533",
+      "coordinateSource": "https://www.openstreetmap.org/way/372348533",
+      "archiveOnly": true,
+      "recordId": "20060729-seeya-sg-jeju",
+      "story": "2006.07.29 · 씨야 · SG워너비 전국투어 제주 게스트"
+    },
+    {
+      "id": "yeoju-campus",
+      "name": "여주대학교",
+      "region": "경기",
+      "city": "여주",
+      "locality": "경기도 여주시",
+      "address": "경기도 여주시 여주대학교",
+      "coordinates": [
+        37.2704019,
+        127.633732
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/285948893",
+      "coordinateSource": "https://www.openstreetmap.org/way/285948893",
+      "archiveOnly": true,
+      "recordId": "20060921-seeya-yeoju",
+      "story": "여주대학 시절의 축제 기록입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "seonunsa",
+      "name": "선운사",
+      "region": "전북",
+      "city": "고창",
+      "locality": "전북특별자치도 고창군",
+      "address": "전북특별자치도 고창군 선운사",
+      "coordinates": [
+        35.4970262,
+        126.5782163
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/389621118",
+      "coordinateSource": "https://www.openstreetmap.org/way/389621118",
+      "archiveOnly": true,
+      "recordId": "20060930-seeya-seonunsa",
+      "story": "2006.09.30 · 씨야 · 고창 선운사 제3회 산사음악회",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "bexco-first",
+      "name": "벡스코 제1전시장",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산광역시 해운대구",
+      "address": "부산광역시 해운대구 APEC로 55 제1전시장",
+      "coordinates": [
+        35.1689534,
+        129.1360914
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/396366119",
+      "coordinateSource": "https://www.openstreetmap.org/way/396366119",
+      "archiveOnly": true,
+      "recordId": "20061014-seeya-bexco-cj",
+      "story": "제2전시장이 문을 열기 전의 공연입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "sori-outdoor",
+      "name": "한국소리문화의전당 야외공연장",
+      "region": "전북",
+      "city": "전주",
+      "locality": "전북특별자치도 전주시",
+      "address": "전북특별자치도 전주시 한국소리문화의전당 야외공연장",
+      "coordinates": [
+        35.8559787,
+        127.1395941
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/56632806",
+      "coordinateSource": "https://www.openstreetmap.org/way/56632806",
+      "archiveOnly": true,
+      "recordId": "20060603-seeya-sg-jeonju",
+      "story": "2006.06.03 · 씨야 · SG워너비 전국투어 전주 게스트"
+    },
+    {
+      "id": "kyungmin-campus",
+      "name": "경민대학교",
+      "region": "경기",
+      "city": "의정부",
+      "locality": "경기도 의정부시",
+      "address": "경기도 의정부시 서부로 545",
+      "coordinates": [
+        37.745385,
+        127.022735
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/701522557",
+      "coordinateSource": "https://www.openstreetmap.org/way/701522557",
+      "archiveOnly": true,
+      "recordId": "20060630-seeya-sg-uijeongbu",
+      "story": "실내체육관 공연이 열린 캠퍼스입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "jinnam-gym",
+      "name": "진남실내체육관",
+      "region": "전남",
+      "city": "여수",
+      "locality": "전라남도 여수시",
+      "address": "전라남도 여수시 진남실내체육관",
+      "coordinates": [
+        34.7626907,
+        127.7257389
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/496727063",
+      "coordinateSource": "https://www.openstreetmap.org/way/496727063",
+      "archiveOnly": true,
+      "recordId": "20060624-seeya-sg-yeosu",
+      "story": "2006.06.24 · 남규리 · SG워너비 전국투어 여수 공연 현장"
+    },
+    {
+      "id": "gangneung-campus",
+      "name": "강원대학교 강릉캠퍼스 (옛 강릉대학교)",
+      "region": "강원",
+      "city": "강릉",
+      "locality": "강원특별자치도 강릉시",
+      "address": "강원특별자치도 강릉시 죽헌길 7",
+      "coordinates": [
+        37.7687729,
+        128.8696436
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/317671498",
+      "coordinateSource": "https://www.openstreetmap.org/way/317671498",
+      "archiveOnly": true,
+      "recordId": "20060522-seeya-gangneung-univ",
+      "story": "강릉대학교 시절의 축제 기록을 죽헌길 캠퍼스에 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "changwon-moonsung",
+      "name": "창원문성대학교 (옛 창원전문대학)",
+      "region": "경남",
+      "city": "창원",
+      "locality": "경상남도 창원시",
+      "address": "경상남도 창원시 창원문성대학교",
+      "coordinates": [
+        35.2345187,
+        128.6609813
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.knnews.co.kr/news/articleView.php?idxno=944997",
+      "coordinateSource": "https://www.openstreetmap.org/way/570464707",
+      "archiveOnly": true,
+      "recordId": "20060525-seeya-changwon-college-photos",
+      "story": "아람대동제 사진 자료에 남은 학교입니다. 게시일과 공연일이 다를 수 있습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "building-63",
+      "name": "63빌딩",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 영등포구",
+      "address": "서울특별시 영등포구 63로 50",
+      "coordinates": [
+        37.5198486,
+        126.9402516
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/64989671",
+      "coordinateSource": "https://www.openstreetmap.org/way/64989671",
+      "archiveOnly": true,
+      "recordId": "20101203-seeya-announcer-awards",
+      "story": "주니퍼룸이 있던 여의도 63빌딩입니다."
+    },
+    {
+      "id": "goseokjeong",
+      "name": "고석정",
+      "region": "강원",
+      "city": "철원",
+      "locality": "강원특별자치도 철원군",
+      "address": "강원특별자치도 철원군 동송읍 태봉로 1825 일대",
+      "coordinates": [
+        38.1854214,
+        127.2874038
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.cwg.go.kr/tour/contents.do?key=1817",
+      "coordinateSource": "https://findby.co.kr/details/24023-517803230034-st-652bbe328c641f9e38b1c03d",
+      "archiveOnly": true,
+      "recordId": "20080726-seeya-hantan",
+      "story": "한탄강 레포츠축제의 광장 무대를 고석정 일대에 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "khu-peace-amphi",
+      "name": "경희대학교 국제캠퍼스 평화노천극장",
+      "region": "경기",
+      "city": "용인",
+      "locality": "경기도 용인시",
+      "address": "경기도 용인시 기흥구 덕영대로 1732 평화노천극장",
+      "coordinates": [
+        37.2380705,
+        127.0831797
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/474531805",
+      "coordinateSource": "https://www.openstreetmap.org/way/474531805",
+      "archiveOnly": true,
+      "recordId": "20081017-seeya-kyunghee-peace",
+      "story": "국제캠퍼스의 야외 공연장입니다. 선승관과 구분합니다."
+    },
+    {
+      "id": "seoul-forest-park",
+      "name": "서울숲",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 성동구",
+      "address": "서울특별시 성동구 서울숲",
+      "coordinates": [
+        37.5446296,
+        127.0373769
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/17338887",
+      "coordinateSource": "https://www.openstreetmap.org/relation/17338887",
+      "archiveOnly": true,
+      "recordId": "20081101-seeya-forest-e-concert",
+      "story": "2008.11.01 · 씨야 · 서울숲 행복한 E콘서트",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "khu-global",
+      "name": "경희대학교 국제캠퍼스",
+      "region": "경기",
+      "city": "용인",
+      "locality": "경기도 용인시",
+      "address": "경기도 용인시 기흥구 덕영대로 1732",
+      "coordinates": [
+        37.2432204,
+        127.0817919
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/relation/11246784",
+      "coordinateSource": "https://www.openstreetmap.org/relation/11246784",
+      "archiveOnly": true,
+      "recordId": "20101105-seeya-uleague",
+      "story": "대학축구 결승 축하 무대가 열린 대운동장은 캠퍼스 단위로 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "dmc-dms",
+      "name": "디지털매직스페이스 (DMS)",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 마포구",
+      "address": "서울특별시 마포구 디지털매직스페이스 (DMS)",
+      "coordinates": [
+        37.5807537,
+        126.8894282
+      ],
+      "category": "방송시설",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/691116431",
+      "coordinateSource": "https://www.openstreetmap.org/way/691116431",
+      "archiveOnly": true,
+      "recordId": "20080325-gyuri-x-boyfriend",
+      "story": "상암동 방송 제작 시설입니다.",
+      "note": "방송 시설은 공개 녹화 등 사전에 안내된 일정에만 출입할 수 있습니다."
+    },
+    {
+      "id": "gapyeong-stadium",
+      "name": "가평종합운동장",
+      "region": "경기",
+      "city": "가평",
+      "locality": "경기도 가평군",
+      "address": "경기도 가평군 가평종합운동장",
+      "coordinates": [
+        37.8256083,
+        127.5078238
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1290867282",
+      "coordinateSource": "https://www.openstreetmap.org/way/1290867282",
+      "archiveOnly": true,
+      "recordId": "20081008-seeya-gapyeong-eve",
+      "story": "군민의 날 전야제가 열린 보조경기장은 운동장 일대로 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "yonsei-centennial",
+      "name": "연세대학교 백주년기념관",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 서대문구",
+      "address": "서울특별시 서대문구 연세로 50 백주년기념관",
+      "coordinates": [
+        37.5620561,
+        126.9380706
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/324328422",
+      "coordinateSource": "https://www.openstreetmap.org/way/324328422",
+      "archiveOnly": true,
+      "recordId": "20091204-seeya-eunpyeong-hope",
+      "story": "은평천사원과 함께한 희망 콘서트가 열린 신촌캠퍼스 공연장입니다."
+    },
+    {
+      "id": "cgv-wangsimni",
+      "name": "CGV 왕십리",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 성동구",
+      "address": "서울특별시 성동구 CGV 왕십리",
+      "coordinates": [
+        37.5621183,
+        127.0383027
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/1258207418",
+      "coordinateSource": "https://www.openstreetmap.org/way/1258207418",
+      "archiveOnly": true,
+      "recordId": "20100406-gyuri-chinjung-eomma-premiere",
+      "story": "영화 시사회가 열린 왕십리역 비트플렉스 건물입니다."
+    },
+    {
+      "id": "daecheon-mud",
+      "name": "대천해수욕장 머드광장",
+      "region": "충남",
+      "city": "보령",
+      "locality": "충청남도 보령시",
+      "address": "충청남도 보령시 신흑동 2279 머드광장 일대",
+      "coordinates": [
+        36.3171775,
+        126.5135237
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://megojigo.com/bbs/board.php?bo_table=evcharging&wr_id=484",
+      "coordinateSource": "https://megojigo.com/bbs/board.php?bo_table=evcharging&wr_id=484",
+      "archiveOnly": true,
+      "recordId": "20100720-seeya-boryeong-mud",
+      "story": "보령머드축제 무대가 설치된 머드광장 일대입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "gyeryong-arts",
+      "name": "계룡문화예술의전당",
+      "region": "충남",
+      "city": "계룡",
+      "locality": "충청남도 계룡시",
+      "address": "충청남도 계룡시 엄사면 문화1로 13",
+      "coordinates": [
+        36.2729241,
+        127.2341481
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.gyeryong.go.kr/ac/html/sub03/0301.html",
+      "coordinateSource": "https://findby.co.kr/details/32829-442503352389-st-652b03be8c641f9e38815ddd",
+      "archiveOnly": true,
+      "recordId": "v491-navy2025",
+      "story": "2025.12.09 · 이보람 — 해군 송년음악회"
+    },
+    {
+      "id": "sureul",
+      "name": "연천수레울아트홀",
+      "region": "경기",
+      "city": "연천",
+      "locality": "경기도 연천군",
+      "address": "경기도 연천군 연천읍 문화로 150",
+      "coordinates": [
+        38.1083036,
+        127.0793039
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.data.go.kr/data/15113456/fileData.do",
+      "coordinateSource": "https://www.data.go.kr/data/15113456/fileData.do",
+      "archiveOnly": true,
+      "recordId": "v491-bom",
+      "story": "대공연장 공연 기록입니다."
+    },
+    {
+      "id": "seowon-valley",
+      "name": "서원밸리CC",
+      "region": "경기",
+      "city": "파주",
+      "locality": "경기도 파주시",
+      "address": "경기도 파주시 광탄면 서원길 333",
+      "coordinates": [
+        37.8157491,
+        126.8952472
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://greenconcert.co.kr/",
+      "coordinateSource": "https://findby.co.kr/details/10830-414804418432-st-652c1088f27008be2c62d32a",
+      "archiveOnly": true,
+      "recordId": "v491-green",
+      "story": "자선 그린콘서트가 열린 골프장입니다. 공연일 외 방문 규정을 확인해 주세요.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "uiseong-hall",
+      "name": "의성문화회관",
+      "region": "경북",
+      "city": "의성",
+      "locality": "경상북도 의성군",
+      "address": "경상북도 의성군 의성읍 충효로 88",
+      "coordinates": [
+        36.3550654,
+        128.702825
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.usc.go.kr/facility/page.do?mnu_uid=1939",
+      "coordinateSource": "https://findby.co.kr/details/37331-477303307052-st-652c0e3df27008be2c5ba01d",
+      "archiveOnly": true,
+      "recordId": "v491-uiseong",
+      "story": "의성종합운동장과 주소를 공유하는 문화체육시설입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "cj-enm",
+      "name": "CJ ENM 센터",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 마포구",
+      "address": "서울특별시 마포구 상암산로 66",
+      "coordinates": [
+        37.578396,
+        126.8915221
+      ],
+      "category": "방송시설",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/03926-114403113009-st-652bec764e0223ae18fda1af",
+      "coordinateSource": "https://findby.co.kr/details/03926-114403113009-st-652bec764e0223ae18fda1af",
+      "archiveOnly": true,
+      "recordId": "20110127-mnet-mcountdown-goodbye",
+      "story": "방송 당시 CJ E&M센터로 표기된 상암동 방송사 건물입니다.",
+      "note": "방송 시설은 공개 녹화 등 사전에 안내된 일정에만 출입할 수 있습니다."
+    },
+    {
+      "id": "uijeongbu-gym",
+      "name": "의정부실내체육관",
+      "region": "경기",
+      "city": "의정부",
+      "locality": "경기도 의정부시",
+      "address": "경기도 의정부시 체육로 90",
+      "coordinates": [
+        37.7600089,
+        127.0280049
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://kbstarsvc.co.kr/game/homeground_stadium.asp",
+      "coordinateSource": "https://www.openstreetmap.org/way/634693692",
+      "archiveOnly": true,
+      "recordId": "v482-event-015",
+      "story": "2009.12.21 · 씨야 · 2009 푸른세대를 위한 열린음악회"
+    },
+    {
+      "id": "changwon-stadium",
+      "name": "창원종합운동장",
+      "region": "경남",
+      "city": "창원",
+      "locality": "경상남도 창원시",
+      "address": "경상남도 창원시 성산구 원이대로 450 일대",
+      "coordinates": [
+        35.2339886,
+        128.6647016
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/51411-481232327001-st-652c0bc0f27008be2c542e73",
+      "coordinateSource": "https://findby.co.kr/details/51411-481232327001-st-652c0bc0f27008be2c542e73",
+      "archiveOnly": true,
+      "recordId": "v482-event-007",
+      "story": "만남의 광장 개막 무대는 종합운동장 일대로 안내합니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "whitehall",
+      "name": "흰물결아트센터",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 서초구",
+      "address": "서울특별시 서초구 반포대로 150 지하 1층",
+      "coordinates": [
+        37.493429,
+        127.0072886
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/06595-116502121003-st-652befe74e0223ae180471db",
+      "coordinateSource": "https://findby.co.kr/details/06595-116502121003-st-652befe74e0223ae180471db",
+      "archiveOnly": true,
+      "recordId": "20261122-boram-worldmom-seocho",
+      "story": "지하 1층 화이트홀 공연 기록입니다."
+    },
+    {
+      "id": "gwangju-city-hall",
+      "name": "광주시청 야외음악당",
+      "region": "광주",
+      "city": "광주",
+      "locality": "광주광역시 서구",
+      "address": "광주광역시 서구 내방로 111 일대",
+      "coordinates": [
+        35.160032,
+        126.8513378
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/61945-122403160004-st-6a4c2a6967acb17848db49d7",
+      "coordinateSource": "https://findby.co.kr/details/61945-122403160004-st-6a4c2a6967acb17848db49d7",
+      "archiveOnly": true,
+      "recordId": "20261101-boram-kia-music-festa",
+      "story": "2026 기아 PLUS 뮤직 페스타 공연을 내방로 청사 일대에 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "dongeui",
+      "name": "동의대학교 가야캠퍼스",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산광역시 부산진구",
+      "address": "부산광역시 부산진구 엄광로 176",
+      "coordinates": [
+        35.1418303,
+        129.034615
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/47340-262303006020-st-652b46fa8c641f9e389ef512",
+      "coordinateSource": "https://findby.co.kr/details/47340-262303006020-st-652b46fa8c641f9e389ef512",
+      "archiveOnly": true,
+      "recordId": "20060406-dongeui-spring",
+      "story": "벚꽃축제가 열린 엄광로 캠퍼스입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "samsung-medical",
+      "name": "삼성서울병원",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 강남구",
+      "address": "서울특별시 강남구 일원로 81",
+      "coordinates": [
+        37.4882976,
+        127.0851507
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/06351-116803122009-st-652b05ed8c641f9e3885d2f3",
+      "coordinateSource": "https://findby.co.kr/details/06351-116803122009-st-652b05ed8c641f9e3885d2f3",
+      "archiveOnly": true,
+      "recordId": "20061222-mbc-noon-love",
+      "story": "대강당에서 환자와 가족을 위해 열린 라디오 생방송입니다. 병원 내 출입 규정을 지켜 주세요.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "yongin-gym",
+      "name": "용인실내체육관",
+      "region": "경기",
+      "city": "용인",
+      "locality": "경기도 용인시",
+      "address": "경기도 용인시 처인구 경안천로 76 일대",
+      "coordinates": [
+        37.2385807,
+        127.2125152
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://ko.findby.co.kr/details/17152-414613203005-st-6af3b46e37858365f62a19de",
+      "coordinateSource": "https://ko.findby.co.kr/details/17152-414613203005-st-6af3b46e37858365f62a19de",
+      "archiveOnly": true,
+      "recordId": "20070219-wkbl-all-star",
+      "story": "여자프로농구 올스타전이 열린 마평동 체육시설 일대입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "letsrun-busan",
+      "name": "렛츠런파크 부산경남",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산광역시 강서구",
+      "address": "부산광역시 강서구 가락대로 929",
+      "coordinates": [
+        35.154726,
+        128.8819917
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://ko.findby.co.kr/details/46745-264402136001-st-652b05208c641f9e3884a6d3",
+      "coordinateSource": "https://ko.findby.co.kr/details/46745-264402136001-st-652b05208c641f9e3884a6d3",
+      "archiveOnly": true,
+      "recordId": "20071028-kra-autumn",
+      "story": "부산경남경마공원 승리의 광장 일대에서 열린 슈퍼콘서트입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "cmb-expo",
+      "name": "엑스포과학공원 · 옛 CMB엑스포아트홀 일대",
+      "region": "대전",
+      "city": "대전",
+      "locality": "대전광역시 유성구",
+      "address": "대전광역시 유성구 도룡동 옛 엑스포과학공원 일대",
+      "coordinates": [
+        36.3760416,
+        127.388008
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://mticket.interpark.com/Place/Detail?placeCode=02454",
+      "coordinateSource": "https://www.openstreetmap.org/way/32660867",
+      "archiveOnly": true,
+      "recordId": "20080906-seeya-cmb-chinchin",
+      "story": "2008년 친친 청소년가요제 당시 공연장이 있던 공원 일대입니다. 현재 공연장 위치를 뜻하지 않습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "suji-respia",
+      "name": "수지레스피아",
+      "region": "경기",
+      "city": "용인",
+      "locality": "경기도 용인시",
+      "address": "경기도 용인시 수지구 포은대로 499 일대",
+      "coordinates": [
+        37.3256705,
+        127.1047051
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.yongin.go.kr/home/water/pjIf/pjIfSwBs/pjIfSwBs08/pjIfSwBs08Tab6.jsp",
+      "coordinateSource": "https://findby.co.kr/details/16870-414652012014-st-652c0fc0f27008be2c604bf7",
+      "archiveOnly": true,
+      "recordId": "20090625-women-mcount-yongin",
+      "story": "과거 방송에서 죽전 레스피아공원으로 소개한 죽전동 체육공원입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "oak-valley",
+      "name": "오크밸리 리조트",
+      "region": "강원",
+      "city": "원주",
+      "locality": "강원특별자치도 원주시",
+      "address": "강원특별자치도 원주시 지정면 오크밸리1길 66",
+      "coordinates": [
+        37.4343237,
+        127.8175128
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://findby.co.kr/details/26357-511304457705-st-652b7e218c641f9e38a93659",
+      "coordinateSource": "https://findby.co.kr/details/26357-511304457705-st-652b7e218c641f9e38a93659",
+      "archiveOnly": true,
+      "recordId": "v482-event-006",
+      "story": "여름 축제가 열린 리조트 일대입니다. 세부 무대 위치는 확인되지 않았습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "goesan-expo",
+      "name": "괴산유기농엑스포광장",
+      "region": "충북",
+      "city": "괴산",
+      "locality": "충청북도 괴산군",
+      "address": "충청북도 괴산군 괴산읍 임꺽정로 113 일대",
+      "coordinates": [
+        36.814678,
+        127.7834948
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.goesan.go.kr/www/selectBbsNttView.do?bbsNo=213&integrDeptCode=&key=136&nttNo=130134&pageIndex=63&pageUnit=9&searchCnd=all&searchCtgry=&searchKrwd=",
+      "coordinateSource": "https://ko.findby.co.kr/details/28027-437603246025-st-652b03e98c641f9e3881e829",
+      "archiveOnly": true,
+      "recordId": "discovered-b7c3357c102b35e9",
+      "story": "빨간맛 페스티벌이 열린 행사장 일대입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "owl-apgujeong",
+      "name": "부엉이산장 청류 압구정로데오점",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 강남구",
+      "address": "서울특별시 강남구 압구정로50길 25 2층",
+      "coordinates": [
+        37.5266245,
+        127.0379325
+      ],
+      "category": "식당",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.daangn.com/kr/local-profile/%EB%B6%80%EC%97%89%EC%9D%B4%EC%82%B0%EC%9E%A5-%EC%B2%AD%EB%A5%98-%EC%95%95%EA%B5%AC%EC%A0%95%EB%A1%9C%EB%8D%B0%EC%98%A4%EC%A0%90-up6brvb8wga7/",
+      "coordinateSource": "https://findby.co.kr/details/06018-116804166527-st-652b04e38c641f9e388443a4",
+      "archiveOnly": true,
+      "recordId": "20261220-gyuri-havy-christmas",
+      "story": "드라이브앤라이브 촬영 당시 지점입니다."
+    },
+    {
+      "id": "haeundae-beach",
+      "name": "해운대해수욕장",
+      "region": "부산",
+      "city": "부산",
+      "locality": "부산광역시 해운대구",
+      "address": "부산광역시 해운대구 해운대해수욕장",
+      "coordinates": [
+        35.1576473,
+        129.1621473
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.openstreetmap.org/way/107531972",
+      "coordinateSource": "https://www.openstreetmap.org/way/107531972",
+      "archiveOnly": true,
+      "recordId": "20060801-haeundae-kbs-happyfm",
+      "story": "부산바다축제 개막 특설무대가 설치된 해변입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "hongju-fortress",
+      "name": "홍주읍성 (홍주성)",
+      "region": "충남",
+      "city": "홍성",
+      "locality": "충청남도 홍성군",
+      "address": "충청남도 홍성군 홍주읍성 (홍주성)",
+      "coordinates": [
+        36.6001783,
+        126.6608888
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=1298",
+      "coordinateSource": "https://www.openstreetmap.org/way/1371067023",
+      "archiveOnly": true,
+      "recordId": "20080926-seeya-naepo",
+      "story": "내포사랑 큰축제가 열린 성 안의 홍주성역사관을 기준으로 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "ritz-seoul",
+      "name": "옛 리츠칼튼 서울",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 강남구",
+      "address": "서울특별시 강남구 봉은사로 120 일대",
+      "coordinates": [
+        37.5048172,
+        127.0275538
+      ],
+      "category": "문화공간",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://news.seoul.go.kr/citybuild/archives/537336",
+      "coordinateSource": "https://findby.co.kr/details/06124-116803122004-st-652b05ba8c641f9e38859173",
+      "archiveOnly": true,
+      "recordId": "20101202-gyuri-sweet-touch",
+      "story": "에덴 클럽 쇼케이스가 열린 호텔 부지입니다. 르메르디앙으로 이름을 바꾼 뒤 폐업했습니다.",
+      "historical": true,
+      "operatingStatus": "closed"
+    },
+    {
+      "id": "wicheon-park",
+      "name": "안계면 위천생태하천",
+      "region": "경북",
+      "city": "의성",
+      "locality": "경상북도 의성군",
+      "address": "경상북도 의성군 안계면 용기리 620-5 일대",
+      "coordinates": [
+        36.36933577,
+        128.4330374
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=public_cltur_fstvl&wr_id=687",
+      "coordinateSource": "https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=public_cltur_fstvl&wr_id=687",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row54",
+      "story": "위천을 따라 조성한 축제장 일대입니다. 워터 페스티벌의 무대 좌표는 별도로 남아 있지 않습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "taebaek-plaza",
+      "name": "태백문화광장 · 황지연못 일대",
+      "region": "강원",
+      "city": "태백",
+      "locality": "강원특별자치도 태백시",
+      "address": "강원특별자치도 태백시 황지연못길 9 일대",
+      "coordinates": [
+        37.1727113,
+        128.9910237
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.onnuripick.com/index?action=view&d=place&eshare_item_id=DE16P4431473",
+      "coordinateSource": "https://findby.co.kr/details/26008-511904466247-st-652bee2d4e0223ae1800f0ee",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row49",
+      "story": "발원지 축제 메인무대가 있던 광장을 황지연못 기준으로 안내합니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "hongje-falls",
+      "name": "홍제폭포 일대",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 서대문구",
+      "address": "서울특별시 서대문구 연희로 262-30 일대",
+      "coordinates": [
+        37.5814355,
+        126.9372138
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://mediahub.seoul.go.kr/archives/2018231",
+      "coordinateSource": "https://ko.findby.co.kr/details/03653-114103112019-st-652beeda4e0223ae180258e4",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row7",
+      "story": "수변 호국 음악회는 홍제폭포 주차장에서 열렸습니다. 핀은 폭포 옆 카페를 기준으로 한 대표 위치입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "lush-seongsu",
+      "name": "러쉬 성수점",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 성동구",
+      "address": "서울특별시 성동구 연무장길 58-1 1층",
+      "coordinates": [
+        37.5422238,
+        127.0557505
+      ],
+      "category": "쇼핑",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://www.lush.co.kr/m/board/article/1001804",
+      "coordinateSource": "https://findby.co.kr/details/04781-112004109413-st-652bf0cc4e0223ae18063cc9",
+      "archiveOnly": true,
+      "recordId": "20261127-boram-six-lush-preview",
+      "story": "SIX with LUSH 미니 콘서트가 열린 매장입니다."
+    },
+    {
+      "id": "gimpo-ara",
+      "name": "김포 아라마리나 · 아라뱃길 광장",
+      "region": "경기",
+      "city": "김포",
+      "locality": "경기도 김포시",
+      "address": "경기도 김포시 고촌읍 아라육로270번길 74 일대",
+      "coordinates": [
+        37.5976553,
+        126.78697
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://m1.gimpo.go.kr/culture/selectTourCntntsWebView.do?ctgry=9&key=6838&pageIndex=1&pageUnit=8&searchCnd=all&sortTy=RECOMEND&tourNo=385",
+      "coordinateSource": "https://findby.co.kr/details/10135-415704427677-st-652b633d8c641f9e38a4a86a",
+      "archiveOnly": true,
+      "recordId": "v475-sheet2-row24",
+      "story": "김포 아라마린 페스티벌 기록입니다. 광장 일대의 대표 위치이며 임시 무대의 정확한 지점은 아닙니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "mokpo-sunset",
+      "name": "북항노을공원",
+      "region": "전남",
+      "city": "목포",
+      "locality": "전라남도 목포시",
+      "address": "전라남도 목포시 산정동 1110-8",
+      "coordinates": [
+        34.8097431872,
+        126.3667558348
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://tourjp.mokpo.go.kr/tour/attraction/area?idx=7474&mode=view",
+      "coordinateSource": "https://tourjp.mokpo.go.kr/tour/attraction/area?idx=7474&mode=view",
+      "archiveOnly": true,
+      "recordId": "20230507-boram-mokpo-sunset",
+      "story": "노을음악회가 열린 공원 야외무대입니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "forrest-live",
+      "name": "숲세권 라이브 카인드스퀘어점",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 종로구",
+      "address": "서울특별시 종로구 사직로 8 카인드스퀘어 지하 1층",
+      "coordinates": [
+        37.57212,
+        126.961099
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://forrestlive.com/",
+      "coordinateSource": "https://indistreet.com/venues/forrestlive",
+      "archiveOnly": true,
+      "recordId": "20261223-yeonji-for-rest-osmanthus",
+      "story": "김연지 팬미팅 「은목서」가 열린 독립문 인근의 라이브 공연장입니다."
+    },
+    {
+      "id": "jeongdong-fountain",
+      "name": "정동길 분수대 광장 일대",
+      "region": "서울",
+      "city": "서울",
+      "locality": "서울특별시 중구",
+      "address": "서울특별시 중구 정동길 정동제일교회 앞 일대",
+      "coordinates": [
+        37.5653754,
+        126.9726974
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://archive.much.go.kr/data/03/folderView.do?idnbr=2019012983&jobdirSeq=1231",
+      "coordinateSource": "https://www.openstreetmap.org/way/766091923",
+      "archiveOnly": true,
+      "recordId": "20071018-seeya-jeongdong",
+      "story": "정동문화축제 점심 공연 장소입니다. 분수대가 있는 로터리는 정동제일교회 앞 도로에 있어 교회를 기준으로 안내합니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
+    },
+    {
+      "id": "mokpo-yesul",
+      "name": "목포 예술웨딩컨벤션",
+      "region": "전남",
+      "city": "목포",
+      "locality": "전라남도 목포시",
+      "address": "전라남도 목포시 남농로 9",
+      "coordinates": [
+        34.79560100565353,
+        126.4095666972654
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "building",
+      "country": "KR",
+      "addressSource": "https://cn.mokpo.go.kr/biz/service/wedding?idx=6237&mode=view",
+      "coordinateSource": "https://cn.mokpo.go.kr/biz/service/wedding?idx=6237&mode=view",
+      "archiveOnly": true,
+      "recordId": "20270114-boram-sebayeo-mokpo",
+      "story": "이보람 목포 공연 공지에 적힌 6층 연회장입니다."
+    },
+    {
+      "id": "hwacheon-lights",
+      "name": "화천 선등거리",
+      "region": "강원",
+      "city": "화천",
+      "locality": "강원특별자치도 화천군",
+      "address": "강원특별자치도 화천군 화천읍 중앙로 일대",
+      "coordinates": [
+        38.104296,
+        127.7078282
+      ],
+      "category": "공연장",
+      "relations": [
+        "활동 기록"
+      ],
+      "locationPrecision": "area",
+      "country": "KR",
+      "addressSource": "https://www.chamnews.net/news/articleView.html?idxno=244808",
+      "coordinateSource": "https://ko.findby.co.kr/details/24126-517904493112-st-652bf2164e0223ae1809665c",
+      "archiveOnly": true,
+      "recordId": "20261226-seeya-hwacheon-lighting",
+      "story": "산천어축제 선등거리 점등식이 열리는 화천읍 중앙로 일대입니다. 지도에는 선등거리 주차타워 부근을 기준으로 표시했습니다.",
+      "note": "시설 또는 행사 구역의 대표 위치입니다. 세부 무대와 출입구는 행사별 안내를 확인해 주세요."
     }
   ],
   "researchQueue": [
@@ -7105,7 +9774,7 @@
     ]
   },
   "archiveAudit": {
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-27",
     "rows": [
       {
         "placeId": "khu-grand-peace-palace",
@@ -7959,6 +10628,571 @@
       {
         "placeId": "dangok-sinsa",
         "recordId": "20200918-yeonji-food-stories",
+        "status": "existing"
+      },
+      {
+        "placeId": "children-park",
+        "recordId": "20261003-boram-artforrest-six",
+        "status": "existing"
+      },
+      {
+        "placeId": "bitmaru",
+        "recordId": "20260929-gyuri-ena-kpopup-24",
+        "status": "existing"
+      },
+      {
+        "placeId": "duryu-amphi",
+        "recordId": "20260919-daegu-national-song-festival",
+        "status": "existing"
+      },
+      {
+        "placeId": "april19",
+        "recordId": "v475-sheet2-row74",
+        "status": "existing"
+      },
+      {
+        "placeId": "songdo-moonlight",
+        "recordId": "v475-sheet2-row42",
+        "status": "existing"
+      },
+      {
+        "placeId": "riverside-hotel",
+        "recordId": "v475-sheet2-row35",
+        "status": "existing"
+      },
+      {
+        "placeId": "konkuk-millennium",
+        "recordId": "v491-damda",
+        "status": "existing"
+      },
+      {
+        "placeId": "gwanghwamun-square",
+        "recordId": "v491-culture-boram2023",
+        "status": "existing"
+      },
+      {
+        "placeId": "charlotte-theater",
+        "recordId": "v491-marie2021",
+        "status": "existing"
+      },
+      {
+        "placeId": "yongsan-ipark",
+        "recordId": "20180525-gyuri-dejavu-screening",
+        "status": "existing"
+      },
+      {
+        "placeId": "lotte-konkuk",
+        "recordId": "v490-dejavu-press",
+        "status": "existing"
+      },
+      {
+        "placeId": "busan-cinema-center",
+        "recordId": "v490-biff2013",
+        "status": "existing"
+      },
+      {
+        "placeId": "nuritkum",
+        "recordId": "v487-history-012",
+        "status": "existing"
+      },
+      {
+        "placeId": "incheon-t1",
+        "recordId": "v482-event-012",
+        "status": "existing"
+      },
+      {
+        "placeId": "fradia",
+        "recordId": "v482-event-013",
+        "status": "existing"
+      },
+      {
+        "placeId": "hwangseong-park",
+        "recordId": "20080419-seeya-gyeongbuk",
+        "status": "existing"
+      },
+      {
+        "placeId": "kbs-arena",
+        "recordId": "20080221-seeya-bobpers",
+        "status": "existing"
+      },
+      {
+        "placeId": "kbs-annex",
+        "recordId": "v485-news-a1e8b4dec3ed",
+        "status": "existing"
+      },
+      {
+        "placeId": "daegu-concert-house",
+        "recordId": "20071208-first-concert-daegu",
+        "status": "existing"
+      },
+      {
+        "placeId": "yes24-live",
+        "recordId": "20071123-first-concert-seoul",
+        "status": "existing"
+      },
+      {
+        "placeId": "dongsung-school",
+        "recordId": "v481-archive-028",
+        "status": "existing"
+      },
+      {
+        "placeId": "cheonan-stadium",
+        "recordId": "v480-stage-032",
+        "status": "existing"
+      },
+      {
+        "placeId": "seogot-park",
+        "recordId": "20070916-seeya-radio-mr",
+        "status": "existing"
+      },
+      {
+        "placeId": "caesars-colosseum",
+        "recordId": "20070811-cj-korea-big4-lasvegas",
+        "status": "existing"
+      },
+      {
+        "placeId": "kintex-first",
+        "recordId": "20061201-seoul-music-awards-rookie",
+        "status": "existing"
+      },
+      {
+        "placeId": "nhk-hall",
+        "recordId": "v485-news-859c35986984",
+        "status": "existing"
+      },
+      {
+        "placeId": "iksan-campus",
+        "recordId": "v482-event-008",
+        "status": "existing"
+      },
+      {
+        "placeId": "gonjiam-ceramics",
+        "recordId": "20261015-boram-vocational-rehab",
+        "status": "existing"
+      },
+      {
+        "placeId": "halla-arboretum",
+        "recordId": "20230617-yeonji-jeju-today",
+        "status": "existing"
+      },
+      {
+        "placeId": "park-soogeun",
+        "recordId": "20231007-seeya-gangwon-music-trip",
+        "status": "existing"
+      },
+      {
+        "placeId": "jinju-mbc-convention",
+        "recordId": "20270122-boram-sebayeo-jinju",
+        "status": "existing"
+      },
+      {
+        "placeId": "kwu",
+        "recordId": "20060929-seeya-gwangju-womens",
+        "status": "existing"
+      },
+      {
+        "placeId": "kyungsung",
+        "recordId": "20070530-seeya-campus-shoes",
+        "status": "existing"
+      },
+      {
+        "placeId": "war-memorial",
+        "recordId": "20101001-seeya-peace",
+        "status": "existing"
+      },
+      {
+        "placeId": "seoul-plaza",
+        "recordId": "20070827-seeya-seoul-drama",
+        "status": "existing"
+      },
+      {
+        "placeId": "may18-square",
+        "recordId": "20071009-seeya-chungjang",
+        "status": "existing"
+      },
+      {
+        "placeId": "cju-stadium",
+        "recordId": "20081016-boram-super-concert",
+        "status": "existing"
+      },
+      {
+        "placeId": "skku-600",
+        "recordId": "20060403-sg-showcase",
+        "status": "existing"
+      },
+      {
+        "placeId": "cheongcho-lake",
+        "recordId": "20060817-sokcho-finale",
+        "status": "existing"
+      },
+      {
+        "placeId": "anyang-univ",
+        "recordId": "20060920-anyang-festival",
+        "status": "existing"
+      },
+      {
+        "placeId": "gwangju-stadium",
+        "recordId": "20060922-asia-song-festival",
+        "status": "existing"
+      },
+      {
+        "placeId": "rolling-hall",
+        "recordId": "20060924-amp-escape",
+        "status": "existing"
+      },
+      {
+        "placeId": "hanyang-amphi",
+        "recordId": "20060928-hanyang-festival",
+        "status": "existing"
+      },
+      {
+        "placeId": "shanghai-indoor",
+        "recordId": "20061104-shanghai",
+        "status": "existing"
+      },
+      {
+        "placeId": "erica-amphi",
+        "recordId": "20060508-hanyang-byeolmang",
+        "status": "existing"
+      },
+      {
+        "placeId": "kyungnam-campus",
+        "recordId": "20060517-kyungnam-hanma",
+        "status": "existing"
+      },
+      {
+        "placeId": "wangpicheon",
+        "recordId": "20060809-pohang-star-uljin",
+        "status": "existing"
+      },
+      {
+        "placeId": "soongsil-campus",
+        "recordId": "20061119-ssu-baekma-video",
+        "status": "existing"
+      },
+      {
+        "placeId": "mirae-school",
+        "recordId": "20070517-school-visit",
+        "status": "existing"
+      },
+      {
+        "placeId": "cau-seoul",
+        "recordId": "20070725-mbc-starry-night",
+        "status": "existing"
+      },
+      {
+        "placeId": "siheung-gym",
+        "recordId": "20071221-siheung-youth",
+        "status": "existing"
+      },
+      {
+        "placeId": "jangchung-gym",
+        "recordId": "20071229-sbs-gayo",
+        "status": "existing"
+      },
+      {
+        "placeId": "kbs-hall",
+        "recordId": "20071230-kbs-year-rehearsal",
+        "status": "existing"
+      },
+      {
+        "placeId": "jeongok",
+        "recordId": "20070505-yeoncheon-opening",
+        "status": "existing"
+      },
+      {
+        "placeId": "hanbat-campus",
+        "recordId": "20070514-hanbat-80th",
+        "status": "existing"
+      },
+      {
+        "placeId": "chiak-gym",
+        "recordId": "20070601-miss-gangwon-wonju",
+        "status": "existing"
+      },
+      {
+        "placeId": "daegu-stadium",
+        "recordId": "20070714-peace-cup-daegu",
+        "status": "existing"
+      },
+      {
+        "placeId": "seoul-stadium",
+        "recordId": "20070901-tbs-happy-seoul",
+        "status": "existing"
+      },
+      {
+        "placeId": "yangcheon-park",
+        "recordId": "20070526-seeya-yangcheon",
+        "status": "existing"
+      },
+      {
+        "placeId": "hongcheon-stadium",
+        "recordId": "20070828-seeya-hongcheon-military",
+        "status": "existing"
+      },
+      {
+        "placeId": "everland",
+        "recordId": "20071118-seeya-everland-radio",
+        "status": "existing"
+      },
+      {
+        "placeId": "interburgo-daegu",
+        "recordId": "20060715-seeya-sg-daegu",
+        "status": "existing"
+      },
+      {
+        "placeId": "nsu-gym",
+        "recordId": "20060722-seeya-sg-cheonan",
+        "status": "existing"
+      },
+      {
+        "placeId": "halla-gym",
+        "recordId": "20060729-seeya-sg-jeju",
+        "status": "existing"
+      },
+      {
+        "placeId": "yeoju-campus",
+        "recordId": "20060921-seeya-yeoju",
+        "status": "existing"
+      },
+      {
+        "placeId": "seonunsa",
+        "recordId": "20060930-seeya-seonunsa",
+        "status": "existing"
+      },
+      {
+        "placeId": "bexco-first",
+        "recordId": "20061014-seeya-bexco-cj",
+        "status": "existing"
+      },
+      {
+        "placeId": "sori-outdoor",
+        "recordId": "20060603-seeya-sg-jeonju",
+        "status": "existing"
+      },
+      {
+        "placeId": "kyungmin-campus",
+        "recordId": "20060630-seeya-sg-uijeongbu",
+        "status": "existing"
+      },
+      {
+        "placeId": "jinnam-gym",
+        "recordId": "20060624-seeya-sg-yeosu",
+        "status": "existing"
+      },
+      {
+        "placeId": "gangneung-campus",
+        "recordId": "20060522-seeya-gangneung-univ",
+        "status": "existing"
+      },
+      {
+        "placeId": "changwon-moonsung",
+        "recordId": "20060525-seeya-changwon-college-photos",
+        "status": "existing"
+      },
+      {
+        "placeId": "building-63",
+        "recordId": "20101203-seeya-announcer-awards",
+        "status": "existing"
+      },
+      {
+        "placeId": "goseokjeong",
+        "recordId": "20080726-seeya-hantan",
+        "status": "existing"
+      },
+      {
+        "placeId": "khu-peace-amphi",
+        "recordId": "20081017-seeya-kyunghee-peace",
+        "status": "existing"
+      },
+      {
+        "placeId": "seoul-forest-park",
+        "recordId": "20081101-seeya-forest-e-concert",
+        "status": "existing"
+      },
+      {
+        "placeId": "khu-global",
+        "recordId": "20101105-seeya-uleague",
+        "status": "existing"
+      },
+      {
+        "placeId": "dmc-dms",
+        "recordId": "20080325-gyuri-x-boyfriend",
+        "status": "existing"
+      },
+      {
+        "placeId": "gapyeong-stadium",
+        "recordId": "20081008-seeya-gapyeong-eve",
+        "status": "existing"
+      },
+      {
+        "placeId": "yonsei-centennial",
+        "recordId": "20091204-seeya-eunpyeong-hope",
+        "status": "existing"
+      },
+      {
+        "placeId": "cgv-wangsimni",
+        "recordId": "20100406-gyuri-chinjung-eomma-premiere",
+        "status": "existing"
+      },
+      {
+        "placeId": "daecheon-mud",
+        "recordId": "20100720-seeya-boryeong-mud",
+        "status": "existing"
+      },
+      {
+        "placeId": "gyeryong-arts",
+        "recordId": "v491-navy2025",
+        "status": "existing"
+      },
+      {
+        "placeId": "sureul",
+        "recordId": "v491-bom",
+        "status": "existing"
+      },
+      {
+        "placeId": "seowon-valley",
+        "recordId": "v491-green",
+        "status": "existing"
+      },
+      {
+        "placeId": "uiseong-hall",
+        "recordId": "v491-uiseong",
+        "status": "existing"
+      },
+      {
+        "placeId": "cj-enm",
+        "recordId": "20110127-mnet-mcountdown-goodbye",
+        "status": "existing"
+      },
+      {
+        "placeId": "uijeongbu-gym",
+        "recordId": "v482-event-015",
+        "status": "existing"
+      },
+      {
+        "placeId": "changwon-stadium",
+        "recordId": "v482-event-007",
+        "status": "existing"
+      },
+      {
+        "placeId": "whitehall",
+        "recordId": "20261122-boram-worldmom-seocho",
+        "status": "existing"
+      },
+      {
+        "placeId": "gwangju-city-hall",
+        "recordId": "20261101-boram-kia-music-festa",
+        "status": "existing"
+      },
+      {
+        "placeId": "dongeui",
+        "recordId": "20060406-dongeui-spring",
+        "status": "existing"
+      },
+      {
+        "placeId": "samsung-medical",
+        "recordId": "20061222-mbc-noon-love",
+        "status": "existing"
+      },
+      {
+        "placeId": "yongin-gym",
+        "recordId": "20070219-wkbl-all-star",
+        "status": "existing"
+      },
+      {
+        "placeId": "letsrun-busan",
+        "recordId": "20071028-kra-autumn",
+        "status": "existing"
+      },
+      {
+        "placeId": "cmb-expo",
+        "recordId": "20080906-seeya-cmb-chinchin",
+        "status": "existing"
+      },
+      {
+        "placeId": "suji-respia",
+        "recordId": "20090625-women-mcount-yongin",
+        "status": "existing"
+      },
+      {
+        "placeId": "oak-valley",
+        "recordId": "v482-event-006",
+        "status": "existing"
+      },
+      {
+        "placeId": "goesan-expo",
+        "recordId": "discovered-b7c3357c102b35e9",
+        "status": "existing"
+      },
+      {
+        "placeId": "owl-apgujeong",
+        "recordId": "20261220-gyuri-havy-christmas",
+        "status": "existing"
+      },
+      {
+        "placeId": "haeundae-beach",
+        "recordId": "20060801-haeundae-kbs-happyfm",
+        "status": "existing"
+      },
+      {
+        "placeId": "hongju-fortress",
+        "recordId": "20080926-seeya-naepo",
+        "status": "existing"
+      },
+      {
+        "placeId": "ritz-seoul",
+        "recordId": "20101202-gyuri-sweet-touch",
+        "status": "existing"
+      },
+      {
+        "placeId": "wicheon-park",
+        "recordId": "v475-sheet2-row54",
+        "status": "existing"
+      },
+      {
+        "placeId": "taebaek-plaza",
+        "recordId": "v475-sheet2-row49",
+        "status": "existing"
+      },
+      {
+        "placeId": "hongje-falls",
+        "recordId": "v475-sheet2-row7",
+        "status": "existing"
+      },
+      {
+        "placeId": "lush-seongsu",
+        "recordId": "20261127-boram-six-lush-preview",
+        "status": "existing"
+      },
+      {
+        "placeId": "gimpo-ara",
+        "recordId": "v475-sheet2-row24",
+        "status": "existing"
+      },
+      {
+        "placeId": "mokpo-sunset",
+        "recordId": "20230507-boram-mokpo-sunset",
+        "status": "existing"
+      },
+      {
+        "placeId": "forrest-live",
+        "recordId": "20261223-yeonji-for-rest-osmanthus",
+        "status": "existing"
+      },
+      {
+        "placeId": "jeongdong-fountain",
+        "recordId": "20071018-seeya-jeongdong",
+        "status": "existing"
+      },
+      {
+        "placeId": "mokpo-yesul",
+        "recordId": "20270114-boram-sebayeo-mokpo",
+        "status": "existing"
+      },
+      {
+        "placeId": "hwacheon-lights",
+        "recordId": "20261226-seeya-hwacheon-lighting",
         "status": "existing"
       }
     ]
