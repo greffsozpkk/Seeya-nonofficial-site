@@ -1,23 +1,23 @@
 {
-  "asOf": "2026-12-26T05:47:21+00:00",
+  "asOf": "2026-12-26T12:56:08+00:00",
   "rows": [
     {
       "no": 1,
       "id": "bKtgHX-Xbs4",
       "title": "삐딱한 Y2K 스포티룩",
-      "likes": 269
+      "likes": 270
     },
     {
       "no": 2,
       "id": "bNsKbaWi4V8",
       "title": "시큰둥한 왕리본 맨투맨룩",
-      "likes": 222
+      "likes": 223
     },
     {
       "no": 3,
       "id": "T8RZNAvcyUY",
       "title": "현타 온 방구석 블록코어룩",
-      "likes": 224
+      "likes": 225
     },
     {
       "no": 4,
@@ -29,49 +29,67 @@
       "no": 5,
       "id": "zm3kZpN4lLQ",
       "title": "전화 기다리는 체리파자마룩",
-      "likes": 176
+      "likes": 179
     },
     {
       "no": 6,
       "id": "AAnLuluFeGY",
       "title": "로맨스는 냉장보관 니트 토끼룩",
-      "likes": 208
+      "likes": 211
     },
     {
       "no": 7,
       "id": "Qw07XLmiT2c",
       "title": "심술 잔뜩 집콕 바라클라바룩",
-      "likes": 140
+      "likes": 141
     },
     {
       "no": 8,
       "id": "YURfivPyn9U",
       "title": "혼자서도 씩씩한 양갈래 트레이닝룩",
-      "likes": 180
+      "likes": 181
     },
     {
       "no": 9,
       "id": "Qop1VJE82IA",
       "title": "욕조 안 시니컬 찢청룩",
-      "likes": 239
+      "likes": 243
     },
     {
       "no": 10,
       "id": "xCEGV016sTI",
       "title": "감기 조심하세요 레트로 소녀룩",
-      "likes": 174
+      "likes": 177
     },
     {
       "no": 11,
       "id": "zQJrcJS8Ivo",
       "title": "넷플릭스 단짝 뽀글이룩",
-      "likes": 162
+      "likes": 173
     },
     {
       "no": 12,
       "id": "HyeVWXiW36w",
       "title": "자유로운 영혼의 삼색룩",
-      "likes": 190
+      "likes": 206
+    },
+    {
+      "no": 13,
+      "id": "q9Op2lZIgfw",
+      "title": "옷장 속 사연있는 꼬마룩",
+      "likes": 91
+    },
+    {
+      "no": 14,
+      "id": "wBlWqyFnDBY",
+      "title": "나홀로 집에 파티룩",
+      "likes": 108
+    },
+    {
+      "no": 15,
+      "id": "JV64HIKgylg",
+      "title": "사실은 첫눈을 기다리던 데이트룩",
+      "likes": 119
     }
   ]
 }
