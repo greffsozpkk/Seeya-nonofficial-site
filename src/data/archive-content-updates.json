@@ -32519,5 +32519,1512 @@
         }
       }
     ]
+  },
+  {
+    "id": "archive-2008-2010-festivals-projects-radio-02-20261226",
+    "checkedAt": "2026-12-26",
+    "additions": [
+      {
+        "id": "20080726-seeya-hantan",
+        "date": "2008-07-26",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 철원 한탄강 레포츠축제 개막 축하공연",
+        "program": "2008 철원 한탄강 레포츠축제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "강원일보 · 26일 개막 공연 현장",
+          "url": "https://n.news.naver.com/mnews/article/087/0000170252?sid=102",
+          "publishedDate": "2008-07-28"
+        },
+        "additionalSources": [
+          {
+            "label": "강원일보 · 개막식 일정과 출연진",
+            "url": "https://n.news.naver.com/mnews/article/087/0000169589?sid=102",
+            "publishedDate": "2008-07-23"
+          }
+        ],
+        "status": "documented",
+        "venue": "강원 철원 고석정 광장",
+        "eventState": "completed",
+        "tags": [
+          "2008",
+          "2008 철원 한탄강 레포츠축제"
+        ],
+        "note": "축제 첫날 고석정 광장에서 씨야와 데프콘, 김상배 등이 초청 공연을 펼쳤다."
+      },
+      {
+        "id": "20080906-seeya-pacman",
+        "date": "2008-09-06",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 대전 대학로 팩맨 페스티벌 초청공연",
+        "program": "202 STORY 팩맨 페스티벌",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴시스 · 5일 다비치, 6일 씨야 초청공연",
+          "url": "https://n.news.naver.com/mnews/article/003/0002271529?sid=102",
+          "publishedDate": "2008-09-07"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴시스 · 대학로 페스티벌 일정",
+            "url": "https://n.news.naver.com/mnews/article/003/0002261992?sid=102",
+            "publishedDate": "2008-09-01"
+          }
+        ],
+        "status": "documented",
+        "venue": "대전 동구 용운동 대학로 공원",
+        "eventState": "completed",
+        "tags": [
+          "2008",
+          "202 STORY 팩맨 페스티벌"
+        ],
+        "note": "대학생과 지역 주민이 함께한 축제 둘째 날, 씨야 초청 공연과 대학동아리 스타킹 선발대회, 전국 비보이 대회가 열렸다."
+      },
+      {
+        "id": "20080906-seeya-cmb-chinchin",
+        "date": "2008-09-06",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · CMB 친친 청소년가요제 초청공연",
+        "program": "2008 CMB 친친 청소년가요제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스타뉴스 · 6일 대전 본선과 초대 가수",
+          "url": "https://m.entertain.naver.com/home/article/108/0001957469",
+          "publishedDate": "2008-09-06"
+        },
+        "additionalSources": [
+          {
+            "label": "MBN · 청소년가요제 축하 무대",
+            "url": "https://n.news.naver.com/mnews/article/057/0000086532?sid=103",
+            "publishedDate": "2008-09-08"
+          }
+        ],
+        "status": "documented",
+        "venue": "대전 CMB엑스포아트홀",
+        "eventState": "completed",
+        "tags": [
+          "2008",
+          "2008 CMB 친친 청소년가요제"
+        ],
+        "note": "국내외 청소년이 참여한 가요제에 씨야가 초대 가수로 출연했다. 같은 날 용운동에서 열린 팩맨 페스티벌과 별개의 공연이다."
+      },
+      {
+        "id": "20080926-seeya-naepo",
+        "date": "2008-09-26",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 홍성 내포사랑 큰축제 개막공연",
+        "program": "홍성 내포사랑 큰축제",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "연합뉴스 · 홍주성 개막식 현장",
+          "url": "https://n.news.naver.com/mnews/article/001/0002284405?sid=100",
+          "publishedDate": "2008-09-26"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴시스 · 첫날 초청 공연과 축제 결산",
+            "url": "https://n.news.naver.com/mnews/article/003/0002301289?sid=102",
+            "publishedDate": "2008-09-28"
+          }
+        ],
+        "status": "documented",
+        "venue": "충남 홍성 홍주성 특설무대",
+        "eventState": "completed",
+        "tags": [
+          "2008",
+          "홍성 내포사랑 큰축제"
+        ],
+        "note": "홍주성에서 열린 개막식에 씨야와 리치, 서지영, 김우주 등이 출연했다."
+      },
+      {
+        "id": "20081017-seeya-kyunghee-peace",
+        "date": "2008-10-17",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 경희대학교 국제캠퍼스 평화콘서트",
+        "program": "2008 경희평화콘서트",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "10월 18일 관람 후기 · 네이버 카페 공개 검색 발췌 확인",
+          "url": "https://cafe.naver.com/0jiju0/60584",
+          "publishedDate": "2008-10-18"
+        },
+        "additionalSources": [
+          {
+            "label": "당일 교내 블로그 · 경희대학교 평화콘서트 개최일",
+            "url": "https://m.blog.naver.com/hawrim/90036148482",
+            "publishedDate": "2008-10-17"
+          },
+          {
+            "label": "휘성 팬카페 · 국제캠퍼스 일정과 출연진 공개 검색 발췌 확인",
+            "url": "https://cafe.naver.com/wheethme/4038",
+            "publishedDate": "2008-10-08"
+          },
+          {
+            "label": "남규리 팬카페 · 평화콘서트 일정 공개 검색 발췌 확인",
+            "url": "https://cafe.naver.com/namkyulee/91569",
+            "publishedDate": "2008-10-16"
+          }
+        ],
+        "status": "documented",
+        "venue": "경기 용인 경희대학교 국제캠퍼스 평화노천극장",
+        "eventState": "completed",
+        "tags": [
+          "2008",
+          "2008 경희평화콘서트"
+        ],
+        "note": "10월 17일 교내 현장 글과 사전 출연 안내, 이튿날 씨야를 언급한 관람 후기를 대조했다. 카페 글은 공개 검색에 남은 내용으로 확인했으며 선곡은 미상이다."
+      },
+      {
+        "id": "20081101-seeya-forest-e-concert",
+        "date": "2008-11-01",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 서울숲 행복한 E콘서트",
+        "program": "2008 행복한 E페스티벌",
+        "type": "event",
+        "members": [
+          "남규리",
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "파이낸셜뉴스 · 서울숲 공연 결과",
+          "url": "https://n.news.naver.com/mnews/article/014/0002044857?sid=101",
+          "publishedDate": "2008-11-03"
+        },
+        "additionalSources": [
+          {
+            "label": "서울신문 · 11월 1일 공연 일정",
+            "url": "https://n.news.naver.com/mnews/article/086/0001957009?sid=101",
+            "publishedDate": "2008-10-31"
+          }
+        ],
+        "status": "documented",
+        "venue": "서울 뚝섬 서울숲",
+        "eventState": "completed",
+        "tags": [
+          "2008",
+          "2008 행복한 E페스티벌"
+        ],
+        "note": "에너지 체험 축제 첫날 씨야와 초신성, 엠투엠이 공연했다. 같은 날 서울광장에서 열린 U클린 콘서트와 다른 행사다."
+      },
+      {
+        "id": "20090515-women-musicbank",
+        "date": "2009-05-15",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "김연지·이보람 · 뮤직뱅크 — 여성시대",
+        "program": "KBS 뮤직뱅크",
+        "type": "music-show",
+        "members": [
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여성시대"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴스인사이드 · 5월 15일 방송 출연진",
+          "url": "https://www.newsinside.kr/news/articleView.html?idxno=50503",
+          "publishedDate": "2009-05-15"
+        },
+        "additionalSources": [
+          {
+            "label": "당시 블로그 · 뮤직뱅크 출연 순서와 선곡",
+            "url": "https://m.blog.naver.com/sichernn/50047518729",
+            "publishedDate": "2009-05-15"
+          }
+        ],
+        "status": "documented",
+        "eventState": "completed",
+        "tags": [
+          "2009",
+          "KBS 뮤직뱅크"
+        ],
+        "note": "김연지와 이보람이 다비치·티아라 지연과 함께 출연했다. 방송 직후 기사와 당일 공개된 곡 순서표를 대조했다."
+      },
+      {
+        "id": "20090605-women-musicbank",
+        "date": "2009-06-05",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "김연지·이보람 · 뮤직뱅크 — 여성시대",
+        "program": "KBS 뮤직뱅크",
+        "type": "music-show",
+        "members": [
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여성시대"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴스인사이드 · 6월 5일 뮤직뱅크 무대",
+          "url": "https://www.newsinside.kr/news/articleView.html?idxno=52743",
+          "publishedDate": "2009-06-05"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴스인사이드 · 당일 출연진과 여성시대",
+            "url": "https://www.newsinside.kr/news/articleView.html?idxno=52748",
+            "publishedDate": "2009-06-05"
+          }
+        ],
+        "status": "documented",
+        "eventState": "completed",
+        "tags": [
+          "2009",
+          "KBS 뮤직뱅크"
+        ],
+        "note": "씨야와 다비치, 티아라 지연이 프로젝트 무대에 함께했다."
+      },
+      {
+        "id": "20090625-women-mcount-yongin",
+        "date": "2009-06-25",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "김연지·이보람 · 엠카운트다운 상반기 결산 — 여성시대",
+        "program": "Mnet 엠카운트다운",
+        "type": "music-show",
+        "members": [
+          "김연지",
+          "이보람"
+        ],
+        "songs": [
+          "여성시대"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "OSEN · 용인 여성시대 현장 사진",
+          "url": "https://m.entertain.naver.com/home/article/109/0002034592",
+          "publishedDate": "2009-06-25"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴스엔 · 상반기 결산 출연진과 선곡",
+            "url": "https://www.newsen.com/news_view.php?uid=200906252233391001",
+            "publishedDate": "2009-06-25"
+          }
+        ],
+        "status": "documented",
+        "venue": "경기 용인 죽전 레스피아공원",
+        "eventState": "completed",
+        "tags": [
+          "2009",
+          "Mnet 엠카운트다운"
+        ],
+        "note": "용인에서 진행된 상반기 결산 생방송에서 김연지와 이보람이 다비치·티아라 지연과 「여성시대」를 불렀다."
+      },
+      {
+        "id": "20090625-boram-mcount-yongin",
+        "date": "2009-06-25",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "이보람 · 김종욱과 엠카운트다운 상반기 결산 — 척하면 척",
+        "program": "Mnet 엠카운트다운",
+        "type": "music-show",
+        "members": [
+          "이보람"
+        ],
+        "songs": [
+          "척하면 척"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "OSEN · 김종욱과 이보람의 척하면 척",
+          "url": "https://m.entertain.naver.com/home/article/109/0002034588",
+          "publishedDate": "2009-06-25"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴스엔 · 용인 생방송 무대",
+            "url": "https://www.newsen.com/news_view.php?uid=200906252245171002",
+            "publishedDate": "2009-06-25"
+          },
+          {
+            "label": "한경닷컴 bnt뉴스 · 25일 공연 사진",
+            "url": "https://m.entertain.naver.com/home/article/015/0002089878",
+            "publishedDate": "2009-06-26"
+          }
+        ],
+        "status": "documented",
+        "venue": "경기 용인 죽전 레스피아공원",
+        "eventState": "completed",
+        "tags": [
+          "2009",
+          "Mnet 엠카운트다운"
+        ],
+        "note": "이보람은 같은 방송의 「여성시대」 합동 무대 외에 김종욱과 「척하면 척」도 함께 불렀다."
+      },
+      {
+        "id": "20091112-seeya-cultwo",
+        "date": "2009-11-12",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 두시탈출 컬투쇼 — 그 놈 목소리·사랑의 인사",
+        "program": "SBS 파워FM 두시탈출 컬투쇼",
+        "type": "radio",
+        "members": [
+          "김연지",
+          "이보람",
+          "이수미"
+        ],
+        "songs": [
+          "그 놈 목소리",
+          "사랑의 인사"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스타뉴스 · 수미 합류 후 첫 라디오",
+          "url": "https://m.entertain.naver.com/home/article/108/0002006934",
+          "publishedDate": "2009-11-12"
+        },
+        "additionalSources": [
+          {
+            "label": "스타뉴스 · 컬투쇼 라이브 두 곡",
+            "url": "https://m.entertain.naver.com/home/article/108/0002006941",
+            "publishedDate": "2009-11-12"
+          },
+          {
+            "label": "스타뉴스 · 씨야와 컬투 현장 사진",
+            "url": "https://m.entertain.naver.com/home/article/108/0002006942",
+            "publishedDate": "2009-11-12"
+          }
+        ],
+        "status": "documented",
+        "venue": "서울 목동 SBS 사옥",
+        "eventState": "completed",
+        "tags": [
+          "2009",
+          "SBS 파워FM 두시탈출 컬투쇼"
+        ],
+        "note": "수미 합류 후 씨야의 첫 라디오 출연이다. 마야, 서경과 함께 출연해 「그 놈 목소리」와 「사랑의 인사」를 라이브로 불렀다."
+      },
+      {
+        "id": "20091213-seeya-gag-bongsunga",
+        "date": "2009-12-13",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 개그콘서트 봉숭아학당 방청석 출연",
+        "program": "KBS 2TV 개그콘서트",
+        "type": "variety",
+        "members": [
+          "김연지",
+          "이보람",
+          "이수미"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴스엔 · 방청석에 앉은 세 멤버와 방송일",
+          "url": "https://www.newsen.com/news_view.php?uid=200912132221281001",
+          "publishedDate": "2009-12-14"
+        },
+        "additionalSources": [
+          {
+            "label": "TV리포트 · 봉숭아학당 방송 내용",
+            "url": "https://m.entertain.naver.com/home/article/213/0000023111",
+            "publishedDate": "2009-12-14"
+          }
+        ],
+        "status": "documented",
+        "eventState": "completed",
+        "tags": [
+          "2009",
+          "KBS 2TV 개그콘서트"
+        ],
+        "note": "김연지·이보람·수미가 방청석에 함께 앉아 왕비호와 만났다. 「그 놈 목소리」의 안무를 소재로 한 장면이다."
+      },
+      {
+        "id": "20100115-wonder-woman-mv",
+        "date": "2010-01-15",
+        "dateBasis": "release",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야·다비치·티아라 · 원더우먼 뮤직비디오 공개",
+        "program": "원더우먼 뮤직비디오",
+        "type": "official",
+        "members": [
+          "김연지",
+          "이보람",
+          "이수미"
+        ],
+        "songs": [
+          "원더우먼"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴스엔 · 공개 시각과 참여 멤버",
+          "url": "https://www.newsen.com/news_view.php?uid=201001151201111001",
+          "publishedDate": "2010-01-15"
+        },
+        "additionalSources": [
+          {
+            "label": "스타뉴스 · 곰TV 공개와 시청 순위",
+            "url": "https://m.entertain.naver.com/home/article/108/0002015570",
+            "publishedDate": "2010-01-15"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2010",
+          "원더우먼 뮤직비디오"
+        ],
+        "note": "1월 12일 일산에서 촬영한 뮤직비디오가 15일 오전 10시 곰TV에 공개됐다. 공개 당일 곰TV 시청 순위 1위에 올랐다."
+      },
+      {
+        "id": "20100115-wonder-woman-musicbank",
+        "date": "2010-01-15",
+        "dateBasis": "broadcast",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야·다비치·티아라 · 뮤직뱅크 — 원더우먼",
+        "program": "KBS 뮤직뱅크",
+        "type": "music-show",
+        "members": [
+          "김연지",
+          "이보람",
+          "이수미"
+        ],
+        "songs": [
+          "원더우먼"
+        ],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴스엔 · 뮤직뱅크 원더우먼 무대",
+          "url": "https://www.newsen.com/news_view.php?uid=201001151919271002",
+          "publishedDate": "2010-01-15"
+        },
+        "additionalSources": [
+          {
+            "label": "뉴스엔 · 15일 방송의 일곱 멤버",
+            "url": "https://www.newsen.com/news_view.php?uid=201001151940231002",
+            "publishedDate": "2010-01-15"
+          }
+        ],
+        "status": "documented",
+        "eventState": "completed",
+        "tags": [
+          "2010",
+          "KBS 뮤직뱅크"
+        ],
+        "note": "김연지·이보람·수미가 다비치 이해리·강민경, 티아라 은정·효민과 「원더우먼」 첫 방송 무대를 선보였다."
+      },
+      {
+        "id": "20101026-gyuri-tvn-enews",
+        "date": "2010-10-26",
+        "dateBasis": "article-published",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "남규리 · tvN ENEWS 비하인드 스타 인터뷰 공개 예고",
+        "program": "tvN ENEWS 비하인드 스타",
+        "type": "news",
+        "members": [
+          "남규리"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "스포츠경향 · tvN 인터뷰와 방송 예고",
+          "url": "https://m.entertain.naver.com/home/article/144/0000129010",
+          "publishedDate": "2010-10-26"
+        },
+        "additionalSources": [
+          {
+            "label": "한경닷컴 bnt뉴스 · 녹화 내용과 편성 시각",
+            "url": "https://m.entertain.naver.com/home/article/015/0002322919",
+            "publishedDate": "2010-10-27"
+          }
+        ],
+        "status": "documented",
+        "tags": [
+          "2010",
+          "tvN ENEWS 비하인드 스타"
+        ],
+        "note": "남규리가 「비하인드 스타」 녹화에서 씨야 탈퇴 이후와 배우로 활동하기까지의 이야기를 전했다. 10월 26일 밤 9시 방영 예고로, 실제 녹화일은 확인되지 않았다.",
+        "calendar": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "20101105-seeya-uleague",
+        "date": "2010-11-05",
+        "dateBasis": "event",
+        "dateStatus": "confirmed",
+        "addedAt": "2026-12-26",
+        "updatedAt": "2026-12-26",
+        "title": "씨야 · 대학축구 U리그 왕중왕전 결승 축하공연",
+        "program": "2010 올레 KT U리그 왕중왕전",
+        "type": "event",
+        "members": [
+          "김연지",
+          "이보람"
+        ],
+        "songs": [],
+        "album": "",
+        "thumbnail": "",
+        "source": {
+          "label": "뉴스엔 · 결승전과 씨야 축하공연",
+          "url": "https://www.newsen.com/news_view.php?uid=201011060847161001",
+          "publishedDate": "2010-11-06"
+        },
+        "additionalSources": [
+          {
+            "label": "경희대 재학생 블로그 · 결승전 장소와 씨야 방문",
+            "url": "https://m.blog.naver.com/mincowq/100115951766",
+            "publishedDate": "2010-11-06"
+          }
+        ],
+        "status": "documented",
+        "venue": "경기 용인 경희대학교 국제캠퍼스 대운동장",
+        "eventState": "completed",
+        "tags": [
+          "2010",
+          "2010 올레 KT U리그 왕중왕전"
+        ],
+        "note": "경희대와 연세대가 맞붙은 대학축구 결승전에서 씨야가 축하공연을 했다. 경기와 공연은 11월 5일에 열렸다."
+      }
+    ],
+    "updates": [
+      {
+        "id": "20080419-seeya-gyeongbuk",
+        "sources": [
+          {
+            "label": "뉴시스 · 개막일 본선과 초청 가수",
+            "url": "https://n.news.naver.com/mnews/article/003/0002054281?sid=102",
+            "publishedDate": "2008-04-17"
+          },
+          {
+            "label": "데일리안 · 황성공원 전야제와 본선 일정",
+            "url": "https://www.dailian.co.kr/news/view/108527/%EB%96%A1-%ED%95%9C%EC%9E%85-%EB%B2%A0%EC%96%B4-%EB%AC%BC%EA%B3%A0-%EC%88%A0%ED%95%9C%EC%9E%94-%ED%92%8D%EB%A5%98-%EC%A6%90%EA%B8%B4-2008",
+            "publishedDate": "2008-04-17"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=XQe6Vme4i0E",
+          "expected": {
+            "date": "2008-04-19",
+            "dateBasis": "event",
+            "dateStatus": "tentative",
+            "title": "씨야 · 경북 미인대회 축하무대 · 그래도 좋아",
+            "program": "경북 미인대회",
+            "tags": [
+              "경북 미인대회"
+            ],
+            "note": "경북 미인대회 축하무대 보관 자료입니다. 행사 날짜는 잠정입니다."
+          },
+          "values": {
+            "title": "씨야 · 2008 미스경북 선발대회 축하무대 — 그래도 좋아",
+            "dateStatus": "confirmed",
+            "program": "2008 미스경북 선발대회",
+            "venue": "경북 경주 황성공원",
+            "tags": [
+              "2008",
+              "미스경북 선발대회",
+              "경주 한국의 술과 떡잔치"
+            ],
+            "note": "경주 한국의 술과 떡잔치 개막일에 열린 미스경북 선발대회 본선에서 「그래도 좋아」를 불렀다. 전야제는 18일, 본선과 축하공연은 19일이다."
+          }
+        }
+      },
+      {
+        "id": "v480-stage-003",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 467회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006542"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=_ynv3RnZddw",
+          "expected": {
+            "date": "2008-01-06",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 슬픈 발걸음",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 467회"
+          }
+        }
+      },
+      {
+        "id": "v480-stage-004",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 468회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006543"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=zDjkCVF9zzI",
+          "expected": {
+            "date": "2008-01-13",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 슬픈 발걸음",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 468회"
+          }
+        }
+      },
+      {
+        "id": "20080120-inkigayo-sad-footsteps-win",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 469회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006544"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.chosun.com/site/data/html_dir/2008/01/20/2008012000590.html",
+          "expected": {
+            "date": "2008-01-20",
+            "title": "‘슬픈 발걸음’ SBS 인기가요 뮤티즌송",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 469회"
+          }
+        }
+      },
+      {
+        "id": "v474-stage-research-041",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 471회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006546"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=Z7QOYi6iR70",
+          "expected": {
+            "date": "2008-02-03",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 그래도 좋아",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 471회"
+          }
+        }
+      },
+      {
+        "id": "v480-stage-049",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 503회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006578"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=fFA8uMG8QVE",
+          "expected": {
+            "date": "2008-10-05",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 가니 / Hot Girl",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 503회"
+          }
+        }
+      },
+      {
+        "id": "v480-stage-018",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 533회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006608"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=j7lCY7DseD0",
+          "expected": {
+            "date": "2009-05-31",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 여성시대",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 533회"
+          }
+        }
+      },
+      {
+        "id": "v480-stage-019",
+        "sources": [
+          {
+            "label": "SBS · 인기가요 535회 출연진",
+            "url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000006610"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=kBq-HUsAgKY",
+          "expected": {
+            "date": "2009-06-14",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 여성시대",
+            "program": "SBS 인기가요"
+          },
+          "values": {
+            "program": "SBS 인기가요 535회"
+          }
+        }
+      },
+      {
+        "id": "v481-archive-025",
+        "sources": [
+          {
+            "label": "스타뉴스 · 20시 45분 오~굿! 콘서트 무대",
+            "url": "https://m.entertain.naver.com/home/article/108/0002006967",
+            "publishedDate": "2009-11-12"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.bntnews.co.kr/article/view/bnt200911120026",
+          "expected": {
+            "date": "2009-11-12",
+            "dateBasis": "event",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 오~굿! 콘서트",
+            "songs": [],
+            "note": "잠실실내체육관에서 김연지·이보람·수미가 함께한 공연입니다."
+          },
+          "values": {
+            "songs": [
+              "그 놈 목소리"
+            ],
+            "note": "목동에서 라디오 출연을 마친 김연지·이보람·수미가 저녁에 잠실실내체육관에서 열린 엠넷 주최 공연에서 「그 놈 목소리」를 선보였다."
+          }
+        }
+      },
+      {
+        "id": "20090506-womens-generation",
+        "sources": [
+          {
+            "label": "스포츠경향 · 두 곡의 관계와 공개일",
+            "url": "https://sports.khan.co.kr/article/200905062137313",
+            "publishedDate": "2009-05-06"
+          },
+          {
+            "label": "스타뉴스 · 프로젝트 멤버와 활동 시작",
+            "url": "https://www.starnewskorea.com/music/2009/05/06/2009050611084423358",
+            "publishedDate": "2009-05-06"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://music.bugs.co.kr/album/183422",
+          "expected": {
+            "date": "2009-05-06",
+            "title": "여성시대 / 영원한 사랑 발매",
+            "note": "씨야·다비치·티아라 협업 싱글."
+          },
+          "values": {
+            "note": "김연지·이보람이 다비치와 티아라 지연과 함께한 프로젝트 싱글이다. 「여성시대」와 「영원한 사랑」은 같은 멜로디에 다른 가사를 붙여 5월 6일 공개했다."
+          }
+        }
+      },
+      {
+        "id": "20090521-seeya-mcount-women",
+        "sources": [
+          {
+            "label": "뉴스인사이드 · 21일 상암동 생방송 현장 사진",
+            "url": "https://www.newsinside.kr/news/articleView.html?idxno=51201",
+            "publishedDate": "2009-05-22"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://m.entertain.naver.com/home/article/117/0002020823",
+          "expected": {
+            "date": "2009-05-21",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "김연지·이보람 · 엠카운트다운 — 여성시대"
+          },
+          "values": {}
+        }
+      },
+      {
+        "id": "20090611-boram-mcount-kim-jongwook",
+        "sources": [
+          {
+            "label": "뉴스엔 · 김종욱과 이보람의 합동 무대 사진",
+            "url": "https://www.newsen.com/news_view.php?uid=200906111949461002",
+            "publishedDate": "2009-06-11"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://m.entertain.naver.com/home/article/015/0002083325",
+          "expected": {
+            "date": "2009-06-11",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "이보람 · 김종욱과 엠카운트다운 — 척하면 척"
+          },
+          "values": {}
+        }
+      },
+      {
+        "id": "20090618-seeya-mcount-women",
+        "sources": [
+          {
+            "label": "뉴스엔 · 씨야·다비치·지연 무대와 멤버 명단",
+            "url": "https://www.newsen.com/news_view.php?uid=200906182101441002",
+            "publishedDate": "2009-06-18"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://m.entertain.naver.com/home/article/109/0002033102",
+          "expected": {
+            "date": "2009-06-18",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "김연지·이보람 · 엠카운트다운 — 여성시대"
+          },
+          "values": {}
+        }
+      },
+      {
+        "id": "20090619-seeya-music-bank-women",
+        "sources": [
+          {
+            "label": "뉴스인사이드 · 6월 19일 방송 출연진",
+            "url": "https://www.newsinside.kr/news/articleView.html?idxno=54174",
+            "publishedDate": "2009-06-19"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=P-3ThcUTLcs",
+          "expected": {
+            "date": "2009-06-19",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "김연지·이보람 · KBS 뮤직뱅크 · 다비치·지연과 함께한 무대",
+            "program": "KBS 뮤직뱅크 · 다비치·지연과 함께한 무대",
+            "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
+            "calendar": {
+              "enabled": false
+            }
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "title": "김연지·이보람 · 뮤직뱅크 — 여성시대",
+            "program": "KBS 뮤직뱅크",
+            "note": "김연지·이보람이 다비치·티아라 지연과 「여성시대」를 불렀다. 당일 방송을 다룬 기사와 보관 영상의 날짜가 일치한다.",
+            "calendar": {
+              "enabled": true
+            }
+          }
+        }
+      },
+      {
+        "id": "20100107-wonder-woman",
+        "sources": [
+          {
+            "label": "TV리포트 · 소속사가 밝힌 참여 멤버",
+            "url": "https://m.entertain.naver.com/home/article/213/0000025515",
+            "publishedDate": "2010-01-15"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://music.bugs.co.kr/album/214161",
+          "expected": {
+            "date": "2010-01-07",
+            "title": "원더우먼 발매",
+            "members": [
+              "김연지",
+              "이보람"
+            ],
+            "note": ""
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ],
+            "note": "씨야 김연지·이보람·수미, 다비치 이해리·강민경, 티아라 은정·효민이 함께한 일곱 명의 프로젝트 싱글이다."
+          }
+        }
+      },
+      {
+        "id": "v483-interview-012",
+        "sources": [
+          {
+            "label": "스타뉴스 · 촬영 현장과 장소",
+            "url": "https://m.entertain.naver.com/home/article/108/0002015256",
+            "publishedDate": "2010-01-12"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://enews.imbc.com/News/RetrieveNewsInfo/6852",
+          "expected": {
+            "date": "2010-01-12",
+            "dateBasis": "interview",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼 촬영 현장 인터뷰",
+            "members": [
+              "김연지",
+              "이보람"
+            ],
+            "note": "일산 스튜디오에서 진행한 프로젝트 뮤직비디오 촬영 현장 인터뷰입니다."
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ],
+            "venue": "경기 고양 일산 아트하우스",
+            "note": "「원더우먼」 뮤직비디오를 촬영한 일산 아트하우스에서 세 그룹이 함께한 현장 인터뷰다."
+          }
+        }
+      },
+      {
+        "id": "v485-news-94423204bde5",
+        "sources": [
+          {
+            "label": "스타뉴스 · 12일 일산 아트하우스 촬영 사진",
+            "url": "https://m.entertain.naver.com/home/article/108/0002015258",
+            "publishedDate": "2010-01-12"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://news.nate.com/view/20100113n06060",
+          "expected": {
+            "date": "2010-01-13",
+            "dateBasis": "article-published",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼 뮤직비디오 촬영 취재",
+            "members": [
+              "김연지",
+              "이보람"
+            ]
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ]
+          }
+        }
+      },
+      {
+        "id": "v480-stage-022",
+        "sources": [
+          {
+            "label": "티브이데일리 · 인기가요 원더우먼 무대",
+            "url": "https://tvdaily.co.kr/read.php3?aid=126371379439685002",
+            "publishedDate": "2010-01-17"
+          },
+          {
+            "label": "뉴스엔 · 17일 방송 출연진",
+            "url": "https://www.newsen.com/news_view.php?uid=201001171658201001",
+            "publishedDate": "2010-01-17"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=UrWOJiZWqBU",
+          "expected": {
+            "date": "2010-01-17",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼",
+            "members": [
+              "김연지",
+              "이보람"
+            ]
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ]
+          }
+        }
+      },
+      {
+        "id": "v480-stage-042",
+        "sources": [
+          {
+            "label": "티브이데일리 · 1월 22일 뮤직뱅크 무대",
+            "url": "https://tvdaily.co.kr/read.php3?aid=126415591540596002",
+            "publishedDate": "2010-01-22"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=Cu2s2DCmK6A&t=4678s",
+          "expected": {
+            "date": "2010-01-22",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼",
+            "members": [
+              "김연지",
+              "이보람"
+            ],
+            "note": ""
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ],
+            "note": "씨야·다비치·티아라가 흰 재킷과 빨간 원피스를 입고 「원더우먼」 무대를 선보였다."
+          }
+        }
+      },
+      {
+        "id": "v474-stage-research-035",
+        "sources": [
+          {
+            "label": "뉴스엔 · 1월 23일 음악중심 합동 무대 명단",
+            "url": "https://www.newsen.com/news_view.php?uid=201001231612321002",
+            "publishedDate": "2010-01-23"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=uDbh2ZEF32A",
+          "expected": {
+            "date": "2010-01-23",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 참여 프로젝트 · 원더우먼"
+          },
+          "values": {}
+        }
+      },
+      {
+        "id": "v480-stage-023",
+        "sources": [
+          {
+            "label": "뉴스엔 · 1월 24일 인기가요 원더우먼 무대",
+            "url": "https://www.newsen.com/news_view.php?uid=201001241622511001",
+            "publishedDate": "2010-01-24"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=645n2dRD77U",
+          "expected": {
+            "date": "2010-01-24",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼",
+            "members": [
+              "김연지",
+              "이보람"
+            ]
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ]
+          }
+        }
+      },
+      {
+        "id": "v487-history-001",
+        "sources": [],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=DhGmh993tus",
+          "expected": {
+            "date": "2010-01-29",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "뮤직뱅크 — 원더우먼",
+            "program": "뮤직뱅크",
+            "members": [
+              "김연지",
+              "이보람"
+            ],
+            "songs": []
+          },
+          "values": {
+            "program": "KBS 뮤직뱅크",
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ],
+            "songs": [
+              "원더우먼"
+            ],
+            "title": "씨야·다비치·티아라 · 뮤직뱅크 — 원더우먼"
+          }
+        }
+      },
+      {
+        "id": "v480-stage-024",
+        "sources": [
+          {
+            "label": "뉴스엔 · 1월 31일 합동 무대와 수미의 특별 출연",
+            "url": "https://www.newsen.com/news_view.php?uid=201001311608081001",
+            "publishedDate": "2010-01-31"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=h2mAlyCtxK8",
+          "expected": {
+            "date": "2010-01-31",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼",
+            "members": [
+              "김연지",
+              "이보람"
+            ],
+            "note": ""
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ],
+            "note": "씨야·다비치·티아라가 「원더우먼」을 불렀다. 이날 수미는 현아·티아라·레인보우 멤버들과 「Mickey」 특별 무대에도 참여했다."
+          }
+        }
+      },
+      {
+        "id": "v480-stage-025",
+        "sources": [
+          {
+            "label": "뉴스엔 · 2월 7일 인기가요 출연 멤버",
+            "url": "https://www.newsen.com/news_view.php?uid=201002071713131002",
+            "publishedDate": "2010-02-07"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=4820nJFP0K0",
+          "expected": {
+            "date": "2010-02-07",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼",
+            "members": [
+              "김연지",
+              "이보람"
+            ]
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ]
+          }
+        }
+      },
+      {
+        "id": "v480-stage-026",
+        "sources": [
+          {
+            "label": "뉴스엔 · 2월 14일 설 특집 출연 명단",
+            "url": "https://www.newsen.com/news_view.php?uid=201002141644101001",
+            "publishedDate": "2010-02-14"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=KYQYK5HgslM",
+          "expected": {
+            "date": "2010-02-14",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "씨야 · 원더우먼",
+            "members": [
+              "김연지",
+              "이보람"
+            ],
+            "note": ""
+          },
+          "values": {
+            "members": [
+              "김연지",
+              "이보람",
+              "이수미"
+            ],
+            "note": "설 특집 인기가요에서 세 그룹이 「원더우먼」을 선보였다."
+          }
+        }
+      },
+      {
+        "id": "20100610-boram-mcount-coffee",
+        "sources": [
+          {
+            "label": "티브이데일리 · 6월 10일 엠카운트다운 출연 명단과 장소",
+            "url": "https://tvdaily.co.kr/read.php3?aid=127617345365278002",
+            "publishedDate": "2010-06-10"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=8ByAUKFRPs0",
+          "expected": {
+            "date": "2010-06-10",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "이보람 · 엠카운트다운 · 티아라 소연·효민과 함께한 무대",
+            "program": "엠카운트다운 · 티아라 소연·효민과 함께한 무대",
+            "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
+            "calendar": {
+              "enabled": false
+            }
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "program": "Mnet 엠카운트다운",
+            "title": "이보람·소연·효민 · 엠카운트다운 — 우유보다 커피",
+            "venue": "서울 상암동 CJ E&M센터",
+            "note": "6월 10일 엠카운트다운 현장 기사와 같은 날짜로 남은 보관 영상 세 편을 대조했다. 이보람이 티아라 소연·효민과 드라마 「커피하우스」 OST를 불렀다.",
+            "calendar": {
+              "enabled": true
+            }
+          }
+        }
+      },
+      {
+        "id": "20100613-boram-inkigayo-coffee",
+        "sources": [
+          {
+            "label": "티브이데일리 · 월드컵 특집 무대와 선곡",
+            "url": "https://tvdaily.co.kr/read.php3?aid=127641222265678002",
+            "publishedDate": "2010-06-13"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=iOZ_ObxA84o",
+          "expected": {
+            "date": "2010-06-13",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "이보람 · SBS 인기가요 · 티아라 소연·효민과 함께한 무대",
+            "program": "SBS 인기가요 · 티아라 소연·효민과 함께한 무대",
+            "note": "영상 제목 또는 설명에 표기된 날짜를 기준으로 정리했습니다.",
+            "calendar": {
+              "enabled": false
+            }
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "program": "SBS 인기가요",
+            "title": "이보람·소연·효민 · 월드컵 특집 인기가요 — 우유보다 커피",
+            "note": "남아공 월드컵 특집 방송에서 이보람이 티아라 소연·효민과 「우유보다 커피」를 불렀다.",
+            "calendar": {
+              "enabled": true
+            }
+          }
+        }
+      },
+      {
+        "id": "20101011-seeya-davichi",
+        "sources": [
+          {
+            "label": "뉴시스 · 참여 가수와 음원·뮤직비디오 공개",
+            "url": "https://m.entertain.naver.com/home/article/003/0003479341",
+            "publishedDate": "2010-10-11"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://music.bugs.co.kr/album/241289",
+          "expected": {
+            "date": "2010-10-11",
+            "title": "씨야 그리고 다비치 발매",
+            "note": ""
+          },
+          "values": {
+            "note": "씨야 김연지·이보람과 다비치 이해리가 함께한 디지털 싱글이다. 방시혁이 작곡한 「다 컸잖아」의 음원과 뮤직비디오를 엠넷닷컴에서 공개했다."
+          }
+        }
+      },
+      {
+        "id": "v485-news-72f0b6d01f37",
+        "sources": [
+          {
+            "label": "스포츠경향 · 같은 인터뷰의 11월 4일 기사",
+            "url": "https://m.entertain.naver.com/home/article/144/0000129775",
+            "publishedDate": "2010-11-04"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://sports.khan.co.kr/article/201011030730016",
+          "expected": {
+            "date": "2010-11-03",
+            "dateBasis": "article-published",
+            "dateStatus": "confirmed",
+            "title": "남규리 · 씨야 활동을 돌아본 방송 기사",
+            "program": "스포츠경향",
+            "tags": [
+              "기사",
+              "방송"
+            ],
+            "note": "씨야 시절에 관한 방송 발언을 다룬 기사."
+          },
+          "values": {
+            "title": "남규리 · 씨야 멤버들을 추억한 스포츠칸 인터뷰",
+            "program": "스포츠칸",
+            "tags": [
+              "기사",
+              "인터뷰"
+            ],
+            "note": "남규리가 스포츠칸 인터뷰에서 씨야 멤버들에 대한 그리움과 다시 만나고 싶은 마음을 전했다."
+          }
+        }
+      },
+      {
+        "id": "v483-radio-003",
+        "sources": [
+          {
+            "label": "동아닷컴 · 17일 밤 여배우들 출연",
+            "url": "https://m.entertain.naver.com/home/article/020/0002184519",
+            "publishedDate": "2010-11-18"
+          },
+          {
+            "label": "엑스포츠뉴스 · 출연 내용과 선곡",
+            "url": "https://m.entertain.naver.com/home/article/311/0000039999",
+            "publishedDate": "2010-11-19"
+          },
+          {
+            "label": "서울신문 · 2010년 가을 개편 당시 매일 밤 12시 편성",
+            "url": "https://www.seoul.co.kr/news/life/2010/10/18/20101018022008",
+            "publishedDate": "2010-10-18"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://www.youtube.com/watch?v=2HCxLC8SFVM",
+          "expected": {
+            "date": "2010-11-18",
+            "dateBasis": "broadcast",
+            "dateStatus": "tentative",
+            "title": "남규리 · 푸른밤 정엽입니다",
+            "program": "푸른밤 정엽입니다",
+            "note": "방송 날짜는 잠정입니다."
+          },
+          "values": {
+            "dateStatus": "confirmed",
+            "program": "MBC FM4U 푸른밤, 정엽입니다",
+            "title": "남규리 · 푸른밤, 정엽입니다 — 여배우들",
+            "note": "수요 기획 「여배우들」의 다섯 번째 게스트로 출연해 드라마 「인생은 아름다워」와 연기 활동에 관해 이야기했다. 당시 기사에서 말하는 11월 17일 수요일 밤 12시는 달력 기준 18일 0시다."
+          }
+        }
+      },
+      {
+        "id": "20101204-boram-musiccore-buzz",
+        "sources": [
+          {
+            "label": "뉴스엔 · 버즈와 이보람의 여자가 싫다 무대",
+            "url": "https://www.newsen.com/news_view.php?uid=201012041625251002",
+            "publishedDate": "2010-12-04"
+          }
+        ],
+        "correction": {
+          "sourceUrl": "https://playvod.imbc.com/Templete/VodView?bid=1000788100261100000",
+          "expected": {
+            "date": "2010-12-04",
+            "dateBasis": "broadcast",
+            "dateStatus": "confirmed",
+            "title": "이보람 · 쇼! 음악중심 236회 — 버즈와 「여자가 싫다」"
+          },
+          "values": {}
+        }
+      }
+    ]
   }
 ]
