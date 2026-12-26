@@ -8986,9 +8986,15 @@
         "label": "파워레프트 · 2026 대구 전국 가요제 (씨야)",
         "url": "https://www.youtube.com/watch?v=l-2Hwd9yaT8",
         "publishedDate": "2026-09-19"
+      },
+      {
+        "label": "땅콩크림샌드",
+        "url": "https://www.youtube.com/watch?v=w2jRRAddj7k",
+        "publishedDate": "2026-09-20",
+        "autoDiscovery": true
       }
     ],
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-26T06:26:52.915125+00:00"
   },
   {
     "id": "20260918-yeonji-voicejaekook-story",
@@ -50440,6 +50446,12 @@
         "url": "https://www.youtube.com/watch?v=6oJt8kzL-yA",
         "publishedDate": "2012-08-13",
         "autoDiscovery": true
+      },
+      {
+        "label": "MBCentertainment",
+        "url": "https://www.youtube.com/watch?v=32sXDIKRV7c",
+        "publishedDate": "2012-08-13",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -50448,7 +50460,7 @@
     ],
     "note": "",
     "publishedDate": "2012-08-13",
-    "updatedAt": "2026-12-05T08:13:51.204669+00:00"
+    "updatedAt": "2026-12-26T06:26:52.915125+00:00"
   },
   {
     "id": "v481-archive-029",
