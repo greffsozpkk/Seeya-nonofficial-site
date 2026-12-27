@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>씨야일보 | 데뷔 20주년 특별호 검수본</title>
+<meta property="og:title" content="씨야일보 · 데뷔 20주년 특별호">
+<meta property="og:description" content="검수용 초판 12면을 넘겨 보고, 검토할 지면의 링크를 공유하세요.">
+<meta property="og:image" content="https://seeya-fanpage.com/newspaper/test/p-01.jpg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e7e5df;color:#222;font:15px/1.45 system-ui,'Malgun Gothic',sans-serif}button,a,select{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button,select{border:1px solid #cfcfc9;background:#fffef9;border-radius:7px;min-height:43px;padding:0 13px;font-weight:600}button:hover{background:#eeeae1}button:disabled{opacity:.38;cursor:default}a{text-decoration:none}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #937030}header,nav{background:#fcfbf6;border-bottom:1px solid #bab9b2}header .bar,nav .bar{max-width:1160px;display:flex;align-items:center;gap:12px;margin:auto;padding:10px 18px}header a{font-size:14px}strong{font:bold 26px Batang,serif;letter-spacing:.08em}small{border:1px solid;border-radius:3px;padding:2px 5px;font-size:12px}.right{margin-left:auto}#share{color:white;background:#222;border-color:#222}nav{position:sticky;top:0;z-index:2;box-shadow:0 2px 8px #0001}nav .bar{justify-content:center;gap:7px}select{max-width:230px;min-width:0}main{max-width:1160px;margin:auto;padding:16px;display:grid;grid-template-columns:158px minmax(0,1fr);gap:18px}aside{max-height:calc(100dvh - 92px);overflow:auto;position:sticky;top:77px;align-self:start;padding:1px 9px 0 2px}aside button{width:100%;display:block;text-align:left;margin:0 0 16px;padding:7px;background:transparent;border:2px solid transparent;border-radius:3px;font-size:13px}aside img{width:100%;display:block;margin-bottom:6px;box-shadow:0 2px 7px #0002}aside button[aria-current]{border-color:#282823;background:#fcfbf6}article{min-width:0}#paper{display:block;width:100%;height:auto;max-width:none;user-select:none;-webkit-user-drag:none}#frame{background:#fcfbf6;overflow:auto;box-shadow:0 3px 15px #0002;touch-action:pan-y pinch-zoom;overscroll-behavior-x:contain}#frame.zoom{height:calc(100dvh - 90px);touch-action:auto}p{text-align:center;font-size:14px;margin:0 0 12px;color:#52504a}#msg{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#202020;color:white;padding:10px 20px;border-radius:8px;z-index:3;width:max-content;max-width:88vw}#msg:empty,[hidden]{display:none!important}#bottom{display:flex;justify-content:space-between;align-items:center;padding:15px 0}#bottom a{text-decoration:underline}#error{text-align:center;padding:36px}#copy{width:100%;padding:12px}#all{display:none}
+@media(max-width:760px){header .bar,nav .bar{padding:7px 8px;gap:5px}header .bar{gap:9px}header a{font-size:13px}strong{font-size:21px}main{display:flex;flex-direction:column;padding:10px 5px 28px;gap:0}button,select{font-size:14px;padding:0 9px}select{flex:1}#all{display:block}aside{display:none;position:static;width:100%;max-height:none}aside.open{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:0}aside button{margin:0;padding:3px;font-size:12px}aside.open+article{display:none}p{font-size:12px;margin-bottom:8px}#bottom{padding:12px 5px}#frame.zoom{height:calc(100dvh - 72px)}}
+@media(max-width:370px){header a{font-size:12px}button,select{padding:0 6px;font-size:13px}strong{font-size:18px}}
+</style></head><body>
+<header><div class="bar"><a href="/">‹ 아카이브</a><strong>씨야일보</strong><small>검수본</small><button id="share" class="right">이 면 공유</button></div></header>
+<nav aria-label="지면 이동"><div class="bar"><button id="all" aria-expanded="false" aria-controls="list">전체</button><button data-dir="-1">이전</button><select id="pick" aria-label="지면 선택"></select><button data-dir="1">다음</button><button id="zoom">확대</button></div></nav>
+<main><aside id="list" aria-label="전체 지면"></aside><article>
+<p id="hint">좌우로 넘기거나 두 손가락으로 확대해 보세요.</p>
+<input id="copy" readonly hidden aria-label="공유 링크">
+<div id="frame"><img id="paper" width="2070" height="3000" draggable="false" alt="씨야일보 1면" src="p-01.jpg"><div id="error" hidden>지면을 불러오지 못했습니다. <button id="retry">다시 불러오기</button></div></div>
+<div id="bottom"><button data-dir="-1">‹ 이전 면</button><a id="original" target="_blank" rel="noopener">큰 이미지 열기</a><button data-dir="1">다음 면 ›</button></div>
+<p>데뷔 20주년 특별호 · 검수용 초판 · 총 12면</p></article></main>
+<div id="msg" role="status"></div>
+<script>
+const el=id=>document.getElementById(id),pick=el('pick'),list=el('list'),frame=el('frame'),paper=el('paper');
+const labels=['종합','재결합 특집','정규 4집','방송·미디어','인물','전국 투어 ①','전국 투어 ②','데이터','솔로 음반','팬과 함께','그때와 지금','기념 편지'];
+const num=n=>String(n).padStart(2,'0'),url=n=>'p-'+num(n)+'.jpg';
+let current=1,scale=1,timer,start;
+function flash(t){clearTimeout(timer);el('msg').textContent=t;timer=setTimeout(()=>el('msg').textContent='',2300)}
+labels.forEach((label,i)=>{const n=i+1,txt=num(n)+'면 '+label;pick.add(new Option(txt,n));const b=document.createElement('button');b.innerHTML='<img loading="lazy" width="197" height="285" style="height:auto" alt="" src="thumb-'+num(n)+'.jpg">'+txt;b.onclick=()=>go(n);list.append(b)});
+function overview(open){list.classList.toggle('open',open);el('all').setAttribute('aria-expanded',open);el('all').textContent=open?'닫기':'전체'}
+function zoom(z){scale=z;frame.classList.toggle('zoom',z>1);paper.style.width=z*100+'%';el('zoom').textContent=z===1?'확대':'맞춤';frame.scrollTo(0,0);el('hint').textContent=z>1?'지면을 밀어 이동하고 맞춤을 누르면 전체가 보입니다.':(matchMedia('(pointer:coarse)').matches?'좌우로 넘기거나 두 손가락으로 확대해 보세요.':'← → 키로 지면 이동 · 확대 후 스크롤로 읽기')}
+function render(){let n=Number(location.hash.slice(1));current=Number.isInteger(n)&&n>=1&&n<=12?n:1;overview(false);zoom(1);el('copy').hidden=true;pick.value=current;paper.hidden=false;el('error').hidden=true;paper.alt='씨야일보 '+current+'면 '+labels[current-1];document.title=paper.alt+' | 검수본';paper.src=url(current);el('original').href=paper.src;
+document.querySelectorAll('[data-dir]').forEach(b=>{const next=current+Number(b.dataset.dir);b.disabled=next<1||next>12});
+[...list.children].forEach((b,i)=>{if(i+1===current)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+window.scrollTo(0,0);if(list.clientHeight){const b=list.children[current-1];list.scrollTop=b.offsetTop-(list.clientHeight-b.offsetHeight)/2}}
+function go(n){if(n<1||n>12)return;if(location.hash==='#'+n)render();else location.hash=n}
+window.addEventListener('hashchange',render);pick.onchange=()=>go(+pick.value);
+document.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>go(current+Number(b.dataset.dir)));
+el('all').onclick=()=>{overview(!list.classList.contains('open'));window.scrollTo(0,0)};
+el('zoom').onclick=()=>{overview(false);zoom(scale===1?(innerWidth<=760?2.8:1.8):1);frame.scrollIntoView({block:'start'});window.scrollBy(0,-65)};
+paper.onerror=()=>{paper.hidden=true;el('error').hidden=false};el('retry').onclick=render;
+addEventListener('keydown',e=>{if(e.target.matches('select,input')||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='Escape'){overview(false);zoom(1)}if(scale!==1)return;if(e.key==='ArrowLeft')go(current-1);if(e.key==='ArrowRight')go(current+1)});
+frame.addEventListener('touchstart',e=>{start=e.touches.length===1&&scale===1&&(visualViewport?.scale||1)<=1?e.touches[0]:null},{passive:true});
+frame.addEventListener('touchcancel',()=>start=null);
+frame.addEventListener('touchend',e=>{if(!start)return;const t=e.changedTouches[0],dx=t.clientX-start.clientX,dy=t.clientY-start.clientY;start=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)go(current+(dx<0?1:-1))},{passive:true});
+el('share').onclick=async()=>{const link=new URL(location.href);link.hash=current;try{if(navigator.share){await navigator.share({title:document.title,url:link.href});return}}catch(e){if(e.name==='AbortError')return}
+try{await navigator.clipboard.writeText(link.href);flash(current+'면 링크를 복사했어요.')}catch{const input=el('copy');input.value=link.href;input.hidden=false;input.focus();input.select();flash('선택된 주소를 복사해 주세요.')}};
+render();
+</script></body></html>
