@@ -62995,7 +62995,7 @@
     "id": "20261227-boram-six-1500",
     "date": "2026-12-27",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-27",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -63010,11 +63010,22 @@
       "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=9135",
       "publishedDate": "2026-09-30"
     },
-    "additionalSources": [],
-    "status": "documented",
+    "additionalSources": [
+      {
+        "label": "제리제이 Jerry.j · 12월 27일 이보람 커튼콜 직캠",
+        "url": "https://www.youtube.com/watch?v=h3Q0FwkVwKk",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "꽁 · 12월 27일 제인 시모어 역 이보람",
+        "url": "https://www.youtube.com/watch?v=DdhVN41ZQSE",
+        "publishedDate": "2026-12-27"
+      }
+    ],
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "venue": "홍익대 대학로 아트센터 대극장",
     "tags": [
       "2026",
@@ -63022,11 +63033,14 @@
       "식스",
       "시모어"
     ],
-    "note": "이보람이 시모어 역으로 출연하는 회차입니다.\n1차 캐스팅표의 날짜와 공연 시작 시각 기준입니다.\n캐스팅 및 공연 일정은 변경될 수 있으므로 예매 전 최신 안내를 확인해 주세요.",
+    "note": "12월 27일 오후 3시 홍익대 대학로 아트센터 대극장에서 열린 공연입니다. 제인 시모어 역으로 출연한 이보람의 커튼콜을 볼 수 있습니다.",
     "calendar": {
       "time": "15:00",
       "timeLabel": "공연 시작",
       "sequence": 0
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=h3Q0FwkVwKk"
     }
   },
   {
@@ -73004,42 +73018,64 @@
     "id": "20261227-gyuri-gyulmung-schedule",
     "date": "2026-12-27",
     "addedAt": "2026-11-29",
-    "updatedAt": "2026-11-29",
-    "title": "남규리 · 귤멍 새 영상 공개 예정",
+    "updatedAt": "2026-12-27",
+    "title": "남규리 · 귤멍 EP.76 강남 게릴라 버스킹 「넌 감동이었어♡」",
     "program": "남규리의 귤멍",
     "type": "official",
     "members": [
       "남규리"
     ],
-    "songs": [],
+    "songs": [
+      "사랑의 인사",
+      "첫눈이 뭐길래"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "남규리의 귤멍 공식 유튜브",
-      "url": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
+      "label": "남규리의 귤멍 · EP.76 강남 게릴라 버스킹 스페셜 클립",
+      "url": "https://www.youtube.com/watch?v=nxzatxrVnm8",
+      "publishedDate": "2026-12-27"
     },
-    "additionalSources": [],
-    "status": "documented",
+    "additionalSources": [
+      {
+        "label": "SBS연예뉴스 · 강남아트 버스킹 라이브와 캐럴 메들리",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911153",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "뉴스엔 · 강남 버스킹 현장과 팬들을 위한 선물",
+        "url": "https://www2.newsen.com/news_view.php?code=100100&uid=202612271251391210",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "톱스타뉴스 · 강남 게릴라 버스킹 스페셜 클립 공개",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16310972",
+        "publishedDate": "2026-12-27"
+      }
+    ],
+    "status": "available",
     "dateStatus": "confirmed",
-    "dateBasis": "broadcast",
+    "dateBasis": "video-published",
     "tags": [
       "2026",
-      "예정",
-      "정기 공개"
+      "귤멍",
+      "강남아트",
+      "버스킹"
     ],
-    "note": "매주 일요일 오전 10시 정기 공개 일정입니다. 개별 영상의 제목·회차와 휴방·공개 시각 변경은 채널 공지를 확인해 주세요.",
-    "eventState": "scheduled",
+    "note": "12월 27일 오전 10시에 공개된 26분 37초 분량의 강남아트 버스킹 스페셜 클립입니다. 남규리가 「사랑의 인사」와 「첫눈이 뭐길래」를 부르고 캐럴과 팬송을 들려줬습니다. 추운 날 찾아온 팬들에게 핫팩과 따뜻한 뱅쇼를 나누고 공연 뒤에는 함께 사진을 찍었습니다.",
+    "eventState": "completed",
     "recurringSchedule": "gyuri-gyulmung",
     "calendar": {
       "enabled": true,
       "type": "broadcast",
       "time": "10:00",
-      "timeLabel": "매주 일요일 · 정기 공개"
+      "timeLabel": "영상 공개 시각",
+      "sequence": 1
     },
     "homeActions": {
-      "watch": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
-      "notice": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
-    }
+      "watch": "https://www.youtube.com/watch?v=nxzatxrVnm8"
+    },
+    "publishedDate": "2026-12-27"
   },
   {
     "id": "20261129-gyuri-gyulmung72",
@@ -74607,7 +74643,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-27T06:17:35.317603+00:00",
+    "updatedAt": "2026-12-27",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -74616,7 +74652,11 @@
       "김연지"
     ],
     "songs": [
-      "봄처럼 그댄"
+      "사랑의 인사",
+      "미친 사랑의 노래",
+      "Stay",
+      "봄처럼 그댄",
+      "결혼할까요"
     ],
     "album": "",
     "thumbnail": "",
@@ -74685,34 +74725,64 @@
         "publishedDate": "2026-12-26"
       },
       {
-        "label": "김연지 팬채널",
+        "label": "김연지 팬채널 · 남규리·김연지 화천 축하공연 전곡",
         "url": "https://www.youtube.com/watch?v=oCT9pbTR304",
         "publishedDate": "2026-12-26",
         "autoDiscovery": true
       },
       {
-        "label": "바람개비 TV",
+        "label": "바람개비 TV · 남규리 「사랑의 인사」",
         "url": "https://www.youtube.com/watch?v=wVLOG0EFqHM",
         "publishedDate": "2026-12-27",
         "autoDiscovery": true
       },
       {
-        "label": "바람개비 TV",
+        "label": "바람개비 TV · 남규리 「Stay」",
         "url": "https://www.youtube.com/watch?v=_YNmxPPNdyw",
         "publishedDate": "2026-12-27",
         "autoDiscovery": true
       },
       {
-        "label": "바람개비 TV",
+        "label": "바람개비 TV · 김연지 「미친 사랑의 노래」",
         "url": "https://www.youtube.com/watch?v=7uyDPKo8DXg",
         "publishedDate": "2026-12-27",
         "autoDiscovery": true
       },
       {
-        "label": "가요열차tv(GTStv)",
+        "label": "가요열차tv(GTStv) · 화천 선등거리 축하공연 전곡 · 곡별 시작 시각",
         "url": "https://www.youtube.com/watch?v=gqXvIajjWkk",
         "publishedDate": "2026-12-27",
         "autoDiscovery": true
+      },
+      {
+        "label": "이채훈 · 씨야와 관객을 함께 담은 화천 공연 전체 영상",
+        "url": "https://www.youtube.com/watch?v=PkbrzHXuP7Q",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "가평이 · 선등거리 「사랑의 인사」",
+        "url": "https://www.youtube.com/watch?v=PqwfBKEQE8w",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "가평이 · 선등거리 「Stay」",
+        "url": "https://www.youtube.com/watch?v=omvUR-eFfTg",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "가평이 · 선등거리 「봄처럼 그댄」",
+        "url": "https://www.youtube.com/watch?v=7vXSV5E9JwU",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "아키하루 · 화천 축하공연 「사랑의 인사」",
+        "url": "https://www.youtube.com/watch?v=-u2hoKVCmGA",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "거햄 · 화천 축하공연 「Stay」",
+        "url": "https://www.youtube.com/watch?v=eCREvk-gO7E",
+        "publishedDate": "2026-12-27"
       }
     ],
     "status": "available",
@@ -74725,7 +74795,7 @@
       "산천어축제",
       "선등거리"
     ],
-    "note": "12월 26일 강원 화천 선등거리 특설무대에서 열린 산천어축제 선등거리 점등식에 남규리와 김연지가 씨야로 출연했습니다. 이보람은 소속사가 사전에 안내한 내부 일정으로 함께하지 못했습니다.\n두 사람의 축하공연 전체 영상과 「봄처럼 그댄」 무대 일부를 볼 수 있습니다. 오후 6시 35분은 축하공연 전체의 시작 시각입니다. 춘천MBC 라디오 특집 공개방송으로 진행됐으며 라디오 송출 일시는 별도입니다.",
+    "note": "12월 26일 강원 화천 선등거리 특설무대에서 열린 산천어축제 선등거리 점등식에 남규리와 김연지가 씨야로 출연했습니다. 이보람은 소속사가 사전에 안내한 내부 일정으로 함께하지 못했습니다.\n두 사람은 「사랑의 인사」, 「미친 사랑의 노래」, 「Stay」, 「봄처럼 그댄」, 「결혼할까요」 순으로 다섯 곡을 불렀습니다. 오후 6시 35분은 축하공연 전체의 시작 시각입니다. 춘천MBC 라디오 특집 공개방송으로 진행됐으며 라디오 송출 일시는 별도입니다.",
     "venue": "화천 선등거리 특설무대",
     "calendar": {
       "enabled": true,
@@ -94747,5 +94817,169 @@
       "두손모음"
     ],
     "note": "두손모음에서 이보람이 나태주 시인의 「바로 말해요」를 낭송하는 짧은 영상을 공개했습니다."
+  },
+  {
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+        "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20270106-boram-btn-dream-schedule",
+    "date": "2027-01-06",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 1월 6일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 이보람입니다 수요일 밤 9시 편성",
+      "url": "https://www.btn.co.kr/btn/radio/contents.html?Code=CATAO_03&PID=P1395"
+    },
+    "note": "BTN라디오 정규 편성에 따른 수요일 밤 9시 방송 예정입니다. 개별 회차의 게스트와 생방송·녹화 여부, 편성 변경은 공식 공지를 확인해 주세요.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+        "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20270113-boram-btn-dream-schedule",
+    "date": "2027-01-13",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 1월 13일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 이보람입니다 수요일 밤 9시 편성",
+      "url": "https://www.btn.co.kr/btn/radio/contents.html?Code=CATAO_03&PID=P1395"
+    },
+    "note": "BTN라디오 정규 편성에 따른 수요일 밤 9시 방송 예정입니다. 개별 회차의 게스트와 생방송·녹화 여부, 편성 변경은 공식 공지를 확인해 주세요.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+        "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20270120-boram-btn-dream-schedule",
+    "date": "2027-01-20",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 1월 20일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 이보람입니다 수요일 밤 9시 편성",
+      "url": "https://www.btn.co.kr/btn/radio/contents.html?Code=CATAO_03&PID=P1395"
+    },
+    "note": "BTN라디오 정규 편성에 따른 수요일 밤 9시 방송 예정입니다. 개별 회차의 게스트와 생방송·녹화 여부, 편성 변경은 공식 공지를 확인해 주세요.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
+  },
+  {
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+        "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "eventState": "scheduled",
+    "id": "20270127-boram-btn-dream-schedule",
+    "date": "2027-01-27",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 · 1월 27일 방송 예정",
+    "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "dateBasis": "broadcast",
+    "source": {
+      "label": "BTN라디오 공식 · 한밤의 꿈 이보람입니다 수요일 밤 9시 편성",
+      "url": "https://www.btn.co.kr/btn/radio/contents.html?Code=CATAO_03&PID=P1395"
+    },
+    "note": "BTN라디오 정규 편성에 따른 수요일 밤 9시 방송 예정입니다. 개별 회차의 게스트와 생방송·녹화 여부, 편성 변경은 공식 공지를 확인해 주세요.",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "21:00",
+      "endTime": "23:00",
+      "timeLabel": "BTN라디오 정규 편성"
+    }
   }
 ]
