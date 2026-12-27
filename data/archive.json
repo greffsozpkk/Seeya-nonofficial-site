@@ -74607,7 +74607,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-27T06:17:35.317603+00:00",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -74683,6 +74683,36 @@
         "label": "강릉뉴스 · 선등거리 점등식과 씨야 축하공연 안내",
         "url": "https://www.gangneungnews.kr/news/articleView.html?idxno=71398",
         "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "김연지 팬채널",
+        "url": "https://www.youtube.com/watch?v=oCT9pbTR304",
+        "publishedDate": "2026-12-26",
+        "autoDiscovery": true
+      },
+      {
+        "label": "바람개비 TV",
+        "url": "https://www.youtube.com/watch?v=wVLOG0EFqHM",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "바람개비 TV",
+        "url": "https://www.youtube.com/watch?v=_YNmxPPNdyw",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "바람개비 TV",
+        "url": "https://www.youtube.com/watch?v=7uyDPKo8DXg",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "가요열차tv(GTStv)",
+        "url": "https://www.youtube.com/watch?v=gqXvIajjWkk",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
