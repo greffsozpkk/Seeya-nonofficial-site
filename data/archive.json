@@ -62993,7 +62993,7 @@
     "id": "20261227-boram-six-1500",
     "date": "2026-12-27",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28T07:12:05.625382+00:00",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -63022,6 +63022,18 @@
         "label": "제리제이 · 12월 27일 이보람 커튼콜 사진",
         "url": "https://www.instagram.com/p/Dhc5DTnGBoZ/",
         "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "휘아 hwia",
+        "url": "https://www.youtube.com/watch?v=BrV5HgsulqA",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "holyarrow1",
+        "url": "https://www.youtube.com/watch?v=opc37SCJ42A",
+        "publishedDate": "2026-12-28",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -72288,7 +72300,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28T07:12:05.625382+00:00",
     "songs": [
       "어쩌다",
       "바람이 불면",
@@ -72548,6 +72560,36 @@
         "label": "와일드무브 · 「연지의 작은 정원 : 은목서」 팬미팅 현장 사진",
         "url": "https://www.instagram.com/p/DhZiFF9nyNB/",
         "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=xu8b5dTfwnM",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "연지곤지",
+        "url": "https://www.youtube.com/watch?v=DN59F5WJM-8",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=piwy9ylrcME",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=k7x_wXr5ryQ",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "kyunphg",
+        "url": "https://www.youtube.com/watch?v=wQE3DEk3ibQ",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -74650,7 +74692,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28T07:12:05.625382+00:00",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -74790,6 +74832,18 @@
         "label": "거햄 · 화천 축하공연 「Stay」",
         "url": "https://www.youtube.com/watch?v=eCREvk-gO7E",
         "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "더문화tv",
+        "url": "https://www.youtube.com/watch?v=SSSbbx_gnJg",
+        "publishedDate": "2026-12-27",
+        "autoDiscovery": true
+      },
+      {
+        "label": "바람개비 TV",
+        "url": "https://www.youtube.com/watch?v=eI7Uue0FwFE",
+        "publishedDate": "2026-12-28",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
