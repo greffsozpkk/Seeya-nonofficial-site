@@ -1058,7 +1058,7 @@
     "id": "20261218-boram-moifin-live",
     "date": "2026-12-18",
     "addedAt": "2026-11-09",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-28",
     "title": "DK·이보람 · 여수 모이핀 라이브",
     "program": "MOIFIN LIVE",
     "type": "event",
@@ -1223,6 +1223,11 @@
       {
         "label": "@_jerry.j_ramficial · 여수 모이핀 라이브 현장 인사",
         "url": "https://www.instagram.com/reel/DhRs0gygosA/",
+        "publishedDate": "2026-12-23"
+      },
+      {
+        "label": "땅콩크림샌드 · 여수 모이핀 「당신을 위하여」",
+        "url": "https://www.youtube.com/watch?v=2VsJWwoO5DM",
         "publishedDate": "2026-12-23"
       }
     ],
@@ -62834,7 +62839,7 @@
     "id": "20261222-boram-six-2000",
     "date": "2026-12-22",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 22일 20:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -62857,6 +62862,11 @@
         "label": "달팽이 · 12월 22일 식스 커튼콜 직캠",
         "url": "https://www.youtube.com/watch?v=Xu5NUOCp3gk",
         "publishedDate": "2026-12-23"
+      },
+      {
+        "label": "유튜브매니한 · 12월 22일 이보람 커튼콜 하이라이트",
+        "url": "https://www.youtube.com/watch?v=pP1s6D11ZZw",
+        "publishedDate": "2026-12-24"
       }
     ],
     "status": "available",
@@ -62993,7 +63003,7 @@
     "id": "20261227-boram-six-1500",
     "date": "2026-12-27",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-28T07:12:05.625382+00:00",
+    "updatedAt": "2026-12-28",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -63034,6 +63044,11 @@
         "url": "https://www.youtube.com/watch?v=opc37SCJ42A",
         "publishedDate": "2026-12-28",
         "autoDiscovery": true
+      },
+      {
+        "label": "보람비타 · 이보람 시모어 커튼콜 · 2분 46초",
+        "url": "https://www.youtube.com/watch?v=Xl1ndE7zN1g",
+        "publishedDate": "2026-12-27"
       }
     ],
     "status": "available",
@@ -72300,7 +72315,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-28T07:12:05.625382+00:00",
+    "updatedAt": "2026-12-28",
     "songs": [
       "어쩌다",
       "바람이 불면",
@@ -72590,6 +72605,16 @@
         "url": "https://www.youtube.com/watch?v=wQE3DEk3ibQ",
         "publishedDate": "2026-12-27",
         "autoDiscovery": true
+      },
+      {
+        "label": "rora_yeonji · 김연지 팬미팅 「바람이 불면」",
+        "url": "https://www.instagram.com/reel/Dhfi0HMSaEg/",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "유튜브매니한 · 은목서 · 어린 날",
+        "url": "https://www.youtube.com/watch?v=C1oSCOHivQM",
+        "publishedDate": "2026-12-24"
       }
     ],
     "status": "available",
@@ -73067,7 +73092,7 @@
     "id": "20261227-gyuri-gyulmung-schedule",
     "date": "2026-12-27",
     "addedAt": "2026-11-29",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "title": "남규리 · 귤멍 EP.76 강남 게릴라 버스킹 「넌 감동이었어♡」",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -73100,6 +73125,11 @@
         "label": "톱스타뉴스 · 강남 게릴라 버스킹 스페셜 클립 공개",
         "url": "https://www.topstarnews.net/news/articleView.html?idxno=16310972",
         "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "스포츠경향 · 남규리 강남 게릴라 버스킹 스페셜 클립 공개",
+        "url": "https://sports.khan.co.kr/article/202612281144003",
+        "publishedDate": "2026-12-28"
       }
     ],
     "status": "available",
@@ -74692,7 +74722,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-28T07:12:05.625382+00:00",
+    "updatedAt": "2026-12-28",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -74844,6 +74874,31 @@
         "url": "https://www.youtube.com/watch?v=eI7Uue0FwFE",
         "publishedDate": "2026-12-28",
         "autoDiscovery": true
+      },
+      {
+        "label": "K-Moment Studio · 화천 선등거리 축하공연 4K 직캠 · 18분 34초",
+        "url": "https://www.youtube.com/watch?v=-S7IdISC6RY",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "seeyaho_gyul · 선등거리 점등식 김연지 무대 사진",
+        "url": "https://www.instagram.com/p/Dhfrhyqnb4c/",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "거햄 · 선등거리 축하공연 「사랑의 인사」",
+        "url": "https://www.youtube.com/watch?v=kNq_PpVoC5U",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "K-SINGER TV · 화천 산천어축제 선등거리 점등식 무대",
+        "url": "https://www.youtube.com/watch?v=Y1dr81bMzms",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "가평이 · 12월 26일 화천 공연 현장",
+        "url": "https://www.youtube.com/watch?v=CgTiHFBrAU4",
+        "publishedDate": "2026-12-26"
       }
     ],
     "status": "available",
@@ -86197,7 +86252,7 @@
     "id": "20261224-seeya-season-greetings-preorder",
     "date": "2026-12-24",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-28",
     "type": "official",
     "songs": [],
     "album": "",
@@ -86217,6 +86272,11 @@
         "label": "SEEYA Official · 12월 23일 영상 설명의 시즌그리팅 사전 공지",
         "url": "https://www.youtube.com/watch?v=saxDuo1Ratk",
         "publishedDate": "2026-12-23"
+      },
+      {
+        "label": "씨야 공식 유튜브 · 라이브 클립 설명란의 시즌그리팅 제작 수량 안내",
+        "url": "https://www.youtube.com/watch?v=W3gbl9I2v-0",
+        "publishedDate": "2026-12-28"
       }
     ],
     "status": "documented",
@@ -86250,7 +86310,7 @@
     "homeActions": {
       "notice": "https://www.instagram.com/p/DhUS73lmqL4/"
     },
-    "note": "씨야가 20주년 전국 투어의 추억을 담은 2027 시즌그리팅 예약판매를 시작했습니다. 씨야엔터테인먼트 공식 네이버 스마트스토어에서 주문을 받으며, 2027년 1월 11일부터 순차 배송할 예정입니다.",
+    "note": "씨야가 20주년 전국 투어의 추억을 담은 2027 시즌그리팅 예약판매를 시작했습니다. 씨야엔터테인먼트 공식 네이버 스마트스토어에서 주문을 받으며, 2027년 1월 11일부터 순차 배송할 예정입니다. 1,000부 한정으로 제작합니다.",
     "publishedDate": "2026-12-24"
   },
   {
@@ -95128,7 +95188,7 @@
     "id": "20261225-boram-six-curtain-clips",
     "date": "2026-12-25",
     "addedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "title": "이보람 · 식스 더 뮤지컬 크리스마스 커튼콜 영상과 사진",
     "program": "식스 더 뮤지컬",
     "type": "video",
@@ -95153,6 +95213,11 @@
         "label": "제리제이 · 12월 25일 크리스마스 머리띠를 쓴 이보람 커튼콜 사진",
         "url": "https://www.instagram.com/p/DhZWE-yAOvf/",
         "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "땅콩크림샌드 · 12월 25일 이보람 커튼콜 · 3분 54초",
+        "url": "https://www.youtube.com/watch?v=uZHJO-Mg7bI",
+        "publishedDate": "2026-12-27"
       }
     ],
     "status": "available",
@@ -95170,7 +95235,7 @@
       "시모어",
       "커튼콜"
     ],
-    "note": "12월 25일 「식스 더 뮤지컬」에서 제인 시모어를 연기한 이보람의 커튼콜 영상 두 편과 크리스마스 머리띠를 쓴 현장 사진입니다. 이날 오후 5시와 8시 30분에 공연이 열렸으며, 각 자료에는 촬영 회차가 표시되지 않았습니다.",
+    "note": "12월 25일 「식스 더 뮤지컬」에서 제인 시모어를 연기한 이보람의 커튼콜 영상과 크리스마스 머리띠를 쓴 현장 사진입니다. 이날 오후 5시와 8시 30분에 공연이 열렸으며, 각 자료에는 촬영 회차가 표시되지 않았습니다.",
     "homeActions": {
       "watch": "https://www.youtube.com/watch?v=pdAL-dkYaNM"
     }
@@ -95179,8 +95244,8 @@
     "id": "20261228-boram-sbs-morningwide-six",
     "date": "2026-12-28",
     "addedAt": "2026-12-27",
-    "updatedAt": "2026-12-27",
-    "title": "이보람 · SBS 모닝와이드 「이건 못참지 엔터」 식스 백스테이지",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · SBS 모닝와이드 3부 「씨야 이보람 보람찬 고공행진」",
     "program": "SBS · 모닝와이드 3부",
     "type": "variety",
     "members": [
@@ -95190,26 +95255,36 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 더 뮤지컬 공식 · 이보람 모닝와이드 출연 안내",
-      "url": "https://www.instagram.com/p/DhaaOLSykf3/",
-      "publishedDate": "2026-12-27"
+      "label": "SBS · 모닝와이드 3부 9035회 다시보기",
+      "url": "https://programs.sbs.co.kr/culture/morningwide/vod/65007/22000641662",
+      "publishedDate": "2026-12-28"
     },
     "additionalSources": [
+      {
+        "label": "Hot Issue · 모닝와이드 3부 이보람 출연분 편집 영상 · 7분 7초",
+        "url": "https://www.youtube.com/watch?v=YQSQn5h99SY",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · 이보람 모닝와이드 출연 안내",
+        "url": "https://www.instagram.com/p/DhaaOLSykf3/",
+        "publishedDate": "2026-12-27"
+      },
       {
         "label": "씨야 갤러리 · 12월 28일 모닝와이드 방송 안내 공유",
         "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262350",
         "publishedDate": "2026-12-27"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "broadcast",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "broadcast",
       "time": "07:40",
-      "timeLabel": "식스 공식 출연 안내 기준"
+      "timeLabel": "모닝와이드 3부 방송 시작"
     },
     "tags": [
       "2026",
@@ -95219,8 +95294,635 @@
       "백스테이지"
     ],
     "homeActions": {
-      "notice": "https://www.instagram.com/p/DhaaOLSykf3/"
+      "watch": "https://www.youtube.com/watch?v=YQSQn5h99SY",
+      "notice": "https://programs.sbs.co.kr/culture/morningwide/vod/65007/22000641662"
     },
-    "note": "12월 28일 월요일 오전 7시 40분 SBS 「모닝와이드」의 ‘이건 못참지 엔터’ 코너에서 「식스 더 뮤지컬」 제인 시모어 역을 맡은 이보람의 무대 뒤 모습이 소개될 예정입니다."
+    "note": "12월 28일 오전 7시 40분에 시작한 SBS 「모닝와이드 3부」 9035회 ‘이건 못 참지 엔터’에 이보람이 출연했습니다. 씨야의 재결합 이야기와 고음 도전, 「식스 더 뮤지컬」에서 제인 시모어로 무대에 오르는 이보람의 연습과 무대 뒤 모습을 소개했습니다."
+  },
+  {
+    "id": "20261228-boram-sbs-today-six",
+    "date": "2026-12-28",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · SBS 생방송 투데이 「씨야 이보람 보람찬 고공행진」",
+    "program": "SBS · 생방송 투데이",
+    "type": "variety",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "SBS · 생방송 투데이 4154회 다시보기",
+      "url": "https://programs.sbs.co.kr/culture/today3/vod/54203/22000641724",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [
+      {
+        "label": "Hot Issue · 생방송 투데이 이보람 출연분 편집 영상 · 7분 4초",
+        "url": "https://www.youtube.com/watch?v=eJQZh1-5rWc",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "bnt뉴스 · 12월 28일 생방송 투데이 이보람 출연 안내",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202612280227",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · SBS 공연 촬영 안내",
+        "url": "https://www.instagram.com/p/DhUpK53SP_j/",
+        "publishedDate": "2026-12-24"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": true,
+      "type": "broadcast",
+      "time": "18:00",
+      "timeLabel": "생방송 투데이 방송 시작"
+    },
+    "tags": [
+      "2026",
+      "방송",
+      "식스",
+      "시모어",
+      "백스테이지"
+    ],
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=eJQZh1-5rWc",
+      "notice": "https://programs.sbs.co.kr/culture/today3/vod/54203/22000641724"
+    },
+    "note": "12월 28일 오후 6시에 시작한 SBS 「생방송 투데이」 4154회 ‘오늘은 못 참지 엔터’에서 이보람의 음악 활동과 「식스 더 뮤지컬」 출연 소식을 전했습니다. 같은 날 오전 「모닝와이드 3부」에 이어 저녁에 방송된 편입니다."
+  },
+  {
+    "id": "20261228-seeya-the-fan-live-love-greeting",
+    "date": "2026-12-28",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "type": "official",
+    "songs": [
+      "사랑의 인사"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "SEEYA Official · 2026 씨야 콘서트 라이브 클립 「사랑의 인사」",
+      "url": "https://www.youtube.com/watch?v=W3gbl9I2v-0",
+      "publishedDate": "2026-12-28"
+    },
+    "publishedDate": "2026-12-28",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=W3gbl9I2v-0"
+    },
+    "title": "씨야 · 2026 콘서트 라이브 클립 「사랑의 인사」",
+    "program": "2026 씨야 콘서트 라이브 클립",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "tags": [
+      "2026",
+      "THE FAN",
+      "20주년",
+      "라이브 클립"
+    ],
+    "note": "씨야가 20주년 전국 투어 「THE FAN」 여덟 공연의 무대를 모아 첫 라이브 클립으로 「사랑의 인사」를 공개했습니다. 영상은 4분 29초입니다. 씨야엔터테인먼트는 라이브 클립에 담지 못한 곡을 2027년 1월 중 음원으로 발매할 예정이라고 알렸습니다."
+  },
+  {
+    "id": "20270104-boram-six-fourth-booking",
+    "date": "2027-01-04",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 4차 티켓 오픈",
+    "program": "식스 더 뮤지컬",
+    "type": "official",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [
+      {
+        "label": "NOL 티켓 · 식스 더 뮤지컬 예매",
+        "url": "https://nol.yanolja.com/ticket/products/26016751"
+      }
+    ],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "booking",
+      "time": "14:00",
+      "timeLabel": "4차 티켓 오픈"
+    },
+    "note": "1월 4일 오후 2시 예스24티켓과 NOL에서 1월 26일~2월 14일 공연의 예매를 시작합니다. 이보람은 1월 28·29·31일과 2월 3·4·6·9·11·13일 총 12회 출연 예정입니다."
+  },
+  {
+    "id": "20270128-boram-six-2000",
+    "date": "2027-01-28",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 1월 28일 20:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270129-boram-six-1700",
+    "date": "2027-01-29",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 1월 29일 17:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "17:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270129-boram-six-2030",
+    "date": "2027-01-29",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 1월 29일 20:30 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:30",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270131-boram-six-1500",
+    "date": "2027-01-31",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 1월 31일 15:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "15:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270203-boram-six-2000",
+    "date": "2027-02-03",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 3일 20:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270204-boram-six-2000",
+    "date": "2027-02-04",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 4일 20:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270206-boram-six-1700",
+    "date": "2027-02-06",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 6일 17:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "17:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270206-boram-six-2030",
+    "date": "2027-02-06",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 6일 20:30 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:30",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270209-boram-six-1500",
+    "date": "2027-02-09",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 9일 15:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "15:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270211-boram-six-2000",
+    "date": "2027-02-11",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 11일 20:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270213-boram-six-1700",
+    "date": "2027-02-13",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 13일 17:00 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "17:00",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20270213-boram-six-2030",
+    "date": "2027-02-13",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "이보람 · 식스 더 뮤지컬 · 2월 13일 20:30 출연",
+    "program": "식스 더 뮤지컬",
+    "type": "concert",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "식스 더 뮤지컬 공식 · 4차 티켓 오픈·캐스팅표",
+      "url": "https://www.instagram.com/p/DhetFd-E5ny/",
+      "publishedDate": "2026-12-28"
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "eventState": "scheduled",
+    "tags": [
+      "2027",
+      "예정"
+    ],
+    "calendar": {
+      "enabled": true,
+      "type": "performance",
+      "time": "20:30",
+      "timeLabel": "공연 시작"
+    },
+    "note": "공식 4차 캐스팅표에 따르면 이보람이 제인 시모어 역으로 출연합니다. 예매는 1월 4일 오후 2시에 시작합니다.\n캐스팅은 제작사 사정에 따라 변경될 수 있으므로 관람 전 공식 안내를 확인해 주세요.",
+    "venue": "홍익대 대학로 아트센터 대극장"
+  },
+  {
+    "id": "20261223-boram-christmas-new-year-greeting",
+    "date": "2026-12-23",
+    "title": "이보람 · 크리스마스와 새해 인사",
+    "program": "유튜브매니한",
+    "type": "video",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "유튜브매니한 · 씨야 이보람의 크리스마스 & 새해 인사",
+      "url": "https://www.youtube.com/watch?v=BB5VUlLolmc",
+      "publishedDate": "2026-12-23"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-12-23",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "tags": [
+      "2026",
+      "크리스마스",
+      "새해 인사",
+      "식스"
+    ],
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=BB5VUlLolmc"
+    },
+    "note": "12월 23일 유튜브매니한 채널에서 이보람이 전하는 크리스마스와 새해 인사 영상이 공개됐습니다.",
+    "addedAt": "2026-12-28",
+    "updatedAt": "2026-12-28"
   }
 ]
