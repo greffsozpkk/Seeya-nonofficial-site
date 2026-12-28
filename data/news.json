@@ -143,11 +143,11 @@
   ],
   "남규리": [
     {
-      "title": "남규리, 강남 게릴라 버스킹 스페셜 클립 공개 - bnt뉴스",
-      "source": "bnt뉴스",
-      "pubDate": "2026-12-27T08:51:53+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsdjRreXFfV0pKMmhCc01vR3hXWlM0Q2RPRFM2WUF0RVREU2t3Y2l3RHV0TjdlSUFxV1dBeFl6Y3E2ZDdMWjVwTzRWOG9TWHdvemhpUkQ3R0ljc3ZYVmo5UWY5R0M?oc=5",
-      "description": "남규리, 강남 게릴라 버스킹 스페셜 클립 공개 bnt뉴스"
+      "title": "남규리, 강남 게릴라 버스킹 스페셜 클립 공개 - 스포츠경향",
+      "source": "스포츠경향",
+      "pubDate": "2026-12-28T02:44:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuM281NW9nSF9xTTFON1ZJQjdBQzFQN25nNTJvLVBEc3JVQ2pJcTltZjNOVkpRdURRWVUtY2N5cTMxRm8tVlhna09heDI5Ykg2M3o3REtmQkk2b2YzdUHSAWNBVV95cUxQZGZmZk03N0ZPVWNJdm1iMVNRa0UxOFQyZTR6SzlJTy1nVHVJR1llMDAwTGFta0FZMTZWUmtGZlJ5VTFWd1NHcnJSQkczNnBWWGxVOU9TeC1GaDRfREQ5OWxISjA?oc=5",
+      "description": "남규리, 강남 게릴라 버스킹 스페셜 클립 공개 스포츠경향"
     },
     {
       "title": "남규리, 팬 위한 따뜻한 연말 위로…핫팩·뱅쇼 역조공에 전원 셀카까지 - 티브이데일리",
@@ -455,17 +455,17 @@
       "description": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 국제뉴스"
     }
   ],
-  "updatedAt": "2026-12-27T22:22:26.645283+00:00",
-  "lastCheckedAt": "2026-12-27T22:22:26.645283+00:00",
+  "updatedAt": "2026-12-28T06:46:49.301401+00:00",
+  "lastCheckedAt": "2026-12-28T06:46:49.301401+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-27T22:22:26.645283+00:00",
-    "남규리": "2026-12-27T22:22:26.645283+00:00",
-    "김연지": "2026-12-27T22:22:26.645283+00:00",
-    "이보람": "2026-12-27T22:22:26.645283+00:00"
+    "씨야": "2026-12-28T06:46:49.301401+00:00",
+    "남규리": "2026-12-28T06:46:49.301401+00:00",
+    "김연지": "2026-12-28T06:46:49.301401+00:00",
+    "이보람": "2026-12-28T06:46:49.301401+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-26T05:04:42.790090+00:00",
-    "남규리": "2026-12-27T13:27:10.286231+00:00",
+    "남규리": "2026-12-28T06:46:49.301401+00:00",
     "이보람": "2026-12-25T22:59:56.581733+00:00",
     "김연지": "2026-12-24T03:16:18.606548+00:00"
   },
@@ -473,16 +473,16 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 27,
+      "accepted": 26,
       "changed": false,
       "status": "unchanged"
     },
     "남규리": {
       "queries": 5,
       "succeeded": 5,
-      "accepted": 86,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 83,
+      "changed": true,
+      "status": "changed"
     },
     "김연지": {
       "queries": 6,
