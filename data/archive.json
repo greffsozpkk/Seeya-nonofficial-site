@@ -14150,7 +14150,13 @@
       "김연지",
       "이보람"
     ],
-    "songs": [],
+    "songs": [
+      "사랑의 인사",
+      "미친 사랑의 노래",
+      "결혼할까요",
+      "Stay",
+      "페스티벌"
+    ],
     "album": "",
     "thumbnail": "",
     "source": {
@@ -14158,6 +14164,21 @@
       "url": "https://www.youtube.com/watch?v=xfY6TOljeOY"
     },
     "additionalSources": [
+      {
+        "label": "타임캡슐 슈퍼콘서트 · 「사랑의 인사」 전체 라이브 · 4분 30초",
+        "url": "https://www.youtube.com/watch?v=PxUzFotk3ts",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "타임캡슐 슈퍼콘서트 · 「사랑의 인사」 쇼츠",
+        "url": "https://www.youtube.com/watch?v=tONMGF4tD8w",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "타임캡슐 슈퍼콘서트 공식 · 「사랑의 인사」 라이브 공개 안내",
+        "url": "https://www.instagram.com/reel/DheO7n9Bs2U/",
+        "publishedDate": "2026-12-28"
+      },
       {
         "label": "유튜브매니한 · 씨야 - STAY 이보람 직캠(2026송도 타임캡슐)",
         "url": "https://www.youtube.com/watch?v=ZbmD00m2C58",
@@ -14269,9 +14290,9 @@
       "2026",
       "일정 기록"
     ],
-    "note": "",
+    "note": "7월 11일 인천 송도달빛축제공원에서 열린 타임캡슐 슈퍼콘서트에서 씨야가 「사랑의 인사」로 무대를 열고 「페스티벌」까지 다섯 곡을 불렀습니다. 12월 28일에는 공연 공식 채널에서 「사랑의 인사」 전체 라이브를 공개했습니다.",
     "venue": "송도달빛축제공원",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-29"
   },
   {
     "id": "v475-sheet2-row40",
@@ -72315,7 +72336,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "songs": [
       "어쩌다",
       "바람이 불면",
@@ -72615,6 +72636,11 @@
         "label": "유튜브매니한 · 은목서 · 어린 날",
         "url": "https://www.youtube.com/watch?v=C1oSCOHivQM",
         "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "연지곤지 · 김연지 「은목서」 현장 짧은 영상",
+        "url": "https://www.youtube.com/watch?v=CRx1ksILMgg",
+        "publishedDate": "2026-12-29"
       }
     ],
     "status": "available",
@@ -73092,7 +73118,7 @@
     "id": "20261227-gyuri-gyulmung-schedule",
     "date": "2026-12-27",
     "addedAt": "2026-11-29",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "title": "남규리 · 귤멍 EP.76 강남 게릴라 버스킹 「넌 감동이었어♡」",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -73130,6 +73156,11 @@
         "label": "스포츠경향 · 남규리 강남 게릴라 버스킹 스페셜 클립 공개",
         "url": "https://sports.khan.co.kr/article/202612281144003",
         "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "bnt뉴스 · 남규리 강남 게릴라 버스킹 스페셜 클립 공개",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202612270059",
+        "publishedDate": "2026-12-27"
       }
     ],
     "status": "available",
@@ -74722,7 +74753,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -74899,6 +74930,66 @@
         "label": "가평이 · 12월 26일 화천 공연 현장",
         "url": "https://www.youtube.com/watch?v=CgTiHFBrAU4",
         "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "출구없는남규리(aka.출남) · 화천 선등거리 점등식 축하공연 다섯 곡 · 23분 51초",
+        "url": "https://www.youtube.com/watch?v=YafuTChpQA8",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "행샷TV · 화천 선등거리 점등식 남규리 손인사",
+        "url": "https://www.youtube.com/watch?v=AVzxi5sgtjM",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "행샷TV · 화천 선등거리 점등식 김연지 직캠",
+        "url": "https://www.youtube.com/watch?v=gfQMUn52z38",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "K-Moment Studio · 선등거리 점등식 남규리·김연지 무대",
+        "url": "https://www.youtube.com/watch?v=IVUNpibXYn4",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "seeyaho_gyul · 화천 축하공연 「Stay」",
+        "url": "https://www.instagram.com/reel/Dhe5EccA2Re/",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "seeyaho_gyul · 남규리와 김연지의 화천 무대 사진",
+        "url": "https://www.instagram.com/p/DhfpQB6nbur/",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "_geoham · 김연지 「미친 사랑의 노래」 직캠",
+        "url": "https://www.instagram.com/reel/DhhN88uTUEB/",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "나비연지 · 화천 김연지 현장 사진 1",
+        "url": "https://www.instagram.com/p/Dhh2rBDkmGO/",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "나비연지 · 화천 김연지 현장 사진 2",
+        "url": "https://www.instagram.com/p/Dhh3C3zkm14/",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "seeyaho_gyul · 화천 남규리 무대 사진 1",
+        "url": "https://www.instagram.com/p/DhhT7h_mAUu/",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "seeyaho_gyul · 화천 남규리 무대 사진 2",
+        "url": "https://www.instagram.com/p/DhheTWcGHSl/",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "seeyaho_gyul · 남규리 흑백 사진",
+        "url": "https://www.instagram.com/p/DhiEgDpmHQn/",
+        "publishedDate": "2026-12-29"
       }
     ],
     "status": "available",
@@ -80586,7 +80677,7 @@
     "id": "20261218-gyuri-gangnam-square-busking-clips",
     "date": "2026-12-18",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-29",
     "title": "남규리 · 강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "program": "강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "type": "video",
@@ -80771,6 +80862,26 @@
         "label": "Hot Issue🎤 · 강남스퀘어 · 사랑의 인사",
         "url": "https://www.youtube.com/watch?v=xrpo0RmKCaY",
         "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "감미로운 음악생활 · 강남아트 버스킹 「결혼할까요」",
+        "url": "https://www.youtube.com/watch?v=NiK2NPur1cY",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "감미로운 음악생활 · 강남아트 버스킹 관객과 나눈 이야기",
+        "url": "https://www.youtube.com/watch?v=2_6wSi2Ti5k",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "감미로운 음악생활 · 남규리 강남아트 현장 직캠 · 45초",
+        "url": "https://www.youtube.com/watch?v=tAKFxBVp3sw",
+        "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "감미로운 음악생활 · 강남아트 버스킹 「Last Christmas」",
+        "url": "https://www.youtube.com/watch?v=h_q55R7cOrY",
+        "publishedDate": "2026-12-29"
       }
     ],
     "status": "available",
