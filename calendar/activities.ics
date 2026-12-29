@@ -1825,8 +1825,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2006-12&event=activity-200612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20061223-big4-christmas@seeya-fanpage.com
-DTSTAMP:20261224T150000Z
-LAST-MODIFIED:20261224T150000Z
+DTSTAMP:20261228T150000Z
+LAST-MODIFIED:20261228T150000Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20061223
 DTEND;VALUE=DATE:20061225
@@ -1838,15 +1838,18 @@ LOCATION:서울 코엑스 대서양홀
 DESCRIPTION:남규리 · 김연지 · 이보람\n시간 미정\nSG워너비
  ·휘성·바이브·씨야가 함께한 연말 합동 콘서트입니다.
   12월 23~24일 이틀간 열렸습니다.\n조선일보: https://www.chos
- un.com/site/data/html_dir/2006/11/28/2006112860592.html\n공연 기간·
- 출연 기록: https://m.playdb.co.kr/Artist/PlayList/1023\n마이데일
- 리 · 남규리와 김연지의 성탄 무대 사진: https://news.nate.c
- om/view/20061223n03402\n마이데일리 · 남규리와 댄서의 무대 
- 사진: https://news.nate.com/view/20061223n03427\n조이뉴스24 · 추
- 가 회차 안내: https://m.entertain.naver.com/home/article/111/00000501
- 57\n조이뉴스24 · 출연료 일부 기부 계획: https://www.joynews2
- 4.com/view/237352\nhttps://seeya-fanpage.com/archive/?record=20061223-big4
- -christmas
+ un.com/site/data/html_dir/2006/11/28/2006112860592.html\nNOL 티켓 · 빅
+ 4 콘서트 · 크리스마스 공연 기간과 출연진: https://nol.yan
+ olja.com/ticket/meta/performance/%EB%B9%854%EC%BD%98%EC%84%9C%ED%8A%B8-%ED
+ %9C%98%EC%84%B1-sg%EC%9B%8C%EB%84%88%EB%B9%84-%EB%B0%94%EC%9D%B4-frVpf1AMB
+ beXzjgr\n마이데일리 · 남규리와 김연지의 성탄 무대 사진
+ : https://news.nate.com/view/20061223n03402\n마이데일리 · 남규리
+ 와 댄서의 무대 사진: https://news.nate.com/view/20061223n03427\n
+ 조이뉴스24 · 추가 회차 안내: https://m.entertain.naver.com/home
+ /article/111/0000050157\n조이뉴스24 · 출연료 일부 기부 계획:
+  https://www.joynews24.com/view/237352\n조이뉴스24 · 씨야 등 출
+ 연진과 코엑스 공연 일정: https://www.joynews24.com/view/239540\n
+ https://seeya-fanpage.com/archive/?record=20061223-big4-christmas
 URL:https://seeya-fanpage.com/calendar/?month=2006-12&event=activity-200612
  23-big4-christmas
 END:VEVENT
@@ -7209,8 +7212,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2010-12&event=activity-201012
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-v481-archive-027@seeya-fanpage.com
-DTSTAMP:20260911T150000Z
-LAST-MODIFIED:20260911T150000Z
+DTSTAMP:20261228T150000Z
+LAST-MODIFIED:20261228T150000Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20101225
 DTEND;VALUE=DATE:20101226
@@ -7220,9 +7223,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:
 DESCRIPTION:김연지 · 이보람\n시간 미정\n장충체육관 공연
- 에 씨야가 특별출연한 기록입니다.\n방송·공연 기록: htt
- ps://www.playdb.co.kr/playdb/PlaydbDetail.asp?sReqPlayNo=19371\nhttps://se
- eya-fanpage.com/archive/?record=v481-archive-027
+ 에 씨야가 특별출연한 기록입니다.\nNOL 티켓 · 2010 메리 
+ 크리스마스 다비치 · 씨야 특별출연: https://nol.yanolja.com/
+ ticket/meta/performance/2010-%EB%A9%94%EB%A6%AC-%ED%81%AC%EB%A6%AC%EC%8A%A
+ 4%EB%A7%88%EC%8A%A4-%EB%8B%A4%EB%B9%84%EC%B9%98-frVsPsv4rcCTwZe7\n아주
+ 경제 · 다비치 장충체육관 콘서트와 씨야 출연 안내: htt
+ ps://www.ajunews.com/view/20101223000120\nhttps://seeya-fanpage.com/archiv
+ e/?record=v481-archive-027
 URL:https://seeya-fanpage.com/calendar/?month=2010-12&event=activity-v481-a
  rchive-027
 END:VEVENT
