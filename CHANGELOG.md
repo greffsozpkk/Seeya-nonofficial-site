@@ -3202,12 +3202,12 @@ v4.76 사이트 기준 업데이트입니다. v4.77은 별도 시험지 디자�
 | 2007-10-20 | concert | [씨야 · 2007 생명콘서트](https://home.catholic.or.kr/bbsm/bbs_view.asp?Page=309&SORT=R&id=371339&menu=4783&num=11022) | 주최 측 출연 안내 기준. 서울 동성고등학교 대강당. 사후 영상 미확보. |
 | 2008-06-07 | concert | [씨야 · 연가 2008 프리미엄 콘서트 · 일본](https://www.donga.com/news/Culture/article/all/20080402/8562993/1) | 사이타마 슈퍼아레나, 오후 1시·5시30분 두 차례 공연 예정으로 발표된 출연 기록. 사후 공연 영상 미확보. |
 | 2008-07-23 | variety | [남규리 · MBC 황금어장 · 라디오스타 101회](https://www.youtube.com/watch?v=Gc22_o5fXkE) | 공식 방송사 영상 제목·설명의 방송일과 출연자 기준. |
-| 2008-08-15 | concert | [씨야 · BEER 樂 페스트](https://www.playdb.co.kr/artistdb/detail.asp?ManNo=1204) | KINTEX 공연 기간은 8월 15~17일. 씨야 출연은 명단에 있으나 정확한 출연일 미확인. 시작일은 축제 기간의 시작이며 씨야가 매일 출연했다는 뜻은 아닙니다. |
+| 2008-08-15 | concert | [씨야 · BEER 樂 페스트](https://nol.yanolja.com/ticket/meta/performance/beer-%EF%A5%9C-%ED%8E%98%EC%8A%A4%ED%8A%B8-frVpvgAPVuUDn6fz) | KINTEX 공연 기간은 8월 15~17일. 씨야 출연은 명단에 있으나 정확한 출연일 미확인. 시작일은 축제 기간의 시작이며 씨야가 매일 출연했다는 뜻은 아닙니다. |
 | 2008-08-28 | variety | [남규리 · MBC 행복주식회사 · 만원의 행복 234회](https://www.youtube.com/watch?v=hTNtGvyYzK0) | MBC 공식 영상 메타데이터의 방송일·회차 기준. 같은 회차의 분할 클립을 한 기록으로 묶었습니다. |
 | 2009-11-12 | concert | [씨야 · 오~굿! 콘서트](https://www.hankyung.com/article/2009111260297) | 잠실실내체육관 공연 현장 사진 기사 기준. 기사 게시일인 13일이 아닌 행사일 12일로 등록. 수미 활동기. |
 | 2009-12-06 | variety | [씨야 · SBS 도전천곡 462회](https://www.youtube.com/watch?v=5LWXVnQm4sM) | SBS 공식 영상에 기재된 회차·방송일 기준. 수미 활동기 씨야 출연. |
 | 2010-08-11 | concert | [씨야 · 2010 속초 대한민국 음악대향연 · 개막특별공연](https://www.youtube.com/watch?v=sHnPOsZSpFQ) | MBC강원영동 공식 영상과 설악신문 969호 24면의 행사 포스터를 대조. 개막특별공연 행사일 기준. |
-| 2010-12-25 | concert | [씨야 · 2010 메리 크리스마스 다비치 · 특별출연](https://www.playdb.co.kr/playdb/PlaydbDetail.asp?sReqPlayNo=19371) | 플레이DB 출연진에 씨야 특별출연으로 기재. 장충체육관. 개별 공연 영상 미확보. |
+| 2010-12-25 | concert | [씨야 · 2010 메리 크리스마스 다비치 · 특별출연](https://nol.yanolja.com/ticket/meta/performance/2010-%EB%A9%94%EB%A6%AC-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8B%A4%EB%B9%84%EC%B9%98-frVsPsv4rcCTwZe7) | NOL 티켓 공연 소개에 씨야 특별출연 기재. 장충체육관. 개별 공연 영상 미확보. |
 | 2019-12-19 | concert | [씨야 · 2010 순천 국제잼버리대회 공연](https://www.youtube.com/watch?v=ISCmavOQFxM) | 여수MBC 공식 영상에서 행사명·연도 확인. 정확한 공연일 미확인으로 영상 게시일을 표시합니다. |
 | 2026-04-03 | variety | [남규리 · SBS 일요일이 좋다 · 러브 체인지 38·39회 모음](https://www.youtube.com/watch?v=mqxNyvKqJmk) | 공식 편집 영상에 회차만 기재되어 방송일은 미확인. 영상 게시일로 등록했으며 두 회차를 합친 모음 영상입니다. |
 

@@ -45643,15 +45643,22 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "방송·공연 기록",
-      "url": "https://www.playdb.co.kr/playdb/PlaydbDetail.asp?sReqPlayNo=19371"
+      "label": "NOL 티켓 · 2010 메리 크리스마스 다비치 · 씨야 특별출연",
+      "url": "https://nol.yanolja.com/ticket/meta/performance/2010-%EB%A9%94%EB%A6%AC-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8B%A4%EB%B9%84%EC%B9%98-frVsPsv4rcCTwZe7"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "아주경제 · 다비치 장충체육관 콘서트와 씨야 출연 안내",
+        "url": "https://www.ajunews.com/view/20101223000120",
+        "publishedDate": "2010-12-23"
+      }
+    ],
     "status": "documented",
     "tags": [
       "공연"
     ],
-    "note": "장충체육관 공연에 씨야가 특별출연한 기록입니다."
+    "note": "장충체육관 공연에 씨야가 특별출연한 기록입니다.",
+    "updatedAt": "2026-12-29"
   },
   {
     "id": "v485-news-c17aabf8655c",
@@ -51004,8 +51011,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "방송·공연 기록",
-      "url": "https://www.playdb.co.kr/artistdb/detail.asp?ManNo=1204"
+      "label": "NOL 티켓 · BEER 樂 페스트 · 공연 기간과 출연진",
+      "url": "https://nol.yanolja.com/ticket/meta/performance/beer-%EF%A5%9C-%ED%8E%98%EC%8A%A4%ED%8A%B8-frVpvgAPVuUDn6fz"
     },
     "additionalSources": [],
     "status": "documented",
@@ -51013,7 +51020,8 @@
       "공연"
     ],
     "note": "KINTEX에서 8월 15~17일 열리는 공연의 출연진으로 안내된 일정입니다. 씨야의 개별 출연일은 미상입니다.",
-    "endDate": "2008-08-17"
+    "endDate": "2008-08-17",
+    "updatedAt": "2026-12-29"
   },
   {
     "id": "v485-news-519d08df6409",
@@ -55242,8 +55250,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "공연 상세 기록",
-      "url": "https://m.playdb.co.kr/Play/Detail/633"
+      "label": "NOL 티켓 · 2007 Summer Big4 Concert · Fantastic Star",
+      "url": "https://nol.yanolja.com/ticket/meta/performance/summer-big4-conce-frVpRXyRPWylgvSX"
     },
     "status": "available",
     "tags": [
@@ -55265,9 +55273,14 @@
         "label": "마이데일리 · 빅4 콘서트 무대",
         "url": "https://m.entertain.naver.com/home/article/117/0000100081",
         "publishedDate": "2007-07-22"
+      },
+      {
+        "label": "조이뉴스24 · 7월 22일 공연 출연진 안내",
+        "url": "https://www.joynews24.com/view/268400",
+        "publishedDate": "2007-06-25"
       }
     ],
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-29"
   },
   {
     "id": "20070721-kbs-7080-love-greeting",
@@ -57450,8 +57463,8 @@
     "endDate": "2006-12-24",
     "additionalSources": [
       {
-        "label": "공연 기간·출연 기록",
-        "url": "https://m.playdb.co.kr/Artist/PlayList/1023"
+        "label": "NOL 티켓 · 빅4 콘서트 · 크리스마스 공연 기간과 출연진",
+        "url": "https://nol.yanolja.com/ticket/meta/performance/%EB%B9%854%EC%BD%98%EC%84%9C%ED%8A%B8-%ED%9C%98%EC%84%B1-sg%EC%9B%8C%EB%84%88%EB%B9%84-%EB%B0%94%EC%9D%B4-frVpf1AMBbeXzjgr"
       },
       {
         "label": "마이데일리 · 남규리와 김연지의 성탄 무대 사진",
@@ -57472,11 +57485,16 @@
         "label": "조이뉴스24 · 출연료 일부 기부 계획",
         "url": "https://www.joynews24.com/view/237352",
         "publishedDate": "2006-12-07"
+      },
+      {
+        "label": "조이뉴스24 · 씨야 등 출연진과 코엑스 공연 일정",
+        "url": "https://www.joynews24.com/view/239540",
+        "publishedDate": "2006-12-21"
       }
     ],
     "dateBasis": "event",
     "dateStatus": "confirmed",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-29"
   },
   {
     "id": "v487-history-007",
