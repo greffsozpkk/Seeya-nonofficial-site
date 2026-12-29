@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-29T12:27:28+00:00",
+  "asOf": "2026-12-29T21:11:19+00:00",
   "rows": [
     {
       "no": 1,
       "id": "bKtgHX-Xbs4",
       "title": "삐딱한 Y2K 스포티룩",
-      "likes": 278
+      "likes": 279
     },
     {
       "no": 2,
@@ -29,7 +29,7 @@
       "no": 5,
       "id": "zm3kZpN4lLQ",
       "title": "전화 기다리는 체리파자마룩",
-      "likes": 185
+      "likes": 186
     },
     {
       "no": 6,
@@ -41,7 +41,7 @@
       "no": 7,
       "id": "Qw07XLmiT2c",
       "title": "심술 잔뜩 집콕 바라클라바룩",
-      "likes": 150
+      "likes": 151
     },
     {
       "no": 8,
@@ -53,7 +53,7 @@
       "no": 9,
       "id": "Qop1VJE82IA",
       "title": "욕조 안 시니컬 찢청룩",
-      "likes": 270
+      "likes": 271
     },
     {
       "no": 10,
@@ -71,25 +71,25 @@
       "no": 12,
       "id": "HyeVWXiW36w",
       "title": "자유로운 영혼의 삼색룩",
-      "likes": 231
+      "likes": 233
     },
     {
       "no": 13,
       "id": "q9Op2lZIgfw",
       "title": "옷장 속 사연있는 꼬마룩",
-      "likes": 156
+      "likes": 157
     },
     {
       "no": 14,
       "id": "wBlWqyFnDBY",
       "title": "나홀로 집에 파티룩",
-      "likes": 172
+      "likes": 173
     },
     {
       "no": 15,
       "id": "JV64HIKgylg",
       "title": "사실은 첫눈을 기다리던 데이트룩",
-      "likes": 202
+      "likes": 203
     }
   ]
 }
