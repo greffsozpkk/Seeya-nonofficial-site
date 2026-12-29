@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>브라우저 직접 재생 · SEEYA ON AIR</title>
+<link rel="stylesheet" href="/assets/renewal/tokens.css"><link rel="stylesheet" href="./screen.css">
+<script type="module" src="./boot.js"></script>
+</head><body>
+<header><img src="/assets/renewal/seeya-archive-logo.svg" alt="씨야 아카이브"><strong>SEEYA ON AIR</strong><span>재생 테스트</span></header>
+<main>
+<section class="stage">
+<div class="screen"><video muted playsinline id="player" aria-label="단관 영상"></video>
+<div id="veil"><strong id="title">MEGA 영상 함께 보기</strong><span id="hint">공유 링크를 입력하면 이 기기에서 영상을 준비해요.</span><button hidden id="resume">재생하기</button></div></div>
+<div class="panel">
+<div class="info"><b id="live">대기 중</b><strong id="name">브라우저 직접 재생</strong></div>
+<progress value="0" max="1" aria-label="재생 위치" id="bar"></progress>
+<div class="times"><span id="elapsed">00:00</span><span id="time">00:00</span></div>
+<div class="actions"><button id="audio" disabled>소리 켜기</button><input type="range" id="volume" min="0" max="100" value="0" disabled aria-label="음량"><button id="sync" disabled>방송 위치 맞추기</button></div>
+<p id="status" role="status">영상은 MEGA에서 직접 불러옵니다.</p>
+</div></section>
+<aside><form id="form" autocomplete="off"><h1>영상 준비</h1>
+<label for="url">MEGA 파일 공유 링크</label>
+<input id="url" disabled type="url" placeholder="https://mega.nz/file/…#…" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+<details id="arrival"><summary>다른 기기에서 중간 입장</summary>
+<label for="stamp">방송 시작 코드</label><input id="stamp" inputmode="numeric" pattern="[0-9]{13}" placeholder="받은 숫자 13자리">
+<p>같은 영상 링크와 시작 코드를 입력한 뒤 재생을 눌러 주세요. 기기의 시각은 자동으로 설정해 주세요.</p></details>
+<div class="actions"><button id="start" disabled class="primary">재생 시작</button><button type="button" id="clear">비우기</button></div>
+</form>
+<section class="details"><h2>함께 보기</h2><button type="button" id="join" disabled>새 창에서 중간 입장 ↗</button>
+<p>두 창이 같은 시작 시각을 사용해요. 창마다 MEGA 전송량이 따로 들어요.</p>
+<div id="codebox" hidden><label for="code">방송 시작 코드</label><div class="actions"><input id="code" readonly><button id="copy" type="button">복사</button></div></div>
+<dl><dt>영상 형식</dt><dd id="format">–</dd><dt>읽은 용량</dt><dd id="bytes">–</dd><dt>미리 준비한 분량</dt><dd id="buffer">–</dd><dt>방송과의 차이</dt><dd id="gap">–</dd></dl>
+</section>
+<p class="note">영상마다 MEGA 전송량이 사용돼요. 입력한 링크는 아카이브에 저장되지 않아요. 다른 사람에게 공유할 권한이 있는 영상으로 테스트해 주세요.</p>
+</aside></main></body></html>
