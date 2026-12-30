@@ -17,8 +17,8 @@ export default {
   const url=new URL(request.url),origin=request.headers.get('Origin');
   const allowed=isLocal(url,env) ? /^http:\/\/(?:localhost|127\.0\.0\.1):\d+$/.test(origin) : origin==='https://seeya-fanpage.com';
   if(!allowed) return new Response('Forbidden',{status:403});
-  if(request.method!=='GET'||!['/schedule','/socket','/manage','/summary'].includes(url.pathname))return new Response(null,{status:404});
-  if(!['/schedule','/summary'].includes(url.pathname) && request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:426});
+  if(request.method!=='GET'||!['/schedule','/socket','/manage','/summary','/media'].includes(url.pathname))return new Response(null,{status:404});
+  if(!['/schedule','/summary','/media'].includes(url.pathname) && request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:426});
   const room=env.CHAT_ROOM.get(env.CHAT_ROOM.idFromName('seeya-on-air'));
   if(url.pathname==='/summary'){
    const start=url.searchParams.get('start');
@@ -105,6 +105,19 @@ export class ChatRoom extends DurableObject {
    const found=e?.startsAt===start&&Date.now()>=e.endsAt&&Date.now()<e.endsAt+week;
    return Response.json({peak:found?(e===this.event?this.state.peak:this.state.lastPeak)||null:null},
     {status:found?200:404,headers:{'Cache-Control':found?'public, max-age=600':'no-store','Access-Control-Allow-Origin':request.headers.get('Origin')}});
+  }
+  if(url.pathname==='/media'){
+   // Never send keys in the programme, chat, or broadcast history.
+   const headers={'Cache-Control':'private, no-store','Access-Control-Allow-Origin':request.headers.get('Origin'),'Vary':'Origin'};
+   const event=this.event,now=Date.now(),list=event?.playlist;
+   if(list?.length){
+    const pos=Core.position(event,list,now),item=list[pos.index];
+    if(pos.phase==='live'&&item?.mega&&item.id===url.searchParams.get('id')&&String(event.startsAt)===url.searchParams.get('start')){
+     const link=this.state.media?.[item.id];
+     if(link)return Response.json({link},{headers});
+    }
+   }
+   return new Response(null,{status:404,headers});
   }
   if(url.pathname==='/schedule')return Response.json({event:this.event,last,now:Date.now()},{headers:{
    'Cache-Control':'no-store','Access-Control-Allow-Origin':request.headers.get('Origin'),'Vary':'Origin'
@@ -226,8 +239,20 @@ export class ChatRoom extends DurableObject {
   switch(p.type){
    case 'edit':{
     if(p.revision!==(this.event?.revision||0))reject('revision','다른 관리자가 먼저 변경했습니다. 다시 확인하세요.');
+    const command=p.command;
+    const media=new Map(Object.entries(this.state.media||{}));
+    if(command?.type==='append'||command?.type==='append-play'){
+     const {id,title,channel,duration,videoId,mega}=command.item||{};
+     if(typeof id!=='string'||typeof channel!=='string'||channel.length>100)reject('edit','영상 정보를 확인하세요.');
+     if(mega===true){
+      const link=Core.megaFile(command.item.link);
+      if(!link||videoId!==undefined)reject('edit','MEGA 파일 주소를 확인하세요.');
+      media.set(id,link);
+      command.item={id,title,channel,duration,mega:true};
+     }else command.item={id,title,channel,duration,videoId};
+    }
     let next;
-    try{next=Core.editEvent(this.event,p.command,Date.now(),defaults);}
+    try{next=Core.editEvent(this.event,command,Date.now(),defaults);}
     catch(e){reject('edit',e.message);}
     if(next.endsAt>Date.now()+366*86400000)reject('invalid','1년 이내에 예약해 주세요.');
     const reset=['start','schedule'].includes(p.command.type),previousEnd=this.event?.endsAt;
@@ -238,6 +263,7 @@ export class ChatRoom extends DurableObject {
       }
       this.state.peak=0;this.resetChat(true);
      }
+     this.state.media=Object.fromEntries(next.playlist.filter(v=>v.mega).map(v=>[v.id,media.get(v.id)]));
      this.state.event=next;this.save();
     });
     if(reset||previousEnd!==next.endsAt){

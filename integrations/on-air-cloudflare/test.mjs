@@ -93,6 +93,27 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  assert.equal(room.last.startsAt,start);
  const lobby=await socket('/socket',{client:randomUUID()});await lobby.next('welcome');
  assert.equal((await lobby.call('chat',{start:upcoming,nickname:'봄',text:'안녕하세요'})).type,'ack');
+ // Only the active MEGA item is available, never an upcoming or expired one.
+ const id=randomUUID(),link='https://mega.nz/file/'+'A'.repeat(8)+'#'+'b'.repeat(43);
+ const item={id,channel:'MEGA · MP4',title:'test',duration:90,mega:true,link};
+ const edit=(revision,command)=>m.call('edit',{revision,command});
+ const media=(start)=>mf.dispatchFetch(base+'/media?id='+id+'&start='+start,{headers:{Origin:origin}});
+ assert.equal((await edit(3,{type:'append',item:{...item,link:'https://example.com/'}})).type,'error');
+ assert.equal((await edit(3,{type:'append',item})).type,'ack');
+ assert.equal((await media(upcoming)).status,404);
+ assert.ok(!(await (await request('/schedule')).text()).includes(link));
+ assert.equal((await edit(4,{type:'start',minutes:30})).type,'ack');
+ const current=(await (await request('/schedule')).json()).event;
+ assert.equal((await media(current.startsAt)).status,404);
+ assert.equal((await edit(5,{type:'play',id})).type,'ack');
+ assert.equal((await media(upcoming)).status,404);
+ const res=await media(current.startsAt);
+ assert.equal(res.status,200);assert.match(res.headers.get('Cache-Control'),/no-store/);
+ assert.equal((await res.json()).link,link);
+ assert.ok(!(await (await request('/schedule')).text()).includes(link));
+ assert.equal((await edit(6,{type:'stop'})).type,'ack');
+ assert.equal((await media(current.startsAt)).status,404);
+ assert.equal((await edit(7,{type:'remove',id})).type,'ack');
  for(const s of [a,b,again,m,lobby])s.ws.close();
 });
 

@@ -28,13 +28,16 @@ for(const r of require('../data/archive.json')){
 files['videos.json']=JSON.stringify({records,chants:require('../src/data/fanchant.json').map(c=>c.title.split(' · ').pop())});
 files['watch.css']=read('src/styles/on-air-viewer.css');
 files['state.js']=read('src/client/on-air-state.mjs');
+files['decode.js']=read('src/client/on-air-decode.js');
+files['mega-player.js']=read('src/client/on-air-mega.js').replace('./decode.js','./decode.js?v='+version(files['decode.js']));
 for(const admin of [false,true]){
  if(admin&&process.argv.includes('--viewer-only'))continue;
 
  const name=admin?'on-air-manage':'on-air-viewer',prefix=admin?'../':'./',entry=admin?'manager.js':'viewer.js';
  if(admin)files[entry]=read('src/client/'+name+'.js').replace("'./on-air-firebase.js'","'./socket.js?v="+version(files['socket.js'])+"'");
  if(!admin)files[entry]=read('src/client/on-air-viewer.js').replace(/'\.\/(socket|state)\.js'/g,(_,file)=>"'./"+file+".js?v="+version(files[file+'.js'])+"'").replace('./videos.json','./videos.json?v='+version(files['videos.json']));
- let content=admin?require('../src/pages/'+name)():'<section id="air" aria-label="SEEYA ON AIR"><div class="sa-skeleton air-loading" role="status" aria-label="단관 정보를 불러오고 있어요"></div></section><dialog id="airSheet" role="dialog" aria-labelledby="airSheetTitle"></dialog>';
+ files[entry]=files[entry].replace('./mega-player.js','./mega-player.js?v='+version(files['mega-player.js']));
+ let content=admin?require('../src/pages/'+name)(true):'<section id="air" aria-label="SEEYA ON AIR"><div class="sa-skeleton air-loading" role="status" aria-label="단관 정보를 불러오고 있어요"></div></section><dialog id="airSheet" role="dialog" aria-labelledby="airSheetTitle"></dialog>';
  if(publish&&admin){
   content=content.replace('테스트 채널','예약 단관')
    .replace(/ *<p id="omDemo"[^>]*>.*?<\/p>/,'')

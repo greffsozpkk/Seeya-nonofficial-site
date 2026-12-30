@@ -2,9 +2,14 @@
  'use strict';
  const maxMinutes=24*60;
  const VIDEO=/^[A-Za-z0-9_-]{11}$/;
+ function megaFile(input){
+  const value=String(input||'').trim();
+  const match=value.match(/^https:\/\/(?:www\.)?mega\.(?:nz|co\.nz|io)\/(?:(?:file|embed)\/([\w-]{8})#|#!([\w-]{8})!)([\w-]{43})(?:[!/]\d+s)?$/);
+  return match?'https://mega.nz/file/'+(match[1]||match[2])+'#'+match[3]:null;
+ }
  function validate(config){
   if(!config||!Array.isArray(config.playlist)||!config.playlist.length)throw Error('편성표가 비어 있어요.');
-  for(const v of config.playlist)if(!VIDEO.test(v.videoId)||!v.title||!Number.isFinite(v.duration)||v.duration<=0)throw Error('영상 정보와 길이를 확인해 주세요.');
+  for(const v of config.playlist)if((v.mega===true?v.videoId!==undefined:v.mega!==undefined||typeof v.videoId!=='string'||!VIDEO.test(v.videoId))||typeof v.title!=='string'||!v.title.trim()||!Number.isFinite(v.duration)||v.duration<=0)throw Error('영상 정보와 길이를 확인해 주세요.');
   return config;
  }
  function position(event,list,now){
@@ -116,5 +121,5 @@
   const total=Object.values(counts||{}).reduce((n,v)=>n+v,0);
   return {people:viewers.length,tabs:viewers.reduce((n,v)=>n+Object.keys(v).length,0),total,estimatedKB:total*30};
  }
- return {maxMinutes,playableEvent,inWindow,chatUsage,sendInterval:3000,validate,position,upcoming,clock,messageError,youtubeId,validEvent,editEvent};
+ return {megaFile,maxMinutes,playableEvent,inWindow,chatUsage,sendInterval:3000,validate,position,upcoming,clock,messageError,youtubeId,validEvent,editEvent};
 });

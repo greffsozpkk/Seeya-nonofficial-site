@@ -250,8 +250,46 @@ async function authorize(token){
 }
 let ytPromise;
 function youtubeApi(){if(window.YT?.Player)return Promise.resolve(window.YT);if(ytPromise)return ytPromise;ytPromise=new Promise((resolve,reject)=>{const script=document.createElement('script'),old=window.onYouTubeIframeAPIReady;const end=ok=>{clearTimeout(timeout);window.onYouTubeIframeAPIReady=old;if(ok)resolve(window.YT);else{ytPromise=null;reject(Error('YouTube 플레이어를 불러오지 못했습니다.'));}};window.onYouTubeIframeAPIReady=()=>{old?.();end(true);};script.src='https://www.youtube.com/iframe_api';script.onerror=()=>end(false);const timeout=setTimeout(()=>end(false),20000);document.head.append(script);});return ytPromise;}
+let inspection;
+function clearPreview(){
+ inspectGeneration++;
+ inspection?.abort();inspection=null;
+ player?.destroy();player=null;candidate=null;
+ $('omPlayer').replaceChildren();
+ $('omPreview').hidden=$('omCandidate').hidden=true;
+ $('omInspect').disabled=false;
+ text('omVideoStatus','');
+}
 async function inspect(){
- const id=C.youtubeId($('omUrl').value);if(!id){text('omVideoStatus','YouTube 영상 링크를 입력해 주세요.');return;}
+ clearPreview();
+ const link=config.worker&&C.megaFile($('omUrl').value);
+ if(link){
+  const ctl=inspection=new AbortController();
+  $('omInspect').disabled=true;
+  text('omVideoStatus','MEGA 영상 정보와 첫 장면을 확인하고 있어요.');
+  try{
+   const mod=await import('./mega-player.js?v=b923bd8a15ee');
+   const info=await mod.inspect(link,ctl.signal);
+   if(ctl.signal.aborted){URL.revokeObjectURL(info.preview);return;}
+   const preview=document.createElement('video');
+   preview.controls=true;preview.playsInline=true;preview.src=info.preview;preview.preload='metadata';
+   player={destroy(){preview.pause();preview.removeAttribute('src');preview.load();URL.revokeObjectURL(info.preview);}};
+   $('omPlayer').replaceChildren(preview);
+   $('omPreview').hidden=$('omCandidate').hidden=false;
+   candidate={id:crypto.randomUUID(),mega:true,link,channel:'MEGA · '+info.ext.toUpperCase(),duration:Math.ceil(info.duration)};
+   $('omVideoTitle').value=info.title;
+   text('omVideoMeta',candidate.channel+' · '+C.clock(candidate.duration)+' · 앞부분 미리보기');
+   text('omVideoStatus','영상 확인 완료. 시청자에게 표시할 제목을 확인해 주세요.');
+   render();
+  }catch(e){
+   if(!ctl.signal.aborted)text('omVideoStatus','MEGA 파일을 준비하지 못했어요. 공개 파일 링크, 형식과 전송 한도를 확인해 주세요.');
+  }finally{
+   if(!ctl.signal.aborted)$('omInspect').disabled=false;
+   ctl.abort();
+  }
+  return;
+ }
+ const id=C.youtubeId($('omUrl').value);if(!id){text('omVideoStatus',config.worker?'YouTube 영상 주소나 키가 포함된 MEGA 파일 링크를 입력해 주세요.':'YouTube 영상 링크를 입력해 주세요.');return;}
  const generation=++inspectGeneration;candidate=null;$('omCandidate').hidden=true;$('omPreview').hidden=false;player?.destroy();player=null;const mount=document.createElement('div');$('omPlayer').replaceChildren(mount);text('omVideoStatus','영상 제목과 재생 길이를 확인하고 있습니다.');
  try{const YT=await youtubeApi();if(generation!==inspectGeneration)return;let checks=0,interval;
   const read=()=>{if(generation!==inspectGeneration){clearInterval(interval);return;}const data=player?.getVideoData?.()||{},duration=player?.getDuration?.();
@@ -262,7 +300,7 @@ async function inspect(){
   player=new YT.Player(mount,{videoId:id,width:'100%',height:'100%',playerVars:{playsinline:1,controls:1,origin:location.origin,rel:0},events:{onReady(){if(generation!==inspectGeneration)return;player.mute();player.playVideo();interval=setInterval(read,500);read();},onError(){clearInterval(interval);if(generation!==inspectGeneration)return;candidate=null;$('omCandidate').hidden=true;text('omVideoStatus','이 영상은 삽입 재생할 수 없습니다. 다른 링크를 선택해 주세요.');}}});
  }catch(e){text('omVideoStatus',errorText(e));}
 }
-function append(play){if(!candidate)return;const item={...candidate,title:$('omVideoTitle').value.trim()};if(!item.title){text('omVideoStatus','영상 제목을 입력해 주세요.');return;}const action=async()=>{if(await edit({type:play?'append-play':'append',item})){candidate=null;$('omCandidate').hidden=true;text('omVideoStatus','재생 목록에 추가했습니다. 아래 목록에서 순서를 바꾸거나 지금 재생할 수 있습니다.');}};if(play)confirmAction('추가하고 지금 재생',item.title+' 영상으로 모든 시청자를 전환합니다.',action);else action();}
+function append(play){if(!candidate)return;const item={...candidate,title:$('omVideoTitle').value.trim()};if(!item.title){text('omVideoStatus','영상 제목을 입력해 주세요.');return;}const action=async()=>{if(await edit({type:play?'append-play':'append',item})){if(item.mega){clearPreview();$('omUrl').value='';$('omVideoTitle').value='';}candidate=null;$('omCandidate').hidden=true;text('omVideoStatus','재생 목록에 추가했습니다. 아래 목록에서 순서를 바꾸거나 지금 재생할 수 있습니다.');}};if(play)confirmAction('추가하고 지금 재생',item.title+' 영상으로 모든 시청자를 전환합니다.',action);else action();}
 $('omCredentials').onsubmit=e=>{
  e.preventDefault();
  authenticate(async()=>{
@@ -313,7 +351,7 @@ $('omStart').onclick=()=>{
  confirmAction('방송 시작','현재 목록의 첫 영상부터 '+minutes+'분 동안 방송합니다.',()=>edit({type:'start',minutes}));
 };
 $('omStop').onclick=()=>confirmAction('방송 종료','방송을 종료하면 채팅도 즉시 마감됩니다.',()=>edit({type:'stop'}));
-$('omVideo').onsubmit=e=>{e.preventDefault();inspect();};$('omUrl').oninput=()=>{inspectGeneration++;candidate=null;$('omCandidate').hidden=true;player?.destroy();player=null;$('omPreview').hidden=true;};$('omAppend').onclick=()=>append(false);$('omPlayNew').onclick=()=>append(true);
+$('omVideo').onsubmit=e=>{e.preventDefault();inspect();};$('omUrl').oninput=clearPreview;$('omAppend').onclick=()=>append(false);$('omPlayNew').onclick=()=>append(true);
 $('omChatClosed').onclick=()=>moderate(()=>manager.setClosed(!closed));
 async function init(){try{config=await (await fetch('../config.json',{cache:'no-store'})).json();C.validate(config);
  if(demo){const {previewStore}=await import('./on-air-preview.js');$('omDemo').hidden=false;$('omGate').hidden=true;$('omWorkspace').hidden=false;$('omModeration').hidden=true;$('omLogout').hidden=true;$('omViewer').href='../?demo=1';manager=previewStore(config,{event:receive,...usageCallbacks},true);text('omAccount','로컬 편성 체험');text('omStatus','실제 방송에는 반영되지 않습니다.');}else {gate('login');$('omLogin').disabled=false;text('omStatus','');
@@ -323,6 +361,6 @@ async function init(){try{config=await (await fetch('../config.json',{cache:'no-
   }}
  timer=setInterval(()=>{if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
  }catch(e){text('omStatus',errorText(e));}}
-window.addEventListener('pagehide',()=>{authGeneration++;inspectGeneration++;clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});
+window.addEventListener('pagehide',()=>{authGeneration++;clearPreview();clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
 init();

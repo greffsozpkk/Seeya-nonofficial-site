@@ -118,7 +118,7 @@ function playlist(e,title='오늘의 편성',index=-1){
  }).join('')}</ol></section>`;
 }
 const guide=`<details class="box guide"><summary>단관 이용 안내</summary><p>최근 채팅 100개를 보여줘요. 3초마다 한 번, 같은 내용은 30초 뒤에 보낼 수 있어요. 메시지를 누르면 신고할 수 있어요.</p>
- <p>YouTube 광고와 연결 상태에 따라 재생 위치가 달라질 수 있어요. 재생을 다시 시작하면 현재 방송 위치로 돌아와요. 방송 중에도 편성이 바뀔 수 있어요.</p>
+ <p>MEGA 영상은 기기에서 직접 준비하므로 시작까지 시간이 걸릴 수 있어요. YouTube 광고와 연결 상태에 따라 재생 위치가 달라질 수 있어요. 재생을 다시 시작하면 현재 방송 위치로 돌아와요. 방송 중에도 편성이 바뀔 수 있어요.</p>
  <p>닉네임, 채팅, 신고 내용과 브라우저 식별값은 방송이 끝나고 최대 7일 동안 보관해요.</p></details>`;
 function renderLobby(){
  const ready=['scheduled','open','live'].includes(state);
@@ -130,7 +130,7 @@ function renderLobby(){
  ${ready?`<section class="box"><h2>미리 닉네임 정하기</h2>${nicknameForm()}</section>${playlist(event)}${guide}`:''}</div>`;
  if(keep&&$('airName')){$('airName').replaceWith(keep);focused?.focus({preventScroll:true});}
  if(showLast)loadPeak(past);
- if(['open','live'].includes(state))prepareVideo();
+ if(['open','live'].includes(state)&&!list(event)[position().index??0]?.mega)prepareVideo();
 }
 let restore;
 function modal(title,html){
@@ -159,7 +159,7 @@ function watchBar(){
  return `<header class="watchbar">${btn('exit',icon('back'),'plain','aria-label="ON AIR 나가기"')}<div><b>${brand}</b><span class="badge" data-live></span></div><div>${count()}${btn('share',icon('share'),'plain','aria-label="함께 볼 사람 부르기"')}</div></header>`;
 }
 function playerPanel(){
- return `<div class="stage" id="stage"><div id="player"></div><div id="waiting"></div>
+ return `<div class="stage" id="stage"><div id="player"></div><div id="megaStatus" role="status" hidden></div><div id="waiting"></div>
  ${btn('play','재생하기','','id="resume" hidden')}${btn('sound','소리 켜기','','id="sound" hidden')}
  <a id="videoFail" target="_blank" rel="noopener" hidden>YouTube에서 열기 ${icon('external')}</a></div>
  <section class="now box" id="playing"><div class="row"><div class="track"><p class="kicker" id="counter"></p>
@@ -174,15 +174,20 @@ function prepareVideo(){
  apiLoading=true;
  const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
  window.onYouTubeIframeAPIReady=()=>{if(watching&&state==='live')startVideo();};
- s.onerror=()=>{apiLoading=false;if($('resume'))$('resume').hidden=false;};
+ s.onerror=()=>{apiLoading=false;if(!player&&$('resume'))$('resume').hidden=false;};
  document.head.append(s);
 }
 function stopVideo(){
  frame++;clearTimeout(starting);clearInterval(checks);
+ if(player?.mega){megaMuted=player.isMuted();megaLevel=player.getVolume();}
  player?.destroy?.();player=null;ready=false;slot=null;
+ if($('stage')&&!$('player')){
+  const mount=document.createElement('div');mount.id='player';$('stage').prepend(mount);
+ }
+ if($('megaStatus'))$('megaStatus').hidden=true;
 }
 function startVideo(){
- if(!watching||state!=='live'||player)return;
+ if(!watching||state!=='live'||player||list(event)[position().index]?.mega)return;
  if(!window.YT?.Player){
   prepareVideo();
   clearTimeout(starting);
@@ -219,7 +224,33 @@ function compare(){
   $('drift').querySelector('span').textContent=`방송보다 ${Math.round(d)}초 ${delta<0?'늦어요':'빨라요'}`;
  }
 }
-let displayKey;
+let displayKey,megaMuted=true,megaLevel=80;
+async function startMega(item,p){
+ stopVideo();
+ const current=frame;
+ slot=p.slotKey;
+ const video=document.createElement('video');
+ video.id='player';video.playsInline=true;video.muted=megaMuted;video.volume=megaLevel/100;
+ video.setAttribute('aria-label',item.title);
+ $('player').replaceWith(video);
+ const valid=()=>current===frame&&watching&&state==='live'&&position().slotKey===p.slotKey;
+ const status=msg=>{if(valid()){text('megaStatus',msg);$('megaStatus').hidden=!msg;}};
+ const failed=msg=>{if(!valid())return;ready=false;$('sound').hidden=true;status(msg);$('resume').hidden=false;text('resume','다시 시도');};
+ const stub={mega:true,isMuted:()=>video.muted,getVolume:()=>video.volume*100,destroy:()=>video.remove()};
+ player=stub;
+ status('MEGA 영상을 준비하고 있어요.');
+ try{
+  const mod=await import('./mega-player.js');
+  if(!valid())return;
+  const engine=mod.openMega({
+   item,video,worker:config.worker,start:event.startsAt,
+   clock:()=>valid()?position().offset:null,status,failed,
+   playing(){if(!valid())return;ready=true;status('');$('resume').hidden=true;soundState();},
+   blocked(){if(!valid())return;ready=true;status('');$('sound').hidden=true;$('resume').hidden=false;}
+  });
+  player={...engine,destroy(){engine.destroy();video.remove();}};
+ }catch{failed('영상 처리 도구를 불러오지 못했어요.');}
+}
 function soundState(){
  if(!ready)return;
  const muted=player.isMuted()||player.getVolume?.()===0;
@@ -243,15 +274,23 @@ function updateWatch(){
    text('counter',`NOW PLAYING · ${p.index+1} / ${rows.length}`);text('song',v.title);
    text('program',[program(v),v.channel].filter(Boolean).join(' · '));
    $('chant').hidden=!videos.chants.includes(v.title);
-   $('youtube').href=$('videoFail').href='https://www.youtube.com/watch?v='+v.videoId;
-   if(slot!==p.slotKey)$('drift').hidden=$('resume').hidden=$('videoFail').hidden=true;
+   $('youtube').hidden=!!v.mega;
+   if(!v.mega)$('youtube').href=$('videoFail').href='https://www.youtube.com/watch?v='+v.videoId;
+   if(slot!==p.slotKey){
+    $('drift').hidden=$('resume').hidden=$('videoFail').hidden=$('sound').hidden=true;
+    text('resume','재생하기');
+    if(v.mega)startMega(v,p);
+    else{
+     if(player?.mega)stopVideo();
+     if(ready){slot=p.slotKey;player.loadVideoById({videoId:v.videoId,startSeconds:p.offset});}
+     else startVideo();
+    }
+   }
    $('progress').max=v.duration;text('length',core.clock(v.duration));
-   if(ready&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:v.videoId,startSeconds:p.offset});}
-   else startVideo();
   }
  }
  if(!live)return;
- if(ready&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:rows[p.index].videoId,startSeconds:p.offset});}
+ if(ready&&!player?.mega&&!rows[p.index].mega&&slot!==p.slotKey){slot=p.slotKey;player.loadVideoById({videoId:rows[p.index].videoId,startSeconds:p.offset});}
  $('progress').value=p.offset;text('elapsed',core.clock(p.offset));
  text('upNext',p.next===null?'마지막 영상이에요':`다음 「${rows[p.next].title}」 · ${duration(Math.ceil((p.slotEnd-now())/1000))} 뒤`);
 }
@@ -490,7 +529,7 @@ document.addEventListener('click',async e=>{
   }
   case 'reason':sheet.close();try{await chat.report(b.dataset.id,b.dataset.reason);feedback('신고를 접수했어요.');}catch{feedback(errors.report);}break;
   case 'sound':if(ready){if(!player.getVolume?.())player.setVolume?.(80);player.unMute();$('volume').value=player.getVolume?.()||80;b.hidden=true;}break;
-  case 'play':if(ready)player.playVideo();else startVideo();break;
+  case 'play':if(ready)player.playVideo();else if(player?.mega){$('resume').hidden=true;text('resume','재생하기');const p=position();if(p.phase==='live'&&list(event)[p.index].mega)startMega(list(event)[p.index],p);}else startVideo();break;
   case 'sync':if(ready){player.seekTo(position().offset,true);player.playVideo();track('sync');}break;
   case 'full':setTheater(!wide);break;
  }

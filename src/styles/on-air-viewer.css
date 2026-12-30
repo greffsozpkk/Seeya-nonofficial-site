@@ -54,7 +54,10 @@
 #airSheet .lineup{border:0;padding:0}
 #airSheet .lineup h2{display:none}
 #air .stage{background:#1f171b;color:white;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
-#air iframe,#waiting{position:absolute;inset:0;width:100%;height:100%;border:0}
+#air #megaStatus{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:10px 16px 64px;background:#1f171bb0;color:white;pointer-events:none;word-break:keep-all}
+#air #megaStatus:not([hidden])~#resume{bottom:12px;transform:translateX(-50%)}
+#air video#player{object-fit:contain}
+#air video#player,#air iframe,#waiting{position:absolute;inset:0;width:100%;height:100%;border:0}
 #waiting{display:grid;place-items:center;font-weight:700}
 #air #sound,#air #resume,#videoFail{position:absolute;left:50%;transform:translateX(-50%);bottom:12px}
 #air #resume,#videoFail{bottom:50%;transform:translate(-50%,50%)}
