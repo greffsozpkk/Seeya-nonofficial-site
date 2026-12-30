@@ -92,7 +92,8 @@ function cancelDrag(){
 function showDestination(d){
  const rect=queue.getBoundingClientRect();
  const inside=d.x>=rect.left-16&&d.x<=rect.right+16&&d.y>=rect.top-24&&d.y<=rect.bottom+24;
- const to=inside?d.rows.findIndex(row=>d.y<row.getBoundingClientRect().bottom):-1;
+ const y=Math.max(rect.top,Math.min(d.y,rect.bottom-1));
+ const to=inside?d.rows.findIndex(row=>y<row.getBoundingClientRect().bottom):-1;
  d.to=inside&&to<0?d.rows.length-1:to;
  const target=d.rows[d.to];
  if(d.target!==target){
@@ -107,11 +108,20 @@ function showDestination(d){
 function scrollDrag(){
  const d=drag;
  if(!d?.ghost)return;
- const edge=Math.min(90,innerHeight/5);
- const speed=Math.max(-1,Math.min(1,(d.y<edge?d.y-edge:Math.max(0,d.y-innerHeight+edge))/edge));
- if(speed&&d.to>=0){
-  window.scrollBy({top:Math.sign(speed)*Math.ceil(Math.abs(speed)*18),behavior:'instant'});
-  showDestination(d);
+ const rect=queue.getBoundingClientRect();
+ const top=Math.max(0,rect.top),bottom=Math.min(innerHeight,rect.bottom);
+ const edge=Math.min(64,(bottom-top)/4);
+ if(edge>0&&d.to>=0){
+  const speed=d.y<top+edge?d.y-top-edge:Math.max(0,d.y-bottom+edge);
+  if(speed){
+   const step=Math.sign(speed)*Math.ceil(Math.min(1,Math.abs(speed)/edge)*18);
+   const before=queue.scrollTop;
+   queue.scrollTop+=step;
+   if(before===queue.scrollTop&&(step<0?rect.top<0:rect.bottom>innerHeight)){
+    window.scrollBy({top:step,behavior:'instant'});
+   }
+   showDestination(d);
+  }
  }
  d.frame=requestAnimationFrame(scrollDrag);
 }
@@ -161,6 +171,7 @@ function render(){
  text('omSaveSchedule',live?'진행 시간 변경':'예약 저장');
  durationHint();
  $('omStart').disabled=p.phase==='live';$('omStop').disabled=!['live','before'].includes(p.phase);$('omPlayNew').disabled=!candidate||p.phase!=='live';
+ const scrollTop=queue.scrollTop;
  queue.replaceChildren();videos.forEach((v,i)=>{const li=document.createElement('li'),body=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('p'),actions=document.createElement('div');
  title.textContent=(i+1)+'. '+v.title;meta.textContent=[v.channel,C.clock(v.duration),p.phase==='live'&&p.index===i?'현재 재생 중':''].filter(Boolean).join(' · ');body.append(title,meta);actions.className='om-actions';
  actions.append(button('↑',()=>edit({type:'move',id:v.id,direction:-1}),i===0),button('↓',()=>edit({type:'move',id:v.id,direction:1}),i===videos.length-1),...(live||p.phase==='before'?[button('제목 수정',()=>renameVideo(v))]:[]),button('지금 재생',()=>confirmAction('지금 재생',v.title+' 영상으로 모든 시청자를 전환합니다.',()=>edit({type:'play',id:v.id})),p.phase!=='live'),button('목록에서 빼기',()=>edit({type:'remove',id:v.id}),videos.length===1||p.phase==='live'&&p.index===i));
@@ -169,7 +180,9 @@ function render(){
   const grip=document.createElement('span');grip.className='om-grip';grip.title='드래그해서 순서 변경';grip.setAttribute('aria-hidden','true');
   li.classList.add('om-sortable');li.append(grip);
  }
- queue.append(li);});lastSlot=p.slotKey||p.phase;
+ queue.append(li);});
+ queue.scrollTop=scrollTop;
+ lastSlot=p.slotKey||p.phase;
 }
 const renameDialog=$('omRename'),renameInput=$('omRenameInput');
 function renameVideo(item){

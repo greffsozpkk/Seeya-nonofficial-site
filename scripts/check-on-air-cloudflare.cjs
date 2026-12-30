@@ -100,8 +100,13 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   await queue.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
   const cdp=await m.context().newCDPSession(m);
   const touch=(type,point)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:point?[point]:[]});
+  // Start with the last handle visible and drag up through the scrollable list.
+  await queue.evaluate(el=>el.scrollTop=el.scrollHeight);
+  const rect=await queue.boundingBox(),outerY=await m.evaluate(()=>scrollY);
   await touch('touchStart',await point('li:last-child .om-grip'));
-  await touch('touchMove',await point('li:first-child'));
+  await touch('touchMove',{x:rect.x+30,y:rect.y+8});
+  await m.waitForFunction(()=>document.querySelector('#omQueue').scrollTop===0);
+  assert.equal(await m.evaluate(()=>scrollY),outerY);
   await wait(m,'.om-drag-preview','1번째');
   await touch('touchEnd');
   await wait(m,'#omStatus','저장했습니다');await wait(b,'#counter','1 / 4');await wait(a,'#counter','1 / 4');

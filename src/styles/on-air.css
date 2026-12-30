@@ -166,6 +166,13 @@ html.oa-theater,html.oa-theater body{overflow:hidden;overscroll-behavior:none}
 .om-audience .oa-secondary{font-size:13px;padding:8px 12px}
 .om-audience button:last-child{color:var(--plum-deep)}
 #omAudienceStatus:empty{display:none}
+.om-list-head{flex-wrap:wrap}
+.om-list-head h2{margin:0}
+.om-list-head a{margin-left:auto;text-decoration:none}
+.om-list-head a:hover{background:var(--surface-tint)}
+#omModeration{scroll-margin-top:6rem}
+.om-queue{max-height:min(50vh,30rem);max-height:min(50svh,30rem);overflow-y:auto;scrollbar-gutter:stable;scrollbar-color:var(--line-strong) transparent}
+.om-queue:focus-visible{outline:2px solid var(--plum);outline-offset:3px}
 .om-queue li.om-sortable{position:relative;padding-left:54px}
 .om-grip{position:absolute;left:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:12px;display:grid;place-items:center;cursor:grab;color:var(--ink-muted);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .om-grip::before{content:"";width:16px;height:24px;background:radial-gradient(circle,currentColor 2px,transparent 2.3px) 0 0/8px 8px}
