@@ -1,5 +1,5 @@
 {
-  "until": "2026-12-28",
+  "until": "2026-12-31",
   "songs": [
     {
       "id": "song-YKW0KSHTF1k",
@@ -841,6 +841,24 @@
     }
   ],
   "activities": [
+    {
+      "id": "20261230-boram-btn-dream-schedule",
+      "date": "2026-12-30",
+      "title": "이보람 · 한밤의 꿈 이보람입니다 36회",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
+      "id": "20261230-seeya-the-fan-live-scent-of-a-woman",
+      "date": "2026-12-30",
+      "title": "씨야 · 2026 콘서트 라이브 클립 「여인의 향기」",
+      "members": [
+        "남규리",
+        "김연지",
+        "이보람"
+      ]
+    },
     {
       "id": "20261228-boram-sbs-morningwide-six",
       "date": "2026-12-28",
@@ -4712,13 +4730,14 @@
     }
   ],
   "videos": [
+    {"video":"DZrdUPqLTEk","record":"20261230-seeya-the-fan-live-scent-of-a-woman","date":"2026-12-30","title":"여인의 향기 (콘서트 ver.)","source":"SEEYA Official · 여인의 향기 (콘서트 ver.)"},
     {"video":"W3gbl9I2v-0","record":"20261228-seeya-the-fan-live-love-greeting","date":"2026-12-28","title":"2026 씨야 콘서트 라이브 클립 「사랑의 인사」","source":"SEEYA Official · 2026 씨야 콘서트 라이브 클립 「사랑의 인사」"},
     {"video":"h3Q0FwkVwKk","record":"20261227-boram-six-1500","date":"2026-12-27","title":"12월 27일 이보람 커튼콜 직캠","source":"제리제이 Jerry.j · 12월 27일 이보람 커튼콜 직캠"},
     {"video":"DdhVN41ZQSE","record":"20261227-boram-six-1500","date":"2026-12-27","title":"12월 27일 제인 시모어 역 이보람","source":"꽁 · 12월 27일 제인 시모어 역 이보람"},
     {"video":"BrV5HgsulqA","record":"20261227-boram-six-1500","date":"2026-12-27","title":"이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연","source":"휘아 hwia"},
     {"video":"opc37SCJ42A","record":"20261227-boram-six-1500","date":"2026-12-27","title":"이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연","source":"holyarrow1"},
     {"video":"Xl1ndE7zN1g","record":"20261227-boram-six-1500","date":"2026-12-27","title":"이보람 시모어 커튼콜 · 2분 46초","source":"보람비타 · 이보람 시모어 커튼콜 · 2분 46초"},
-    {"video":"mqp8wdmCxSI","record":"20261227-boram-six-1500","date":"2026-12-27","title":"이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연","source":"유튜브매니한"},
+    {"video":"mqp8wdmCxSI","record":"20261227-boram-six-1500","date":"2026-12-27","title":"이보람 시모어 커튼콜 하이라이트","source":"유튜브매니한 · 이보람 시모어 커튼콜 하이라이트"},
     {"video":"nxzatxrVnm8","record":"20261227-gyuri-gyulmung-schedule","date":"2026-12-27","title":"EP.76 강남 게릴라 버스킹 스페셜 클립","source":"남규리의 귤멍 · EP.76 강남 게릴라 버스킹 스페셜 클립"},
     {"video":"VAYlXroz5n0","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"씨야 화천 축하공연 전체 영상 (25분 20초)","source":"K-SINGER TV · 씨야 화천 축하공연 전체 영상 (25분 20초)"},
     {"video":"E-awB400md4","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"씨야 화천 축하공연 전체 영상 (24분 10초)","source":"K-SINGER TV · 씨야 화천 축하공연 전체 영상 (24분 10초)"},
@@ -4748,6 +4767,9 @@
     {"video":"AVzxi5sgtjM","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"화천 선등거리 점등식 남규리 손인사","source":"행샷TV · 화천 선등거리 점등식 남규리 손인사"},
     {"video":"gfQMUn52z38","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"화천 선등거리 점등식 김연지 직캠","source":"행샷TV · 화천 선등거리 점등식 김연지 직캠"},
     {"video":"IVUNpibXYn4","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"선등거리 점등식 남규리·김연지 무대","source":"K-Moment Studio · 선등거리 점등식 남규리·김연지 무대"},
+    {"video":"-JhlqvoZB_c","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"선등거리 점등식 씨야 축하공연 (24분 57초)","source":"귤이 사랑 · 선등거리 점등식 씨야 축하공연 (24분 57초)"},
+    {"video":"dxm2kDV2SoQ","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"씨야 선등거리 무대 인사","source":"K-SINGER TV · 씨야 선등거리 무대 인사"},
+    {"video":"c_IsEwTnMRg","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"화천 선등거리 점등식 현장 (4분 42초부터 씨야)","source":"금퇴자 · 화천 선등거리 점등식 현장 (4분 42초부터 씨야)"},
     {"video":"f0GvtsCWnPE","record":"20261225-boram-six-1700","date":"2026-12-25","title":"12월 25일 17시 이보람 시모어 커튼콜","source":"🐿람보바라기 · 12월 25일 17시 이보람 시모어 커튼콜"},
     {"video":"vufV_bucKCU","record":"20261225-boram-six-1700","date":"2026-12-25","title":"17시 싱어롱 데이 커튼콜 · The Mega SIX + Playout","source":"누노씨 · 17시 싱어롱 데이 커튼콜 · The Mega SIX + Playout"},
     {"video":"F9iF6YIa7Y0","record":"20261225-boram-six-1700","date":"2026-12-25","title":"이보람 크리스마스 커튼콜","source":"땅콩크림샌드 · 이보람 크리스마스 커튼콜"},
@@ -4859,6 +4881,7 @@
     {"video":"2_6wSi2Ti5k","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남아트 버스킹 관객과 나눈 이야기","source":"감미로운 음악생활 · 강남아트 버스킹 관객과 나눈 이야기"},
     {"video":"tAKFxBVp3sw","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"남규리 강남아트 현장 직캠 · 45초","source":"감미로운 음악생활 · 남규리 강남아트 현장 직캠 · 45초"},
     {"video":"h_q55R7cOrY","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남아트 버스킹 「Last Christmas」","source":"감미로운 음악생활 · 강남아트 버스킹 「Last Christmas」"},
+    {"video":"sreIbyZHD2c","record":"20261218-gyuri-gangnam-square-busking-clips","date":"2026-12-18","title":"강남 버스킹 노래 모음 1편","source":"권꾸 · 강남 버스킹 노래 모음 1편"},
     {"video":"0jpF_LPBRsY","record":"20261217-boram-six-2000","date":"2026-12-17","title":"식스 12월 17일 20시 커튼콜","source":"미지의세계 · 식스 12월 17일 20시 커튼콜"},
     {"video":"lHbMcfsP0Bk","record":"20261217-boram-six-2000","date":"2026-12-17","title":"12월 17일 시모어 이보람과 밴드 엔딩","source":"늦덕보람 · 12월 17일 시모어 이보람과 밴드 엔딩"},
     {"video":"Fj0ItKbjIjk","record":"20261217-boram-six-2000","date":"2026-12-17","title":"뮤지컬 식스 SIX 커튼콜 - 손승연 김지우 이보람 최현선 김려원 유주혜 (261217)","source":"znzo_mu · 뮤지컬 식스 SIX 커튼콜 - 손승연 김지우 이보람 최현선 김려원 유주혜 (261217)"},
