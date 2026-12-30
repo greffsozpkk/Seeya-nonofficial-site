@@ -63042,7 +63042,7 @@
     "id": "20261227-boram-six-1500",
     "date": "2026-12-27",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-30T06:59:14.741141+00:00",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -63088,6 +63088,12 @@
         "label": "보람비타 · 이보람 시모어 커튼콜 · 2분 46초",
         "url": "https://www.youtube.com/watch?v=Xl1ndE7zN1g",
         "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "유튜브매니한",
+        "url": "https://www.youtube.com/watch?v=mqp8wdmCxSI",
+        "publishedDate": "2026-12-30",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
@@ -72261,11 +72267,18 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-30T06:59:14.741141+00:00",
     "songs": [],
     "album": "",
     "thumbnail": "",
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "BTN라디오",
+        "url": "https://www.youtube.com/watch?v=-fti6VhOclU",
+        "publishedDate": "2026-12-30",
+        "autoDiscovery": true
+      }
+    ],
     "status": "documented",
     "dateStatus": "confirmed",
     "tags": [
