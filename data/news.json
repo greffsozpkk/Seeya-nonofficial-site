@@ -71,6 +71,13 @@
       "description": "“반칙이다” 감탄 터진 씨야의 ‘사랑하고 싶어’…KoN(콘), 남규리와 인연으로 명품 협연 스포츠서울"
     },
     {
+      "title": "KoN(콘), ‘불후의 명곡’서 씨야와 특별한 협연[PS] - 스포츠동아",
+      "source": "스포츠동아",
+      "pubDate": "2026-11-16T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ub0dDNWZ3M0o1dUpZMjVEbUFaeDlLMGpWakJzTDJhRDF3bUQzTmtRZGdRam1KUHowNkZ0bVlPMS1McW9aNkh3MnJQWWtxakYyQWtGNWJBV213c0t4Z05LZEF3WG9MZHhPTVNCSzdR?oc=5",
+      "description": "KoN(콘), ‘불후의 명곡’서 씨야와 특별한 협연[PS] 스포츠동아"
+    },
+    {
       "title": "씨야, 얼굴 없는 가수 준비하다 “얼굴 남규리 들어와, 급하게 성형외과” 고백(불후) - 뉴스엔",
       "source": "뉴스엔",
       "pubDate": "2026-11-14T08:00:00+00:00",
@@ -132,13 +139,6 @@
       "pubDate": "2026-11-13T08:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBicnJnQzNsaXppTVZEbWltMFh2NmxXanpua1QweWVNX1J4SnVUTHdvUS1JV1UtMFRBbHNjNlUyUWpjdDNtUWo3REk4bUVMbUl5Y2VETVJBMXpIbDhlNW9yQi1Zck01ckJIYUE?oc=5",
       "description": "‘불후의 명곡’ 왁스 특집… 씨야·손승연·김기태 등 6팀 출격 천지일보"
-    },
-    {
-      "title": "‘불후의 명곡’ 왁스 편, 씨야·장한별·손승연·김기태 등 출연…명곡 재해석! - 시사투데이",
-      "source": "시사투데이",
-      "pubDate": "2026-11-13T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1VnlXVVNUX3Q3Zm1NaFZlNnNHX1Z4ang2aC1GM0FpM1NGemx0U2QxY3FRbXNwdlkxN0VVUmNhbjQxVHAwNy1MRmxqNlUtZmd1Tm1KdWY5Tm5kV1Vt0gFXQVVfeXFMUDBMNGcwVW9RSE81cmJDS0dXRTR6bElmNzNTUDNpdDZPNWxlcl9pSzRxXzd2NE9hMXN6SnZhZzZIdXhBU3dHOTBkLVFtdHRLNGQ4TkF1ZlA0?oc=5",
-      "description": "‘불후의 명곡’ 왁스 편, 씨야·장한별·손승연·김기태 등 출연…명곡 재해석! 시사투데이"
     }
   ],
   "남규리": [
@@ -462,16 +462,16 @@
       "description": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 국제뉴스"
     }
   ],
-  "updatedAt": "2026-12-30T12:49:24.012282+00:00",
-  "lastCheckedAt": "2026-12-30T12:49:24.012282+00:00",
+  "updatedAt": "2026-12-30T13:02:34.510162+00:00",
+  "lastCheckedAt": "2026-12-30T13:02:34.510162+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-30T12:49:24.012282+00:00",
-    "남규리": "2026-12-30T12:49:24.012282+00:00",
-    "김연지": "2026-12-30T12:49:24.012282+00:00",
-    "이보람": "2026-12-30T12:49:24.012282+00:00"
+    "씨야": "2026-12-30T13:02:34.510162+00:00",
+    "남규리": "2026-12-30T13:02:34.510162+00:00",
+    "김연지": "2026-12-30T13:02:34.510162+00:00",
+    "이보람": "2026-12-30T13:02:34.510162+00:00"
   },
   "categoryContentUpdatedAt": {
-    "씨야": "2026-12-28T07:21:08.893706+00:00",
+    "씨야": "2026-12-30T13:02:34.510162+00:00",
     "남규리": "2026-12-28T06:46:49.301401+00:00",
     "이보람": "2026-12-28T07:21:08.893706+00:00",
     "김연지": "2026-12-24T03:16:18.606548+00:00"
@@ -480,14 +480,14 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 28,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 29,
+      "changed": true,
+      "status": "changed"
     },
     "남규리": {
       "queries": 5,
       "succeeded": 5,
-      "accepted": 83,
+      "accepted": 84,
       "changed": false,
       "status": "unchanged"
     },
