@@ -111,9 +111,17 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  assert.equal(res.status,200);assert.match(res.headers.get('Cache-Control'),/no-store/);
  assert.equal((await res.json()).link,link);
  assert.ok(!(await (await request('/schedule')).text()).includes(link));
- assert.equal((await edit(6,{type:'stop'})).type,'ack');
+ const playing=(await (await request('/schedule')).json()).event;
+ for(const title of [' ','x'.repeat(201),null,'a\nb'])assert.equal((await edit(6,{type:'rename',id,title})).type,'error');
+ assert.equal((await edit(6,{type:'rename',id:'unknown',title:'수정'})).type,'error');
+ assert.equal((await edit(6,{type:'rename',id,title:'  새 영상 제목  '})).type,'ack');
+ const changed=(await (await request('/schedule')).json()).event;
+ assert.deepEqual(changed,{...playing,revision:7,playlist:playing.playlist.map(v=>v.id===id?{...v,title:'새 영상 제목'}:v)});
+ assert.equal((await (await media(current.startsAt)).json()).link,link);
+ assert.equal((await edit(6,{type:'rename',id,title:'다른 편집'})).type,'error');
+ assert.equal((await edit(7,{type:'stop'})).type,'ack');
  assert.equal((await media(current.startsAt)).status,404);
- assert.equal((await edit(7,{type:'remove',id})).type,'ack');
+ assert.equal((await edit(8,{type:'remove',id})).type,'ack');
  for(const s of [a,b,again,m,lobby])s.ws.close();
 });
 

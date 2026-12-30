@@ -43,5 +43,12 @@ module.exports=(mega=false)=>`<section class="oa oa-manager" id="oaManager">
  <section class="om-card"><div class="om-section-heading"><h2>재생 목록 <span id="omCount"></span></h2><span id="omPhase"></span></div><p class="oa-muted">왼쪽 손잡이를 끌어 원하는 순서로 옮기세요. 한 칸씩 옮길 때는 화살표를 눌러주세요. 순서를 바꾸거나 영상을 추가해도 현재 영상은 이어서 재생됩니다. 마지막 영상 다음에는 첫 영상으로 돌아갑니다.</p><ol id="omQueue" class="om-queue"></ol></section>
  <section class="om-card" id="omModeration"><div class="om-section-heading"><h2>채팅 관리</h2><button id="omChatClosed" class="oa-secondary">채팅 잠그기</button></div><p class="oa-muted">삭제·차단은 실제 채팅에 적용됩니다.</p><div id="omMessages"></div><h3>차단된 계정</h3><div id="omBlocks"></div><h3>신고 접수</h3><div id="omReports"></div></section>
  </div>
+ <dialog id="omRename" class="oa-dialog" aria-labelledby="omRenameHeading"><form id="omRenameForm">
+  <h2 id="omRenameHeading">영상 제목 수정</h2>
+  <label>시청자에게 보일 제목<input id="omRenameInput" type="text" maxlength="200" required autocomplete="off"></label>
+  <p class="oa-muted">재생 위치는 그대로 유지되고 편성표와 시청 화면에 바로 반영됩니다.</p>
+  <p id="omRenameError" role="alert"></p>
+  <div class="om-actions"><button type="button" id="omRenameCancel" class="oa-secondary">취소</button><button type="submit" id="omRenameSave" class="oa-primary">저장</button></div>
+ </form></dialog>
  <dialog id="omConfirm" class="oa-dialog"><form method="dialog"><h2 id="omConfirmTitle">작업 확인</h2><p id="omConfirmText"></p><div class="om-actions"><button value="cancel" class="oa-secondary">취소</button><button value="ok" class="oa-primary">확인</button></div></form></dialog>
  </section>`;

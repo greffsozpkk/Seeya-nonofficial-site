@@ -274,6 +274,7 @@ function updateWatch(){
   if(live){
    const v=rows[p.index];
    text('counter',`NOW PLAYING · ${p.index+1} / ${rows.length}`);text('song',v.title);
+   if(v.mega&&slot===p.slotKey)$('player')?.setAttribute('aria-label',v.title);
    text('program',[program(v),v.mega?'':v.channel].filter(Boolean).join(' · '));
    $('chant').hidden=!videos.chants.includes(v.title);
    $('youtube').hidden=!!v.mega;

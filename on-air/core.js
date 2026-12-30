@@ -68,6 +68,17 @@
   const e=JSON.parse(JSON.stringify(current||{title:config.title,description:config.description,startsAt:time+600000,endsAt:time+11400000,playlistVersion:config.playlistVersion}));
   e.playlist=e.playlist||fallback;
   const p=position(e,e.playlist,time);
+  // Rename by stable id. Do not touch the clock, active slot or media source.
+  if(command.type==='rename'){
+   if(!current||p.phase==='ended')throw Error('예약하거나 방송을 시작한 뒤 제목을 수정할 수 있어요.');
+   const item=e.playlist.find(v=>v.id===command.id);
+   if(!item)throw Error('목록이 변경되었습니다. 다시 선택해 주세요.');
+   const title=typeof command.title==='string'?command.title.trim():'';
+   if(!title||title.length>200||/[\u0000-\u001f\u007f]/.test(title))throw Error('영상 제목을 한 줄로 1~200자 입력해 주세요.');
+   item.title=title;
+   e.revision=(Number(current.revision)||0)+1;
+   return validEvent(e);
+  }
   // Editing the end time never rebases the running playlist or starts a new room.
   if(command.type==='duration'){
    if(p.phase!=='live')throw Error('방송 중에만 진행 시간을 바꿀 수 있어요.');

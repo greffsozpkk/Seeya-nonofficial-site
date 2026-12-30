@@ -156,6 +156,9 @@ html.oa-theater,html.oa-theater body{overflow:hidden;overscroll-behavior:none}
 #omDurationHint{margin:0 0 16px;font-size:14px;line-height:1.6}
 #omReservation:has(#omMinutes:invalid) #omDurationHint{color:var(--wrong)}
 
+#omRenameInput{box-sizing:border-box;width:100%;min-width:0;padding:12px;border:1px solid var(--line-strong,var(--line));border-radius:10px;font-size:16px}
+#omRenameError{color:var(--plum-deep);font-size:14px}
+#omRenameError:empty{display:none}
 .om-queue li.om-sortable{position:relative;padding-left:54px}
 .om-grip{position:absolute;left:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:12px;display:grid;place-items:center;cursor:grab;color:var(--ink-muted);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .om-grip::before{content:"";width:16px;height:24px;background:radial-gradient(circle,currentColor 2px,transparent 2.3px) 0 0/8px 8px}

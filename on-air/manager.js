@@ -163,7 +163,7 @@ function render(){
  $('omStart').disabled=p.phase==='live';$('omStop').disabled=!['live','before'].includes(p.phase);$('omPlayNew').disabled=!candidate||p.phase!=='live';
  queue.replaceChildren();videos.forEach((v,i)=>{const li=document.createElement('li'),body=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('p'),actions=document.createElement('div');
  title.textContent=(i+1)+'. '+v.title;meta.textContent=[v.channel,C.clock(v.duration),p.phase==='live'&&p.index===i?'현재 재생 중':''].filter(Boolean).join(' · ');body.append(title,meta);actions.className='om-actions';
- actions.append(button('↑',()=>edit({type:'move',id:v.id,direction:-1}),i===0),button('↓',()=>edit({type:'move',id:v.id,direction:1}),i===videos.length-1),button('지금 재생',()=>confirmAction('지금 재생',v.title+' 영상으로 모든 시청자를 전환합니다.',()=>edit({type:'play',id:v.id})),p.phase!=='live'),button('목록에서 빼기',()=>edit({type:'remove',id:v.id}),videos.length===1||p.phase==='live'&&p.index===i));
+ actions.append(button('↑',()=>edit({type:'move',id:v.id,direction:-1}),i===0),button('↓',()=>edit({type:'move',id:v.id,direction:1}),i===videos.length-1),...(live||p.phase==='before'?[button('제목 수정',()=>renameVideo(v))]:[]),button('지금 재생',()=>confirmAction('지금 재생',v.title+' 영상으로 모든 시청자를 전환합니다.',()=>edit({type:'play',id:v.id})),p.phase!=='live'),button('목록에서 빼기',()=>edit({type:'remove',id:v.id}),videos.length===1||p.phase==='live'&&p.index===i));
  actions.children[0].setAttribute('aria-label',v.title+' 위로 이동');actions.children[1].setAttribute('aria-label',v.title+' 아래로 이동');li.classList.toggle('om-current',p.phase==='live'&&p.index===i);li.append(body,actions);
  if(videos.length>1){
   const grip=document.createElement('span');grip.className='om-grip';grip.title='드래그해서 순서 변경';grip.setAttribute('aria-hidden','true');
@@ -171,6 +171,32 @@ function render(){
  }
  queue.append(li);});lastSlot=p.slotKey||p.phase;
 }
+const renameDialog=$('omRename'),renameInput=$('omRenameInput');
+function renameVideo(item){
+ if(busy||!manager?.authorized)return;
+ const revision=Number(event?.revision)||0;
+ renameInput.value=item.title;
+ text('omRenameError','');
+ $('omRenameForm').onsubmit=async e=>{
+  e.preventDefault();
+  const title=renameInput.value.trim();
+  if(!title){text('omRenameError','영상 제목을 입력해 주세요.');renameInput.focus();return;}
+  if(title===item.title){renameDialog.close();return;}
+  if(revision!==(Number(event?.revision)||0)){
+   text('omRenameError','편성이 변경됐어요. 취소한 후 목록에서 다시 선택해 주세요.');return;
+  }
+  if(!manager?.authorized||busy)return;
+  $('omRenameSave').disabled=$('omRenameCancel').disabled=true;
+  const saved=await edit({type:'rename',id:item.id,title});
+  $('omRenameSave').disabled=$('omRenameCancel').disabled=false;
+  if(saved)renameDialog.close();
+  else text('omRenameError',$('omStatus').textContent);
+ };
+ renameDialog.showModal();
+ renameInput.focus();renameInput.select();
+}
+$('omRenameCancel').onclick=()=>renameDialog.close();
+renameDialog.oncancel=e=>{if($('omRenameSave').disabled)e.preventDefault();};
 async function edit(command){if(busy||!manager?.authorized)return false;busy=true;const expected=Number(event?.revision)||0;text('omStatus','저장 중…');try{await manager.edit(command,expected,now());text('omStatus',demo?'로컬 체험 화면에 반영했습니다.':'변경 사항을 저장했습니다. 시청 화면에 실시간으로 반영됩니다.');return true;}catch(e){text('omStatus',errorText(e));return false;}finally{busy=false;}}
 function confirmAction(title,message,action){text('omConfirmTitle',title);text('omConfirmText',message);const dialog=$('omConfirm');dialog.returnValue='cancel';dialog.onclose=()=>{if(dialog.returnValue==='ok')action();};dialog.showModal();}
 function renderModeration(){
@@ -187,6 +213,7 @@ function clearChallenge(){
  $('omManual').open=false;$('omQr').width=0;$('omFactor').replaceChildren();
 }
 function gate(stage,identity=''){
+ if(renameDialog.open)renameDialog.close();
  cancelDrag();
  clearChallenge();
  $('omGate').hidden=false;$('omWorkspace').hidden=true;

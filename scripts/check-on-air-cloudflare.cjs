@@ -16,7 +16,7 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
    window.WebSocket=class extends WS {constructor(...args){super(...args);window.socket=this;}};
    window.YT={Player:class {
     constructor(el,opt){this.opt=opt;setTimeout(()=>{opt.events.onReady({target:this});if(opt.videoId)this.loadVideoById({videoId:opt.videoId,startSeconds:opt.playerVars.start});},10);}
-    loadVideoById(v){window.playing=v.videoId;this.opt.events.onStateChange({data:1,target:this});}
+    loadVideoById(v){window.loads=(window.loads||0)+1;window.playing=v.videoId;this.opt.events.onStateChange({data:1,target:this});}
     playVideo(){} isMuted(){return false;} getPlayerState(){return 0;}
     destroy(){window.playing=null;}
    }};
@@ -64,6 +64,21 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   assert.equal(await b.getAttribute('#expand','aria-pressed'),'false');
   console.log('PASS theater on desktop/mobile, 24h extension, live shortening and chat retention');
   const queue=m.locator('#omQueue');
+  await b.click('[data-do=list]');
+  const loads=await Promise.all([a,b].map(p=>p.evaluate(()=>window.loads)));
+  const openTitle=selector=>queue.locator(selector+' button:text-is("제목 수정")').click();
+  await openTitle('li.om-current');
+  await m.fill('#omRenameInput','   ');await m.click('#omRenameSave');
+  await wait(m,'#omRenameError','입력');
+  await m.fill('#omRenameInput','  지금 <테스트>  ');await m.press('#omRenameInput','Enter');
+  await wait(a,'#song','지금 <테스트>');await wait(b,'#sheetList','지금 <테스트>');
+  await openTitle('li:nth-child(2)');await m.click('#omRenameCancel');
+  await openTitle('li:nth-child(2)');await m.fill('#omRenameInput','다음 무대');await m.click('#omRenameSave');
+  await wait(a,'#upNext','다음 무대');await wait(b,'#sheetList','다음 무대');
+  await b.keyboard.press('Escape');
+  assert.deepEqual(await Promise.all([a,b].map(p=>p.evaluate(()=>window.loads))),loads);
+  assert.equal(await m.locator('#omRename[open]').count(),0);
+  console.log('PASS live and upcoming title edit, invalid input, cancel, open mobile lineup and no player reload');
   const point=async selector=>{
    const box=await queue.locator(selector).boundingBox();
    return {x:box.x+box.width/2,y:box.y+box.height/2};
