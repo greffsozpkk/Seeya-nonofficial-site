@@ -268,7 +268,7 @@ async function inspect(){
   $('omInspect').disabled=true;
   text('omVideoStatus','MEGA 영상 정보와 첫 장면을 확인하고 있어요.');
   try{
-   const mod=await import('./mega-player.js?v=b923bd8a15ee');
+   const mod=await import('./mega-player.js?v=9c655e229087');
    const info=await mod.inspect(link,ctl.signal);
    if(ctl.signal.aborted){URL.revokeObjectURL(info.preview);return;}
    const preview=document.createElement('video');

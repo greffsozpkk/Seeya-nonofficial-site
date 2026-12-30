@@ -44,6 +44,8 @@
 .lineup li a:hover strong{text-decoration:underline}
 .lineup li b,.lineup time{font:600 .875rem var(--font-latin);color:var(--plum)}
 .lineup li span:first-of-type{flex:1;min-width:0}
+.lineup time{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lineup li[aria-current] strong{color:var(--plum)}
 .lineup small{display:block;font-size:.8125rem}
 .lineup .row>span,.lineup .record{font-size:.8125rem}
 .lineup .record{font-weight:700}

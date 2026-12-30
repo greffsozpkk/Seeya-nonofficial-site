@@ -1,8 +1,8 @@
 // The schedule only identifies the slot. Transfer and decoding happen on the viewer's device.
 const failures={
- format:'지원하지 않는 영상 형식이에요.',network:'MEGA에서 영상을 받지 못했어요.',quota:'MEGA 전송 한도에 도달했어요.',
+ format:'지원하지 않는 영상 형식이에요.',network:'개인 영상을 불러오지 못했어요.',quota:'개인 영상의 전송 한도에 도달했어요.',
  probe:'영상 길이를 확인할 수 없어요.',worker:'영상 처리 도구를 불러오지 못했어요.',
- unsupported:'이 브라우저에서는 MEGA 영상을 재생할 수 없어요. Safari 또는 Chrome에서 열어 주세요.',
+ unsupported:'이 브라우저에서는 개인 영상을 재생할 수 없어요. Safari 또는 Chrome에서 열어 주세요.',
  slot:'지금 재생 중인 영상 정보를 다시 확인해 주세요.',seek:'이 영상은 현재 위치를 찾기 어려워요.',
  convert:'이 기기에서 영상 변환을 완료하지 못했어요.',empty:'이 구간을 읽지 못했어요.'
 };
@@ -107,7 +107,7 @@ export function openMega({video,worker,start,item,clock,status,playing,blocked,f
  async function run(){
   const MS=window.ManagedMediaSource||window.MediaSource;
   if(!MS)throw Error('unsupported');
-  status('MEGA 영상을 준비하고 있어요.');
+  status('개인 영상을 준비하고 있어요.');
   const link=await media(worker,start,item.id,signal);
   const stream=decode(link,signal),info=await stream.info;
   if(!active())return;

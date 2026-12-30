@@ -65,6 +65,14 @@ for(const path of ['on-air/index.html','on-air/manage/index.html']){
   await wait('#airTimer');assert.match(await page.innerText('#airTimer'),/15분/);
   assert.ok(await page.isDisabled('#alertToggle'));
   assert.ok(await page.isDisabled('[data-do=calendar]'));
+  const simpleLineup=async selector=>{
+   const rows=page.locator(selector+' .lineup li');
+   assert.equal(await rows.count(),event.playlist.length);
+   assert.equal(await rows.locator('a,small,b,.record,.tag').count(),0);
+   assert.deepEqual(await rows.locator('strong').allTextContents(),event.playlist.map(v=>v.title));
+   assert.deepEqual(await rows.locator('time').allTextContents(),event.playlist.map(v=>require('../src/shared/on-air').clock(v.duration)));
+  };
+  await simpleLineup('#air');
   await shot('wait');
   await page.fill('[name=nickname]','씨 야');assert.match(await page.innerText('#nickHelp'),/멤버/);
   await page.fill('[name=nickname]','봄처럼');await click('#airName button.primary');
@@ -80,7 +88,7 @@ for(const path of ['on-air/index.html','on-air/manage/index.html']){
   await page.evaluate(()=>document.querySelector('#log').scrollTop=0);
   await page.evaluate(()=>recv({type:'chat',message:{uid:'x',id:'extra',nickname:'씨야바라기',text:'반가워요!'}}));
   await check('#unread');await click('#unread');await shot('live');
-  await click('[data-do=list]');await check('#sheetList');await page.keyboard.press('Escape');
+  await click('[data-do=list]');await check('#sheetList');await simpleLineup('#watchList');await simpleLineup('#sheetList');await page.keyboard.press('Escape');
   await advance(10500);await wait('#drift');await click('[data-do=sync]');await advance(2100);
   assert.ok(!await page.isVisible('#drift'));
   for(const [width,height] of [[390,500],[320,568],[820,1040],[1440,900]]){
@@ -97,6 +105,19 @@ for(const path of ['on-air/index.html','on-air/manage/index.html']){
    await shot('theater'+width);await click('#expand');
   }
   await page.setViewportSize({width:390,height:844});
+  // Simulate a personal video without connecting to any file service.
+  const personal={...event,revision:2,playlist:[{id:'personal',title:'개인 소장 무대',mega:true,channel:'MEGA · AVI',duration:480}]};
+  let release;
+  const pending=new Promise(resolve=>{release=resolve;});
+  await page.route('**/media?*',async r=>{await pending;await r.fulfill({status:403,headers:{'access-control-allow-origin':origin}});});
+  await page.evaluate(({event,now})=>recv({type:'schedule',event,now}),{event:personal,now});
+  await wait('#megaStatus');
+  assert.equal(await page.innerText('#program'),'개인 영상');
+  assert.match(await page.innerText('#megaStatus'),/개인 영상을 준비/);
+  assert.doesNotMatch(await page.innerText('#air'),/MEGA/i);
+  assert.ok(!await page.isVisible('#youtube'));
+  release();await wait('#resume');
+  assert.doesNotMatch(await page.innerText('#air'),/MEGA/i);
   now=event.endsAt+1000;await page.evaluate(({event,now})=>recv({type:'schedule',event,now}),{event,now});await check('#airToast');
   assert.ok(await page.isDisabled('#message'));assert.ok(await page.isDisabled('#sendButton'));
   await advance(3200);await wait('.ended');await wait('#peak:not(:empty)');await check('.sa-tabbar');assert.equal(await page.locator('[data-do=backChat],#send').count(),0);assert.ok(await page.isDisabled('#alertToggle'));

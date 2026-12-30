@@ -107,18 +107,20 @@ function nicknameForm(entry=false,inSheet=false){
  ${entry?btn('silent','채팅 없이 보기','wide'):''}</form>`;
 }
 function program(v={}){
+ if(v.mega)return '개인 영상';
  const date=videos.records[v.videoId]?.[1]?.replaceAll('-','.');
  return [v.program,date&&!v.program?.includes(date)?date:''].filter(Boolean).join(' · ');
 }
 function playlist(e,title='오늘의 편성',index=-1){
  const rows=list(e),past=title==='함께 본 영상';
  return `<section class="box lineup"><div class="row"><h2>${title}</h2>${past?'':`<span>${rows.length}편 · ${duration(rows.reduce((s,v)=>s+v.duration,0))} · ${index>=0?endTime(e)+'까지':'끝날 때까지'} 반복해요</span>`}</div><ol>${rows.map((v,i)=>{
+  if(!past)return `<li ${index===i?'aria-current="true"':''}><div><span><strong>${esc(v.title)}</strong></span><time>${core.clock(v.duration)}</time></div></li>`;
   const id=videos.records[v.videoId]?.[0];
-  return `<li ${index===i?'aria-current="true"':''}><${id?'a href="/archive/record/'+encodeURIComponent(id)+'/"':'div'}><b>${String(i+1).padStart(2,'0')}</b><span><strong>${esc(v.title)}</strong><small>${esc(program(v)||v.channel)}</small></span>${index===i?'<span class="tag">재생 중</span>':''}<time>${core.clock(v.duration)}</time>${id?'<span class="record">기록 보기</span>':''}</${id?'a':'div'}></li>`;
+  return `<li><${id?'a href="/archive/record/'+encodeURIComponent(id)+'/"':'div'}><b>${String(i+1).padStart(2,'0')}</b><span><strong>${esc(v.title)}</strong><small>${esc(program(v)||v.channel)}</small></span><time>${core.clock(v.duration)}</time>${id?'<span class="record">기록 보기</span>':''}</${id?'a':'div'}></li>`;
  }).join('')}</ol></section>`;
 }
 const guide=`<details class="box guide"><summary>단관 이용 안내</summary><p>최근 채팅 100개를 보여줘요. 3초마다 한 번, 같은 내용은 30초 뒤에 보낼 수 있어요. 메시지를 누르면 신고할 수 있어요.</p>
- <p>MEGA 영상은 기기에서 직접 준비하므로 시작까지 시간이 걸릴 수 있어요. YouTube 광고와 연결 상태에 따라 재생 위치가 달라질 수 있어요. 재생을 다시 시작하면 현재 방송 위치로 돌아와요. 방송 중에도 편성이 바뀔 수 있어요.</p>
+ <p>개인 영상은 기기에서 직접 준비하므로 시작까지 시간이 걸릴 수 있어요. YouTube 광고와 연결 상태에 따라 재생 위치가 달라질 수 있어요. 재생을 다시 시작하면 현재 방송 위치로 돌아와요. 방송 중에도 편성이 바뀔 수 있어요.</p>
  <p>닉네임, 채팅, 신고 내용과 브라우저 식별값은 방송이 끝나고 최대 7일 동안 보관해요.</p></details>`;
 function renderLobby(){
  const ready=['scheduled','open','live'].includes(state);
@@ -238,7 +240,7 @@ async function startMega(item,p){
  const failed=msg=>{if(!valid())return;ready=false;$('sound').hidden=true;status(msg);$('resume').hidden=false;text('resume','다시 시도');};
  const stub={mega:true,isMuted:()=>video.muted,getVolume:()=>video.volume*100,destroy:()=>video.remove()};
  player=stub;
- status('MEGA 영상을 준비하고 있어요.');
+ status('개인 영상을 준비하고 있어요.');
  try{
   const mod=await import('./mega-player.js');
   if(!valid())return;
@@ -272,7 +274,7 @@ function updateWatch(){
   if(live){
    const v=rows[p.index];
    text('counter',`NOW PLAYING · ${p.index+1} / ${rows.length}`);text('song',v.title);
-   text('program',[program(v),v.channel].filter(Boolean).join(' · '));
+   text('program',[program(v),v.mega?'':v.channel].filter(Boolean).join(' · '));
    $('chant').hidden=!videos.chants.includes(v.title);
    $('youtube').hidden=!!v.mega;
    if(!v.mega)$('youtube').href=$('videoFail').href='https://www.youtube.com/watch?v='+v.videoId;
