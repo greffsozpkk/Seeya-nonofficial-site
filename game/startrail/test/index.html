@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#172942">
+<title>별빛 원정대 · SEEYA PLAY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game" aria-label="씨야 별빛 원정대">
+<canvas width="1280" height="720" id="scene" aria-label="별빛 원정대 게임 화면"></canvas>
+<nav id="hud" aria-label="게임 조작">
+<button id="profile" data-go="hero" title="원정대 교체 (H)">
+<div id="stats"><div><b id="lv"></b><strong id="who"></strong><span id="role"></span></div>
+<div class="bar"><i></i><em>HP</em><span></span></div>
+<div class="bar mp"><i></i><em>MP</em><span></span></div></div>
+<canvas id="portrait" width="164" height="164"></canvas></button>
+<button id="place" data-go="map" title="월드맵 (M)"><svg viewBox="0 0 24 24"><path fill="#ffbe58" d="M12 22S3 14 3 9a9 9 0 1 1 18 0c0 5-9 13-9 13"/><circle cx="12" cy="9" r="3.4" fill="#254461"/></svg><span></span><small>▾</small></button>
+<div id="tools"><div id="money"><i>★</i><b></b></div>
+<button data-go="sound" title="소리 설정" aria-label="소리 설정"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M2 9h4l6-5v16l-6-5H2Z"/><path d="M15 8q4 4 0 8M18 5q7 7 0 14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+<button data-go="full" title="전체 화면 (F)" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></button>
+<button data-go="menu" title="메뉴 (Esc)" aria-label="메뉴"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+<button id="quest" data-go="quest"></button>
+<div id="notice" role="status"></div>
+<button id="use" data-go="use"></button>
+<div id="move"><button data-key="left" aria-label="왼쪽">◀</button><button data-key="down" aria-label="아래">▼</button><button data-key="right" aria-label="오른쪽">▶</button></div>
+<div id="keys"></div><div id="quick"></div>
+<div id="exp"><i></i><b></b></div>
+</nav>
+<div id="overlay" hidden><article role="dialog" aria-modal="true"><header><span id="heading"></span><button data-go="close" aria-label="닫기">×</button></header><section id="content"></section></article></div>
+<input type="file" id="music" accept="audio/*" hidden>
+</main>
+<p id="rotate">가로 화면으로 돌리면 더 넓게 모험할 수 있어요.</p>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body></html>
