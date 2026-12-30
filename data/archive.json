@@ -3031,9 +3031,19 @@
         "label": "보람비타 · 🎶 허각의 미친 가창력! 씨야 인천콘서트 게스트 무대",
         "url": "https://www.youtube.com/watch?v=QV4PWdKSBI4",
         "publishedDate": "2026-11-02"
+      },
+      {
+        "label": "@gyuri_zips · 인천 공연 「I Believe」",
+        "url": "https://www.instagram.com/reel/Dhkn4RSzml1/",
+        "publishedDate": "2026-12-30"
+      },
+      {
+        "label": "@gyuri_zips · 김연지·이보람 앙코르 「예술이야」",
+        "url": "https://www.instagram.com/reel/DhkU2uozgoS/",
+        "publishedDate": "2026-12-30"
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-31",
     "dateStatus": "confirmed",
     "dateBasis": "event",
     "calendar": {
@@ -9242,6 +9252,11 @@
         "label": "SEEYA Official · 10월 전국투어 안내",
         "url": "https://www.youtube.com/watch?v=Xfy-v6uFwqQ",
         "publishedDate": "2026-09-16"
+      },
+      {
+        "label": "SEEYA Official · 씨야의 리즈시절은 지금! 10월 투어 예매 안내",
+        "url": "https://www.youtube.com/watch?v=JvCo9GItLaE",
+        "publishedDate": "2026-09-17"
       }
     ],
     "status": "available",
@@ -9254,7 +9269,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
     "publishedDate": "2026-09-16",
-    "updatedAt": "2026-11-06"
+    "updatedAt": "2026-12-31"
   },
   {
     "id": "20260916-gyuri-ha-jiyoung-interview",
@@ -63042,7 +63057,7 @@
     "id": "20261227-boram-six-1500",
     "date": "2026-12-27",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-30T06:59:14.741141+00:00",
+    "updatedAt": "2026-12-31",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 27일 15:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -63090,10 +63105,15 @@
         "publishedDate": "2026-12-27"
       },
       {
-        "label": "유튜브매니한",
+        "label": "유튜브매니한 · 이보람 시모어 커튼콜 하이라이트",
         "url": "https://www.youtube.com/watch?v=mqp8wdmCxSI",
         "publishedDate": "2026-12-30",
         "autoDiscovery": true
+      },
+      {
+        "label": "@cup_soohans · 12월 27일 이보람 커튼콜 하이라이트",
+        "url": "https://www.instagram.com/reel/DhjZBewRmui/",
+        "publishedDate": "2026-12-30"
       }
     ],
     "status": "available",
@@ -72267,28 +72287,30 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-30T06:59:14.741141+00:00",
+    "updatedAt": "2026-12-31",
     "songs": [],
     "album": "",
     "thumbnail": "",
     "additionalSources": [
       {
-        "label": "BTN라디오",
-        "url": "https://www.youtube.com/watch?v=-fti6VhOclU",
-        "publishedDate": "2026-12-30",
-        "autoDiscovery": true
+        "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
+        "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      },
+      {
+        "label": "@mena299 · 한밤의 꿈 36회 이보람 영상",
+        "url": "https://www.instagram.com/reel/Dhk0oNqTQWL/",
+        "publishedDate": "2026-12-30"
       }
     ],
-    "status": "documented",
+    "status": "available",
     "dateStatus": "confirmed",
     "tags": [
-      "2026",
-      "예정"
+      "2026"
     ],
-    "eventState": "scheduled",
+    "eventState": "completed",
     "id": "20261230-boram-btn-dream-schedule",
     "date": "2026-12-30",
-    "title": "이보람 · 한밤의 꿈 이보람입니다 · 12월 30일 방송 예정",
+    "title": "이보람 · 한밤의 꿈 이보람입니다 36회",
     "program": "BTN라디오 · 한밤의 꿈 이보람입니다",
     "type": "radio",
     "members": [
@@ -72296,16 +72318,20 @@
     ],
     "dateBasis": "broadcast",
     "source": {
-      "label": "BTN라디오 공식 · 한밤의 꿈 방송 채널",
-      "url": "https://www.youtube.com/channel/UCbhhnQpC9yUl06hu-FJdTVg"
+      "label": "BTN라디오 · 한밤의 꿈 36회 전체 다시보기",
+      "url": "https://www.youtube.com/watch?v=-fti6VhOclU",
+      "publishedDate": "2026-12-30"
     },
-    "note": "매주 수요일 밤 9시 BTN라디오 정규 편성에 따른 예정 일정입니다. 1부 오후 9시·2부 오후 10시로 안내된 편성을 기준으로 등록했습니다.\n개별 회차의 게스트, 생방송·녹화 여부, 휴방·편성 변경은 추후 공식 공지로 확인합니다.",
+    "note": "2026년 마지막 수요일인 12월 30일 밤 9시 BTN라디오에서 방송한 「한밤의 꿈 이보람입니다」 36회입니다. 보이는 라디오 전체 방송을 다시 볼 수 있습니다.",
     "calendar": {
       "enabled": true,
       "type": "broadcast",
       "time": "21:00",
       "endTime": "23:00",
-      "timeLabel": "BTN라디오 정규 편성"
+      "timeLabel": "보이는 라디오"
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=-fti6VhOclU"
     }
   },
   {
@@ -74784,7 +74810,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-31",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -75021,6 +75047,21 @@
         "label": "seeyaho_gyul · 남규리 흑백 사진",
         "url": "https://www.instagram.com/p/DhiEgDpmHQn/",
         "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "귤이 사랑 · 선등거리 점등식 씨야 축하공연 (24분 57초)",
+        "url": "https://www.youtube.com/watch?v=-JhlqvoZB_c",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "K-SINGER TV · 씨야 선등거리 무대 인사",
+        "url": "https://www.youtube.com/watch?v=dxm2kDV2SoQ",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "금퇴자 · 화천 선등거리 점등식 현장 (4분 42초부터 씨야)",
+        "url": "https://www.youtube.com/watch?v=c_IsEwTnMRg",
+        "publishedDate": "2026-12-27"
       }
     ],
     "status": "available",
@@ -80708,7 +80749,7 @@
     "id": "20261218-gyuri-gangnam-square-busking-clips",
     "date": "2026-12-18",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-31",
     "title": "남규리 · 강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "program": "강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "type": "video",
@@ -80913,6 +80954,11 @@
         "label": "감미로운 음악생활 · 강남아트 버스킹 「Last Christmas」",
         "url": "https://www.youtube.com/watch?v=h_q55R7cOrY",
         "publishedDate": "2026-12-29"
+      },
+      {
+        "label": "권꾸 · 강남 버스킹 노래 모음 1편",
+        "url": "https://www.youtube.com/watch?v=sreIbyZHD2c",
+        "publishedDate": "2026-12-18"
       }
     ],
     "status": "available",
@@ -95386,7 +95432,7 @@
     "id": "20261228-boram-sbs-morningwide-six",
     "date": "2026-12-28",
     "addedAt": "2026-12-27",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-31",
     "title": "이보람 · SBS 모닝와이드 3부 「씨야 이보람 보람찬 고공행진」",
     "program": "SBS · 모닝와이드 3부",
     "type": "variety",
@@ -95416,6 +95462,11 @@
         "label": "씨야 갤러리 · 12월 28일 모닝와이드 방송 안내 공유",
         "url": "https://gall.dcinside.com/board/view/?id=seeya&no=262350",
         "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "hyukminute · 모닝와이드 이보람 출연분 (도입부 일부 생략)",
+        "url": "https://www.youtube.com/watch?v=uDwtdJDuP4s",
+        "publishedDate": "2026-12-28"
       }
     ],
     "status": "available",
@@ -96066,5 +96117,130 @@
     "note": "12월 23일 유튜브매니한 채널에서 이보람이 전하는 크리스마스와 새해 인사 영상이 공개됐습니다.",
     "addedAt": "2026-12-28",
     "updatedAt": "2026-12-28"
+  },
+  {
+    "id": "20261230-seeya-the-fan-live-scent-of-a-woman",
+    "date": "2026-12-30",
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "type": "official",
+    "songs": [
+      "여인의 향기"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "SEEYA Official · 여인의 향기 (콘서트 ver.)",
+      "url": "https://www.youtube.com/watch?v=DZrdUPqLTEk",
+      "publishedDate": "2026-12-30"
+    },
+    "publishedDate": "2026-12-30",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=DZrdUPqLTEk"
+    },
+    "title": "씨야 · 2026 콘서트 라이브 클립 「여인의 향기」",
+    "program": "2026 씨야 콘서트 라이브 클립",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "tags": [
+      "2026",
+      "THE FAN",
+      "20주년",
+      "라이브 클립"
+    ],
+    "note": "씨야가 20주년 전국 투어 「THE FAN」에서 부른 「여인의 향기」 라이브 클립을 공개했습니다. 멤버들이 객석에서 깜짝 등장해 탱고 리듬을 더한 편곡으로 선보인 무대입니다."
+  },
+  {
+    "id": "20230127-yeonji-chest-live-short",
+    "date": "2023-01-27",
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "type": "official",
+    "songs": [
+      "가슴으로 운다"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "김연지 Official · 가슴으로 운다 연습 영상",
+      "url": "https://www.youtube.com/watch?v=0UOyAoaehBI",
+      "publishedDate": "2023-01-27"
+    },
+    "publishedDate": "2023-01-27",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=0UOyAoaehBI"
+    },
+    "title": "김연지 · 차 안에서 부른 「가슴으로 운다」",
+    "program": "김연지 Official",
+    "members": [
+      "김연지"
+    ],
+    "tags": [
+      "2020~2025",
+      "김연지",
+      "라이브",
+      "쇼츠"
+    ],
+    "note": "김연지가 차 안에서 목을 풀며 리메이크곡 「가슴으로 운다」를 부르는 모습을 공식 유튜브 쇼츠로 공개했습니다."
+  },
+  {
+    "id": "20231224-yeonji-jingle-bell-rock",
+    "date": "2023-12-24",
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "type": "official",
+    "songs": [
+      "Jingle Bell Rock"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "김연지 Official · 징글벨락",
+      "url": "https://www.youtube.com/watch?v=dPUQRulJx-0",
+      "publishedDate": "2023-12-24"
+    },
+    "publishedDate": "2023-12-24",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=dPUQRulJx-0"
+    },
+    "title": "김연지 · 크리스마스 캐럴 「징글벨 록」 라이브",
+    "program": "김연지 Official",
+    "members": [
+      "김연지"
+    ],
+    "tags": [
+      "2020~2025",
+      "김연지",
+      "라이브",
+      "쇼츠"
+    ],
+    "note": "김연지가 크리스마스이브에 캐럴 「Jingle Bell Rock」을 부른 짧은 영상과 함께 크리스마스 인사를 전했습니다."
   }
 ]
