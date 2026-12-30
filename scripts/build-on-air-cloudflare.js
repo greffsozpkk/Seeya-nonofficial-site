@@ -50,7 +50,7 @@ for(const admin of [false,true]){
  }
  if(admin)content=content.replace('30명 기준 예상 전송량','방송당 채팅 한도')
   .replace(/접속 인원은 계정 기준입니다\..*?제외합니다\./,'같은 브라우저의 여러 탭은 한 명으로 집계합니다. 새 방송을 시작하거나 예약하면 이전 채팅을 지웁니다.')
-  .replace('차단된 계정','차단된 브라우저')
+  .replace('차단된 계정','채팅 차단 목록')
   .replace('<div id="omMessages">','<form id="omPin"><label>고정 공지<input id="omNotice" maxlength="200" placeholder="비워서 저장하면 공지가 사라집니다"></label><button class="oa-secondary">공지 저장</button></form><div id="omMessages">');
  const tag=f=>prefix+f+'?v='+version(files[f]);
  files[admin?'manage/index.html':'index.html']=links(render({key:'on-air-test',content}))

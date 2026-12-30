@@ -62,7 +62,7 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  assert.equal((await m.call('edit',{revision:0,command:{type:'start',minutes:120}})).type,'ack');
  const start=(await m.next('welcome')).event.startsAt;
  const client=randomUUID(),a=await socket('/socket',{client}),b=await socket('/socket',{client:randomUUID()});
- const me=await a.next('welcome');assert.equal(me.blocks,undefined);assert.equal(me.ticket,undefined);assert.equal(me.until,undefined);await b.next('welcome');
+ const me=await a.next('welcome');assert.equal(me.bans,undefined);assert.equal(me.people,undefined);assert.equal(me.blocks,undefined);assert.equal(me.ticket,undefined);assert.equal(me.until,undefined);await b.next('welcome');
  a.ws.send('ping');await a.next('pong');
  const say=(text,nickname='봄날')=>a.call('chat',{start,text,nickname});
  assert.equal((await a.call('edit',{command:{type:'stop'}})).type,'error');
@@ -105,6 +105,13 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  assert.equal((await edit(4,{type:'start',minutes:30})).type,'ack');
  const current=(await (await request('/schedule')).json()).event;
  assert.equal((await media(current.startsAt)).status,404);
+ const testClient=randomUUID();
+ const guest=await socket('/socket',{client:testClient}),tab=await socket('/socket',{client:testClient});
+ const person=await guest.next('welcome');await tab.next('welcome');
+ assert.equal((await guest.call('ban',{uid:person.uid,enabled:true,start:current.startsAt})).type,'error');
+ assert.equal((await guest.call('prepare',{id,start:current.startsAt,at:current.startsAt+1000})).type,'error');
+ assert.equal((await m.call('ban',{uid:person.uid,enabled:true,start:current.startsAt})).type,'ack');
+ for(const conn of [guest,tab])assert.equal((await conn.next('ejected')).banned,true);
  assert.equal((await edit(5,{type:'play',id})).type,'ack');
  assert.equal((await media(upcoming)).status,404);
  const res=await media(current.startsAt);
@@ -121,7 +128,23 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  assert.equal((await edit(6,{type:'rename',id,title:'다른 편집'})).type,'error');
  assert.equal((await edit(7,{type:'stop'})).type,'ack');
  assert.equal((await media(current.startsAt)).status,404);
- assert.equal((await edit(8,{type:'remove',id})).type,'ack');
+ const short={id:randomUUID(),duration:19,channel:'YouTube',videoId:'abcdefghijk',title:'short'};
+ assert.equal((await edit(8,{type:'append',item:short})).type,'ack');
+ assert.equal((await edit(9,{type:'reorder',id,to:0})).type,'ack');
+ assert.equal((await edit(10,{type:'reorder',id:short.id,to:0})).type,'ack');
+ assert.equal((await edit(11,{type:'start',minutes:30})).type,'ack');
+ const fresh=(await (await request('/schedule')).json()).event;
+ const blocked=await socket('/socket',{client:testClient});
+ assert.equal((await blocked.next('ejected')).banned,true);
+ assert.equal((await m.call('ban',{uid:person.uid,enabled:false})).type,'ack');
+ const restored=await socket('/socket',{client:testClient});await restored.next('welcome');
+ const prep={id,start:fresh.startsAt,at:fresh.startsAt+19000};
+ assert.equal((await restored.call('prepare',{...prep,at:prep.at+1})).type,'error');
+ assert.equal((await restored.call('prepare',prep)).link,link);
+ assert.equal((await media(fresh.startsAt)).status,404);
+ assert.equal((await edit(12,{type:'remove',id})).type,'ack');
+ assert.equal((await restored.call('prepare',prep)).type,'error');
+ restored.ws.close();
  for(const s of [a,b,again,m,lobby])s.ws.close();
 });
 

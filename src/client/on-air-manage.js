@@ -149,7 +149,7 @@ for(const name of ['pointercancel','lostpointercapture'])queue.addEventListener(
 window.addEventListener('blur',cancelDrag);
 window.addEventListener('keydown',e=>{if(e.key==='Escape')cancelDrag();});
 function render(){
- cancelDrag();
+ cancelDrag();renderViewers();
  syncReservation();
  showUsage();
  const p=phase(),videos=list();text('omCount','('+videos.length+'/100)');text('omPhase',{live:'방송 중',before:'방송 대기',ended:'방송 종료',unscheduled:'예약 없음'}[p.phase]);
@@ -199,10 +199,48 @@ $('omRenameCancel').onclick=()=>renameDialog.close();
 renameDialog.oncancel=e=>{if($('omRenameSave').disabled)e.preventDefault();};
 async function edit(command){if(busy||!manager?.authorized)return false;busy=true;const expected=Number(event?.revision)||0;text('omStatus','저장 중…');try{await manager.edit(command,expected,now());text('omStatus',demo?'로컬 체험 화면에 반영했습니다.':'변경 사항을 저장했습니다. 시청 화면에 실시간으로 반영됩니다.');return true;}catch(e){text('omStatus',errorText(e));return false;}finally{busy=false;}}
 function confirmAction(title,message,action){text('omConfirmTitle',title);text('omConfirmText',message);const dialog=$('omConfirm');dialog.returnValue='cancel';dialog.onclose=()=>{if(dialog.returnValue==='ok')action();};dialog.showModal();}
+let viewers=[],bans={};
+const guestName=id=>'시청자 '+id.slice(0,6).toUpperCase();
+function renderViewers(){
+ if(!$('omViewers'))return;
+ text('omAudienceCount','('+viewers.length+'명)');
+ const roomStart=event?.startsAt;
+ function row(list,name,detail,buttons){
+  const li=document.createElement('li'),body=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('small'),actions=document.createElement('div');
+  title.textContent=name;meta.textContent=detail;body.append(title,meta);
+  actions.className='om-actions';actions.append(...buttons);
+  li.append(body,actions);list.append(li);
+ }
+ function action(label,detail,fn){
+  return button(label,()=>confirmAction(label,detail,async()=>{
+   try{await fn();text('omAudienceStatus',label+' 처리했어요.');}
+   catch(e){text('omAudienceStatus',errorText(e));}
+  }));
+ }
+ const list=$('omViewers'),excluded=$('omBans'),top=list.scrollTop;
+ list.replaceChildren();excluded.replaceChildren();
+ for(const {uid,names,tabs} of viewers){
+  const name=names.join(' · ')||guestName(uid),muted=!!blocks[uid];
+  row(list,name,[names.length?'채팅 참여':'시청 중',tabs+'개 탭',muted?'채팅 차단 중':''].filter(Boolean).join(' · '),[
+   action(muted?'채팅 차단 해제':'채팅 차단',name+(muted?'님의 채팅을 다시 허용할까요?':'님의 이번 방송 채팅만 차단할까요? 영상은 계속 볼 수 있어요.'),()=>manager.block(uid,!muted)),
+   action('강퇴',name+'님의 모든 탭을 내보낼까요? 다시 입장할 수 있어요.',()=>manager.kick(uid,roomStart)),
+   action('입장 차단',name+'님을 내보내고 이 브라우저의 입장을 차단할까요? 해제할 때까지 다음 방송에도 적용돼요.',()=>manager.ban(uid,true,roomStart))
+  ]);
+ }
+ list.scrollTop=top;
+ if(!list.children.length)text('omViewers','현재 접속자가 없어요.');
+ for(const [uid,label] of Object.entries(bans)){
+  const name=label==='시청자'?guestName(uid):label;
+  row(excluded,name,label==='시청자'?'입장 차단 중':guestName(uid),[
+   action('입장 차단 해제',name+'님의 재입장을 허용할까요?',()=>manager.ban(uid,false,roomStart))
+  ]);
+ }
+ if(!excluded.children.length)text('omBans','입장 차단된 브라우저가 없어요.');
+}
 function renderModeration(){
  text('omChatClosed',closed?'채팅 열기':'채팅 잠그기');
  const box=$('omMessages');box.replaceChildren();for(const m of messages){const row=document.createElement('div'),p=document.createElement('p'),a=document.createElement('div');row.className='om-message';p.textContent=m.nickname+': '+m.text;a.className='om-actions';a.append(button('삭제',()=>confirmAction('메시지 삭제','이 메시지를 삭제합니다.',()=>moderate(()=>manager.remove(m.id)))),button(blocks[m.uid]?'차단 해제':'차단',()=>moderate(()=>manager.block(m.uid,!blocks[m.uid]))));row.append(p,a);box.append(row);}
- const blocked=$('omBlocks');blocked.replaceChildren();for(const [uid,enabled] of Object.entries(blocks)){if(!enabled)continue;const row=document.createElement('p');row.textContent=(messages.find(m=>m.uid===uid)?.nickname||uid)+' ';row.append(button('차단 해제',()=>moderate(()=>manager.block(uid,false))));blocked.append(row);}if(!blocked.children.length)blocked.textContent='차단된 계정 없음';
+ const blocked=$('omBlocks');blocked.replaceChildren();for(const [uid,enabled] of Object.entries(blocks)){if(!enabled)continue;const row=document.createElement('p');row.textContent=(messages.find(m=>m.uid===uid)?.nickname||viewers.find(v=>v.uid===uid)?.names[0]||guestName(uid))+' ';row.append(button('차단 해제',()=>moderate(()=>manager.block(uid,false))));blocked.append(row);}if(!blocked.children.length)blocked.textContent='채팅 차단된 브라우저가 없어요.';
  const reportBox=$('omReports');reportBox.replaceChildren();for(const group of Object.values(reports))for(const r of Object.values(group)){const row=document.createElement('p');row.textContent=r.nickname+' · '+({spam:'도배·광고',abuse:'욕설·괴롭힘',privacy:'개인정보 노출',other:'기타'}[r.reason]||r.reason)+' · '+r.text;reportBox.append(row);}if(!reportBox.children.length)reportBox.textContent='신고 없음';
 }
 async function moderate(action){try{await action();text('omStatus','채팅 관리 변경 사항을 저장했습니다.');}catch(e){text('omStatus',errorText(e));}}
@@ -214,6 +252,8 @@ function clearChallenge(){
 }
 function gate(stage,identity=''){
  if(renameDialog.open)renameDialog.close();
+ if($('omConfirm').open)$('omConfirm').close('cancel');
+ viewers=[];bans={};renderViewers();
  cancelDrag();
  clearChallenge();
  $('omGate').hidden=false;$('omWorkspace').hidden=true;
@@ -257,9 +297,10 @@ async function authorize(token){
  const generation=++authGeneration;manager?.close();manager=null;$('omWorkspace').hidden=true;
  const next=await openManager(config,{
   ...usageCallbacks,
+  roster:(rows,excluded)=>{viewers=rows;bans=excluded;renderViewers();},
   online:(people,tabs)=>{online={people,tabs};showUsage();},
   event:receive,offset:v=>offset=v,closed:v=>{closed=v;renderModeration();},
-  blocks:v=>{blocks=v;renderModeration();},messages:v=>{messages=v;renderModeration();},
+  blocks:v=>{blocks=v;renderModeration();renderViewers();},messages:v=>{messages=v;renderModeration();},
   reports:v=>{reports=v;renderModeration();},error:e=>text('omStatus',errorText(e)),
   revoked:()=>{authGeneration++;manager?.close();manager=null;gate('login');if(config.worker)transport.setupGate(config,()=>manager);text('omStatus',config.worker&&transport.savedSession()?'연결이 끊겼습니다. 새로고침하면 다시 연결합니다.':'연결이 종료되었습니다. 다시 로그인하세요.');}
  },token);

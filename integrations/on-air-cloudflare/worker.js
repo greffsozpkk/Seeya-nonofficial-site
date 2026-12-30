@@ -52,6 +52,8 @@ export class ChatRoom extends DurableObject {
   this.messages=history.map(r=>r.data?JSON.parse(r.data):null);
   this.reports=Object.fromEntries(this.rows('SELECT * FROM flags').map(r=>[r.id,JSON.parse(r.data)]));
   this.blocks=new Set(this.state.blocks||[]);
+  // Room bans survive new shows and the normal chat retention cleanup.
+  this.bans=new Map(Object.entries(this.state.bans||{}));
   this.clients=new Map();this.deadlines=new Map();
   for(const ws of ctx.getWebSockets()){
    const c=ws.deserializeAttachment();
@@ -64,6 +66,7 @@ export class ChatRoom extends DurableObject {
  rows(q,...args){return this.sql.exec(q,...args).toArray();}
  save(){
   this.state.blocks=[...this.blocks];
+  this.state.bans=Object.fromEntries(this.bans);
   this.sql.exec('INSERT OR REPLACE INTO room VALUES(1,?)',JSON.stringify(this.state));
  }
  saveAuth(){
@@ -85,11 +88,30 @@ export class ChatRoom extends DurableObject {
   this.prune();
   for(const [ws,c] of this.clients) if(c.ready&&(!admins||c.role==='admin'))send(ws,packet);
  }
+ roster(){
+  const entries=new Map();
+  for(const c of this.viewers){
+   if(!c.ready)continue;
+   const row=entries.get(c.uid)||{uid:c.uid,names:[],tabs:0};
+   if(c.nickname&&!row.names.includes(c.nickname))row.names.push(c.nickname);
+   row.tabs++;entries.set(c.uid,row);
+  }
+  this.broadcast({type:'roster',people:[...entries.values()],bans:Object.fromEntries(this.bans)},true);
+ }
+ eject(uid,banned){
+  for(const [ws,c] of this.clients){
+   if(c.role!=='viewer'||c.uid!==uid)continue;
+   this.clients.delete(ws);
+   send(ws,{type:'ejected',banned});
+   ws.close(banned?4011:4010,banned?'banned':'kicked');
+  }
+  this.presence();
+ }
  presence(){
   const viewers=this.viewers.filter(c=>c.ready);
   const count=new Set(viewers.map(c=>c.uid)).size;
   if(this.live&&count>(this.state.peak||0)){this.state.peak=count;this.save();}
-  this.broadcast({type:'online',count,tabs:viewers.length});
+  this.broadcast({type:'online',count,tabs:viewers.length});this.roster();
  }
  snapshot(ws,c,ticket){
   const admin=c.role==='admin';
@@ -160,6 +182,9 @@ export class ChatRoom extends DurableObject {
    c.uid=Array.from(new Uint8Array(hash).slice(0,16),x=>x.toString(16).padStart(2,'0')).join('');
   }
   clearTimeout(this.deadlines.get(ws));this.deadlines.delete(ws);
+  if(c.role==='viewer'&&this.bans.has(c.uid)){
+   this.clients.delete(ws);send(ws,{type:'ejected',banned:true});ws.close(4011,'banned');return;
+  }
   c.ready=true;ws.serializeAttachment(c);
   this.snapshot(ws,c,ticket);this.presence();
  }
@@ -186,7 +211,7 @@ export class ChatRoom extends DurableObject {
    this.broadcast({type:'report',id,report:r},true);return;
   }
   const nickname=this.name(c,p.nickname);
-  if(p.type==='join'){c.nickname=nickname;ws.serializeAttachment(c);return nickname;}
+  if(p.type==='join'){if(c.nickname!==nickname){c.nickname=nickname;ws.serializeAttachment(c);this.roster();}return nickname;}
   if(p.type!=='chat'||typeof p.text!=='string')reject('invalid','메시지를 확인해 주세요.');
   const text=p.text.replace(/\r\n?/g,'\n').trim(),error=Core.messageError(nickname,text);
   if(error||text.split('\n').length>3)reject('invalid',error||'메시지는 세 줄까지 입력해 주세요.');
@@ -203,7 +228,8 @@ export class ChatRoom extends DurableObject {
   this.sql.exec('INSERT INTO chat VALUES(?,?,?) ON CONFLICT(slot) DO UPDATE SET seq=excluded.seq,data=excluded.data',seq%100,seq,JSON.stringify(m));
   const evicted=this.messages.length===100?this.messages[0]?.id:null;
   this.total=seq;this.messages.push(m);this.messages=this.messages.slice(-100);
-  c.nickname=nickname;c.last=now;ws.serializeAttachment(c);
+  const changed=c.nickname!==nickname;
+  c.nickname=nickname;c.last=now;ws.serializeAttachment(c);if(changed)this.roster();
   this.broadcast({type:'chat',message:m,total:this.total,evicted});return nickname;
  }
  resetChat(resetSettings){
@@ -290,8 +316,20 @@ export class ChatRoom extends DurableObject {
     this.messages[idx]=null;
     this.broadcast({type:'delete',id:p.id});break;
    }
+   case 'kick':case 'ban':{
+    if(p.type==='ban'&&p.enabled===false){
+     if(!this.bans.delete(p.uid))reject('gone','이미 해제된 브라우저예요.');
+     this.save();this.roster();break;
+    }
+    const c=this.viewers.find(v=>v.ready&&v.uid===p.uid);
+    if(!c||this.event?.startsAt!==p.start)reject('gone','접속자 목록을 다시 확인해 주세요.');
+    if(p.type==='ban'){
+     this.bans.set(c.uid,c.nickname||'시청자');this.save();
+    }
+    this.eject(c.uid,p.type==='ban');break;
+   }
    case 'block':
-    if(p.enabled && this.visible.some(m=>m.uid===p.uid))this.blocks.add(p.uid);
+    if(p.enabled && (this.visible.some(m=>m.uid===p.uid)||this.viewers.some(c=>c.ready&&c.uid===p.uid)))this.blocks.add(p.uid);
     else if(!p.enabled)this.blocks.delete(p.uid);
     else reject('gone','참여자를 찾을 수 없습니다.');
     this.save();
@@ -315,6 +353,15 @@ export class ChatRoom extends DurableObject {
    }
    if(!Number.isSafeInteger(p.req))return ws.close(4002,'invalid');
    let nickname;
+   // Only an admitted viewer can prepare the single next slot, in its last 25 seconds.
+   if(c.role==='viewer'&&p.type==='prepare'){
+    const e=this.event,list=e?.playlist,now=Date.now();
+    if(!list?.length||p.start!==e.startsAt)reject('slot','편성이 바뀌었어요.');
+    const pos=Core.position(e,list,now),next=list[pos.next];
+    if(pos.phase!=='live'||pos.next==null||!next?.mega||p.id!==next.id||
+       p.at!==pos.slotEnd||pos.slotEnd-now>25000||!this.state.media?.[next.id])reject('slot','다음 영상 준비 시간이 아니에요.');
+    send(ws,{type:'ack',req:p.req,link:this.state.media[next.id]});return;
+   }
    if(c.role==='admin'&&p.type==='logout'){
     this.auth.sessions=this.auth.sessions.filter(s=>s.hash!==c.hash);
     if(!c.local)this.saveAuth();

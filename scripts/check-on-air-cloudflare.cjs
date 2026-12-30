@@ -16,8 +16,8 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
    window.WebSocket=class extends WS {constructor(...args){super(...args);window.socket=this;}};
    window.YT={Player:class {
     constructor(el,opt){this.opt=opt;setTimeout(()=>{opt.events.onReady({target:this});if(opt.videoId)this.loadVideoById({videoId:opt.videoId,startSeconds:opt.playerVars.start});},10);}
-    loadVideoById(v){window.loads=(window.loads||0)+1;window.playing=v.videoId;this.opt.events.onStateChange({data:1,target:this});}
-    playVideo(){} isMuted(){return false;} getPlayerState(){return 0;}
+    loadVideoById(v){window.level=100;window.muted=false;window.loads=(window.loads||0)+1;window.playing=v.videoId;this.opt.events.onStateChange({data:1,target:this});}
+    playVideo(){} isMuted(){return window.muted;} mute(){window.muted=true;} unMute(){window.muted=false;} setVolume(n){window.level=n;} getVolume(){return window.level;} getPlayerState(){return 0;}
     destroy(){window.playing=null;}
    }};
   });
@@ -120,8 +120,31 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   await wait(a,'#connection','닫혔어요');
   await m.click('#omBlocks button');await a.waitForFunction(()=>!document.querySelector('#connection').textContent);
   await confirm('#omMessages button:text-is("삭제")');await b.waitForSelector('#log .msg',{state:'detached'});
+  const adjust=(p,n)=>p.locator('#volume').evaluate((el,value)=>{el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}));},n);
+  await adjust(a,23);await adjust(b,37);await adjust(b,0);
   await confirm('#omQueue li:nth-child(2) button:text-is("지금 재생")');
   await a.waitForFunction(v=>window.playing&&window.playing!==v,current);
+  await b.waitForFunction(v=>window.playing&&window.playing!==v,current);
+  assert.deepEqual(await a.evaluate(()=>[level,muted]),[23,false]);
+  assert.deepEqual(await b.evaluate(()=>[level,muted]),[37,true]);
+  await b.click('#sound');assert.deepEqual(await b.evaluate(()=>[level,muted]),[37,false]);
+  console.log('PASS independent volume and mute retention');
+  const s=await page(false,390);
+  const enterSilent=async()=>{await s.click('[data-do=enter]');if(await s.isVisible('[data-do=silent]'))await s.click('[data-do=silent]');};
+  await enterSilent();await wait(m,'#omAudienceCount','3명');
+  const guest='#omViewers li:has-text("시청자 ")';
+  await confirm(guest+' button:text-is("채팅 차단")');await wait(s,'#connection','닫혔어요');
+  assert.ok(await s.isVisible('#stage'));
+  await confirm(guest+' button:text-is("채팅 차단 해제")');
+  await confirm(guest+' button:text-is("강퇴")');
+  await wait(s,'#airSheetTitle','퇴장');await wait(m,'#omAudienceCount','2명');
+  await s.click('[data-do=dismiss]');await enterSilent();await wait(m,'#omAudienceCount','3명');
+  await confirm(guest+' button:text-is("입장 차단")');await wait(s,'#airSheetTitle','차단');
+  await s.reload();await enterSilent();await wait(s,'#airSheetTitle','차단');assert.equal(await s.locator('#stage').count(),0);
+  await confirm('#omBans button');await wait(m,'#omBans','없어요');
+  await s.click('[data-do=dismiss]');await enterSilent();await wait(m,'#omAudienceCount','3명');
+  await s.waitForFunction(()=>window.playing);await s.close();
+  console.log('PASS silent guest, mute/unmute, kick, manual re-entry, ban across reload, unban');
   console.log('PASS admin, start, 2 viewers, reserved + duplicate names, literal text, report, notice, lock, block, reconnect, player mock, delete, switch');
   assert.equal(await b.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);
   await confirm('#omStop');await wait(b,'.ended','끝났어요');assert.equal(await b.locator('[data-do=backChat],#send').count(),0);

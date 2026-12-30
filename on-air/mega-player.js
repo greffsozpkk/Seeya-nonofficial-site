@@ -65,7 +65,16 @@ function updated(target,event,signal,action){
   try{action();}catch{fail();}
  });
 }
-export function openMega({video,worker,start,item,clock,status,playing,blocked,failed}){
+// Prepare one segment only. Ownership passes to the live player at the slot boundary.
+export async function prepareMega(link,signal){
+ signal.throwIfAborted();
+ const url=window.SeeyaOnAir.megaFile(link);
+ if(!url)throw Error('slot');
+ const stream=decode(url,signal),info=await stream.info;
+ const first=await stream.part(0,Math.min(interval,info.duration));
+ return {stream,info,first};
+}
+export function openMega({video,worker,start,item,clock,status,playing,blocked,failed,prepared}){
  const ctl=new AbortController(),{signal}=ctl;
  let src,timer,busy=false,manual=false,started=false,duration=0;
  const on=(name,cb)=>video.addEventListener(name,cb,{signal});
@@ -96,7 +105,7 @@ export function openMega({video,worker,start,item,clock,status,playing,blocked,f
   }
  }
  function destroy(){
-  clearInterval(timer);ctl.abort();video.pause();video.removeAttribute('src');video.load();
+  clearInterval(timer);ctl.abort();prepared?.ctl.abort();video.pause();video.removeAttribute('src');video.load();
   if(src)URL.revokeObjectURL(src);
  }
  function fail(e){if(active()){destroy();failed(message(e));}}
@@ -108,8 +117,10 @@ export function openMega({video,worker,start,item,clock,status,playing,blocked,f
   const MS=window.ManagedMediaSource||window.MediaSource;
   if(!MS)throw Error('unsupported');
   status('개인 영상을 준비하고 있어요.');
-  const link=await media(worker,start,item.id,signal);
-  const stream=decode(link,signal),info=await stream.info;
+  const warm=await prepared?.result;
+  if(!active())return;
+  const stream=warm?.stream||decode(await media(worker,start,item.id,signal),signal);
+  const info=warm?.info||await stream.info;
   if(!active())return;
   duration=info.duration;
   const mime='video/mp4; codecs="avc1.42C01F'+(info.audio?',mp4a.40.2':'')+'"';
@@ -120,7 +131,7 @@ export function openMega({video,worker,start,item,clock,status,playing,blocked,f
   ms.duration=duration;
   const sb=ms.addSourceBuffer(mime);
   timer=setInterval(()=>sync(),350);
-  let next=-1;
+  let next=warm&&clock()<interval?0:-1;
   while(active()){
    const t=clock();
    if(t>=duration)break;
@@ -130,7 +141,8 @@ export function openMega({video,worker,start,item,clock,status,playing,blocked,f
    }
    if(next>=duration-.001)break;
    if(next-t>20){await new Promise(resolve=>setTimeout(resolve,500));continue;}
-   const {data}=await stream.part(next,Math.min(interval,duration-next));
+   const {data}=next===0&&warm?warm.first:await stream.part(next,Math.min(interval,duration-next));
+   if(warm)warm.first=null;
    if(!active())return;
    if(next>40&&sb.buffered.length&&sb.buffered.start(0)<t-22){
     await updated(sb,'updateend',signal,()=>sb.remove(0,t-16));

@@ -93,6 +93,7 @@ function changeMessages(state,p){
  return true;
 }
 function receive(p){
+ if(p.type==='ejected'){blocked=true;watch?.ejected?.(p.banned);return;}
  if(p.type==='full'||p.type==='outside'){
   blocked=true;
   if(watch?.unavailable)watch.unavailable(p);
@@ -119,8 +120,9 @@ function ensure(config){
  if(session||retry||blocked||(!watch&&!chat))return;
  const instance=socket(config,false,{client:identity()},p=>{
   if(session===instance)receive(p);
- },()=>{
+ },code=>{
   if(session!==instance)return;
+  if(code===4010||code===4011){blocked=true;watch?.ejected?.(code===4011);return;}
   session=null;room=null;
   chat?.error();
   if(!chat&&watch)watch.offline?.();
@@ -152,6 +154,7 @@ export function connectChat(config,callbacks){
  return {
   get ready(){return !!room&&chat===callbacks;},
   close(){if(chat===callbacks){chat=null;notice('');}release();},
+  prepare:(id,at)=>call('prepare',{id,at}),
   async join(nickname){return (await call('join',{nickname})).nickname;},
   send:(nickname,text)=>call('chat',{nickname,text}),
   report:(id,reason)=>call('report',{id,reason})
@@ -209,12 +212,15 @@ export function openManager(config,cb,code){
      close(){active=false;clearTimeout(expiry);conn.close();},
      async logout(){remember(null);await conn.call('logout').catch(()=>{});},
      edit:(command,revision)=>conn.call('edit',{command,revision}),
+     kick:(uid,start)=>conn.call('kick',{uid,start}),
+     ban:(uid,enabled,start)=>conn.call('ban',{uid,enabled,start}),
      remove:id=>conn.call('delete',{id}),block:(uid,enabled)=>conn.call('block',{uid,enabled}),
      clearChat:end=>conn.call('clear',{end}),setClosed:closed=>conn.call('lock',{closed}),
      notice:text=>conn.call('notice',{text})
     });
    }else if(p.type==='full')reject(Error('관리 연결 한도에 도달했습니다.'));
    else if(p.type==='schedule'){cb.offset(p.now-Date.now());cb.event(p.event);}
+   else if(p.type==='roster')cb.roster(p.people,p.bans);
    else if(p.type==='online')cb.online(p.count,p.tabs);
    else if(p.type==='lock')cb.closed(p.closed);
    else if(p.type==='block'){state.blocks[p.uid]=p.enabled;cb.blocks(state.blocks);}
