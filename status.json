@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T17:52:51+00:00",
+  "asOf": "2026-12-31T23:31:23+00:00",
   "rows": [
     {
       "no": 1,
@@ -71,25 +71,25 @@
       "no": 12,
       "id": "HyeVWXiW36w",
       "title": "자유로운 영혼의 삼색룩",
-      "likes": 236
+      "likes": 237
     },
     {
       "no": 13,
       "id": "q9Op2lZIgfw",
       "title": "옷장 속 사연있는 꼬마룩",
-      "likes": 161
+      "likes": 162
     },
     {
       "no": 14,
       "id": "wBlWqyFnDBY",
       "title": "나홀로 집에 파티룩",
-      "likes": 177
+      "likes": 178
     },
     {
       "no": 15,
       "id": "JV64HIKgylg",
       "title": "사실은 첫눈을 기다리던 데이트룩",
-      "likes": 204
+      "likes": 206
     }
   ]
 }
