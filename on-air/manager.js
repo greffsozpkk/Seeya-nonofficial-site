@@ -26,7 +26,7 @@ function showUsage(){
  const {people,tabs}=online||C.chatUsage(presence,{});
  text('omPeople',people+'명 · '+tabs+'개 연결');
  text('omTotal',total.toLocaleString('ko-KR')+'건');
- text('omTransfer',config?.worker?'20,000건':estimatedKB>=1000?(estimatedKB/1000).toFixed(2)+' MB':estimatedKB+' KB');
+ text('omTransfer',config?.worker?(config.chatLimit?config.chatLimit.toLocaleString('ko-KR')+'건':'—'):estimatedKB>=1000?(estimatedKB/1000).toFixed(2)+' MB':estimatedKB+' KB');
  const ended=phase().phase==='ended';
  if(counts===null){
   text('omTotal','집계 대기');text('omTransfer','—');

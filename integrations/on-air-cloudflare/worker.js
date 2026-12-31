@@ -221,7 +221,7 @@ export class ChatRoom extends DurableObject {
   const wait=Math.max(0,(c.last||0)+3000-now,(recent.at(-1)?.at||0)+3000-now);
   if(wait)reject('rate_limited','3초 후에 다시 보내 주세요.',Math.ceil(wait/1000));
   if(recent.some(m=>m.text===text))reject('duplicate','같은 메시지는 30초 후에 보내 주세요.');
-  if(this.total>=20000)reject('limit','이번 방송의 채팅 한도에 도달했습니다.');
+  if(this.total>=defaults.chatLimit)reject('limit','이번 방송의 채팅 한도에 도달했습니다.');
   const m={id:crypto.randomUUID(),uid:c.uid,nickname,text,at:now};
   // One bounded row per message. Persist before acknowledging, including across hibernation.
   const seq=this.total+1;
