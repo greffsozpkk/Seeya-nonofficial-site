@@ -1,3 +1,4 @@
+import {readUsage,roomUsage} from './usage.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
@@ -64,6 +65,8 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  const client=randomUUID(),a=await socket('/socket',{client}),b=await socket('/socket',{client:randomUUID()});
  const me=await a.next('welcome');assert.equal(me.bans,undefined);assert.equal(me.people,undefined);assert.equal(me.blocks,undefined);assert.equal(me.ticket,undefined);assert.equal(me.until,undefined);await b.next('welcome');
  a.ws.send('ping');await a.next('pong');
+ assert.equal((await a.call('usage')).code,'forbidden');
+ assert.deepEqual((await m.call('usage')).usage,{error:'setup'});
  const say=(text,nickname='봄날')=>a.call('chat',{start,text,nickname});
  assert.equal((await a.call('edit',{command:{type:'stop'}})).type,'error');
  assert.equal((await say('a','s.e.E yA')).code,'nickname');
@@ -177,4 +180,38 @@ test('independent recovery rotation keeps OTP and replay state, never falls back
  assert.ok(verify(state,proof,0).until);
  assert.equal(verify(state,proof,0).error,4006);
  assert.equal(verify(state,{step:100,hash:'x'},0).error,4006);
+});
+
+test('analytics separates account day and programme, redacts failures and shares lookups',async()=>{
+ const env={CF_ACCOUNT_ID:'1'.repeat(32),CF_CHAT_NAMESPACE:'2'.repeat(32),CF_ANALYTICS_TOKEN:'test-only'};
+ const at=Date.parse('2026-12-31T12:30:00Z'),event={startsAt:at-3600000,endsAt:at-60000};
+ let query;
+ const sample={todayWorkers:[{sum:{requests:1000}}],todayRequests:[{sum:{requests:77}}],
+  todayMetrics:[{sum:{duration:0.125,rowsRead:80,rowsWritten:22}}],
+  showWorkers:[{sum:{requests:5}}],showRequests:[],showMetrics:[]};
+ const request=async(url,init)=>{
+  assert.equal(url,'https://api.cloudflare.com/client/v4/graphql');
+  query=JSON.parse(init.body).query;
+  assert(!query.includes(env.CF_ANALYTICS_TOKEN));
+  return Response.json({data:{viewer:{accounts:[sample]}}});
+ };
+ const data=await readUsage(env,event,at,request);
+ assert(query.includes('2026-12-31T00:00:00Z'));
+ assert(query.includes('2026-12-31T11:30:00Z'));
+ assert(query.includes('2026-12-31T12:29:00Z'));
+ assert.equal(query.split('namespaceId:').length-1,2);
+ assert.equal(query.split('scriptName:').length-1,1);
+ assert.equal(data.show.workers,5);assert.equal(data.today.writes,22);
+ assert.equal(data.show.duration,0);assert.equal(data.end,event.endsAt);
+ assert.equal((await readUsage(env,null,at,request)).show,null);
+ assert(!query.includes('namespaceId:'));
+ assert.deepEqual(await readUsage(env,null,at,async()=>new Response(null,{status:403})),{error:'access'});
+ await assert.rejects(readUsage(env,event,at,async()=>Response.json({errors:[{message:'private'}]})),/Analytics unavailable/);
+ delete sample.todayMetrics;
+ await assert.rejects(readUsage(env,null,at,request),/Missing metrics/);
+ const room={env:{},event};
+ const first=roomUsage(room,at);
+ assert.equal(roomUsage(room,at+10000),first);
+ assert.notEqual(roomUsage(room,at+60000),first);
+ room.event=null;assert.notEqual(roomUsage(room,at+61000),first);
 });

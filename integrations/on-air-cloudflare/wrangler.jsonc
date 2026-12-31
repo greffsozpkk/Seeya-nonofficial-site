@@ -4,6 +4,10 @@
   "workers_dev": true,
   "preview_urls": false,
   "compatibility_date": "2026-10-01",
+  "vars": {
+    "CF_ACCOUNT_ID": "0814cff0725142a14093e3299f4d9055",
+    "CF_CHAT_NAMESPACE": "b104a54fa0fa40c5986216ba0dbef6a4"
+  },
   "durable_objects": {
     "bindings": [
       {

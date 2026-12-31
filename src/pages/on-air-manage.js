@@ -35,6 +35,16 @@ module.exports=(mega=false)=>`<section class="oa oa-manager" id="oaManager">
   <p class="oa-muted">접속 인원은 계정 기준입니다. 채팅 1건을 1KB씩 30명에게 보낸다고 가정한 추정치로, 재접속과 편성·접속 정보 등은 제외합니다.</p>
   <p class="oa-muted" id="omClearInfo">방송 종료 후에만 이 채널의 기록을 삭제할 수 있습니다.</p>
   <p id="omClearResult" role="status"></p>
+  <details id="omCloud" hidden>
+   <summary>Cloudflare 무료 한도 <span id="omPeak"></span></summary>
+   <p id="omCloudStatus" class="oa-muted" role="status"></p>
+   <table hidden id="omCloudTable">
+    <thead><tr><th scope="col">항목<small>하루 무료 한도</small></th><th scope="col">이번 방송<small id="omWindow"></small></th><th scope="col">오늘 계정 전체<small>오전 9시 초기화</small></th></tr></thead>
+    <tbody id="omMetrics"></tbody>
+   </table>
+   <p class="oa-muted">한국 시간 기준 · 화면을 보고 있을 때 1분마다 조회해요. 실제 사용량 반영은 늦어질 수 있어요.</p>
+   <p class="oa-muted">오늘 계정 전체에는 다른 서비스도 포함돼요. 채팅 서버 요청은 수신 메시지 20건을 1건으로 환산하기 전의 통계라 실제 차감량과 다를 수 있어요.</p>
+  </details>
  </section>
  <div class="om-grid">
  <section class="om-card"><h2>방송 설정</h2><form id="omDetails"><label>방송 제목<input id="omTitle" maxlength="100" required></label><label>설명<textarea id="omDescription" rows="2" maxlength="400"></textarea></label><button class="oa-secondary">제목·설명 저장</button></form><hr><form id="omReservation"><label>시작 시간 (한국 시간)<input id="omStarts" type="datetime-local" required></label><label>총 진행 시간 (분) · 최대 24시간<input id="omMinutes" type="number" required min="1" max="1440" step="1" value="180" aria-describedby="omDurationHint"></label><p class="oa-muted" id="omDurationHint" role="status"></p><div class="om-actions"><button type="submit" id="omSaveSchedule" class="oa-secondary">예약 저장</button><button id="omStart" type="button" class="oa-primary">지금 방송 시작</button><button id="omStop" type="button" class="oa-secondary">방송 종료</button></div></form><p id="omScheduleInfo" class="oa-muted"></p></section>

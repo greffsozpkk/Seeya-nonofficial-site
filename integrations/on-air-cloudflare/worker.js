@@ -1,5 +1,6 @@
 import { DurableObject } from 'cloudflare:workers';
 import {settings,initialAuth,proofFor,verify} from './auth.js';
+import {roomUsage} from './usage.js';
 import Core from '../../src/shared/on-air.js';
 import defaults from '../../src/data/on-air-test.json';
 
@@ -361,6 +362,13 @@ export class ChatRoom extends DurableObject {
     if(pos.phase!=='live'||pos.next==null||!next?.mega||p.id!==next.id||
        p.at!==pos.slotEnd||pos.slotEnd-now>25000||!this.state.media?.[next.id])reject('slot','다음 영상 준비 시간이 아니에요.');
     send(ws,{type:'ack',req:p.req,link:this.state.media[next.id]});return;
+   }
+   if(p.type==='usage'){
+    if(c.role!=='admin')reject('forbidden','관리자만 확인할 수 있습니다.');
+    const usage=await roomUsage(this);
+    this.prune();
+    if(this.clients.get(ws)===c)send(ws,{type:'ack',req:p.req,usage});
+    return;
    }
    if(c.role==='admin'&&p.type==='logout'){
     this.auth.sessions=this.auth.sessions.filter(s=>s.hash!==c.hash);

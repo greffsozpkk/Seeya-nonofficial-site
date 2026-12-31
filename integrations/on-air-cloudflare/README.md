@@ -61,3 +61,10 @@ Windows PC에서 Wrangler 로그인, Node.js 및 tkinter를 포함한 Python이 
 
 - 이 폴더에서 `npm test`로 임시 Worker의 인증·예약·채팅·신고·차단을 확인한다. `npm run check`는 배포 없이 번들을 검사한다.
 - 루트에서 `node scripts/check-on-air-cloudflare.cjs`를 실행하면 Playwright와 Chrome으로 위 두 로컬 서버를 확인한다. 로컬 테스트 방송을 시작하고 종료한 뒤 채팅을 지우므로 실제 운영 서버에는 사용하지 않는다. 외부 접속을 차단하고 재생 제어는 모의 플레이어로 확인한다.
+
+## 관리자 무료 한도 확인
+
+- Cloudflare의 [계정 분석 읽기 권한](https://developers.cloudflare.com/analytics/graphql-api/getting-started/authentication/api-token-auth/)만 부여한 전용 토큰을 Worker의 `CF_ANALYTICS_TOKEN` Secret에 등록한다. 계정과 ChatRoom 네임스페이스의 식별자는 wrangler.jsonc에서 설정한다.
+- 로그인한 관리자가 관리 탭을 보고 있을 때 1분마다 조회한다. 여러 탭의 동시 조회를 합치고 조회 실패 시 직전 값과 시각을 구분해 표시한다. 시청자에게는 통계를 전송하지 않는다.
+- 이번 방송은 시작부터 현재 또는 종료까지, 계정 전체는 한국 시간 오전 9시부터 집계한다. 각 비율은 하루 한도와 비교하며 방송이 초기화 시각을 지나면 두 기간이 일치하지 않을 수 있다.
+- [Workers](https://developers.cloudflare.com/workers/platform/pricing/)와 [Durable Objects](https://developers.cloudflare.com/durable-objects/platform/pricing/)의 무료 한도 기준이다. 통계 반영에는 지연이 있고, 채팅 서버 요청은 WebSocket 수신량 환산 전 수치이므로 청구 내역과 다를 수 있다.

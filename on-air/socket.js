@@ -211,6 +211,7 @@ export function openManager(config,cb,code){
      authorized:true,email:'Cloudflare · 방송 관리자',
      close(){active=false;clearTimeout(expiry);conn.close();},
      async logout(){remember(null);await conn.call('logout').catch(()=>{});},
+     usage:async()=>(await conn.call('usage')).usage,
      edit:(command,revision)=>conn.call('edit',{command,revision}),
      kick:(uid,start)=>conn.call('kick',{uid,start}),
      ban:(uid,enabled,start)=>conn.call('ban',{uid,enabled,start}),

@@ -36,6 +36,72 @@ function showUsage(){
  $('omClear').disabled=clearing||!ended;
  text('omClearInfo',ended?'다음 예약 전에 채팅과 신고 기록을 정리할 수 있습니다.':'방송 종료 후에만 이 채널의 기록을 삭제할 수 있습니다.');
 }
+// The room owns the query window. Only a visible, authenticated manager polls it.
+const cloudMetrics=[
+ ['workers','서버 요청',100000,'건'],['requests','채팅 서버 요청',100000,'건'],
+ ['duration','서버 실행 시간',13000,'GB-s'],['reads','DB 읽기',5000000,'행'],['writes','DB 쓰기',100000,'행']
+];
+const cloudTime=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hourCycle:'h23',hour:'2-digit',minute:'2-digit'});
+const cloudPercent=n=>n>0&&n<0.001?'<0.001%':n.toLocaleString('ko-KR',{maximumFractionDigits:3})+'%';
+let cloudSession,cloudWindow,cloudDue=0,cloudLast='';
+function renderCloud(data){
+ const rows=document.createDocumentFragment();
+ let peak=-1,label='';
+ for(const [key,title,limit,unit] of cloudMetrics){
+  const row=document.createElement('tr');
+  function cell(tag,main,sub){
+   const el=document.createElement(tag);
+   if(tag==='th')el.scope='row';
+   el.textContent=main;
+   if(sub){const note=document.createElement('small');note.textContent=sub;el.append(note);}
+   row.append(el);
+  }
+  cell('th',title,limit.toLocaleString('ko-KR')+' '+unit);
+  for(const stats of [data.show,data.today]){
+   if(!stats){cell('td','—');continue;}
+   const value=stats[key],pct=value*100/limit;
+   if(stats===data.today&&pct>peak){peak=pct;label=title;}
+   cell('td',value>0&&value<0.001?'<0.001':value.toLocaleString('ko-KR',{maximumFractionDigits:3}),cloudPercent(pct));
+  }
+  rows.append(row);
+ }
+ text('omWindow',data.show?cloudTime.format(data.start)+' – '+cloudTime.format(data.end):'방송 시작 전');
+ $('omMetrics').replaceChildren(rows);
+ $('omCloudTable').hidden=false;
+ text('omPeak','오늘 최고 사용률 · '+label+' '+cloudPercent(peak));
+ cloudLast=cloudTime.format(data.at);
+ text('omCloudStatus','마지막 조회 '+cloudLast+' · 비율은 항목별 하루 한도 기준이에요.');
+}
+async function refreshCloud(){
+ const session=manager;
+ if(!session?.authorized||!session.usage||!$('omCloud')||document.hidden)return;
+ const t=now(),start=event?.startsAt,end=event?.endsAt;
+ const windowKey=[Math.floor(t/86400000),start,end,t>=start,t>=end].join('/');
+ if(session!==cloudSession||windowKey!==cloudWindow){
+  cloudSession=session;cloudWindow=windowKey;cloudDue=0;cloudLast='';
+  $('omCloud').hidden=false;$('omCloudTable').hidden=true;
+  $('omMetrics').replaceChildren();text('omPeak','조회 중');text('omCloudStatus','사용량을 불러오고 있어요.');
+ }
+ if(t<cloudDue)return;
+ cloudDue=t+60000;
+ const current=()=>session===manager&&cloudWindow===windowKey;
+ try{
+  const data=await session.usage();
+  if(!current())return;
+  if(data.error){
+   if(data.error==='setup'||data.error==='access'){
+    text('omPeak','설정 확인');text('omCloudStatus','서버의 통계 조회 키와 계정 분석 읽기 권한을 확인해 주세요.');
+    $('omCloudTable').hidden=true;cloudLast='';return;
+   }
+   throw Error();
+  }
+  renderCloud(data);
+ }catch{
+  if(!current())return;
+  text('omPeak',cloudLast?'이전 값 · '+cloudLast:'조회 대기');
+  text('omCloudStatus','사용량을 갱신하지 못했어요. 1분 뒤 다시 확인할게요.');
+ }
+}
 const usageCallbacks={
  presence:v=>{presence=v;showUsage();},
  counts:v=>{counts=v;showUsage();}
@@ -327,7 +393,7 @@ async function authorize(token){
   return;
  }
  clearChallenge();manager=next;$('omGate').hidden=true;$('omWorkspace').hidden=false;
- text('omAccount',next.email);text('omStatus','관리자 권한을 확인했습니다.');render();
+ refreshCloud();text('omAccount',next.email);text('omStatus','관리자 권한을 확인했습니다.');render();
 }
 let ytPromise;
 function youtubeApi(){if(window.YT?.Player)return Promise.resolve(window.YT);if(ytPromise)return ytPromise;ytPromise=new Promise((resolve,reject)=>{const script=document.createElement('script'),old=window.onYouTubeIframeAPIReady;const end=ok=>{clearTimeout(timeout);window.onYouTubeIframeAPIReady=old;if(ok)resolve(window.YT);else{ytPromise=null;reject(Error('YouTube 플레이어를 불러오지 못했습니다.'));}};window.onYouTubeIframeAPIReady=()=>{old?.();end(true);};script.src='https://www.youtube.com/iframe_api';script.onerror=()=>end(false);const timeout=setTimeout(()=>end(false),20000);document.head.append(script);});return ytPromise;}
@@ -440,7 +506,7 @@ async function init(){try{config=await (await fetch('../config.json',{cache:'no-
    transport.setupGate(config,()=>manager);
    if(!config.preview&&transport.savedSession())await authenticate(authorize);
   }}
- timer=setInterval(()=>{if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
+ timer=setInterval(()=>{refreshCloud();if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
  }catch(e){text('omStatus',errorText(e));}}
 window.addEventListener('pagehide',()=>{authGeneration++;clearPreview();clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
