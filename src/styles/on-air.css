@@ -204,3 +204,31 @@ html.oa-theater,html.oa-theater body{overflow:hidden;overscroll-behavior:none}
  #omCloud th:first-child{width:29%}
  #omPeak{font-size:12px}
 }
+
+/* Broadcast chat and moderator composer */
+#omModeration #omMessages{min-height:96px;border:1px solid var(--line);border-radius:12px;padding:8px;overscroll-behavior:contain}
+#omMessages:empty:before{content:'아직 채팅이 없어요.';display:block;padding:28px 0;text-align:center;font-size:14px;color:var(--muted)}
+#omMessages .om-message{display:flex;align-items:center;gap:10px;padding:6px 10px;border:0;border-radius:8px}
+#omMessages .om-message p{margin:0;min-width:0;flex:1;line-height:1.6}
+#omMessages bdi{color:var(--plum);font-weight:700}
+#omMessages .om-actions{flex:none;gap:4px}
+#omMessages button{padding:6px 9px;font-size:12px;min-height:34px}
+#omMessages .om-admin-message{background:#f9eff4;color:#31202a}
+#omMessages .om-admin-message bdi{color:#53203b;font-weight:800}
+.om-admin-badge{display:inline-block;background:#763452;color:white;font-weight:700;font-size:12px;line-height:1.5;border-radius:5px;padding:2px 7px;white-space:nowrap}
+#omChatForm{margin-top:12px;padding:12px;background:var(--surface-soft);border:1px solid var(--line);border-radius:12px}
+#omChatForm .om-chat-head,#omChatForm .om-chat-entry{display:flex;align-items:center;gap:8px}
+#omChatForm .om-chat-head{margin-bottom:8px}
+#omChatName{min-width:0;max-width:12rem;padding:6px 9px;font-weight:700}
+#omChatCount{font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap;margin-left:auto}
+#omChatInput{min-width:0;flex:1}
+#omChatSend{min-width:76px;min-height:44px}
+#omChatError,#omChatHint{margin:8px 0 0;font-size:13px}
+#omChatError,#omChatCount.over{color:#a22542}
+#omChatError:empty,#omChatHint:empty{display:none}
+@media(max-width:540px){
+ #omMessages .om-message{padding:6px 2px;gap:5px}
+ #omMessages button{padding:5px}
+ #omChatForm{padding:8px}
+ #omChatSend{min-width:60px;padding:9px}
+}

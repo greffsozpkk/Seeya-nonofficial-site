@@ -478,7 +478,9 @@ function showMessages(rows){
   const mine=m.uid===uid,node=document.createElement(mine?'div':'button');
   node.dataset.id=m.id;node.className='msg'+(mine?' mine':'');
   if(!mine){node.dataset.do='report';node.title='메시지 신고';}
-  node.innerHTML=`<b dir="auto">${esc(m.nickname)}${mine?' · 나':''}</b> <span dir="auto">${esc(m.text)}</span>`;l.append(node);
+  const admin=m.admin===true&&m.uid==='admin';
+  if(admin)node.classList.add('admin');
+  node.innerHTML=`${admin?'<span class="admin-badge">관리자</span> ':''}<b dir="auto">${esc(m.nickname)}${mine?' · 나':''}</b> <span dir="auto">${esc(m.text)}</span>`;l.append(node);
  }
  if(follow)latest();
  else if(added.length){unread+=added.length;text('unread','새 메시지 '+unread+'개');$('unread').hidden=false;}

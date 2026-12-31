@@ -1,4 +1,4 @@
-import * as transport from './socket.js?v=62e978157d1a';
+import * as transport from './socket.js?v=6600f0c06893';
 const {loginAdmin,logoutAdmin,openManager,verifyAdminEmail,enrollAdmin}=transport;
 const C=window.SeeyaOnAir,$=id=>document.getElementById(id),demo=document.body.dataset.screen==='on-air-test'&&new URLSearchParams(location.search).get('demo')==='1';
 let config,event=null,manager=null,offset=0,busy=false,closed=false,blocks={},messages=[],reports={},candidate=null,player=null,inspectGeneration=0,authGeneration=0,lastSlot='',timer;
@@ -225,7 +225,7 @@ for(const name of ['pointercancel','lostpointercapture'])queue.addEventListener(
 window.addEventListener('blur',cancelDrag);
 window.addEventListener('keydown',e=>{if(e.key==='Escape')cancelDrag();});
 function render(){
- cancelDrag();renderViewers();
+ cancelDrag();renderViewers();chatControls();
  syncReservation();
  showUsage();
  const p=phase(),videos=list();text('omCount','('+videos.length+'/100)');text('omPhase',{live:'방송 중',before:'방송 대기',ended:'방송 종료',unscheduled:'예약 없음'}[p.phase]);
@@ -316,9 +316,70 @@ function renderViewers(){
  }
  if(!excluded.children.length)text('omBans','입장 차단된 브라우저가 없어요.');
 }
+let adminPending=false,adminCooldown=0,adminShow;
+function chatControls(){
+ const form=$('omChatForm');
+ if(!manager?.sendChat||!manager.authorized)return;
+ form.hidden=false;
+ const t=now(),active=C.inWindow(event,t),input=$('omChatInput'),send=$('omChatSend');
+ if(adminShow!==event?.startsAt){
+  adminShow=event?.startsAt;input.value='';adminCooldown=0;text('omChatError','');
+ }
+ const count=Array.from(input.value).length,wait=Math.max(0,Math.ceil((adminCooldown-Date.now())/1000));
+ const hint=!active?(event&&t>=event.endsAt?'방송이 끝나 채팅이 종료됐어요.':'방송 시작 10분 전부터 채팅할 수 있어요.'):
+  closed?'채팅 잠금 중에는 관리자만 보낼 수 있어요.':'';
+ input.disabled=!active;
+ send.disabled=!active||adminPending||wait>0||!input.value.trim()||count>200;
+ send.textContent=adminPending?'전송 중':wait?wait+'초':'보내기';
+ text('omChatHint',hint);text('omChatCount',count+' / 200');
+ $('omChatCount').classList.toggle('over',count>200);
+}
+$('omChatForm').oninput=()=>{text('omChatError','');chatControls();};
+$('omChatForm').onsubmit=async e=>{
+ e.preventDefault();
+ const session=manager,start=event?.startsAt,input=$('omChatInput'),value=input.value.trim();
+ if(!session?.authorized||adminPending||!C.inWindow(event,now())||adminCooldown>Date.now())return;
+ const nickname=$('omChatName').value.trim(),error=C.messageError(nickname,value);
+ if(error){text('omChatError',error);return;}
+ adminPending=true;text('omChatError','');chatControls();
+ try{
+  await session.sendChat(start,nickname,value);
+  if(manager!==session||start!==event?.startsAt)return;
+  if(input.value.trim()===value)input.value='';
+  adminCooldown=Date.now()+C.sendInterval;
+ }catch(err){
+  if(manager===session&&start===event?.startsAt){
+   if(err.retryAfter)adminCooldown=Date.now()+err.retryAfter*1000;
+   text('omChatError',errorText(err));
+  }
+ }finally{
+  adminPending=false;chatControls();
+ }
+};
+function renderChatLog(){
+ const box=$('omMessages'),follow=box.scrollHeight-box.scrollTop-box.clientHeight<50;
+ const rows=document.createDocumentFragment();
+ for(const m of messages){
+  const row=document.createElement('div'),p=document.createElement('p'),actions=document.createElement('div');
+  const admin=m.admin===true&&m.uid==='admin';
+  row.className='om-message'+(admin?' om-admin-message':'');
+  if(admin){
+   const badge=document.createElement('span');badge.className='om-admin-badge';
+   badge.textContent='관리자';p.append(badge,' ');
+  }
+  const name=document.createElement('bdi');name.textContent=m.nickname;
+  p.append(name,' : ',m.text);actions.className='om-actions';
+  actions.append(button('삭제',()=>confirmAction('메시지 삭제','이 메시지를 삭제합니다.',()=>moderate(()=>manager.remove(m.id)))));
+  if(!admin)actions.append(button(blocks[m.uid]?'차단 해제':'차단',()=>moderate(()=>manager.block(m.uid,!blocks[m.uid]))));
+  row.append(p,actions);rows.append(row);
+ }
+ box.replaceChildren(rows);
+ if(follow)box.scrollTop=box.scrollHeight;
+ chatControls();
+}
 function renderModeration(){
  text('omChatClosed',closed?'채팅 열기':'채팅 잠그기');
- const box=$('omMessages');box.replaceChildren();for(const m of messages){const row=document.createElement('div'),p=document.createElement('p'),a=document.createElement('div');row.className='om-message';p.textContent=m.nickname+': '+m.text;a.className='om-actions';a.append(button('삭제',()=>confirmAction('메시지 삭제','이 메시지를 삭제합니다.',()=>moderate(()=>manager.remove(m.id)))),button(blocks[m.uid]?'차단 해제':'차단',()=>moderate(()=>manager.block(m.uid,!blocks[m.uid]))));row.append(p,a);box.append(row);}
+ renderChatLog();
  const blocked=$('omBlocks');blocked.replaceChildren();for(const [uid,enabled] of Object.entries(blocks)){if(!enabled)continue;const row=document.createElement('p');row.textContent=(messages.find(m=>m.uid===uid)?.nickname||viewers.find(v=>v.uid===uid)?.names[0]||guestName(uid))+' ';row.append(button('차단 해제',()=>moderate(()=>manager.block(uid,false))));blocked.append(row);}if(!blocked.children.length)blocked.textContent='채팅 차단된 브라우저가 없어요.';
  const reportBox=$('omReports');reportBox.replaceChildren();for(const group of Object.values(reports))for(const r of Object.values(group)){const row=document.createElement('p');row.textContent=r.nickname+' · '+({spam:'도배·광고',abuse:'욕설·괴롭힘',privacy:'개인정보 노출',other:'기타'}[r.reason]||r.reason)+' · '+r.text;reportBox.append(row);}if(!reportBox.children.length)reportBox.textContent='신고 없음';
 }
@@ -506,7 +567,7 @@ async function init(){try{config=await (await fetch('../config.json',{cache:'no-
    transport.setupGate(config,()=>manager);
    if(!config.preview&&transport.savedSession())await authenticate(authorize);
   }}
- timer=setInterval(()=>{refreshCloud();if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
+ timer=setInterval(()=>{chatControls();refreshCloud();if(manager?.authorized&&(phase().slotKey||phase().phase)!==lastSlot)render();},1000);
  }catch(e){text('omStatus',errorText(e));}}
 window.addEventListener('pagehide',()=>{authGeneration++;clearPreview();clearChallenge();clearInterval(timer);manager?.close();player?.destroy();});
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});

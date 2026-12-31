@@ -217,6 +217,7 @@ export function openManager(config,cb,code){
      ban:(uid,enabled,start)=>conn.call('ban',{uid,enabled,start}),
      remove:id=>conn.call('delete',{id}),block:(uid,enabled)=>conn.call('block',{uid,enabled}),
      clearChat:end=>conn.call('clear',{end}),setClosed:closed=>conn.call('lock',{closed}),
+     sendChat:(start,nickname,text)=>conn.call('chat',{start,nickname,text}),
      notice:text=>conn.call('notice',{text})
     });
    }else if(p.type==='full')reject(Error('관리 연결 한도에 도달했습니다.'));

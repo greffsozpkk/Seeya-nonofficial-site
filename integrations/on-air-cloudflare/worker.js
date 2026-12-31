@@ -200,7 +200,8 @@ export class ChatRoom extends DurableObject {
  }
  chat(ws,c,p){
   const now=Date.now();
-  if(!Core.inWindow(this.event,now)||p.start!==this.event.startsAt||this.state.closed||this.blocks.has(c.uid))
+  const admin=c.role==='admin';
+  if(!Core.inWindow(this.event,now)||p.start!==this.event.startsAt||(!admin&&(this.state.closed||this.blocks.has(c.uid))))
    reject('closed','현재 채팅에 참여할 수 없습니다.');
   if(p.type==='report'){
    const m=this.visible.find(v=>v.id===p.id),id=c.uid+'-'+p.id;
@@ -211,7 +212,9 @@ export class ChatRoom extends DurableObject {
    this.reports[id]=r;c.reportAt=now;ws.serializeAttachment(c);
    this.broadcast({type:'report',id,report:r},true);return;
   }
+  if(typeof p.nickname!=='string')reject('nickname','닉네임을 확인해 주세요.');
   const nickname=this.name(c,p.nickname);
+  if(admin&&nickname!==p.nickname.trim().normalize('NFC'))reject('nickname','이미 사용 중인 닉네임이에요. 다른 이름을 입력해 주세요.');
   if(p.type==='join'){if(c.nickname!==nickname){c.nickname=nickname;ws.serializeAttachment(c);this.roster();}return nickname;}
   if(p.type!=='chat'||typeof p.text!=='string')reject('invalid','메시지를 확인해 주세요.');
   const text=p.text.replace(/\r\n?/g,'\n').trim(),error=Core.messageError(nickname,text);
@@ -223,14 +226,15 @@ export class ChatRoom extends DurableObject {
   if(wait)reject('rate_limited','3초 후에 다시 보내 주세요.',Math.ceil(wait/1000));
   if(recent.some(m=>m.text===text))reject('duplicate','같은 메시지는 30초 후에 보내 주세요.');
   if(this.total>=defaults.chatLimit)reject('limit','이번 방송의 채팅 한도에 도달했습니다.');
-  const m={id:crypto.randomUUID(),uid:c.uid,nickname,text,at:now};
+  // Only the authenticated connection can confer the badge, never the message payload.
+  const m={id:crypto.randomUUID(),uid:c.uid,nickname,text,at:now,...(admin?{admin:true}:{})};
   // One bounded row per message. Persist before acknowledging, including across hibernation.
   const seq=this.total+1;
   this.sql.exec('INSERT INTO chat VALUES(?,?,?) ON CONFLICT(slot) DO UPDATE SET seq=excluded.seq,data=excluded.data',seq%100,seq,JSON.stringify(m));
   const evicted=this.messages.length===100?this.messages[0]?.id:null;
   this.total=seq;this.messages.push(m);this.messages=this.messages.slice(-100);
   const changed=c.nickname!==nickname;
-  c.nickname=nickname;c.last=now;ws.serializeAttachment(c);if(changed)this.roster();
+  c.nickname=nickname;c.last=now;ws.serializeAttachment(c);if(changed&&!admin)this.roster();
   this.broadcast({type:'chat',message:m,total:this.total,evicted});return nickname;
  }
  resetChat(resetSettings){
@@ -330,6 +334,7 @@ export class ChatRoom extends DurableObject {
     this.eject(c.uid,p.type==='ban');break;
    }
    case 'block':
+    if(p.uid==='admin')reject('invalid','관리자는 차단할 수 없습니다.');
     if(p.enabled && (this.visible.some(m=>m.uid===p.uid)||this.viewers.some(c=>c.ready&&c.uid===p.uid)))this.blocks.add(p.uid);
     else if(!p.enabled)this.blocks.delete(p.uid);
     else reject('gone','참여자를 찾을 수 없습니다.');
@@ -375,7 +380,7 @@ export class ChatRoom extends DurableObject {
     if(!c.local)this.saveAuth();
     send(ws,{type:'ack',req:p.req});this.prune();return;
    }
-   if(c.role==='admin')await this.manage(p);
+   if(c.role==='admin'&&p.type!=='chat')await this.manage(p);
    else nickname=this.chat(ws,c,p);
    send(ws,{type:'ack',req:p.req,nickname});
   }catch(e){

@@ -213,3 +213,7 @@ html.air-wide,.air-wide body{overflow:hidden;overscroll-behavior:none}
  .air-wide #air .now{padding:3px 8px}
  .air-wide #air .chat>header{padding:6px 10px}
 }
+
+#air .msg.admin{background:#f9eff4;color:#31202a}
+#air .msg.admin b{font-weight:800;color:#53203b}
+#air .msg .admin-badge{display:inline-block;padding:2px 6px;border-radius:5px;background:#763452;color:#fff;font-size:.7rem;font-weight:700;line-height:1.45;vertical-align:1px}

@@ -60,7 +60,12 @@ module.exports=(mega=false)=>`<section class="oa oa-manager" id="oaManager">
   <ul id="omBans" class="om-audience"></ul>
   <p id="omAudienceStatus" role="status"></p>
  </section>
- <section class="om-card" id="omModeration" tabindex="-1"><div class="om-section-heading"><h2>채팅 관리</h2><button id="omChatClosed" class="oa-secondary">채팅 잠그기</button></div><p class="oa-muted">채팅 차단은 이번 방송의 채팅에만 적용돼요. 입장 차단은 현재 접속자 목록에서 설정하세요.</p><div id="omMessages"></div><h3>차단된 계정</h3><div id="omBlocks"></div><h3>신고 접수</h3><div id="omReports"></div></section>
+ <section class="om-card" id="omModeration" tabindex="-1"><div class="om-section-heading"><h2>채팅 관리</h2><button id="omChatClosed" class="oa-secondary">채팅 잠그기</button></div><p class="oa-muted">채팅 차단은 이번 방송의 채팅에만 적용돼요. 입장 차단은 현재 접속자 목록에서 설정하세요.</p><div id="omMessages"></div>
+ <form id="omChatForm" hidden>
+  <div class="om-chat-head"><span class="om-admin-badge">관리자</span><input id="omChatName" aria-label="관리자 닉네임" placeholder="닉네임" autocomplete="off" value="씨야지기" required><span id="omChatCount">0 / 200</span></div>
+  <div class="om-chat-entry"><input id="omChatInput" aria-label="관리자 채팅 메시지" autocomplete="off" placeholder="메시지를 입력해 주세요" aria-describedby="omChatHint omChatError" required disabled><button type="submit" id="omChatSend" class="oa-primary" disabled>보내기</button></div>
+  <p class="oa-muted" id="omChatHint"></p><p id="omChatError" role="alert"></p>
+ </form><h3>차단된 계정</h3><div id="omBlocks"></div><h3>신고 접수</h3><div id="omReports"></div></section>
  </div>
  <dialog id="omRename" class="oa-dialog" aria-labelledby="omRenameHeading"><form id="omRenameForm">
   <h2 id="omRenameHeading">영상 제목 수정</h2>

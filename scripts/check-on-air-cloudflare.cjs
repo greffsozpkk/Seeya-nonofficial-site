@@ -118,6 +118,23 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   await m.fill('#omNotice','공지입니다');await m.click('#omPin button');
   await wait(b,'#oaNotice','공지입니다');
   await m.click('#omChatClosed');await wait(b,'#connection','닫혔어요');
+  await m.fill('#omChatName','진행자');
+  await m.fill('#omChatInput','<b>다음 무대 안내</b>');await m.press('#omChatInput','Enter');
+  for(const p of [a,b]){
+   await wait(p,'#log .msg.admin','다음 무대 안내');
+   assert.equal(await p.innerText('#log .admin-badge'),'관리자');
+   assert.equal(await p.innerText('#log .msg.admin b'),'진행자');
+   assert.equal(await p.locator('#log .msg.admin span b').count(),0);
+   await wait(p,'#oaNotice','공지입니다');
+  }
+  await wait(m,'.om-admin-message','다음 무대 안내');
+  assert.equal(await m.locator('.om-admin-message button').count(),1);
+  assert.equal(await m.inputValue('#omChatInput'),'');
+  await m.setViewportSize({width:390,height:850});
+  assert(await m.locator('#omChatForm').evaluate(el=>el.scrollWidth<=el.clientWidth));
+  await m.setViewportSize({width:1300,height:850});
+  await confirm('.om-admin-message button');await b.waitForSelector('#log .msg.admin',{state:'detached'});
+  console.log('PASS moderator composer, viewer badge, lock override, independent notice, mobile and delete');
   await m.click('#omChatClosed');await wait(m,'#omChatClosed','잠그기');
   await m.click('#omMessages button:text-is("차단")');await wait(a,'#connection','닫혔어요');
   await a.evaluate(()=>window.socket.close());await wait(a,'#connection','다시 연결');
@@ -154,6 +171,7 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   assert.equal(await b.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);
   await confirm('#omStop');await wait(b,'.ended','끝났어요');assert.equal(await b.locator('[data-do=backChat],#send').count(),0);
   await wait(m,'#omPhase','방송 종료');
+  assert(await m.isDisabled('#omChatInput'));
   assert.equal(await m.inputValue('#omMinutes'),'180');
   await m.reload();await m.click('#omLogin');await m.waitForSelector('#omWorkspace');
   assert.equal(await m.inputValue('#omMinutes'),'180');
