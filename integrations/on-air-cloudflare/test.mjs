@@ -18,7 +18,15 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  const mac=createHmac('sha1','12345678901234567890').update(counter).digest();
  const otp=String((mac.readUInt32BE(mac[19]&15)&0x7fffffff)%1000000).padStart(6,'0');
  const mf=new Miniflare(convertV4MiniflareOptions({workers:[{name:"room",modules:true,script,compatibilityDate:'2026-10-01',
-  bindings:{ADMIN_OTP:JSON.stringify({...config,backups:[]}),ADMIN_RECOVERY:JSON.stringify({id:config.id,backups:config.backups})},durableObjects:{CHAT_ROOM:{className:'ChatRoom',useSQLite:true}}}]}));
+  outboundService:async request=>{
+   if(request.url!=='https://api.cloudflare.com/client/v4/graphql'||request.headers.get('Authorization')!=='Bearer test-only')
+    return new Response(null,{status:403});
+   return Response.json({data:{viewer:{accounts:[{
+    todayWorkers:[{sum:{requests:105}}],todayRequests:[],todayMetrics:[],
+    showWorkers:[{sum:{requests:7}}],showRequests:[],showMetrics:[]
+   }]}}});
+  },
+  bindings:{CF_ACCOUNT_ID:'a'.repeat(32),CF_CHAT_NAMESPACE:'b'.repeat(32),CF_ANALYTICS_TOKEN:'test-only',ADMIN_OTP:JSON.stringify({...config,backups:[]}),ADMIN_RECOVERY:JSON.stringify({id:config.id,backups:config.backups})},durableObjects:{CHAT_ROOM:{className:'ChatRoom',useSQLite:true}}}]}));
  t.after(()=>mf.dispose());
  const request=(path,site=origin)=>mf.dispatchFetch(base+path,{headers:{Origin:site,...(path==='/schedule'?{}:{Upgrade:'websocket'})}});
  assert.equal((await request('/schedule','https://other.example')).status,403);
@@ -66,7 +74,9 @@ test('room permissions, schedule, moderation, data retention and reconnect',asyn
  const me=await a.next('welcome');assert.equal(me.bans,undefined);assert.equal(me.people,undefined);assert.equal(me.blocks,undefined);assert.equal(me.ticket,undefined);assert.equal(me.until,undefined);await b.next('welcome');
  a.ws.send('ping');await a.next('pong');
  assert.equal((await a.call('usage')).code,'forbidden');
- assert.deepEqual((await m.call('usage')).usage,{error:'setup'});
+ const usage=(await m.call('usage')).usage;
+ assert.equal(usage.today.workers,105);
+ assert.equal(JSON.stringify(usage).includes('test-only'),false);
  const say=(text,nickname='봄날')=>a.call('chat',{start,text,nickname});
  assert.equal((await a.call('edit',{command:{type:'stop'}})).type,'error');
  assert.equal((await say('a','s.e.E yA')).code,'nickname');
@@ -205,6 +215,11 @@ test('analytics separates account day and programme, redacts failures and shares
  assert.equal(data.show.duration,0);assert.equal(data.end,event.endsAt);
  assert.equal((await readUsage(env,null,at,request)).show,null);
  assert(!query.includes('namespaceId:'));
+ assert.deepEqual(await readUsage({},null,at,request),{error:'setup'});
+ await assert.rejects(readUsage(env,null,at,async(url,init)=>{
+  assert.equal(init.redirect,'manual');
+  return Response.redirect('https://example.org/');
+ }),/Analytics unavailable/);
  assert.deepEqual(await readUsage(env,null,at,async()=>new Response(null,{status:403})),{error:'access'});
  await assert.rejects(readUsage(env,event,at,async()=>Response.json({errors:[{message:'private'}]})),/Analytics unavailable/);
  delete sample.todayMetrics;

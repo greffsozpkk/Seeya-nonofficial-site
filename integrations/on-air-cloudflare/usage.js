@@ -38,7 +38,7 @@ export async function readUsage(env,event,at,request=fetch){
   ${show?fields('show',start,end,namespace):''}
  }}}`;
  const response=await request('https://api.cloudflare.com/client/v4/graphql',{
-  method:'POST',redirect:'error',signal:AbortSignal.timeout(6000),
+  method:'POST',redirect:'manual',signal:AbortSignal.timeout(6000),
   headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},
   body:JSON.stringify({query})
  });
