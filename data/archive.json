@@ -62893,7 +62893,7 @@
     "id": "20261222-boram-six-2000",
     "date": "2026-12-22",
     "addedAt": "2026-10-05",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-31T07:03:03.755654+00:00",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 22일 20:00 출연",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -62921,6 +62921,12 @@
         "label": "유튜브매니한 · 12월 22일 이보람 커튼콜 하이라이트",
         "url": "https://www.youtube.com/watch?v=pP1s6D11ZZw",
         "publishedDate": "2026-12-24"
+      },
+      {
+        "label": "noname",
+        "url": "https://www.youtube.com/watch?v=doVa2u_mTtg",
+        "publishedDate": "2026-12-31",
+        "autoDiscovery": true
       }
     ],
     "status": "available",
