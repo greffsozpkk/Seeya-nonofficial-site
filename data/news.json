@@ -201,7 +201,7 @@
     {
       "title": "남규리, 유튜브 '귤멍'에서 MMA 도전… 링네임은 '남타리나' - PAP Magazine",
       "source": "PAP Magazine",
-      "pubDate": "2026-12-20T00:00:00+00:00",
+      "pubDate": "2026-12-20T08:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjFINk5FVU1uWHJVZm95MGcxUGRuZWFZSUFXOEFfVFkyUW1tUDJ2Zl9vTDlfZUJrZ1RkcGNFd2JJSE8zRHkwTVFIbWZBamdjVDZ1T08ycFhleXpuamY1TFdScmdWQ3hmc0F4M1pMdXJ2aVJnUVRwV3pNRm5acG5JemxWb2x5VU0?oc=5",
       "description": "남규리, 유튜브 '귤멍'에서 MMA 도전… 링네임은 '남타리나' PAP Magazine"
     },
@@ -462,17 +462,17 @@
       "description": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 국제뉴스"
     }
   ],
-  "updatedAt": "2026-12-31T12:22:05.590966+00:00",
-  "lastCheckedAt": "2026-12-31T12:22:05.590966+00:00",
+  "updatedAt": "2026-12-31T12:30:31.662159+00:00",
+  "lastCheckedAt": "2026-12-31T12:30:31.662159+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2026-12-31T12:22:05.590966+00:00",
-    "남규리": "2026-12-31T12:22:05.590966+00:00",
-    "김연지": "2026-12-31T12:22:05.590966+00:00",
-    "이보람": "2026-12-31T12:22:05.590966+00:00"
+    "씨야": "2026-12-31T12:30:31.662159+00:00",
+    "남규리": "2026-12-31T12:30:31.662159+00:00",
+    "김연지": "2026-12-31T12:30:31.662159+00:00",
+    "이보람": "2026-12-31T12:30:31.662159+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2026-12-31T06:34:16.025894+00:00",
-    "남규리": "2026-12-28T06:46:49.301401+00:00",
+    "남규리": "2026-12-31T12:30:31.662159+00:00",
     "이보람": "2026-12-28T07:21:08.893706+00:00",
     "김연지": "2026-12-24T03:16:18.606548+00:00"
   },
@@ -488,8 +488,8 @@
       "queries": 5,
       "succeeded": 5,
       "accepted": 81,
-      "changed": false,
-      "status": "unchanged"
+      "changed": true,
+      "status": "changed"
     },
     "김연지": {
       "queries": 6,
