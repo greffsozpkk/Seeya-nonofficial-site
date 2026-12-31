@@ -1,8 +1,8 @@
 {
   "summary": {
-    "records": 348,
+    "records": 349,
     "venues": 260,
-    "linked": 303,
+    "linked": 304,
     "pending": 45,
     "unreviewed": 0
   },
@@ -3111,6 +3111,15 @@
       "venue": "홍익대 대학로 아트센터 대극장",
       "placeIds": [
         "hongik-daehakro"
+      ],
+      "status": "linked"
+    },
+    {
+      "recordId": "20270111-yeonji-immortal-jung-kim-recording",
+      "title": "김연지 · 불후의 명곡 「아티스트 정수라 & 김범룡」 녹화",
+      "venue": "KBS 신관 공개홀",
+      "placeIds": [
+        "kbs-new-building"
       ],
       "status": "linked"
     }
