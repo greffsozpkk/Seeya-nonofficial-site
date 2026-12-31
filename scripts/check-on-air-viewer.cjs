@@ -104,9 +104,79 @@ for(const path of ['on-air/index.html','on-air/manage/index.html']){
    assert(room.y+room.height<=height+1);
    await shot('theater'+width);await click('#expand');
   }
+  // Exercise production recovery callbacks without contacting YouTube or the live room.
+  const ytError=async code=>page.evaluate(data=>testPlayer.o.events.onError({target:testPlayer,data}),code);
+  const returnToTab=()=>page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+  const loads=()=>page.evaluate(()=>window.loadCount);
+  await page.evaluate(()=>{
+   window.loadCount=0;
+   window.YT.Player=class extends YT.Player{
+    constructor(el,o){super(el,o);window.loadCount++;window.lastStart=o.playerVars.start;}
+    getPlayerState(){return this.status??1;}
+    playVideo(){this.status=1;super.playVideo();}
+    setVolume(n){this.volume=n;}
+   };
+   window.first=testPlayer;
+  });
+  await page.fill('#message','연결 중에도 유지');
+  await page.locator('#volume').fill('32');
+  for(const [i,ms] of [1000,2500,5000].entries()){
+   await ytError(5);await ytError(5);
+   assert.match(await page.innerText('#videoReason'),new RegExp((i+1)+'/3'));
+   assert.ok(!await page.isVisible('#sound'));
+   await advance(ms+150);
+   assert.equal(await loads(),i+1);
+   assert.ok(Math.abs(await page.evaluate(()=>window.lastStart)-await page.evaluate(()=>document.querySelector('#progress').value))<2);
+   assert.equal(await page.evaluate(()=>testPlayer.volume),32);
+   await page.evaluate(()=>first.o.events.onError({target:first,data:100}));
+   assert.ok(!await page.isVisible('#videoFail'));
+  }
+  await ytError(5);await advance(6000);assert.equal(await loads(),3);
+  await check('[data-do=retryVideo]');await check('#videoExternal');
+  assert.match(await page.innerText('#videoReason'),/오류 5\)/);
+  assert.equal(await page.inputValue('#message'),'연결 중에도 유지');
+  await click('[data-do=retryVideo]');await page.waitForFunction(()=>testPlayer.status===1);assert.ok(!await page.isVisible('#videoFail'));
+  assert.equal(await loads(),4);
+  await page.evaluate(()=>{testPlayer.status=2;testPlayer.seekTo(0);});
+  await returnToTab();
+  assert.ok(Math.abs(await page.evaluate(()=>testPlayer.getCurrentTime())-await page.evaluate(()=>document.querySelector('#progress').value))<2);
+  assert.equal(await loads(),4);
+  await page.evaluate(()=>{testPlayer.seekTo(0);testPlayer.getDuration=()=>15;});
+  await returnToTab();assert.ok(await page.evaluate(()=>testPlayer.getCurrentTime())<2);
+  await page.evaluate(()=>{testPlayer.status=3;testPlayer.o.events.onStateChange({data:3,target:testPlayer});});
+  await advance(12500);assert.match(await page.innerText('#videoReason'),/1\/3/);
+  await advance(1200);assert.equal(await loads(),5);
+  await ytError(150);await check('[data-do=retryVideo]');
+  assert.match(await page.innerText('#videoReason'),/YouTube.*150/);
+  await page.setViewportSize({width:320,height:568});
+  await page.evaluate(()=>{const box=document.querySelector('#videoFail');if(box.scrollWidth>box.clientWidth||box.scrollHeight>box.clientHeight)throw Error('Error overlay too large');});
+  await click('[data-do=retryVideo]');await page.waitForFunction(()=>testPlayer.status===1);assert.ok(!await page.isVisible('#videoFail'));
+  await page.evaluate(()=>{testPlayer.status=-1;testPlayer.o.events.onAutoplayBlocked({target:{isMuted:()=>true}});});
+  await check('#resume');await click('#resume');
+  await ytError(5);
+  const nextSlot={...event,revision:2,playlist:event.playlist.slice(1)};
+  await page.evaluate(({event,now})=>recv({type:'schedule',event,now}),{event:nextSlot,now});
+  await advance(1400);assert.equal(await loads(),7);
+  assert.equal(await page.evaluate(()=>testPlayer.o.videoId),nextSlot.playlist[0].videoId);
+  // A hidden tab defers the replacement until it is visible, using the fresh clock.
+  await page.evaluate(()=>Object.defineProperty(document,'hidden',{value:true,configurable:true}));
+  await ytError(5);await advance(2400);assert.equal(await loads(),7);
+  await page.evaluate(()=>{delete document.hidden;});
+  await returnToTab();await page.waitForFunction(()=>testPlayer.status===1);
+  assert.equal(await loads(),8);
+  await page.evaluate(()=>{window.savedYT=window.YT;delete window.YT;});
+  await ytError(5);await advance(2650);
+  await page.waitForFunction(()=>document.querySelector('#videoReason').textContent.includes('3/3'));
+  await advance(5200);await check('#videoActions');
+  assert.match(await page.innerText('#videoReason'),/YouTube 연결/);
+  await page.evaluate(()=>{window.YT=window.savedYT;});
+  await click('[data-do=retryVideo]');await page.waitForFunction(()=>testPlayer.status===1);
+  assert.equal(await loads(),9);
+  await ytError(5);
+  console.log('PASS retry budget, current offset, volume, stale callbacks, manual retry, tab resume, ads, buffering, restricted embed, autoplay and playlist changes.');
   await page.setViewportSize({width:390,height:844});
   // Simulate a personal video without connecting to any file service.
-  const personal={...event,revision:2,playlist:[{id:'personal',title:'개인 소장 무대',mega:true,channel:'MEGA · AVI',duration:480}]};
+  const personal={...event,revision:3,playlist:[{id:'personal',title:'개인 소장 무대',mega:true,channel:'MEGA · AVI',duration:480}]};
   let release;
   const pending=new Promise(resolve=>{release=resolve;});
   await page.route('**/media?*',async r=>{await pending;await r.fulfill({status:403,headers:{'access-control-allow-origin':origin}});});
@@ -116,7 +186,7 @@ for(const path of ['on-air/index.html','on-air/manage/index.html']){
   assert.match(await page.innerText('#megaStatus'),/개인 영상을 준비/);
   assert.doesNotMatch(await page.innerText('#air'),/MEGA/i);
   assert.ok(!await page.isVisible('#youtube'));
-  release();await wait('#resume');
+  release();await wait('#resume');await advance(1400);assert.equal(await loads(),9);
   assert.doesNotMatch(await page.innerText('#air'),/MEGA/i);
   now=event.endsAt+1000;await page.evaluate(({event,now})=>recv({type:'schedule',event,now}),{event,now});await check('#airToast');
   assert.ok(await page.isDisabled('#message'));assert.ok(await page.isDisabled('#sendButton'));

@@ -163,14 +163,15 @@ function watchBar(){
 function playerPanel(){
  return `<div class="stage" id="stage"><div id="player"></div><div id="megaStatus" role="status" hidden></div><div id="waiting"></div>
  ${btn('play','재생하기','','id="resume" hidden')}${btn('sound','소리 켜기','','id="sound" hidden')}
- <a id="videoFail" target="_blank" rel="noopener" hidden>YouTube에서 열기 ${icon('external')}</a></div>
+ <div id="videoFail" hidden><p id="videoReason" role="status"></p><div id="videoActions" hidden>
+ ${btn('retryVideo','다시 재생')}<a id="videoExternal" target="_blank" rel="noopener">YouTube에서 열기 ${icon('external')}</a></div></div></div>
  <section class="now box" id="playing"><div class="row"><div class="track"><p class="kicker" id="counter"></p>
  <h2><span id="song"></span><small id="program"></small></h2></div>${btn('list',icon('list')+'편성표','mobile')}${desktopControls()}</div>
  <div class="progress"><span id="elapsed"></span><progress aria-label="방송 진행" id="progress"></progress><span id="length"></span></div>
  <div class="drift" role="status" id="drift" hidden><span></span>${btn('sync','맞추기','plain')}</div>
  <div class="row following"><span id="upNext"></span><a id="chant" hidden href="/music/fanchant/">이 곡 응원법 보기</a></div></section>`;
 }
-let player,slot,ready=false,apiLoading=false,starting,checks,frame=0;
+let player,slot,ready=false,starting,checks,frame=0;
 let pendingVideo,admitted=false;
 const volumeKey='seeya-air-volume-v1';
 let level=80,muted=true;
@@ -213,55 +214,164 @@ function prepareNext(p,rows){
   .catch(()=>{ctl.abort();return null;});
  pendingVideo={key,ctl,result};
 }
+// Count automatic retries per scheduled slot. Only a new slot or a manual retry resets the budget.
+const retryDelays=[1000,2500,5000];
+const youtubeErrors={
+ 2:'영상 주소나 설정을 확인해 주세요.',
+ 5:'브라우저에서 영상을 재생할 수 없어요.',
+ 100:'삭제되었거나 비공개인 영상이에요.',
+ 101:'이 영상은 YouTube에서만 볼 수 있어요.',
+ 150:'이 영상은 YouTube에서만 볼 수 있어요.',
+ 153:'YouTube에서 재생 요청의 출처를 확인하지 못했어요.',
+ api:'YouTube 연결에 실패했어요.',
+ timeout:'영상이 제때 시작되지 않았어요.',
+ buffer:'영상 불러오기가 지연되고 있어요.'
+};
+let apiScript,session;
 function prepareVideo(){
- if(apiLoading||window.YT?.Player)return;
- apiLoading=true;
- const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
- window.onYouTubeIframeAPIReady=()=>{if(watching&&state==='live')startVideo();};
- s.onerror=()=>{apiLoading=false;if(!player&&$('resume'))$('resume').hidden=false;};
- document.head.append(s);
+ if(apiScript||window.YT?.Player)return;
+ const script=apiScript=document.createElement('script');
+ script.src='https://www.youtube.com/iframe_api';
+ window.onYouTubeIframeAPIReady=()=>{
+  if(window.YT?.Player&&currentSession()&&!player&&!session.failed)mountPlayer();
+ };
+ script.onerror=()=>{
+  if(script!==apiScript)return;
+  script.remove();apiScript=null;
+  if(!player)failVideo('api');
+ };
+ document.head.append(script);
+}
+function currentSession(s=session){
+ return !!s&&session===s&&watching&&admitted&&state==='live'&&s.key===position().slotKey;
 }
 function stopVideo(){
- frame++;clearTimeout(starting);clearInterval(checks);
- player?.destroy?.();player=null;ready=false;slot=null;
+ frame++;clearTimeout(starting);clearInterval(checks);clearTimeout(session?.retry);
+ session=null;slot=null;ready=false;
+ const old=player;player=null;
+ old?.destroy?.();
  if($('stage')&&!$('player')){
   const mount=document.createElement('div');mount.id='player';$('stage').prepend(mount);
  }
  if($('megaStatus'))$('megaStatus').hidden=true;
+ if($('videoFail'))$('videoFail').hidden=$('resume').hidden=$('sound').hidden=true;
 }
-function startVideo(){
- if(!watching||!admitted||state!=='live'||player||list(event)[position().index]?.mega)return;
- if(!window.YT?.Player){
-  prepareVideo();
-  clearTimeout(starting);
-  starting=setTimeout(()=>{if(!player&&$('videoFail'))$('videoFail').hidden=false;},8000);
+function failVideo(code){
+ const s=session;
+ if(!currentSession(s)||s.failed)return;
+ s.failed=true;
+ clearTimeout(starting);
+ if(!window.YT?.Player){apiScript?.remove();apiScript=null;}
+ const reason=(youtubeErrors[code]||'영상을 재생하지 못했어요.')+(Number.isInteger(code)?' (오류 '+code+')':'');
+ const retry=s.attempt<retryDelays.length&&![2,100,101,150,153].includes(code);
+ console.warn('[ON AIR] YouTube',s.id,code,'attempt',s.attempt);
+ $('drift').hidden=$('resume').hidden=$('sound').hidden=true;
+ $('videoFail').hidden=false;
+ $('videoActions').hidden=retry;
+ text('videoReason',retry?'다시 연결하고 있어요. ('+(s.attempt+1)+'/'+retryDelays.length+')':reason);
+ if(retry)s.retry=setTimeout(()=>{
+  if(!currentSession(s)||!s.failed)return;
+  s.retry=null;
+  if(document.hidden)s.pending=true;
+  else startVideo(s.attempt+1);
+ },retryDelays[s.attempt]);
+}
+function watchStart(reason='timeout'){
+ const s=session;
+ clearTimeout(starting);
+ starting=setTimeout(()=>{
+  if(!currentSession(s)||s.failed||document.hidden)return;
+  if(ready&&player.getPlayerState()===1)return;
+  failVideo(!player?'api':reason);
+ },12000);
+}
+function startVideo(attempt=0,reuse=false){
+ const p=position(),v=list(event)[p.index];
+ if(!watching||!admitted||p.phase!=='live'||!v||v.mega)return;
+ if(!reuse)stopVideo();
+ else{clearTimeout(starting);clearTimeout(session?.retry);}
+ slot=p.slotKey;
+ session={key:slot,id:v.videoId,attempt,sync:true};
+ $('drift').hidden=$('resume').hidden=$('sound').hidden=$('videoFail').hidden=true;
+ text('resume','재생하기');
+ watchStart();
+ if(reuse){
+  applyVolume(player);
+  player.loadVideoById({videoId:v.videoId,startSeconds:p.offset});
+ }else if(window.YT?.Player)mountPlayer();
+ else prepareVideo();
+}
+function mountPlayer(){
+ const p=position(),gen=++frame;
+ const valid=()=>gen===frame&&currentSession();
+ try{
+  player=new YT.Player('player',{width:'100%',height:'100%',videoId:session.id,
+   playerVars:{controls:0,playsinline:1,disablekb:1,autoplay:0,rel:0,origin:location.origin,start:Math.floor(p.offset)},
+   events:{
+    onReady:({target})=>{
+     if(!valid()||session.failed)return;
+     ready=true;applyVolume(target);target.playVideo();
+    },
+    onAutoplayBlocked:({target})=>{
+     if(!valid()||session.failed)return;
+     if(!target.isMuted()&&!session.forcedMute){
+      session.forcedMute=true;target.mute();target.playVideo();
+     }else{
+      clearTimeout(starting);session.blocked=true;
+      $('sound').hidden=true;$('resume').hidden=false;
+     }
+    },
+    onStateChange:({data,target})=>{
+     if(!valid())return;
+     if(data===1){
+      clearTimeout(starting);clearTimeout(session.retry);
+      session.failed=session.pending=session.blocked=false;
+      $('resume').hidden=$('videoFail').hidden=true;
+      if(!session.forcedMute)applyVolume(target);
+      session.forcedMute=false;soundState();compare();
+     }else if(!session.failed&&!session.blocked){
+      if(data===2){clearTimeout(starting);$('sound').hidden=true;$('resume').hidden=false;}
+      if(data===3)watchStart('buffer');
+      if(data===-1||data===5)watchStart();
+     }
+    },
+    onError:({data})=>{if(valid())failVideo(data);}
+   }});
+  checks=setInterval(compare,2000);
+ }catch{failVideo('api');}
+}
+function resumeVideo(){
+ if(!currentSession())return;
+ if(session.failed){
+  if(session.pending)startVideo(session.attempt+1);
   return;
  }
- const p=position(),v=list(event)[p.index],gen=++frame;
- slot=p.slotKey;
- const valid=()=>gen===frame;
- let forcedMute=false;
- player=new YT.Player('player',{width:'100%',height:'100%',videoId:v.videoId,
-  playerVars:{controls:0,playsinline:1,disablekb:1,autoplay:0,rel:0,origin:location.origin,start:Math.floor(p.offset)},
-  events:{
-   onReady:({target})=>{if(!valid())return;ready=true;applyVolume(target);target.playVideo();soundState();},
-   onAutoplayBlocked:({target})=>{if(!valid())return;if(!target.isMuted()){forcedMute=true;target.mute();target.playVideo();$('sound').hidden=false;}else $('resume').hidden=false;},
-   onStateChange:({data,target})=>{
-    if(!valid())return;
-    if(data===1){clearTimeout(starting);$('resume').hidden=true;if(!forcedMute)applyVolume(target);forcedMute=false;soundState();$('videoFail').hidden=true;}
-    if(data===2)$('resume').hidden=false;
-   },
-   onError:()=>{if(valid()){clearTimeout(starting);$('videoFail').hidden=false;$('resume').hidden=true;}}
-  }});
- starting=setTimeout(()=>{if(valid()&&player?.getPlayerState?.()!==1)$('resume').hidden=false;},7000);
- checks=setInterval(compare,2000);
+ session.sync=true;
+ if(!ready){
+  watchStart();
+  if(!player&&window.YT?.Player)mountPlayer();
+  return;
+ }
+ const status=player.getPlayerState();
+ if(status===1){compare();return;}
+ if(status===0){
+  if(position().slotEnd-now()>=3000)startVideo(session.attempt);
+  return;}
+ session.blocked=false;
+ $('resume').hidden=true;
+ watchStart();
+ player.playVideo();
 }
 function compare(){
- if(!ready||state!=='live'||player.getPlayerState()!==1)return;
+ if(!ready||!currentSession()||session.failed||player.getPlayerState()!==1)return;
  const p=position(),v=list(event)[p.index];
- // The iframe API has no public ad event. Ignore mismatched IDs, durations and transitions.
- if(!v||slot!==p.slotKey||player.getVideoData?.().video_id!==v.videoId||!player.getDuration()||Math.abs(player.getDuration()-v.duration)>3)return;
+ // Avoid seeking through an ad or a player transition.
+ if(!v||player.getVideoData?.().video_id!==v.videoId||!player.getDuration()||Math.abs(player.getDuration()-v.duration)>3)return;
  const delta=player.getCurrentTime()-p.offset,d=Math.abs(delta);
+ if(session.sync){
+  session.sync=false;
+  if(d>2){player.seekTo(p.offset,true);$('drift').hidden=true;return;}
+ }
  if(d<=2)$('drift').hidden=true;
  if(d>=5||!$('drift').hidden){
   $('drift').hidden=false;
@@ -325,23 +435,18 @@ function updateWatch(){
    text('program',[program(v),v.mega?'':v.channel].filter(Boolean).join(' · '));
    $('chant').hidden=!videos.chants.includes(v.title);
    $('youtube').hidden=!!v.mega;
-   if(!v.mega)$('youtube').href=$('videoFail').href='https://www.youtube.com/watch?v='+v.videoId;
+   if(!v.mega)$('youtube').href=$('videoExternal').href='https://www.youtube.com/watch?v='+v.videoId;
    if(slot!==p.slotKey){
     $('drift').hidden=$('resume').hidden=$('videoFail').hidden=$('sound').hidden=true;
     text('resume','재생하기');
     if(v.mega)startMega(v,p);
-    else{
-     if(player?.mega)stopVideo();
-     if(ready){slot=p.slotKey;applyVolume(player);player.loadVideoById({videoId:v.videoId,startSeconds:p.offset});}
-     else startVideo();
-    }
+    else startVideo(0,ready&&!player?.mega&&!session?.failed);
    }
    $('progress').max=v.duration;text('length',core.clock(v.duration));
   }
  }
  if(!live){discardNext();return;}
  prepareNext(p,rows);
- if(ready&&!player?.mega&&!rows[p.index].mega&&slot!==p.slotKey){slot=p.slotKey;applyVolume(player);player.loadVideoById({videoId:rows[p.index].videoId,startSeconds:p.offset});}
  $('progress').value=p.offset;text('elapsed',core.clock(p.offset));
  text('upNext',p.next===null?'마지막 영상이에요':`다음 「${rows[p.next].title}」 · ${duration(Math.ceil((p.slotEnd-now())/1000))} 뒤`);
 }
@@ -584,12 +689,19 @@ document.addEventListener('click',async e=>{
   }
   case 'reason':sheet.close();try{await chat.report(b.dataset.id,b.dataset.reason);feedback('신고를 접수했어요.');}catch{feedback(errors.report);}break;
   case 'sound':if(ready)chooseVolume(level);break;
-  case 'play':if(ready)player.playVideo();else if(player?.mega){$('resume').hidden=true;text('resume','재생하기');const p=position();if(p.phase==='live'&&list(event)[p.index].mega)startMega(list(event)[p.index],p);}else startVideo();break;
+  case 'retryVideo':if(currentSession()&&session.failed)startVideo();break;
+  case 'play':if(player?.mega){$('resume').hidden=true;text('resume','재생하기');const p=position();if(p.phase==='live'&&list(event)[p.index].mega)startMega(list(event)[p.index],p);}else resumeVideo();break;
   case 'sync':if(ready){player.seekTo(position().offset,true);player.playVideo();track('sync');}break;
   case 'full':setTheater(!wide);break;
  }
 });
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();if(!connected)refresh();}});
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden)return;
+ const previous=session;
+ tick();
+ if(previous&&previous===session)resumeVideo();
+ if(!connected)refresh();
+});
 addEventListener('pagehide',()=>{flushChat();if(watching)leave();});
 addEventListener('pageshow',e=>{if(e.persisted)refresh();});
 json('./videos.json').then(v=>{videos=v;view='';displayKey=undefined;if(config&&state)tick();}).catch(()=>{});

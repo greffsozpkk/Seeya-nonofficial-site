@@ -61,9 +61,11 @@
 #air video#player{object-fit:contain}
 #air video#player,#air iframe,#waiting{position:absolute;inset:0;width:100%;height:100%;border:0}
 #waiting{display:grid;place-items:center;font-weight:700}
-#air #sound,#air #resume,#videoFail{position:absolute;left:50%;transform:translateX(-50%);bottom:12px}
-#air #resume,#videoFail{bottom:50%;transform:translate(-50%,50%)}
-#air #videoFail{color:white}
+#air #sound,#air #resume{position:absolute;left:50%;transform:translateX(-50%);bottom:12px}
+#air #resume{bottom:50%;transform:translate(-50%,50%)}
+#air #videoFail{position:absolute;inset:0;display:grid;align-content:safe center;justify-items:center;gap:10px;padding:10px 12px;overflow:auto;background:#1f171b;color:white;text-align:center;word-break:keep-all}
+#air #videoActions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 14px}
+#air #videoExternal{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:white}
 #air .track{min-width:0;flex:1}
 #air #program{display:block;font-size:.875rem;font-weight:400;color:var(--ink-muted)}
 #air .progress{display:flex;align-items:center;gap:10px;font:500 .8125rem var(--font-latin);color:var(--ink-muted)}
