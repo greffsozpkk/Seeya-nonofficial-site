@@ -1,4 +1,4 @@
-import * as transport from './socket.js?v=6600f0c06893';
+import * as transport from './socket.js?v=a003c6efe525';
 const {loginAdmin,logoutAdmin,openManager,verifyAdminEmail,enrollAdmin}=transport;
 const C=window.SeeyaOnAir,$=id=>document.getElementById(id),demo=document.body.dataset.screen==='on-air-test'&&new URLSearchParams(location.search).get('demo')==='1';
 let config,event=null,manager=null,offset=0,busy=false,closed=false,blocks={},messages=[],reports={},candidate=null,player=null,inspectGeneration=0,authGeneration=0,lastSlot='',timer;

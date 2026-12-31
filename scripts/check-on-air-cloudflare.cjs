@@ -17,6 +17,8 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
    window.YT={Player:class {
     constructor(el,opt){this.opt=opt;setTimeout(()=>{opt.events.onReady({target:this});if(opt.videoId)this.loadVideoById({videoId:opt.videoId,startSeconds:opt.playerVars.start});},10);}
     loadVideoById(v){window.level=100;window.muted=false;window.loads=(window.loads||0)+1;window.playing=v.videoId;this.opt.events.onStateChange({data:1,target:this});}
+    getOption(module,key){if(module==='captions'&&key==='tracklist')return [{languageCode:'en'},{languageCode:'ko'}];}
+    setOption(module,key,value){if(module==='captions'&&key==='track'){window.cc=value.languageCode||'off';window.ccVideo=window.playing;}}
     playVideo(){} isMuted(){return window.muted;} mute(){window.muted=true;} unMute(){window.muted=false;} setVolume(n){window.level=n;} getVolume(){return window.level;} getPlayerState(){return 0;}
     destroy(){window.playing=null;}
    }};
@@ -38,7 +40,16 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   const join=async(p,n)=>{await p.fill('#airName input[name=nickname]',n);await p.click('#airName button.primary');await p.click('[data-do=enter]');};
   await a.fill('#airName input[name=nickname]','씨 야!');await wait(a,'#nickHelp','멤버명');
   await join(a,'단관팬');await wait(a,'#me','단관팬');
-  await join(b,'단관팬');await wait(b,'#me','단관팬2');
+  await join(b,'단관팬');await wait(b,'#sheetHelp','이미 사용 중');
+  assert.equal(await a.innerText('#me'),'단관팬');
+  const rename=async(p,n)=>{await p.fill('#sheetName input[name=nickname]',n);await p.click('#sheetName button.primary');};
+  await rename(b,'새팬');await wait(b,'#me','새팬');
+  await b.click('#chip');await rename(b,'단관팬');await wait(b,'#sheetHelp','이미 사용 중');
+  await b.keyboard.press('Escape');assert.equal(await b.textContent('#me'),'새팬');
+  await a.waitForFunction(()=>window.cc==='off');await b.waitForFunction(()=>window.cc==='off');
+  await a.click('#captions');await a.waitForFunction(()=>window.cc==='ko');
+  assert.equal(await b.evaluate(()=>window.cc),'off');
+  console.log('PASS duplicate prompt, rejected rename preserves name, separate caption preferences');
   await wait(a,'[data-count]','2');await a.waitForFunction(()=>window.playing);
   const current=await a.evaluate(()=>playing);
   await a.fill('#message','<b>첫 무대</b>');await a.click('#sendButton');
@@ -147,6 +158,9 @@ const wait=(p,id,value)=>p.waitForFunction(([id,value])=>document.querySelector(
   await confirm('#omQueue li:nth-child(2) button:text-is("지금 재생")');
   await a.waitForFunction(v=>window.playing&&window.playing!==v,current);
   await b.waitForFunction(v=>window.playing&&window.playing!==v,current);
+  assert(await a.evaluate(()=>window.cc==='ko'&&window.ccVideo===window.playing));
+  assert(await b.evaluate(()=>window.cc==='off'&&window.ccVideo===window.playing));
+  await a.click('#captions');await a.waitForFunction(()=>window.cc==='off');
   assert.deepEqual(await a.evaluate(()=>[level,muted]),[23,false]);
   assert.deepEqual(await b.evaluate(()=>[level,muted]),[37,true]);
   await b.click('#sound');assert.deepEqual(await b.evaluate(()=>[level,muted]),[37,false]);

@@ -109,6 +109,7 @@ function receive(p){
  }
  if(!room)return;
  if(changeMessages(room,p)){if(chat?.active())chat.messages(room.messages);return;}
+ if(p.type==='nickname'){if(chat?.active())chat.renamed?.(p.nickname);return;}
  if(p.type==='online'){room.count=p.count;if(chat?.active())chat.count(p.count);return;}
  if(p.type==='notice'){room.notice=p.text;if(chat?.active())notice(p.text);return;}
  if(p.type==='lock')room.closed=p.closed;
@@ -155,7 +156,7 @@ export function connectChat(config,callbacks){
   get ready(){return !!room&&chat===callbacks;},
   close(){if(chat===callbacks){chat=null;notice('');}release();},
   prepare:(id,at)=>call('prepare',{id,at}),
-  async join(nickname){return (await call('join',{nickname})).nickname;},
+  async join(nickname,rename=false){return (await call('join',{nickname,rename})).nickname;},
   send:(nickname,text)=>call('chat',{nickname,text}),
   report:(id,reason)=>call('report',{id,reason})
  };

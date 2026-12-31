@@ -61,7 +61,12 @@
 #air video#player{object-fit:contain}
 #air video#player,#air iframe,#waiting{position:absolute;inset:0;width:100%;height:100%;border:0}
 #waiting{display:grid;place-items:center;font-weight:700}
-#air #sound,#air #resume{position:absolute;left:50%;transform:translateX(-50%);bottom:12px}
+#air .stage #sound svg,#air .tools #sound span{display:none}
+#air .tools #sound{width:44px;padding:0;flex:none}
+@media(max-width:410px){
+ #air .now:has(.tools #sound:not([hidden])) .mobile{width:44px;padding:0;font-size:0;gap:0}
+}
+#air .stage #sound,#air #resume{position:absolute;left:50%;transform:translateX(-50%);bottom:12px}
 #air #resume{bottom:50%;transform:translate(-50%,50%)}
 #air #videoFail{position:absolute;inset:0;display:grid;align-content:safe center;justify-items:center;gap:10px;padding:10px 12px;overflow:auto;background:#1f171b;color:white;text-align:center;word-break:keep-all}
 #air #videoActions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 14px}
@@ -217,3 +222,18 @@ html.air-wide,.air-wide body{overflow:hidden;overscroll-behavior:none}
 #air .msg.admin{background:#f9eff4;color:#31202a}
 #air .msg.admin b{font-weight:800;color:#53203b}
 #air .msg .admin-badge{display:inline-block;padding:2px 6px;border-radius:5px;background:#763452;color:#fff;font-size:.7rem;font-weight:700;line-height:1.45;vertical-align:1px}
+
+#air #captions{white-space:nowrap;font-size:.8125rem;padding:6px 12px}
+#air #captions[aria-pressed="true"]{background:var(--plum-deep);color:#fff;border-color:var(--plum-deep)}
+#air #captions:disabled{color:var(--ink-muted);cursor:default}
+.air-wide #air #captions{background:#302a35;color:#fff;border-color:#524752}
+.air-wide #air #captions[aria-pressed="true"]{background:#efadcc;border-color:#efadcc;color:#321b29}
+@media(max-width:767px){
+ #air #captions{padding-inline:8px;font-size:.75rem}
+ .air-wide #air .now .tools{gap:6px}
+ .air-wide #air .tools #volume{min-width:48px}
+}
+@media(max-width:430px){
+ #air #counter span:first-child{display:none}
+ #air #counter{white-space:nowrap;letter-spacing:.03em}
+}

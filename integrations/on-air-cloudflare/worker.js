@@ -42,6 +42,7 @@ export class ChatRoom extends DurableObject {
   this.sql=ctx.storage.sql;
   this.sql.exec('CREATE TABLE IF NOT EXISTS room (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS chat (slot INTEGER PRIMARY KEY, seq INTEGER, data TEXT)');
+  this.sql.exec('CREATE TABLE IF NOT EXISTS nickname_holds (name TEXT PRIMARY KEY, uid TEXT UNIQUE, expires INTEGER NOT NULL)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS flags (id TEXT PRIMARY KEY, data TEXT)');
   this.sql.exec('CREATE TABLE IF NOT EXISTS admin_auth (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
   this.config=settings(env.ADMIN_OTP,env.ADMIN_RECOVERY);
@@ -193,10 +194,26 @@ export class ChatRoom extends DurableObject {
   const base=raw.trim().normalize('NFC'),key=normalize(base);
   if(!key||Array.from(base).length>12||/[\p{Cc}\p{Cf}]/u.test(base)||RESERVED.has(key))
    reject('nickname','다른 닉네임을 입력해 주세요. 멤버명과 운영자 이름은 사용할 수 없습니다.');
-  const taken=new Set(this.viewers.filter(v=>v!==c&&v.nickname).map(v=>normalize(v.nickname)));
-  let n=base,i=1;
-  while(taken.has(normalize(n))){const suffix=String(++i);n=Array.from(base).slice(0,12-suffix.length).join('')+suffix;}
-  return n;
+  const taken=[...this.clients.values()].some(other=>other.ready&&other.uid!==c.uid&&other.nickname&&normalize(other.nickname)===key);
+  const hold=this.rows('SELECT uid FROM nickname_holds WHERE name=? AND expires>?',key,Date.now())[0];
+  if(taken||(hold&&hold.uid!==c.uid))
+   reject(c.role==='admin'?'nickname':'nickname_taken','이미 사용 중인 닉네임이에요. 다른 이름을 입력해 주세요.');
+  return base;
+ }
+ // A browser owns one name per broadcast. Active sockets retain it across hibernation.
+ assignName(ws,c,nickname){
+  if(c.nickname===nickname)return;
+  this.sql.exec('DELETE FROM nickname_holds WHERE uid=?',c.uid);
+  for(const [socket,peer] of this.clients){
+   if(peer.uid!==c.uid||!peer.ready||(socket!==ws&&!peer.nickname))continue;
+   peer.nickname=nickname;socket.serializeAttachment(peer);
+   if(socket!==ws)send(socket,{type:'nickname',nickname});
+  }
+  this.roster();
+ }
+ holdName(c,now){
+  if(!c.nickname||!Core.inWindow(this.event,now)||this.viewers.some(v=>v.uid===c.uid&&v.nickname))return;
+  this.sql.exec('INSERT OR REPLACE INTO nickname_holds VALUES(?,?,?)',normalize(c.nickname),c.uid,Math.min(this.event.endsAt,now+300000));
  }
  chat(ws,c,p){
   const now=Date.now();
@@ -213,9 +230,11 @@ export class ChatRoom extends DurableObject {
    this.broadcast({type:'report',id,report:r},true);return;
   }
   if(typeof p.nickname!=='string')reject('nickname','닉네임을 확인해 주세요.');
-  const nickname=this.name(c,p.nickname);
-  if(admin&&nickname!==p.nickname.trim().normalize('NFC'))reject('nickname','이미 사용 중인 닉네임이에요. 다른 이름을 입력해 주세요.');
-  if(p.type==='join'){if(c.nickname!==nickname){c.nickname=nickname;ws.serializeAttachment(c);this.roster();}return nickname;}
+  // Chat cannot rename a viewer, including from an older tab with stale input.
+  const existing=admin?null:c.nickname||this.viewers.find(v=>v.uid===c.uid&&v.nickname)?.nickname;
+  const rename=p.type==='join'&&p.rename!==false;
+  const nickname=existing&&!rename?existing:this.name(c,p.nickname);
+  if(p.type==='join'){this.assignName(ws,c,nickname);return nickname;}
   if(p.type!=='chat'||typeof p.text!=='string')reject('invalid','메시지를 확인해 주세요.');
   const text=p.text.replace(/\r\n?/g,'\n').trim(),error=Core.messageError(nickname,text);
   if(error||text.split('\n').length>3)reject('invalid',error||'메시지는 세 줄까지 입력해 주세요.');
@@ -233,16 +252,18 @@ export class ChatRoom extends DurableObject {
   this.sql.exec('INSERT INTO chat VALUES(?,?,?) ON CONFLICT(slot) DO UPDATE SET seq=excluded.seq,data=excluded.data',seq%100,seq,JSON.stringify(m));
   const evicted=this.messages.length===100?this.messages[0]?.id:null;
   this.total=seq;this.messages.push(m);this.messages=this.messages.slice(-100);
-  const changed=c.nickname!==nickname;
-  c.nickname=nickname;c.last=now;ws.serializeAttachment(c);if(changed&&!admin)this.roster();
+  if(admin)c.nickname=nickname;
+  else if(c.nickname!==nickname)this.assignName(ws,c,nickname);
+  c.last=now;ws.serializeAttachment(c);
   this.broadcast({type:'chat',message:m,total:this.total,evicted});return nickname;
  }
  resetChat(resetSettings){
+  this.sql.exec('DELETE FROM nickname_holds');
   this.sql.exec('DELETE FROM chat');this.sql.exec('DELETE FROM flags');
   this.total=0;this.messages=[];this.reports={};
   if(resetSettings){
    this.blocks.clear();this.state.closed=false;this.state.notice='';
-   for(const [ws,c] of this.clients){delete c.last;delete c.reportAt;ws.serializeAttachment(c);}
+   for(const [ws,c] of this.clients){delete c.last;delete c.reportAt;delete c.nickname;ws.serializeAttachment(c);}
   }
  }
  sync(){
@@ -262,6 +283,7 @@ export class ChatRoom extends DurableObject {
    this.resetChat(true);this.save();this.sync();return;
   }
   if(now>=end){
+   this.sql.exec('DELETE FROM nickname_holds');
    for(const [ws,c] of this.clients)if(c.role==='viewer')ws.close(4004,'ended');
    await this.ctx.storage.setAlarm(end+week);
   }else await this.ctx.storage.setAlarm(now<this.event.startsAt?this.event.startsAt:end);
@@ -391,7 +413,7 @@ export class ChatRoom extends DurableObject {
   clearTimeout(this.deadlines.get(ws));this.deadlines.delete(ws);
   const c=this.clients.get(ws);this.clients.delete(ws);
   try{ws.close(1000);}catch{}
-  if(c?.ready&&c.role==='viewer')this.presence();
+  if(c?.ready&&c.role==='viewer'){this.holdName(c,Date.now());this.presence();}
  }
  webSocketError(ws){this.webSocketClose(ws);}
 }
