@@ -1256,7 +1256,7 @@
     "id": "20261215-boram-six-season",
     "date": "2026-12-15",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2027-01-02",
     "title": "이보람 · 식스 더 뮤지컬 한국 공연 개막 · 시모어 역",
     "program": "식스 더 뮤지컬",
     "type": "concert",
@@ -1298,9 +1298,8 @@
         "publishedDate": "2026-11-04"
       },
       {
-        "label": "식스 · 2차 캐스팅 스케줄 이미지",
-        "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-        "publishedDate": "2026-11-04"
+        "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+        "url": "https://nol.yanolja.com/ticket/products/26016751"
       },
       {
         "label": "식스 더 뮤지컬 · QUEENS MODE 릴스",
@@ -1491,6 +1490,11 @@
         "label": "@nam_hee0928 · 식스 커튼콜 이보람 직캠",
         "url": "https://www.instagram.com/reel/DhR7oLQTdyW/",
         "publishedDate": "2026-12-23"
+      },
+      {
+        "label": "식스 더 뮤지컬 공식 · 2027년 새해 영상 「Bringing QUEEN energy into 2027」",
+        "url": "https://www.instagram.com/reel/DhoknWBhlFI/",
+        "publishedDate": "2027-01-01"
       }
     ],
     "status": "available",
@@ -65131,7 +65135,7 @@
     "id": "20261114-seeya-immortal-wax-broadcast",
     "date": "2026-11-14",
     "addedAt": "2026-10-21",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2027-01-02",
     "title": "씨야 · 불후의 명곡 「아티스트 왁스」 사랑하고 싶어",
     "program": "KBS2 · 불후의 명곡",
     "type": "music-show",
@@ -65447,6 +65451,11 @@
         "label": "bnt뉴스 · 네 번째 무대에 오른 씨야와 경연 결과",
         "url": "https://img.bntnews.co.kr/article/view/bnt202611150014",
         "publishedDate": "2026-11-15"
+      },
+      {
+        "label": "TV리포트 · 왁스 편 씨야와 에이엠피의 대기실 토크",
+        "url": "https://www.tvreport.co.kr/articles/2303996",
+        "publishedDate": "2026-11-14"
       }
     ],
     "status": "available",
@@ -69463,7 +69472,7 @@
     "date": "2026-11-10",
     "title": "이보람 · 식스 더 뮤지컬 2차 예매 오픈",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "official",
     "members": [
@@ -69479,18 +69488,20 @@
     },
     "additionalSources": [
       {
-        "label": "식스 · 2차 캐스팅 스케줄 이미지",
-        "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-        "publishedDate": "2026-11-04"
+        "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+        "url": "https://nol.yanolja.com/ticket/products/26016751"
       }
     ],
-    "note": "12월 29일~1월 10일 공연의 2차 예매가 11월 10일 오후 2시에 열립니다. 이보람은 시모어 역으로 출연합니다.",
+    "note": "12월 29일부터 1월 10일까지의 공연을 예매하는 2차 티켓이 11월 10일 오후 2시에 열렸습니다. 이보람은 시모어 역을 맡았습니다.",
     "dateBasis": "event",
     "dateStatus": "confirmed",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "status": "documented",
     "tags": [
-      "예정"
+      "2026",
+      "뮤지컬",
+      "식스",
+      "예매"
     ],
     "calendar": {
       "type": "booking",
@@ -69506,7 +69517,7 @@
     "date": "2026-12-31",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 31일 17:00 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69516,9 +69527,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 · 2차 캐스팅 스케줄 이미지",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-      "publishedDate": "2026-11-04"
+      "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+      "url": "https://nol.yanolja.com/ticket/products/26016751"
     },
     "additionalSources": [
       {
@@ -69527,13 +69537,16 @@
         "publishedDate": "2026-11-04"
       }
     ],
-    "note": "2차 캐스팅표에 기재된 이보람의 시모어 출연 회차입니다.",
+    "note": "12월 31일 오후 5시 홍익대 대학로 아트센터 대극장의 첫 번째 공연입니다. 2차 캐스팅표에 이보람이 제인 시모어 역으로 기재된 회차입니다.",
     "dateBasis": "event",
     "dateStatus": "confirmed",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "status": "documented",
     "tags": [
-      "예정"
+      "2026",
+      "뮤지컬",
+      "식스",
+      "시모어"
     ],
     "calendar": {
       "time": "17:00",
@@ -69546,7 +69559,7 @@
     "date": "2026-12-31",
     "title": "이보람 · 식스 더 뮤지컬 · 12월 31일 20:30 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69556,37 +69569,47 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 · 2차 캐스팅 스케줄 이미지",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-      "publishedDate": "2026-11-04"
+      "label": "@nam_hee0928 · 12월 31일 20시 30분 공연 커튼콜",
+      "url": "https://www.instagram.com/reel/Dhn7KFETSFn/",
+      "publishedDate": "2027-01-01"
     },
     "additionalSources": [
+      {
+        "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+        "url": "https://nol.yanolja.com/ticket/products/26016751"
+      },
       {
         "label": "YES24 공식 · 식스 2차 티켓 오픈 안내",
         "url": "https://m.ticket.yes24.com/Notice/18785",
         "publishedDate": "2026-11-04"
       }
     ],
-    "note": "2차 캐스팅표에 기재된 이보람의 시모어 출연 회차입니다.",
+    "note": "12월 31일 오후 8시 30분에 열린 이날 두 번째 공연입니다. 제인 시모어 역 이보람의 커튼콜을 볼 수 있습니다.",
     "dateBasis": "event",
     "dateStatus": "confirmed",
-    "eventState": "scheduled",
-    "status": "documented",
+    "eventState": "completed",
+    "status": "available",
     "tags": [
-      "예정"
+      "2026",
+      "뮤지컬",
+      "식스",
+      "시모어"
     ],
     "calendar": {
       "time": "20:30",
       "timeLabel": "공연 시작"
     },
-    "venue": "홍익대 대학로 아트센터 대극장"
+    "venue": "홍익대 대학로 아트센터 대극장",
+    "homeActions": {
+      "watch": "https://www.instagram.com/reel/Dhn7KFETSFn/"
+    }
   },
   {
     "id": "20270101-boram-six-1700",
     "date": "2027-01-01",
     "title": "이보람 · 식스 더 뮤지컬 · 1월 1일 17:00 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69596,37 +69619,47 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 · 2차 캐스팅 스케줄 이미지",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-      "publishedDate": "2026-11-04"
+      "label": "땅콩크림샌드 · 1월 1일 이보람 커튼콜",
+      "url": "https://www.youtube.com/watch?v=7sok7GyFcsw",
+      "publishedDate": "2027-01-02"
     },
     "additionalSources": [
+      {
+        "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+        "url": "https://nol.yanolja.com/ticket/products/26016751"
+      },
       {
         "label": "YES24 공식 · 식스 2차 티켓 오픈 안내",
         "url": "https://m.ticket.yes24.com/Notice/18785",
         "publishedDate": "2026-11-04"
       }
     ],
-    "note": "2차 캐스팅표에 기재된 이보람의 시모어 출연 회차입니다.",
+    "note": "새해 첫날 오후 5시, 홍익대 대학로 아트센터 대극장에서 한 차례 열린 공연입니다. 제인 시모어 역 이보람의 커튼콜 영상입니다.",
     "dateBasis": "event",
     "dateStatus": "confirmed",
-    "eventState": "scheduled",
-    "status": "documented",
+    "eventState": "completed",
+    "status": "available",
     "tags": [
-      "예정"
+      "2027",
+      "뮤지컬",
+      "식스",
+      "시모어"
     ],
     "calendar": {
       "time": "17:00",
       "timeLabel": "공연 시작"
     },
-    "venue": "홍익대 대학로 아트센터 대극장"
+    "venue": "홍익대 대학로 아트센터 대극장",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=7sok7GyFcsw"
+    }
   },
   {
     "id": "20270103-boram-six-1500",
     "date": "2027-01-03",
     "title": "이보람 · 식스 더 뮤지컬 · 1월 3일 15:00 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69636,9 +69669,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 · 2차 캐스팅 스케줄 이미지",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-      "publishedDate": "2026-11-04"
+      "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+      "url": "https://nol.yanolja.com/ticket/products/26016751"
     },
     "additionalSources": [
       {
@@ -69710,7 +69742,7 @@
     "date": "2027-01-07",
     "title": "이보람 · 식스 더 뮤지컬 · 1월 7일 20:00 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69720,9 +69752,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 · 2차 캐스팅 스케줄 이미지",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-      "publishedDate": "2026-11-04"
+      "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+      "url": "https://nol.yanolja.com/ticket/products/26016751"
     },
     "additionalSources": [
       {
@@ -69750,7 +69781,7 @@
     "date": "2027-01-09",
     "title": "이보람 · 식스 더 뮤지컬 · 1월 9일 17:00 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2026-11-05",
+    "updatedAt": "2027-01-02",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69760,9 +69791,8 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "식스 · 2차 캐스팅 스케줄 이미지",
-      "url": "https://gall.dcinside.com/mini/board/view/?id=seeya&no=10547",
-      "publishedDate": "2026-11-04"
+      "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
+      "url": "https://nol.yanolja.com/ticket/products/26016751"
     },
     "additionalSources": [
       {
@@ -72293,7 +72323,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-02",
     "songs": [],
     "album": "",
     "thumbnail": "",
@@ -72330,6 +72360,16 @@
       {
         "label": "꽁 · 새해를 앞둔 람디의 소감",
         "url": "https://www.youtube.com/watch?v=_q2NvQkFcc0",
+        "publishedDate": "2026-12-31"
+      },
+      {
+        "label": "@ramirang_ · 12월 30일 「한밤의 꿈」 현장 영상",
+        "url": "https://www.instagram.com/reel/Dho-04zupFv/",
+        "publishedDate": "2027-01-01"
+      },
+      {
+        "label": "@ggong_rami · 「연애의 조건」 댄스 타임",
+        "url": "https://www.instagram.com/reel/DhnJsomSwBy/",
         "publishedDate": "2026-12-31"
       }
     ],
@@ -72424,7 +72464,7 @@
   },
   {
     "addedAt": "2026-11-27",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-02",
     "songs": [
       "어쩌다",
       "바람이 불면",
@@ -72734,6 +72774,11 @@
         "label": "연지곤지 · 은목서 「어린 날」 첫 라이브 (57초)",
         "url": "https://www.youtube.com/watch?v=KRYn3qWx5B0",
         "publishedDate": "2026-12-23"
+      },
+      {
+        "label": "@_geoham · 은목서 「어린 날」 라이브",
+        "url": "https://www.instagram.com/reel/DhnHpueTPD5/",
+        "publishedDate": "2026-12-31"
       }
     ],
     "status": "available",
@@ -74846,7 +74891,7 @@
     "id": "20261226-seeya-hwacheon-lighting",
     "date": "2026-12-26",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-02",
     "title": "남규리·김연지 · 화천 산천어축제 선등거리 점등식 축하공연",
     "program": "얼음나라화천 산천어축제 · 선등거리 점등식",
     "type": "event",
@@ -75133,6 +75178,11 @@
         "label": "K-Moment Studio · 손이 시려워 · 화천 현장 직캠",
         "url": "https://www.youtube.com/watch?v=phkFbOGO-ko",
         "publishedDate": "2026-12-30"
+      },
+      {
+        "label": "K-Moment Studio · 화천 선등거리 「사랑의 인사」 쇼츠",
+        "url": "https://www.youtube.com/watch?v=nyih_sMds6Q",
+        "publishedDate": "2027-01-01"
       }
     ],
     "status": "available",
@@ -86385,7 +86435,7 @@
     "id": "20261221-boram-six-yes24-sale",
     "date": "2026-12-21",
     "addedAt": "2026-12-22",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2027-01-02",
     "title": "이보람 · 식스 더 뮤지컬 예스24 넵프라이즈 할인 예매",
     "program": "식스 더 뮤지컬",
     "type": "official",
@@ -86414,7 +86464,7 @@
     ],
     "note": "12월 21일 오전 11시부터 31일 오후 11시 59분까지 예스24티켓에서 전석 40% 할인을 제공합니다. 12월 22일부터 2027년 1월 10일까지의 공연이 대상입니다. 이보람의 출연 회차는 캐스팅표에서 확인해 주세요.",
     "endDate": "2026-12-31",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "booking",
@@ -86678,7 +86728,7 @@
     "id": "20261223-boram-six-yes24-lottery",
     "date": "2026-12-23",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2027-01-02",
     "type": "official",
     "songs": [],
     "album": "",
@@ -86698,7 +86748,7 @@
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "booking",
@@ -86788,7 +86838,7 @@
     "id": "20261224-boram-six-christmas-sale",
     "date": "2026-12-24",
     "addedAt": "2026-12-25",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2027-01-02",
     "type": "official",
     "songs": [],
     "album": "",
@@ -86797,7 +86847,7 @@
     "status": "documented",
     "dateStatus": "confirmed",
     "dateBasis": "event",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "calendar": {
       "enabled": true,
       "type": "booking",
@@ -95453,7 +95503,7 @@
     "id": "20261225-boram-six-curtain-clips",
     "date": "2026-12-25",
     "addedAt": "2026-12-27",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2027-01-02",
     "title": "이보람 · 식스 더 뮤지컬 크리스마스 커튼콜 영상과 사진",
     "program": "식스 더 뮤지컬",
     "type": "video",
@@ -95483,6 +95533,11 @@
         "label": "땅콩크림샌드 · 12월 25일 이보람 커튼콜 · 3분 54초",
         "url": "https://www.youtube.com/watch?v=uZHJO-Mg7bI",
         "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "땅콩크림샌드 · 12월 25일 시모어 커튼콜 1분 영상",
+        "url": "https://www.youtube.com/watch?v=5hWMx2EkVPk",
+        "publishedDate": "2026-12-28"
       }
     ],
     "status": "available",
@@ -96601,12 +96656,12 @@
   },
   {
     "id": "discovered-b2c6257b8ae67da4",
-    "date": "2027-01-01",
+    "date": "2026-12-31",
     "addedAt": "2027-01-01T07:27:38.745408+00:00",
-    "updatedAt": "2027-01-01T07:27:38.745408+00:00",
-    "title": "[이보람/식스더무지컬] 커튼콜(2026.12.31)",
-    "program": "",
-    "type": "radio",
+    "updatedAt": "2027-01-02",
+    "title": "이보람 · 식스 더 뮤지컬 12월 31일 커튼콜 영상과 사진",
+    "program": "식스 더 뮤지컬",
+    "type": "video",
     "members": [
       "이보람"
     ],
@@ -96614,18 +96669,172 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "땅콩크림샌드",
+      "label": "땅콩크림샌드 · 12월 31일 시모어 커튼콜",
       "url": "https://www.youtube.com/watch?v=An_RpP3TQi0",
-      "publishedDate": "2027-01-01",
-      "autoDiscovery": true
+      "publishedDate": "2027-01-01"
     },
-    "additionalSources": [],
-    "status": "documented",
+    "additionalSources": [
+      {
+        "label": "@nam_hee0928 · 12월 31일 이보람 커튼콜 사진",
+        "url": "https://www.instagram.com/p/DhnZeBWE0sV/",
+        "publishedDate": "2026-12-31"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "event",
+    "tags": [
+      "2026",
+      "뮤지컬",
+      "식스",
+      "시모어",
+      "커튼콜"
+    ],
+    "note": "12월 31일 「식스 더 뮤지컬」에서 제인 시모어를 맡은 이보람의 커튼콜 영상과 사진입니다. 이날 공연은 오후 5시와 8시 30분 두 차례 열렸으며, 두 자료에는 촬영 회차가 표시되지 않았습니다.",
+    "publishedDate": "2027-01-01",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=An_RpP3TQi0"
+    }
+  },
+  {
+    "id": "20270101-gyuri-gyulmung-new-year",
+    "date": "2027-01-01",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "남규리 · 귤멍 2027 새해 인사",
+    "program": "남규리의 귤멍",
+    "type": "official",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리의 귤멍 공식 · 귤별이들 올해도 행복합시다!",
+      "url": "https://www.youtube.com/watch?v=HeRap8gTPeQ",
+      "publishedDate": "2027-01-01"
+    },
+    "additionalSources": [
+      {
+        "label": "남규리 · 귤별이들과 함께한 새해 인사",
+        "url": "https://www.instagram.com/reel/DhnjIjrREaL/",
+        "publishedDate": "2027-01-01"
+      },
+      {
+        "label": "남규리 · 건강과 행복을 기원하는 새해 인사",
+        "url": "https://www.instagram.com/reel/Dhohq9_xVMv/",
+        "publishedDate": "2027-01-01"
+      }
+    ],
+    "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
-    "tags": [],
-    "note": "",
     "publishedDate": "2027-01-01",
-    "autoDiscovery": true
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "tags": [
+      "2027",
+      "새해 인사",
+      "귤멍",
+      "귤별이"
+    ],
+    "note": "남규리가 2027년을 맞아 귤멍과 인스타그램에서 팬들에게 새해 인사를 전했습니다. 한 해 동안 수고한 팬들을 격려하고, 새해에 바라는 일을 이루기를 응원했습니다.",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=HeRap8gTPeQ"
+    }
+  },
+  {
+    "id": "20270101-boram-new-year",
+    "date": "2027-01-01",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "이보람 · 팬들에게 전한 2027년 새해 인사",
+    "program": "제리제이 Jerry.j",
+    "type": "video",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "제리제이 · 씨야 이보람이 전하는 2027년 새해 인사",
+      "url": "https://www.youtube.com/watch?v=q2oNk0xtzJo",
+      "publishedDate": "2027-01-01"
+    },
+    "additionalSources": [
+      {
+        "label": "@_jerry.j_ramficial · 새해 인사 릴스",
+        "url": "https://www.instagram.com/reel/Dhnd0WwAXbT/",
+        "publishedDate": "2027-01-01"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2027-01-01",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "tags": [
+      "2027",
+      "새해 인사",
+      "팬 영상"
+    ],
+    "note": "1월 1일 제리제이의 유튜브와 인스타그램에 이보람이 팬들에게 전한 2027년 새해 인사 영상이 공개됐습니다.",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=q2oNk0xtzJo"
+    }
+  },
+  {
+    "id": "20270101-gyuri-like-me-director",
+    "date": "2027-01-01",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "남규리 · 숏폼 드라마 「인간시장 / LIKE ME」 김승호 감독의 공개 소식",
+    "program": "인간시장 / LIKE ME",
+    "type": "official",
+    "members": [
+      "남규리"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "김승호 감독 · 「인간시장 / LIKE ME」 공개 소감",
+      "url": "https://www.instagram.com/p/DhoxXSmo4ih/",
+      "publishedDate": "2027-01-01"
+    },
+    "additionalSources": [
+      {
+        "label": "귤멍 EP.36 · 대본 리딩과 시사회 현장",
+        "url": "https://www.youtube.com/watch?v=_tCxUsVAd_U",
+        "publishedDate": "2026-03-01"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "post-published",
+    "publishedDate": "2027-01-01",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "tags": [
+      "2027",
+      "드라마",
+      "인간시장",
+      "LIKE ME",
+      "김승호"
+    ],
+    "note": "김승호 감독이 1월 1일 남규리 주연의 숏폼 드라마 「인간시장 / LIKE ME」 공개 소감을 전했습니다. 2025년 겨울에 촬영한 작품으로, 감독은 2026년 연말에 공개됐다고 밝히며 DramaBox, GoodShort, Loomi를 소개했습니다."
   }
 ]
