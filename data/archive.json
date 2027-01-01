@@ -96598,5 +96598,34 @@
       "watch": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw",
       "notice": "https://www.youtube.com/channel/UC_naRJKw5Isgpv5nF8yNXLw"
     }
+  },
+  {
+    "id": "discovered-b2c6257b8ae67da4",
+    "date": "2027-01-01",
+    "addedAt": "2027-01-01T07:27:38.745408+00:00",
+    "updatedAt": "2027-01-01T07:27:38.745408+00:00",
+    "title": "[이보람/식스더무지컬] 커튼콜(2026.12.31)",
+    "program": "",
+    "type": "radio",
+    "members": [
+      "이보람"
+    ],
+    "songs": [],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "땅콩크림샌드",
+      "url": "https://www.youtube.com/watch?v=An_RpP3TQi0",
+      "publishedDate": "2027-01-01",
+      "autoDiscovery": true
+    },
+    "additionalSources": [],
+    "status": "documented",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "tags": [],
+    "note": "",
+    "publishedDate": "2027-01-01",
+    "autoDiscovery": true
   }
 ]
