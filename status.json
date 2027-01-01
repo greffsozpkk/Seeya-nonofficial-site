@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T06:46:10+00:00",
+  "asOf": "2027-01-01T16:39:16+00:00",
   "rows": [
     {
       "no": 1,
@@ -11,7 +11,7 @@
       "no": 2,
       "id": "bNsKbaWi4V8",
       "title": "시큰둥한 왕리본 맨투맨룩",
-      "likes": 230
+      "likes": 231
     },
     {
       "no": 3,
@@ -53,19 +53,19 @@
       "no": 9,
       "id": "Qop1VJE82IA",
       "title": "욕조 안 시니컬 찢청룩",
-      "likes": 284
+      "likes": 285
     },
     {
       "no": 10,
       "id": "xCEGV016sTI",
       "title": "감기 조심하세요 레트로 소녀룩",
-      "likes": 192
+      "likes": 193
     },
     {
       "no": 11,
       "id": "zQJrcJS8Ivo",
       "title": "넷플릭스 단짝 뽀글이룩",
-      "likes": 191
+      "likes": 192
     },
     {
       "no": 12,
@@ -77,19 +77,19 @@
       "no": 13,
       "id": "q9Op2lZIgfw",
       "title": "옷장 속 사연있는 꼬마룩",
-      "likes": 165
+      "likes": 166
     },
     {
       "no": 14,
       "id": "wBlWqyFnDBY",
       "title": "나홀로 집에 파티룩",
-      "likes": 179
+      "likes": 180
     },
     {
       "no": 15,
       "id": "JV64HIKgylg",
       "title": "사실은 첫눈을 기다리던 데이트룩",
-      "likes": 210
+      "likes": 212
     }
   ]
 }
