@@ -222,7 +222,7 @@
     {
       "title": "남규리, 크리스마스 트리 앞 '크림 퍼 후드룩'…내일은 강남역 첫눈 버스킹 - 스타패션",
       "source": "스타패션",
-      "pubDate": "2026-12-17T07:09:00+00:00",
+      "pubDate": "2026-12-17T08:00:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FcGhxMnJVQXFCdGc0MDBWNTVJMnhldHhkRzJ3OEJodmsyWGNvV1ljRmNTdXhzUW4yR2lDU1o2VlRpMDU5bjhWUVA2UVlONU80MjhSSDN0QWJHQjh4eUVR?oc=5",
       "description": "남규리, 크리스마스 트리 앞 '크림 퍼 후드룩'…내일은 강남역 첫눈 버스킹 스타패션"
     },
@@ -462,17 +462,17 @@
       "description": "FC발라드림 vs FC아나콘다 맞대결… '씨야' 이보람·'위탄3' 조하 전격 합류 국제뉴스"
     }
   ],
-  "updatedAt": "2027-01-01T17:31:02.163619+00:00",
-  "lastCheckedAt": "2027-01-01T17:31:02.163619+00:00",
+  "updatedAt": "2027-01-01T19:56:18.121611+00:00",
+  "lastCheckedAt": "2027-01-01T19:56:18.121611+00:00",
   "categoryUpdatedAt": {
-    "씨야": "2027-01-01T17:31:02.163619+00:00",
-    "남규리": "2027-01-01T17:31:02.163619+00:00",
-    "김연지": "2027-01-01T17:31:02.163619+00:00",
-    "이보람": "2027-01-01T17:31:02.163619+00:00"
+    "씨야": "2027-01-01T19:56:18.121611+00:00",
+    "남규리": "2027-01-01T19:56:18.121611+00:00",
+    "김연지": "2027-01-01T19:56:18.121611+00:00",
+    "이보람": "2027-01-01T19:56:18.121611+00:00"
   },
   "categoryContentUpdatedAt": {
     "씨야": "2027-01-01T17:31:02.163619+00:00",
-    "남규리": "2026-12-31T12:30:31.662159+00:00",
+    "남규리": "2027-01-01T19:56:18.121611+00:00",
     "이보람": "2026-12-28T07:21:08.893706+00:00",
     "김연지": "2027-01-01T17:31:02.163619+00:00"
   },
@@ -480,28 +480,28 @@
     "씨야": {
       "queries": 3,
       "succeeded": 3,
-      "accepted": 19,
-      "changed": true,
-      "status": "changed"
+      "accepted": 20,
+      "changed": false,
+      "status": "unchanged"
     },
     "남규리": {
       "queries": 5,
       "succeeded": 5,
-      "accepted": 77,
-      "changed": false,
-      "status": "unchanged"
+      "accepted": 76,
+      "changed": true,
+      "status": "changed"
     },
     "김연지": {
       "queries": 6,
       "succeeded": 6,
       "accepted": 3,
-      "changed": true,
-      "status": "changed"
+      "changed": false,
+      "status": "unchanged"
     },
     "이보람": {
       "queries": 6,
       "succeeded": 6,
-      "accepted": 3,
+      "accepted": 4,
       "changed": false,
       "status": "unchanged"
     }
