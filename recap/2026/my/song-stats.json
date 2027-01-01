@@ -842,6 +842,22 @@
   ],
   "activities": [
     {
+      "id": "20261231-boram-six-1700",
+      "date": "2026-12-31",
+      "title": "이보람 · 식스 더 뮤지컬 · 12월 31일 17:00 출연",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
+      "id": "20261231-boram-six-2030",
+      "date": "2026-12-31",
+      "title": "이보람 · 식스 더 뮤지컬 · 12월 31일 20:30 출연",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
       "id": "20261231-boram-six-rehearsal-photos",
       "date": "2026-12-31",
       "title": "이보람 · 「식스 더 뮤지컬」 시모어 연습실 사진",
@@ -853,6 +869,14 @@
       "id": "20261231-boram-six-theatreplus",
       "date": "2026-12-31",
       "title": "이보람 · 시어터플러스 「식스 더 뮤지컬」 연말 인터뷰",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
+      "id": "discovered-b2c6257b8ae67da4",
+      "date": "2026-12-31",
+      "title": "이보람 · 식스 더 뮤지컬 12월 31일 커튼콜 영상과 사진",
       "members": [
         "이보람"
       ]
@@ -1017,6 +1041,14 @@
       ]
     },
     {
+      "id": "20261224-boram-six-christmas-sale",
+      "date": "2026-12-24",
+      "title": "이보람 · 식스 더 뮤지컬 크리스마스 타임세일",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
       "id": "20261223-boram-btn-dream-schedule",
       "date": "2026-12-23",
       "title": "이보람 · 한밤의 꿈 이보람입니다 35회",
@@ -1054,6 +1086,14 @@
       "id": "20261223-boram-six-opening-night",
       "date": "2026-12-23",
       "title": "이보람 · 「식스 더 뮤지컬」 오프닝 나잇 현장 스케치",
+      "members": [
+        "이보람"
+      ]
+    },
+    {
+      "id": "20261223-boram-six-yes24-lottery",
+      "date": "2026-12-23",
+      "title": "이보람 · 식스 더 뮤지컬 「그래럭키」 로터리 티켓 응모",
       "members": [
         "이보람"
       ]
@@ -1116,6 +1156,14 @@
       "title": "남규리 × 볼빨간사춘기 · 「첫눈이 뭐길래」 챌린지",
       "members": [
         "남규리"
+      ]
+    },
+    {
+      "id": "20261221-boram-six-yes24-sale",
+      "date": "2026-12-21",
+      "title": "이보람 · 식스 더 뮤지컬 예스24 넵프라이즈 할인 예매",
+      "members": [
+        "이보람"
       ]
     },
     {
@@ -1945,6 +1993,14 @@
       "title": "남규리 · 볼빨간사춘기 「황금기」 릴스 출연",
       "members": [
         "남규리"
+      ]
+    },
+    {
+      "id": "20261110-boram-six-ticket-round2",
+      "date": "2026-11-10",
+      "title": "이보람 · 식스 더 뮤지컬 2차 예매 오픈",
+      "members": [
+        "이보람"
       ]
     },
     {
@@ -4746,6 +4802,7 @@
     }
   ],
   "videos": [
+    {"video":"An_RpP3TQi0","record":"discovered-b2c6257b8ae67da4","date":"2026-12-31","title":"12월 31일 시모어 커튼콜","source":"땅콩크림샌드 · 12월 31일 시모어 커튼콜"},
     {"video":"DZrdUPqLTEk","record":"20261230-seeya-the-fan-live-scent-of-a-woman","date":"2026-12-30","title":"여인의 향기 (콘서트 ver.)","source":"SEEYA Official · 여인의 향기 (콘서트 ver.)"},
     {"video":"W3gbl9I2v-0","record":"20261228-seeya-the-fan-live-love-greeting","date":"2026-12-28","title":"2026 씨야 콘서트 라이브 클립 「사랑의 인사」","source":"SEEYA Official · 2026 씨야 콘서트 라이브 클립 「사랑의 인사」"},
     {"video":"h3Q0FwkVwKk","record":"20261227-boram-six-1500","date":"2026-12-27","title":"12월 27일 이보람 커튼콜 직캠","source":"제리제이 Jerry.j · 12월 27일 이보람 커튼콜 직캠"},
@@ -4793,6 +4850,7 @@
     {"video":"Nc2MiE-0Sno","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"김연지 라이브 직캠 (18초)","source":"행샷TV · 김연지 라이브 직캠 (18초)"},
     {"video":"3VhyISMvvn4","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"남규리·김연지 무대 인사와 패딩 이야기","source":"행샷TV · 남규리·김연지 무대 인사와 패딩 이야기"},
     {"video":"phkFbOGO-ko","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"손이 시려워 · 화천 현장 직캠","source":"K-Moment Studio · 손이 시려워 · 화천 현장 직캠"},
+    {"video":"nyih_sMds6Q","record":"20261226-seeya-hwacheon-lighting","date":"2026-12-26","title":"화천 선등거리 「사랑의 인사」 쇼츠","source":"K-Moment Studio · 화천 선등거리 「사랑의 인사」 쇼츠"},
     {"video":"f0GvtsCWnPE","record":"20261225-boram-six-1700","date":"2026-12-25","title":"12월 25일 17시 이보람 시모어 커튼콜","source":"🐿람보바라기 · 12월 25일 17시 이보람 시모어 커튼콜"},
     {"video":"vufV_bucKCU","record":"20261225-boram-six-1700","date":"2026-12-25","title":"17시 싱어롱 데이 커튼콜 · The Mega SIX + Playout","source":"누노씨 · 17시 싱어롱 데이 커튼콜 · The Mega SIX + Playout"},
     {"video":"F9iF6YIa7Y0","record":"20261225-boram-six-1700","date":"2026-12-25","title":"이보람 크리스마스 커튼콜","source":"땅콩크림샌드 · 이보람 크리스마스 커튼콜"},
@@ -4801,6 +4859,7 @@
     {"video":"pdAL-dkYaNM","record":"20261225-boram-six-curtain-clips","date":"2026-12-25","title":"크리스마스 커튼콜 · 50초","source":"🐿람보바라기 · 크리스마스 커튼콜 · 50초"},
     {"video":"UXRBBNjLcTY","record":"20261225-boram-six-curtain-clips","date":"2026-12-25","title":"시모어 역 이보람 커튼콜 · 29초","source":"🐿람보바라기 · 시모어 역 이보람 커튼콜 · 29초"},
     {"video":"uZHJO-Mg7bI","record":"20261225-boram-six-curtain-clips","date":"2026-12-25","title":"12월 25일 이보람 커튼콜 · 3분 54초","source":"땅콩크림샌드 · 12월 25일 이보람 커튼콜 · 3분 54초"},
+    {"video":"5hWMx2EkVPk","record":"20261225-boram-six-curtain-clips","date":"2026-12-25","title":"12월 25일 시모어 커튼콜 1분 영상","source":"땅콩크림샌드 · 12월 25일 시모어 커튼콜 1분 영상"},
     {"video":"FhrhFWUhQMc","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연","source":"투카로그 · 은목서ㅣ씨야(SEEYA) 김연지 단독 팬미팅 공연"},
     {"video":"XsBYjl1uqN8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"김연지 · 숲세권 라이브 팬미팅 「은목서」","source":"kyunphg"},
     {"video":"EWHHcS4CtP8","record":"20261223-yeonji-for-rest-osmanthus","date":"2026-12-23","title":"은목서 전체 영상 (1시간 43분 50초)","source":"제리제이 Jerry.j · 은목서 전체 영상 (1시간 43분 50초)"},

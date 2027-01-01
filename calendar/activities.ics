@@ -17264,8 +17264,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202610
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261110-boram-six-ticket-round2@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261110T050000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 2차 예매 오픈
@@ -17273,13 +17273,14 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:booking
 LOCATION:
-DESCRIPTION:이보람\n14:00 · YES24 티켓 오픈\n12월 29일~1월 10일
-  공연의 2차 예매가 11월 10일 오후 2시에 열립니다. 이보
- 람은 시모어 역으로 출연합니다.\nYES24 공식 · 식스 2차 
- 티켓 오픈 안내: https://m.ticket.yes24.com/Notice/18785\n식스 · 2
- 차 캐스팅 스케줄 이미지: https://gall.dcinside.com/mini/board/vi
- ew/?id=seeya&no=10547\nhttps://seeya-fanpage.com/archive/?record=20261110-
- boram-six-ticket-round2
+DESCRIPTION:이보람\n14:00 · YES24 티켓 오픈\n12월 29일부터 1월
+  10일까지의 공연을 예매하는 2차 티켓이 11월 10일 오후 2
+ 시에 열렸습니다. 이보람은 시모어 역을 맡았습니다.\nYE
+ S24 공식 · 식스 2차 티켓 오픈 안내: https://m.ticket.yes24.com
+ /Notice/18785\nNOL 티켓 · 시모어 이보람 출연진 소개 및 연
+ 말연시 특별 공연 시간: https://nol.yanolja.com/ticket/products/26
+ 016751\nhttps://seeya-fanpage.com/archive/?record=20261110-boram-six-ticke
+ t-round2
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  10-boram-six-ticket-round2
 END:VEVENT
@@ -17446,8 +17447,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261114-seeya-immortal-wax-broadcast@seeya-fanpage.com
-DTSTAMP:20261219T150000Z
-LAST-MODIFIED:20261219T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:2
 DTSTART:20261114T090500Z
 SUMMARY:씨야 · 불후의 명곡 「아티스트 왁스」 사랑하고 
@@ -17606,8 +17607,9 @@ DESCRIPTION:남규리 · 김연지 · 이보람\n18:05 · 방송 시작\n11
  왁스 편 출연진과 경연곡: https://www.topstarnews.net/news/articl
  eView.html?idxno=16275461\nbnt뉴스 · 네 번째 무대에 오른 씨야
  와 경연 결과: https://img.bntnews.co.kr/article/view/bnt202611150014\
- nhttps://seeya-fanpage.com/archive/?record=20261114-seeya-immortal-wax-bro
- adcast
+ nTV리포트 · 왁스 편 씨야와 에이엠피의 대기실 토크: htt
+ ps://www.tvreport.co.kr/articles/2303996\nhttps://seeya-fanpage.com/archiv
+ e/?record=20261114-seeya-immortal-wax-broadcast
 URL:https://seeya-fanpage.com/calendar/?month=2026-11&event=activity-202611
  14-seeya-immortal-wax-broadcast
 END:VEVENT
@@ -19918,8 +19920,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261221-boram-six-yes24-sale@seeya-fanpage.com
-DTSTAMP:20261221T150000Z
-LAST-MODIFIED:20261221T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261221T020000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 예스24 넵프라이즈 할인 
@@ -19968,8 +19970,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261223-boram-six-yes24-lottery@seeya-fanpage.com
-DTSTAMP:20261222T150000Z
-LAST-MODIFIED:20261222T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261223T060000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 「그래럭키」 로터리 티
@@ -19995,8 +19997,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261223-yeonji-for-rest-osmanthus@seeya-fanpage.com
-DTSTAMP:20261230T150000Z
-LAST-MODIFIED:20261230T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:1
 DTSTART:20261223T110000Z
 SUMMARY:김연지 · 숲세권 라이브 팬미팅 「은목서」
@@ -20089,8 +20091,10 @@ DESCRIPTION:김연지\n20:00 · 공연 시작\n12월 23일 오후 8시 숲
  · 어린 날: https://www.youtube.com/watch?v=C1oSCOHivQM\n연지곤지 
  · 김연지 「은목서」 현장 짧은 영상: https://www.youtube.com
  /watch?v=CRx1ksILMgg\n연지곤지 · 은목서 「어린 날」 첫 라
- 이브 (57초): https://www.youtube.com/watch?v=KRYn3qWx5B0\nhttps://seeya
- -fanpage.com/archive/?record=20261223-yeonji-for-rest-osmanthus
+ 이브 (57초): https://www.youtube.com/watch?v=KRYn3qWx5B0\n@_geoham · 
+ 은목서 「어린 날」 라이브: https://www.instagram.com/reel/DhnHp
+ ueTPD5/\nhttps://seeya-fanpage.com/archive/?record=20261223-yeonji-for-res
+ t-osmanthus
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  23-yeonji-for-rest-osmanthus
 END:VEVENT
@@ -20153,8 +20157,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261224-boram-six-christmas-sale@seeya-fanpage.com
-DTSTAMP:20261224T150000Z
-LAST-MODIFIED:20261224T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261224T010000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 크리스마스 타임세일 · 
@@ -20256,8 +20260,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261226-seeya-hwacheon-lighting@seeya-fanpage.com
-DTSTAMP:20261230T150000Z
-LAST-MODIFIED:20261230T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:1
 DTSTART:20261226T093500Z
 SUMMARY:남규리·김연지 · 화천 산천어축제 선등거리 점등
@@ -20352,8 +20356,9 @@ DESCRIPTION:남규리 · 김연지\n18:35 · 축하공연 전체 시작 ·
  tch?v=Nc2MiE-0Sno\n행샷TV · 남규리·김연지 무대 인사와 패
  딩 이야기: https://www.youtube.com/watch?v=3VhyISMvvn4\nK-Moment Studi
  o · 손이 시려워 · 화천 현장 직캠: https://www.youtube.com/wat
- ch?v=phkFbOGO-ko\nhttps://seeya-fanpage.com/archive/?record=20261226-seeya
- -hwacheon-lighting
+ ch?v=phkFbOGO-ko\nK-Moment Studio · 화천 선등거리 「사랑의 인
+ 사」 쇼츠: https://www.youtube.com/watch?v=nyih_sMds6Q\nhttps://seeya-
+ fanpage.com/archive/?record=20261226-seeya-hwacheon-lighting
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  26-seeya-hwacheon-lighting
 END:VEVENT
@@ -20422,8 +20427,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261223-boram-six-yes24-lottery-end@seeya-fanpage.com
-DTSTAMP:20261222T150000Z
-LAST-MODIFIED:20261222T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261227T145900Z
 SUMMARY:이보람 · 식스 더 뮤지컬 「그래럭키」 로터리 티
@@ -20533,8 +20538,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261224-boram-six-christmas-sale-end@seeya-fanpage.com
-DTSTAMP:20261224T150000Z
-LAST-MODIFIED:20261224T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261228T145900Z
 SUMMARY:이보람 · 식스 더 뮤지컬 크리스마스 타임세일 · 
@@ -20556,8 +20561,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261230-boram-btn-dream-schedule@seeya-fanpage.com
-DTSTAMP:20261230T150000Z
-LAST-MODIFIED:20261230T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261230T120000Z
 DTEND:20261230T140000Z
@@ -20580,15 +20585,18 @@ DESCRIPTION:이보람\n21:00–23:00 · 보이는 라디오\n2026년 마지
  」 댄스 타임: https://www.youtube.com/watch?v=4FwtV3i7xKw\n꽁 · 이
  보람이 전하는 행복해져라: https://www.youtube.com/watch?v=BDgeA
  0dj7OU\n꽁 · 새해를 앞둔 람디의 소감: https://www.youtube.com/
- watch?v=_q2NvQkFcc0\nhttps://seeya-fanpage.com/archive/?record=20261230-bo
- ram-btn-dream-schedule
+ watch?v=_q2NvQkFcc0\n@ramirang_ · 12월 30일 「한밤의 꿈」 현장 
+ 영상: https://www.instagram.com/reel/Dho-04zupFv/\n@ggong_rami · 「연
+ 애의 조건」 댄스 타임: https://www.instagram.com/reel/DhnJsomSwBy
+ /\nhttps://seeya-fanpage.com/archive/?record=20261230-boram-btn-dream-sche
+ dule
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  30-boram-btn-dream-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261231-boram-six-1700@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261231T080000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 12월 31일 17:00 출연
@@ -20596,19 +20604,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:홍익대 대학로 아트센터 대극장
-DESCRIPTION:이보람\n17:00 · 공연 시작\n2차 캐스팅표에 기재
- 된 이보람의 시모어 출연 회차입니다.\n식스 · 2차 캐스
- 팅 스케줄 이미지: https://gall.dcinside.com/mini/board/view/?id=see
- ya&no=10547\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.t
- icket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=20
- 261231-boram-six-1700
+DESCRIPTION:이보람\n17:00 · 공연 시작\n12월 31일 오후 5시 홍
+ 익대 대학로 아트센터 대극장의 첫 번째 공연입니다. 2
+ 차 캐스팅표에 이보람이 제인 시모어 역으로 기재된 회
+ 차입니다.\nNOL 티켓 · 시모어 이보람 출연진 소개 및 연
+ 말연시 특별 공연 시간: https://nol.yanolja.com/ticket/products/26
+ 016751\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.ticket
+ .yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=2026123
+ 1-boram-six-1700
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  31-boram-six-1700
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261231-boram-six-2030@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261231T113000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 12월 31일 20:30 출연
@@ -20616,19 +20626,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:홍익대 대학로 아트센터 대극장
-DESCRIPTION:이보람\n20:30 · 공연 시작\n2차 캐스팅표에 기재
- 된 이보람의 시모어 출연 회차입니다.\n식스 · 2차 캐스
- 팅 스케줄 이미지: https://gall.dcinside.com/mini/board/view/?id=see
- ya&no=10547\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.t
- icket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=20
- 261231-boram-six-2030
+DESCRIPTION:이보람\n20:30 · 공연 시작\n12월 31일 오후 8시 30
+ 분에 열린 이날 두 번째 공연입니다. 제인 시모어 역 이
+ 보람의 커튼콜을 볼 수 있습니다.\n@nam_hee0928 · 12월 31일 
+ 20시 30분 공연 커튼콜: https://www.instagram.com/reel/Dhn7KFETSFn/\
+ nNOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특
+ 별 공연 시간: https://nol.yanolja.com/ticket/products/26016751\nYES24
+  공식 · 식스 2차 티켓 오픈 안내: https://m.ticket.yes24.com/No
+ tice/18785\nhttps://seeya-fanpage.com/archive/?record=20261231-boram-six-2
+ 030
 URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
  31-boram-six-2030
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20261221-boram-six-yes24-sale-end@seeya-fanpage.com
-DTSTAMP:20261221T150000Z
-LAST-MODIFIED:20261221T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20261231T145900Z
 SUMMARY:이보람 · 식스 더 뮤지컬 예스24 넵프라이즈 할인 
@@ -20650,8 +20663,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2026-12&event=activity-202612
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20270101-boram-six-1700@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20270101T080000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 1월 1일 17:00 출연
@@ -20659,12 +20672,15 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:홍익대 대학로 아트센터 대극장
-DESCRIPTION:이보람\n17:00 · 공연 시작\n2차 캐스팅표에 기재
- 된 이보람의 시모어 출연 회차입니다.\n식스 · 2차 캐스
- 팅 스케줄 이미지: https://gall.dcinside.com/mini/board/view/?id=see
- ya&no=10547\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.t
- icket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=20
- 270101-boram-six-1700
+DESCRIPTION:이보람\n17:00 · 공연 시작\n새해 첫날 오후 5시\, 
+ 홍익대 대학로 아트센터 대극장에서 한 차례 열린 공연
+ 입니다. 제인 시모어 역 이보람의 커튼콜 영상입니다.\n
+ 땅콩크림샌드 · 1월 1일 이보람 커튼콜: https://www.youtube.c
+ om/watch?v=7sok7GyFcsw\nNOL 티켓 · 시모어 이보람 출연진 소개
+  및 연말연시 특별 공연 시간: https://nol.yanolja.com/ticket/pro
+ ducts/26016751\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://
+ m.ticket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record
+ =20270101-boram-six-1700
 URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
  01-boram-six-1700
 END:VEVENT
@@ -20690,8 +20706,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20270103-boram-six-1500@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20270103T060000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 1월 3일 15:00 출연
@@ -20700,11 +20716,11 @@ TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:홍익대 대학로 아트센터 대극장
 DESCRIPTION:이보람\n15:00 · 공연 시작\n2차 캐스팅표에 기재
- 된 이보람의 시모어 출연 회차입니다.\n식스 · 2차 캐스
- 팅 스케줄 이미지: https://gall.dcinside.com/mini/board/view/?id=see
- ya&no=10547\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.t
- icket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=20
- 270103-boram-six-1500
+ 된 이보람의 시모어 출연 회차입니다.\nNOL 티켓 · 시모
+ 어 이보람 출연진 소개 및 연말연시 특별 공연 시간: http
+ s://nol.yanolja.com/ticket/products/26016751\nYES24 공식 · 식스 2차 
+ 티켓 오픈 안내: https://m.ticket.yes24.com/Notice/18785\nhttps://see
+ ya-fanpage.com/archive/?record=20270103-boram-six-1500
 URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
  03-boram-six-1500
 END:VEVENT
@@ -20780,8 +20796,8 @@ URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20270107-boram-six-2000@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20270107T110000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 1월 7일 20:00 출연
@@ -20790,18 +20806,18 @@ TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:홍익대 대학로 아트센터 대극장
 DESCRIPTION:이보람\n20:00 · 공연 시작\n2차 캐스팅표에 기재
- 된 이보람의 시모어 출연 회차입니다.\n식스 · 2차 캐스
- 팅 스케줄 이미지: https://gall.dcinside.com/mini/board/view/?id=see
- ya&no=10547\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.t
- icket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=20
- 270107-boram-six-2000
+ 된 이보람의 시모어 출연 회차입니다.\nNOL 티켓 · 시모
+ 어 이보람 출연진 소개 및 연말연시 특별 공연 시간: http
+ s://nol.yanolja.com/ticket/products/26016751\nYES24 공식 · 식스 2차 
+ 티켓 오픈 안내: https://m.ticket.yes24.com/Notice/18785\nhttps://see
+ ya-fanpage.com/archive/?record=20270107-boram-six-2000
 URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
  07-boram-six-2000
 END:VEVENT
 BEGIN:VEVENT
 UID:activity-20270109-boram-six-1700@seeya-fanpage.com
-DTSTAMP:20261104T150000Z
-LAST-MODIFIED:20261104T150000Z
+DTSTAMP:20270101T150000Z
+LAST-MODIFIED:20270101T150000Z
 SEQUENCE:0
 DTSTART:20270109T080000Z
 SUMMARY:이보람 · 식스 더 뮤지컬 · 1월 9일 17:00 출연
@@ -20810,11 +20826,11 @@ TRANSP:TRANSPARENT
 CATEGORIES:performance
 LOCATION:홍익대 대학로 아트센터 대극장
 DESCRIPTION:이보람\n17:00 · 공연 시작\n2차 캐스팅표에 기재
- 된 이보람의 시모어 출연 회차입니다.\n식스 · 2차 캐스
- 팅 스케줄 이미지: https://gall.dcinside.com/mini/board/view/?id=see
- ya&no=10547\nYES24 공식 · 식스 2차 티켓 오픈 안내: https://m.t
- icket.yes24.com/Notice/18785\nhttps://seeya-fanpage.com/archive/?record=20
- 270109-boram-six-1700
+ 된 이보람의 시모어 출연 회차입니다.\nNOL 티켓 · 시모
+ 어 이보람 출연진 소개 및 연말연시 특별 공연 시간: http
+ s://nol.yanolja.com/ticket/products/26016751\nYES24 공식 · 식스 2차 
+ 티켓 오픈 안내: https://m.ticket.yes24.com/Notice/18785\nhttps://see
+ ya-fanpage.com/archive/?record=20270109-boram-six-1700
 URL:https://seeya-fanpage.com/calendar/?month=2027-01&event=activity-202701
  09-boram-six-1700
 END:VEVENT
