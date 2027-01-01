@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-31T23:31:23+00:00",
+  "asOf": "2027-01-01T06:46:10+00:00",
   "rows": [
     {
       "no": 1,
       "id": "bKtgHX-Xbs4",
       "title": "삐딱한 Y2K 스포티룩",
-      "likes": 281
+      "likes": 285
     },
     {
       "no": 2,
@@ -47,7 +47,7 @@
       "no": 8,
       "id": "YURfivPyn9U",
       "title": "혼자서도 씩씩한 양갈래 트레이닝룩",
-      "likes": 191
+      "likes": 192
     },
     {
       "no": 9,
@@ -59,7 +59,7 @@
       "no": 10,
       "id": "xCEGV016sTI",
       "title": "감기 조심하세요 레트로 소녀룩",
-      "likes": 191
+      "likes": 192
     },
     {
       "no": 11,
@@ -71,25 +71,25 @@
       "no": 12,
       "id": "HyeVWXiW36w",
       "title": "자유로운 영혼의 삼색룩",
-      "likes": 237
+      "likes": 236
     },
     {
       "no": 13,
       "id": "q9Op2lZIgfw",
       "title": "옷장 속 사연있는 꼬마룩",
-      "likes": 162
+      "likes": 165
     },
     {
       "no": 14,
       "id": "wBlWqyFnDBY",
       "title": "나홀로 집에 파티룩",
-      "likes": 178
+      "likes": 179
     },
     {
       "no": 15,
       "id": "JV64HIKgylg",
       "title": "사실은 첫눈을 기다리던 데이트룩",
-      "likes": 206
+      "likes": 210
     }
   ]
 }
