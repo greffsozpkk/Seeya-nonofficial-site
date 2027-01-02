@@ -81,7 +81,7 @@ function writePage(target,html){
 fs.copyFileSync(path.join(root,'src/renewal/christmas-invite.css'),path.join(output,'assets/christmas-invite.css'));
 const treeInviteHead='<link rel="stylesheet" href="/renewal/test/assets/christmas-invite.css">';
 fs.copyFileSync(path.join(root,'src/renewal/recap-invite.css'),path.join(output,'assets/recap-invite.css'));
-const homeHead=treeInviteHead+'<link rel="stylesheet" href="/renewal/test/assets/recap-invite.css">';
+const homeHead='<link rel="stylesheet" href="/renewal/test/assets/recap-invite.css">';
 writePage('renewal/test/index.html',render({key:'home',extraHead:homeHead,content:testLinks(pages.home({rows,allRows,events,today,hero,diaryCatalog})),script:'pages-client.js'}));
 // The example uses the theme navigation item, without adding another menu entry.
 const themeAsset=name=>{
