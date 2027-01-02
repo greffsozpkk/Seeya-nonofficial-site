@@ -13117,8 +13117,9 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "bnt뉴스",
-      "url": "https://www.bntnews.co.kr/article/view/bnt202608070236"
+      "label": "ARIRANG K-POP · Simply K-Pop 18회 「빛의 반대편에서」",
+      "url": "https://www.youtube.com/watch?v=Ie-WCR9NLHw",
+      "publishedDate": "2026-08-07"
     },
     "status": "available",
     "tags": [
@@ -13128,10 +13129,18 @@
     "note": "아리랑TV에서 선보인 이보람의 신곡 무대입니다.",
     "additionalSources": [
       {
+        "label": "bnt뉴스",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202608070236"
+      },
+      {
         "label": "씨야 일정표",
         "url": "https://docs.google.com/spreadsheets/d/1r7aGbHpoYf6f-ixZI3dNZ9v7Pnt0CAVRgKWWNxPdPhI/edit#range=%27%EC%A7%80%EB%82%98%EA%B0%84%EA%B2%83%EB%93%A4%27%21A61%3AF61"
       }
-    ]
+    ],
+    "updatedAt": "2027-01-02",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=Ie-WCR9NLHw"
+    }
   },
   {
     "id": "20260806-seeya-musing-sa",
@@ -16903,6 +16912,11 @@
         "label": "땅콩크림샌드 · [씨야/남규리] First Again_음감회 in 성수율 (2026.05.21)",
         "url": "https://www.youtube.com/watch?v=_4B97D_rnb0",
         "publishedDate": "2026-06-03"
+      },
+      {
+        "label": "땅콩크림샌드 · 성수율 팬사인회 김연지 (촬영 제리제이)",
+        "url": "https://www.youtube.com/watch?v=Hw4T5euWuOQ",
+        "publishedDate": "2026-05-29"
       }
     ],
     "status": "available",
@@ -16914,7 +16928,7 @@
     "dateStatus": "tentative",
     "dateBasis": "event",
     "publishedDate": "2026-05-22",
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "v488-audit-004",
@@ -18260,7 +18274,7 @@
         "publishedDate": "2026-04-17"
       },
       {
-        "label": "SEEYA Official · #남규리 의 사랑의 인사 2026 with",
+        "label": "SEEYA Official · 김연지와 함께한 사랑의 인사 2026",
         "url": "https://www.youtube.com/watch?v=QOxBzlWPFlc",
         "publishedDate": "2026-04-20"
       },
@@ -18283,9 +18297,19 @@
         "label": "남규리의 귤멍 · 허경환과 함께한 사랑의 인사 2026",
         "url": "https://www.youtube.com/watch?v=fZRczmoAggc",
         "publishedDate": "2026-04-22"
+      },
+      {
+        "label": "남규리의 귤멍 · 이세영과 함께한 사랑의 인사 2026",
+        "url": "https://www.youtube.com/watch?v=eZLx6be0Drw",
+        "publishedDate": "2026-04-21"
+      },
+      {
+        "label": "남규리의 귤멍 · 황가람과 함께한 사랑의 인사 2026",
+        "url": "https://www.youtube.com/watch?v=zgPmcyfCtds",
+        "publishedDate": "2026-04-23"
       }
     ],
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "v4145-ctLA9ECbcoo",
@@ -19752,7 +19776,7 @@
     "id": "v4145-_tCxUsVAd_U",
     "date": "2026-03-01",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-09-25",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 귤멍 Ep.36 · 인간시장 대본 리딩·시사회",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -19767,7 +19791,13 @@
       "url": "https://www.youtube.com/watch?v=_tCxUsVAd_U",
       "publishedDate": "2026-03-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 인간시장 대본 리딩 현장 (쇼츠)",
+        "url": "https://www.youtube.com/watch?v=-DwR0EqHGfA",
+        "publishedDate": "2026-03-01"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
@@ -19950,7 +19980,13 @@
       "label": "남규리의 귤멍 · 공식 영상",
       "url": "https://www.youtube.com/watch?v=1ca4er9zDD0"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 딸기 두쫀쿠 만들기 (쇼츠)",
+        "url": "https://www.youtube.com/watch?v=YNCslwKHw5c",
+        "publishedDate": "2026-02-08"
+      }
+    ],
     "status": "available",
     "tags": [
       "2026",
@@ -19960,7 +19996,8 @@
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
     "publishedDate": "2026-02-08",
-    "episode": 33
+    "episode": 33,
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "v488-audit-019",
@@ -20140,7 +20177,7 @@
     "id": "v4145-5CD4IThQet0",
     "date": "2026-02-01",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 귤멍 Ep.32 · 홍콩 여행 2편",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -20155,7 +20192,13 @@
       "url": "https://www.youtube.com/watch?v=5CD4IThQet0",
       "publishedDate": "2026-02-01"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 홍콩 여행 2편 예고 (쇼츠)",
+        "url": "https://www.youtube.com/watch?v=fPQIwFYPHzU",
+        "publishedDate": "2026-02-01"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
@@ -20270,7 +20313,7 @@
     "id": "v4145-frUkQQcK6iQ",
     "date": "2026-01-18",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-09-25",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 귤멍 Ep.30 · 구독자와 함께하는 귤식당",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -20285,7 +20328,13 @@
       "url": "https://www.youtube.com/watch?v=frUkQQcK6iQ",
       "publishedDate": "2026-01-18"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 귤식당 오픈 예고 (쇼츠)",
+        "url": "https://www.youtube.com/watch?v=OaX7K0TN-Hc",
+        "publishedDate": "2026-01-18"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
@@ -20740,7 +20789,7 @@
     "id": "v4145-wmOhX7wUndk",
     "date": "2025-12-28",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-09-25",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 귤멍 Ep.27 · December Dream MV 비하인드",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -20755,7 +20804,13 @@
       "url": "https://www.youtube.com/watch?v=wmOhX7wUndk",
       "publishedDate": "2025-12-28"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · December Dream 뮤직비디오 촬영 현장 (쇼츠)",
+        "url": "https://www.youtube.com/watch?v=B2pYJbvHvdo",
+        "publishedDate": "2025-12-28"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
@@ -21565,7 +21620,7 @@
     "id": "v4145-EZDH03RfPKQ",
     "date": "2025-11-16",
     "addedAt": "2026-09-25",
-    "updatedAt": "2026-09-25",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 귤멍 Ep.21 · 인간시장 촬영 비하인드 1편",
     "program": "남규리의 귤멍",
     "type": "official",
@@ -21580,7 +21635,13 @@
       "url": "https://www.youtube.com/watch?v=EZDH03RfPKQ",
       "publishedDate": "2025-11-16"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "남규리의 귤멍 · 인간시장 촬영 현장과 남규리의 연기 준비 (쇼츠)",
+        "url": "https://www.youtube.com/watch?v=xycH73F9D0A",
+        "publishedDate": "2025-11-16"
+      }
+    ],
     "status": "available",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
@@ -21749,6 +21810,11 @@
         "label": "늦덕보람 · [통합본] 이보람(씨야) 시작의 아이 (박다혜•마크툽) | 빡다혜+먼키의 발자국 라이브 | 리메이크 템포 버전",
         "url": "https://www.youtube.com/watch?v=slwcgdoUHZE",
         "publishedDate": "2026-09-26"
+      },
+      {
+        "label": "스튜디오 드리밍 · 먼키의 발자국 이보람 메들리 라이브 클립",
+        "url": "https://www.youtube.com/watch?v=UbHNgmn3Z_o",
+        "publishedDate": "2025-11-10"
       }
     ],
     "status": "available",
@@ -21760,7 +21826,7 @@
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
     "publishedDate": "2025-11-06",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "v491-album-4132158",
@@ -25179,7 +25245,13 @@
       "label": "Beginagain 비긴어게인",
       "url": "https://www.youtube.com/watch?v=_y5Pbme0BBo"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "비긴어게인 오픈마이크 · 이보람 「형 (兄)」 포커스캠",
+        "url": "https://www.youtube.com/watch?v=mnqdX_waAsQ",
+        "publishedDate": "2025-02-10"
+      }
+    ],
     "status": "available",
     "tags": [
       "2020~2025",
@@ -25188,7 +25260,8 @@
     "note": "날짜는 영상 공개일이며 실제 촬영·진행일은 미상입니다.",
     "dateStatus": "confirmed",
     "dateBasis": "video-published",
-    "publishedDate": "2024-04-29"
+    "publishedDate": "2024-04-29",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "20240429-gyuri-hypeboy3",
@@ -63752,7 +63825,7 @@
     "id": "20261010-yeonji-for-rest-live",
     "date": "2026-10-10",
     "addedAt": "2026-10-08",
-    "updatedAt": "2026-10-12",
+    "updatedAt": "2027-01-02",
     "title": "김연지 · 숲세권 라이브 「노래」",
     "program": "숲세권 라이브 For:Rest LIVE",
     "type": "music-show",
@@ -63778,6 +63851,11 @@
       {
         "label": "숲세권 라이브 공식 · 김연지 티저·공개 일정",
         "url": "https://www.instagram.com/p/DeOBYdwq9cQ/"
+      },
+      {
+        "label": "숲세권 라이브 공식 · 김연지가 직접 쓴 자신의 이야기",
+        "url": "https://www.youtube.com/watch?v=Xh3Ul-X7T2c",
+        "publishedDate": "2026-10-10"
       }
     ],
     "status": "available",
@@ -69619,11 +69697,16 @@
     "album": "",
     "thumbnail": "",
     "source": {
-      "label": "땅콩크림샌드 · 1월 1일 이보람 커튼콜",
-      "url": "https://www.youtube.com/watch?v=7sok7GyFcsw",
+      "label": "커튼콜 모아 · 1월 1일 식스 커튼콜 4K (00:24~00:30 화면 끊김)",
+      "url": "https://www.youtube.com/watch?v=G6aLwrC6GR4",
       "publishedDate": "2027-01-02"
     },
     "additionalSources": [
+      {
+        "label": "땅콩크림샌드 · 1월 1일 이보람 커튼콜",
+        "url": "https://www.youtube.com/watch?v=7sok7GyFcsw",
+        "publishedDate": "2027-01-02"
+      },
       {
         "label": "NOL 티켓 · 시모어 이보람 출연진 소개 및 연말연시 특별 공연 시간",
         "url": "https://nol.yanolja.com/ticket/products/26016751"
@@ -69632,9 +69715,19 @@
         "label": "YES24 공식 · 식스 2차 티켓 오픈 안내",
         "url": "https://m.ticket.yes24.com/Notice/18785",
         "publishedDate": "2026-11-04"
+      },
+      {
+        "label": "람보바라기 · 시모어 이보람 커튼콜",
+        "url": "https://www.youtube.com/watch?v=uc3jIrUVHGo",
+        "publishedDate": "2027-01-02"
+      },
+      {
+        "label": "람보바라기 · 1월 1일 공연 퇴근길",
+        "url": "https://www.youtube.com/watch?v=hhyjBEvof6c",
+        "publishedDate": "2027-01-02"
       }
     ],
-    "note": "새해 첫날 오후 5시, 홍익대 대학로 아트센터 대극장에서 한 차례 열린 공연입니다. 제인 시모어 역 이보람의 커튼콜 영상입니다.",
+    "note": "새해 첫날 오후 5시, 홍익대 대학로 아트센터 대극장에서 한 차례 열린 공연입니다. 제인 시모어 역 이보람의 커튼콜과 공연을 마친 뒤 퇴근길 모습을 볼 수 있습니다.",
     "dateBasis": "event",
     "dateStatus": "confirmed",
     "eventState": "completed",
@@ -69651,7 +69744,7 @@
     },
     "venue": "홍익대 대학로 아트센터 대극장",
     "homeActions": {
-      "watch": "https://www.youtube.com/watch?v=7sok7GyFcsw"
+      "watch": "https://www.youtube.com/watch?v=G6aLwrC6GR4"
     }
   },
   {
@@ -75183,6 +75276,41 @@
         "label": "K-Moment Studio · 화천 선등거리 「사랑의 인사」 쇼츠",
         "url": "https://www.youtube.com/watch?v=nyih_sMds6Q",
         "publishedDate": "2027-01-01"
+      },
+      {
+        "label": "식도락 · 화천 선등거리 남규리 직캠",
+        "url": "https://www.youtube.com/watch?v=9QxJtC34UIs",
+        "publishedDate": "2026-12-26"
+      },
+      {
+        "label": "행샷TV · 손에 입김을 불며 노래하는 남규리",
+        "url": "https://www.youtube.com/watch?v=MBD59OOW73w",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "K-SINGER TV · 선등거리 점등식 「Stay」 짧은 영상",
+        "url": "https://www.youtube.com/watch?v=oHOuSGoXbYY",
+        "publishedDate": "2026-12-27"
+      },
+      {
+        "label": "K-Moment Studio · 「미친 사랑의 노래」 4K 쇼츠",
+        "url": "https://www.youtube.com/watch?v=LxNlAE_UQkA",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "행샷TV · 하얀 털모자를 쓴 남규리 직캠",
+        "url": "https://www.youtube.com/watch?v=ILU32ARq0io",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "하늘엔눈 · 무대에서 김연지를 챙기는 남규리",
+        "url": "https://www.youtube.com/watch?v=s7XVKkmCvOU",
+        "publishedDate": "2026-12-28"
+      },
+      {
+        "label": "K-Moment Studio · 씨야 응원해요 4K 쇼츠",
+        "url": "https://www.youtube.com/watch?v=7QJgHwnZkGQ",
+        "publishedDate": "2026-12-31"
       }
     ],
     "status": "available",
@@ -80876,7 +81004,7 @@
     "id": "20261218-gyuri-gangnam-square-busking-clips",
     "date": "2026-12-18",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "program": "강남아트 버스킹 현장 영상 모음 · 강남스퀘어",
     "type": "video",
@@ -81086,6 +81214,11 @@
         "label": "권꾸 · 강남 버스킹 노래 모음 1편",
         "url": "https://www.youtube.com/watch?v=sreIbyZHD2c",
         "publishedDate": "2026-12-18"
+      },
+      {
+        "label": "견우미디어 · 강남 버스킹 「December Dream」 (YouTube에서 보기)",
+        "url": "https://www.youtube.com/watch?v=ahLHqDvQ_lY",
+        "publishedDate": "2027-01-02"
       }
     ],
     "status": "available",
@@ -96836,5 +96969,78 @@
       "김승호"
     ],
     "note": "김승호 감독이 1월 1일 남규리 주연의 숏폼 드라마 「인간시장 / LIKE ME」 공개 소감을 전했습니다. 2025년 겨울에 촬영한 작품으로, 감독은 2026년 연말에 공개됐다고 밝히며 DramaBox, GoodShort, Loomi를 소개했습니다."
+  },
+  {
+    "id": "20260110-gyuri-slay-december-dream",
+    "date": "2026-01-10",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "남규리 · 슬레이와 함께 부른 「December Dream」",
+    "program": "남규리의 귤멍",
+    "type": "video",
+    "members": [
+      "남규리"
+    ],
+    "songs": [
+      "December Dream"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "남규리의 귤멍 · 남규리 X SLAY 듀엣 커버",
+      "url": "https://www.youtube.com/watch?v=4vJecNsnSZE",
+      "publishedDate": "2026-01-10"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-01-10",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "tags": [
+      "2026",
+      "남규리의 귤멍"
+    ],
+    "note": "남규리와 슬레이가 「December Dream」을 듀엣으로 부른 짧은 영상입니다. 날짜는 영상 공개일입니다."
+  },
+  {
+    "id": "20261106-yeonji-jamgolbus-medley",
+    "date": "2026-11-06",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "김연지 · 잠골버스 「구두」·「미친 사랑의 노래」 메들리",
+    "program": "잠골버스",
+    "type": "video",
+    "members": [
+      "김연지"
+    ],
+    "songs": [
+      "구두",
+      "미친 사랑의 노래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "source": {
+      "label": "잠골버스 · 씨야 「구두」·「미친 사랑의 노래」 메들리 풀버전",
+      "url": "https://www.youtube.com/watch?v=A3WMq587TEo",
+      "publishedDate": "2026-11-06"
+    },
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "publishedDate": "2026-11-06",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "tags": [
+      "2026",
+      "잠골버스"
+    ],
+    "note": "잠골버스에서 김연지가 부른 씨야의 「구두」와 「미친 사랑의 노래」 메들리 풀버전입니다. 날짜는 영상 공개일입니다."
   }
 ]
