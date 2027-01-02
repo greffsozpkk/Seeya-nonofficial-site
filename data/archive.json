@@ -12166,10 +12166,15 @@
         "label": "투카로그 · [4K]260830 씨야 콘서트 김용준 어떻게널잊어 직캠",
         "url": "https://www.youtube.com/watch?v=Pulo2omaoLY",
         "publishedDate": "2026-08-31"
+      },
+      {
+        "label": "람보바라기 · 8월 29일 서울 첫날 「미친 사랑의 노래」",
+        "url": "https://www.youtube.com/watch?v=nqYmBImI53c",
+        "publishedDate": "2026-08-31"
       }
     ],
     "endDate": "2026-08-30",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "v492-sVhd4C_aeKM",
@@ -17987,9 +17992,14 @@
         "label": "🐿람보바라기 · 여인의 향기가 물신 풍기는 이보람상무님😍",
         "url": "https://www.youtube.com/watch?v=r6CemeoyfgQ",
         "publishedDate": "2026-04-18"
+      },
+      {
+        "label": "땅콩크림샌드 · 이보람 부산 단독 콘서트 「질풍가도」",
+        "url": "https://www.youtube.com/watch?v=4mwzSVNfn5U",
+        "publishedDate": "2026-09-16"
       }
     ],
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "v488-audit-038",
@@ -73969,7 +73979,7 @@
     "id": "20261211-gyuri-gangnam-art-coex-1700",
     "date": "2026-12-11",
     "addedAt": "2026-12-01",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 강남아트 게릴라 버스킹 · 코엑스 동측광장 1회",
     "program": "남규리 × 강남아트 · 첫눈이 뭐길래",
     "type": "event",
@@ -74268,6 +74278,11 @@
       {
         "label": "낭만나그네임홍규 · 대형 기획사 연습생 때 남규리가 꿈꾸던 버스킹 ❄️☃️🍊🎶",
         "url": "https://www.youtube.com/watch?v=95VAsFoSncU",
+        "publishedDate": "2026-12-12"
+      },
+      {
+        "label": "JicCam H. · 코엑스 1부 「사랑의 인사」 4K 직캠",
+        "url": "https://www.youtube.com/watch?v=9GpxRPDDjoE",
         "publishedDate": "2026-12-12"
       }
     ],
@@ -75316,6 +75331,21 @@
       {
         "label": "K-Moment Studio · 씨야 응원해요 4K 쇼츠",
         "url": "https://www.youtube.com/watch?v=7QJgHwnZkGQ",
+        "publishedDate": "2026-12-31"
+      },
+      {
+        "label": "K-Moment Studio · 선등거리 점등식 「Stay」 4K 쇼츠",
+        "url": "https://www.youtube.com/watch?v=eYTu-8dZCms",
+        "publishedDate": "2027-01-02"
+      },
+      {
+        "label": "부엉이나무 · 남규리·김연지 「봄처럼 그댄」 마지막 후렴",
+        "url": "https://www.youtube.com/watch?v=QN3iMHUV7Jk",
+        "publishedDate": "2027-01-02"
+      },
+      {
+        "label": "태지맘 · 화천 선등거리 점등식과 축하공연 현장",
+        "url": "https://www.youtube.com/watch?v=48jHWl26x08",
         "publishedDate": "2026-12-31"
       }
     ],
@@ -80227,7 +80257,7 @@
     "id": "20260106-boram-worldmom-ulsan",
     "date": "2026-01-06",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2027-01-02",
     "title": "이보람 · 세상을 바꾸는 여자들 울산",
     "program": "세상을 바꾸는 여자들 울산",
     "type": "event",
@@ -80245,7 +80275,13 @@
       "url": "https://www.youtube.com/watch?v=ZKum2sMBf0w",
       "publishedDate": "2026-01-07"
     },
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "label": "꽁 · 울산 공연 퇴근길 생일 축하 인사",
+        "url": "https://www.youtube.com/watch?v=PBtT4koVXpY",
+        "publishedDate": "2026-01-31"
+      }
+    ],
     "status": "available",
     "dateStatus": "tentative",
     "dateBasis": "event",
@@ -80461,7 +80497,7 @@
     "id": "20261211-gyuri-coex-busking-clips",
     "date": "2026-12-11",
     "addedAt": "2026-12-20",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2027-01-02",
     "title": "남규리 · 강남아트 버스킹 현장 영상 모음 · 코엑스 동측광장",
     "program": "강남아트 버스킹 현장 영상 모음 · 코엑스 동측광장",
     "type": "video",
@@ -80991,6 +81027,16 @@
         "label": "신짱캠 · 코엑스 · Last Christmas, Holly Jolly Christmas",
         "url": "https://www.youtube.com/watch?v=NZAUhVeUlnE",
         "publishedDate": "2026-12-25"
+      },
+      {
+        "label": "shinlim · 코엑스 「첫눈이 뭐길래」 4K 직캠",
+        "url": "https://www.youtube.com/watch?v=UcICq7pn_Ew",
+        "publishedDate": "2026-12-30"
+      },
+      {
+        "label": "shinlim · 코엑스 「Last Christmas」 4K 직캠",
+        "url": "https://www.youtube.com/watch?v=17Ogui5cCJc",
+        "publishedDate": "2026-12-30"
       }
     ],
     "status": "available",
@@ -97048,5 +97094,174 @@
       "잠골버스"
     ],
     "note": "잠골버스에서 김연지가 부른 씨야의 「구두」와 「미친 사랑의 노래」 메들리 풀버전입니다. 날짜는 영상 공개일입니다."
+  },
+  {
+    "id": "20270102-seeya-the-fan-live-crazy-love-song",
+    "date": "2027-01-02",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "type": "official",
+    "songs": [
+      "미친 사랑의 노래"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "SEEYA Official · 미친 사랑의 노래 (콘서트 ver.)",
+      "url": "https://www.youtube.com/watch?v=M2O6K9U1ZGE",
+      "publishedDate": "2027-01-02"
+    },
+    "publishedDate": "2027-01-02",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=M2O6K9U1ZGE"
+    },
+    "title": "씨야 · 2026 콘서트 라이브 클립 「미친 사랑의 노래」",
+    "program": "2026 씨야 콘서트 라이브 클립",
+    "members": [
+      "남규리",
+      "김연지",
+      "이보람"
+    ],
+    "tags": [
+      "2027",
+      "THE FAN",
+      "20주년",
+      "라이브 클립"
+    ],
+    "note": "씨야가 20주년 전국 투어 「THE FAN」에서 부른 「미친 사랑의 노래」 콘서트 버전입니다. 1월 2일 오후 8시 씨야 공식 유튜브 채널에서 공개됐습니다."
+  },
+  {
+    "id": "20251130-boram-begin-again-gyeongju",
+    "date": "2025-11-30",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "type": "music-show",
+    "songs": [
+      "당신을 위하여",
+      "사랑보다 깊은 상처",
+      "바람기억",
+      "남과 여",
+      "미워요"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "비긴어게인 · 경주 추억여행 버스킹 티저 및 방송 일정",
+        "url": "https://www.youtube.com/watch?v=CXWB5Jqi7UQ",
+        "publishedDate": "2025-11-12"
+      },
+      {
+        "label": "비긴어게인 · 이보람 「당신을 위하여」",
+        "url": "https://www.youtube.com/watch?v=kQE0SvSh7Qw",
+        "publishedDate": "2025-11-19"
+      },
+      {
+        "label": "비긴어게인 · 이보람·황가람 「사랑보다 깊은 상처」",
+        "url": "https://www.youtube.com/watch?v=4o5HlnYyFHQ",
+        "publishedDate": "2025-11-19"
+      },
+      {
+        "label": "비긴어게인 · 이보람·황가람 듀엣 쇼츠",
+        "url": "https://www.youtube.com/watch?v=HrKqRrGMltM",
+        "publishedDate": "2025-11-20"
+      },
+      {
+        "label": "비긴어게인 · 이보람·DK 「남과 여」",
+        "url": "https://www.youtube.com/watch?v=_L-E3PSBJzw",
+        "publishedDate": "2025-12-03"
+      },
+      {
+        "label": "비긴어게인 · 이보람 「미워요」",
+        "url": "https://www.youtube.com/watch?v=Kj9EJpYLU6U",
+        "publishedDate": "2025-12-10"
+      },
+      {
+        "label": "비긴어게인 · 이보람 오픈마이크 모아듣기",
+        "url": "https://www.youtube.com/watch?v=IiHL_gys1YU",
+        "publishedDate": "2026-01-20"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "broadcast",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "비긴어게인 · 이보람 「바람기억」",
+      "url": "https://www.youtube.com/watch?v=8RfogrVyoa8",
+      "publishedDate": "2025-11-26"
+    },
+    "publishedDate": "2025-11-26",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=8RfogrVyoa8"
+    },
+    "title": "이보람 · 비긴어게인 오픈마이크 경주 버스킹",
+    "program": "JTBC 비긴어게인 오픈마이크",
+    "members": [
+      "이보람"
+    ],
+    "tags": [
+      "2025",
+      "경주",
+      "버스킹",
+      "비긴어게인"
+    ],
+    "note": "이보람이 DK, 황가람과 함께한 경주 버스킹입니다. 11월 30일은 JTBC 방송일입니다. 공식 채널에서 11월 19일부터 12월 10일까지 공개한 솔로 무대와 황가람·DK와의 듀엣을 함께 모았습니다."
+  },
+  {
+    "id": "20240422-boram-begin-again-butterfly",
+    "date": "2024-04-22",
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "type": "official",
+    "songs": [
+      "Butterfly"
+    ],
+    "album": "",
+    "thumbnail": "",
+    "additionalSources": [
+      {
+        "label": "비긴어게인 · 「Butterfly」 쇼츠",
+        "url": "https://www.youtube.com/watch?v=0zkMP-M9mxg",
+        "publishedDate": "2024-04-24"
+      }
+    ],
+    "status": "available",
+    "dateStatus": "confirmed",
+    "dateBasis": "video-published",
+    "eventState": "completed",
+    "calendar": {
+      "enabled": false
+    },
+    "source": {
+      "label": "비긴어게인 · 이보람 「Butterfly」",
+      "url": "https://www.youtube.com/watch?v=YRFvXsl8IMM",
+      "publishedDate": "2024-04-22"
+    },
+    "publishedDate": "2024-04-22",
+    "homeActions": {
+      "watch": "https://www.youtube.com/watch?v=YRFvXsl8IMM"
+    },
+    "title": "이보람 · 비긴어게인 오픈마이크 「Butterfly」",
+    "program": "비긴어게인 오픈마이크",
+    "members": [
+      "이보람"
+    ],
+    "tags": [
+      "2024",
+      "비긴어게인"
+    ],
+    "note": "이보람이 비긴어게인 오픈마이크에서 부른 「Butterfly」입니다. 날짜는 공식 무대 영상 공개일입니다."
   }
 ]
