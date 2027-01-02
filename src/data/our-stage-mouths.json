@@ -370,5 +370,23 @@
       294,
       334
     ]
+  },
+  "boram-six-seymour": {
+    "br": [
+      290,
+      292
+    ]
+  },
+  "gyuri-gangnam-busking": {
+    "gr": [
+      769,
+      292
+    ]
+  },
+  "yeonji-osmanthus": {
+    "yj": [
+      1244,
+      292
+    ]
   }
 }

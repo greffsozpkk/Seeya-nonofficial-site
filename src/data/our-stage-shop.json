@@ -236,5 +236,77 @@
     ],
     "method": "Built-in image_gen",
     "sourceLabel": "MBC 음악중심 무대 보기"
+  },
+  {
+    "id": "boram-six-seymour",
+    "name": "식스 · 제인 시모어 (2026)",
+    "type": "STAGE STYLE",
+    "price": 60,
+    "allowedMembers": [
+      "br"
+    ],
+    "date": "2026.12.22",
+    "url": "https://www.youtube.com/watch?v=pP1s6D11ZZw",
+    "note": "커튼콜의 은빛 왕관과 검은 망사 소매, 흰색 코르셋과 앞뒤 길이가 다른 치마를 담았어요.",
+    "image": "/images/game/our-stage/layers/winter-stages-2026.png",
+    "width": 1536,
+    "height": 1024,
+    "members": [
+      [
+        96,
+        371
+      ]
+    ],
+    "method": "Built-in image_gen",
+    "sourceLabel": "식스 커튼콜 보기",
+    "smile": true
+  },
+  {
+    "id": "gyuri-gangnam-busking",
+    "name": "첫눈 버스킹 · 강남스퀘어 (2026)",
+    "type": "STAGE STYLE",
+    "price": 60,
+    "allowedMembers": [
+      "gr"
+    ],
+    "date": "2026.12.18",
+    "url": "https://www.youtube.com/watch?v=AmoG2g3CfEU",
+    "note": "진주 머리띠에 흰 케이프를 두르고, 연분홍 튀튀와 레이스 장갑으로 겨울 버스킹 무대를 꾸몄어요.",
+    "image": "/images/game/our-stage/layers/winter-stages-2026.png",
+    "width": 1536,
+    "height": 1024,
+    "members": [
+      [
+        578,
+        377
+      ]
+    ],
+    "method": "Built-in image_gen",
+    "sourceLabel": "강남스퀘어 버스킹 보기",
+    "smile": true
+  },
+  {
+    "id": "yeonji-osmanthus",
+    "name": "은목서 · 연지의 작은 정원 (2026)",
+    "type": "STAGE STYLE",
+    "price": 60,
+    "allowedMembers": [
+      "yj"
+    ],
+    "date": "2026.12.23",
+    "url": "https://www.youtube.com/watch?v=ULxZsI6Ta50",
+    "note": "긴 웨이브에 검은 단추가 달린 아이보리 니트와 벨트를 두른 와이드 팬츠를 맞췄어요.",
+    "image": "/images/game/our-stage/layers/winter-stages-2026.png",
+    "width": 1536,
+    "height": 1024,
+    "members": [
+      [
+        1060,
+        397
+      ]
+    ],
+    "method": "Built-in image_gen",
+    "sourceLabel": "은목서 팬미팅 보기",
+    "smile": true
   }
 ]

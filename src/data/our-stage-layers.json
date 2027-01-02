@@ -1391,5 +1391,71 @@
       }
     },
     "headImage": "/images/game/our-stage/layers/california-dream-earrings.png"
+  },
+  "boram-six-seymour": {
+    "image": "/images/game/our-stage/layers/winter-stages-2026.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "br": {
+        "head": [
+          96,
+          2,
+          371,
+          507
+        ],
+        "body": [
+          147,
+          590,
+          280,
+          429
+        ],
+        "chin": 340
+      }
+    }
+  },
+  "gyuri-gangnam-busking": {
+    "image": "/images/game/our-stage/layers/winter-stages-2026.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "gr": {
+        "head": [
+          578,
+          60,
+          377,
+          489
+        ],
+        "body": [
+          580,
+          590,
+          376,
+          429
+        ],
+        "chin": 340
+      }
+    }
+  },
+  "yeonji-osmanthus": {
+    "image": "/images/game/our-stage/layers/winter-stages-2026.png",
+    "width": 1536,
+    "height": 1024,
+    "members": {
+      "yj": {
+        "head": [
+          1060,
+          60,
+          397,
+          489
+        ],
+        "body": [
+          1112,
+          590,
+          273,
+          429
+        ],
+        "chin": 340
+      }
+    }
   }
 }

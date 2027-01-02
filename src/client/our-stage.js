@@ -30,7 +30,8 @@ const sprite=(id,override,motion=false,equippedOnly=false)=>{
  const clothing=equippedOnly?styles.find(o=>o.id===s.equipped[id]):override||outfit(id),hair=equippedOnly?styles.find(o=>o.id===s.hair[id]):override||outfit(id,'hair'),head=layers[hair.id],body=layers[clothing.id],h=head.members[id],b=body.members[id];
  const {hw,hh,bh,bw,headX,headY,bodyX,bodyY}=require('../shared/our-stage-sprite-geometry')(id,hair.id,clothing.id,layers);
  // Expression follows the outfit; a separate hairstyle keeps its own face and accessories.
- const smileStyle=cardSmileHeads[clothing.id]&&hair.headKind!=='가면'?(cardSmileHeads[hair.id]?hair.id:clothing.id):null;
+ const smileBase=clothing.smile?'first-again':clothing.id;
+ const smileStyle=cardSmileHeads[smileBase]&&hair.headKind!=='가면'?(cardSmileHeads[hair.id]?hair.id:smileBase):null;
  const mouth=mouthPositions[hair.id][id],sourceMouth=smileStyle&&mouthPositions[smileStyle][id];
  const smilePatch=smileStyle?'<svg x="'+(mouth[0]-42)+'" y="'+(mouth[1]-21)+'" width="84" height="54" viewBox="'+[sourceMouth[0]-42,sourceMouth[1]-21,84,54].join(' ')+'" overflow="hidden"><image href="'+cardSmileHeads[smileStyle]+'" width="1536" height="1024"/></svg>':'';
  const part=(data,box,x,y,w,height,face=false)=>`<svg x="${x}" y="${y}" width="${w}" height="${height}" viewBox="${box.join(' ')}" overflow="hidden" preserveAspectRatio="none"><image href="${data.image}" width="${data.width}" height="${data.height}"/>${face?smilePatch:''}</svg>`;

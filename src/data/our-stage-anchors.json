@@ -826,5 +826,41 @@
         381
       ]
     }
+  },
+  "boram-six-seymour": {
+    "br": {
+      "head": [
+        288,
+        340
+      ],
+      "neck": [
+        289,
+        592
+      ]
+    }
+  },
+  "gyuri-gangnam-busking": {
+    "gr": {
+      "head": [
+        768,
+        340
+      ],
+      "neck": [
+        768,
+        592
+      ]
+    }
+  },
+  "yeonji-osmanthus": {
+    "yj": {
+      "head": [
+        1243,
+        340
+      ],
+      "neck": [
+        1247,
+        592
+      ]
+    }
   }
 }
