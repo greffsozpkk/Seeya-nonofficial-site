@@ -69687,7 +69687,7 @@
     "date": "2027-01-01",
     "title": "이보람 · 식스 더 뮤지컬 · 1월 1일 17:00 출연",
     "addedAt": "2026-11-05",
-    "updatedAt": "2027-01-02",
+    "updatedAt": "2027-01-02T06:56:21.055743+00:00",
     "program": "식스 더 뮤지컬",
     "type": "concert",
     "members": [
@@ -69725,6 +69725,12 @@
         "label": "람보바라기 · 1월 1일 공연 퇴근길",
         "url": "https://www.youtube.com/watch?v=hhyjBEvof6c",
         "publishedDate": "2027-01-02"
+      },
+      {
+        "label": "🐿람보바라기",
+        "url": "https://www.youtube.com/watch?v=i_A4OOd-LLU",
+        "publishedDate": "2027-01-01",
+        "autoDiscovery": true
       }
     ],
     "note": "새해 첫날 오후 5시, 홍익대 대학로 아트센터 대극장에서 한 차례 열린 공연입니다. 제인 시모어 역 이보람의 커튼콜과 공연을 마친 뒤 퇴근길 모습을 볼 수 있습니다.",
